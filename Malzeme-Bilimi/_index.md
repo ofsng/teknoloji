@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **23**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **25**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -101,14 +101,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Physics-Driven Machine Learning for Predicting Elastic Moduli and Revealing Mechanistic Insights into Second Phases in Aluminum Alloys](Metalik-Malzemeler/Hafif-Alasimlar/Aluminyum-Alasimlari/Arastirmalar/2026-Zhang-Physics-Driven-Machine-Learning.md) — Zhang vd. (2026) · *Materials* · hakemli
 - [Thermal Barrier Coatings (TBC) For Carbon Fiber-Reinforced Polymer (CFRP) Composites: A Review](Kompozit-Malzemeler/Polimer-Matrisli-Kompozitler/Karbon-Fiber-Takviyeli-Polimerler/Arastirmalar/2026-Mahardika-Thermal-Barrier-Coatings-TBC.md) — Mahardika vd. (2026) · *International Journal of Health Sciences* · hakemli
+- [Energy method for assessing the strength of textile materials taking into the scale account the scale factor](Tekstil-Malzemeleri/Arastirmalar/2026-Shustov-Energy-method-for-assessing.md) — Shustov vd. (2026) · *Technologies & Quality* · hakemli
 - [Atomistic Study of Alloying Effects in (Bi1– x Sb x )2Te3 Thermoelectric Materials Using Neuroevolution Potentials](Elektronik-ve-Optik-Malzemeler/Termoelektrik-Malzemeler/Arastirmalar/2026-Kushwaha-Atomistic-Study-Alloying-Effects.md) — Kushwaha vd. (2026) · *ACS Applied Energy Materials* · hakemli
 - [Recent advances in thermoelectric materials: Mechanism-driven design and systematic optimization](Elektronik-ve-Optik-Malzemeler/Termoelektrik-Malzemeler/Arastirmalar/2026-Zhang-Recent-advances-thermoelectric-materials.md) — Zhang vd. (2026) · *International Journal of Modern Physics B* · hakemli
 - [A Comprehensive Training Course from the Production of Membrane Bound Proteins to Single Particle Cryo-Electron Microscopy 3D Reconstruction](Malzeme-Karakterizasyonu/Elektron-Mikroskobisi/Kriyo-Elektron-Mikroskobisi/Arastirmalar/2026-Valimehr-Comprehensive-Training-Course-from.md) — Valimehr vd. (2026) · *Journal of Chemical Education* · hakemli
 - [The role of casting temperature on porosity formation and microstructure of suction-cast Zr-based bulk metallic glass](Metalik-Malzemeler/Metalik-Camlar/Arastirmalar/2026-Mirhashemi-The-role-casting-temperature.md) — Mirhashemi vd. (2026) · *Materials Today Communications* · hakemli
 - [Unsupervised reward-driven image segmentation in automated scanning transmission electron microscopy experiments](Malzeme-Karakterizasyonu/Elektron-Mikroskobisi/Gecirimli-Elektron-Mikroskobisi/Arastirmalar/2026-Barakati-Unsupervised-reward-driven-image.md) — Barakati vd. (2026) · *Nanotechnology* · hakemli · atıf: 8
-- [Green chemistry and biodegradable polymers: an environmental perspective](Polimer-Bilimi/Biyobozunur-Polimerler/Arastirmalar/2026-Seyidova-Green-chemistry-and-biodegradable.md) — Seyidova vd. (2026) · *International Journal of Environmental Science and Technology* · hakemli
-- [Artificial Intelligence-Driven Discovery and Autonomous Optimization of Perovskite Photovoltaics: From Materials Design and Property Prediction to Self-Driving Laboratories](Hesaplamali-Malzeme-Bilimi/Malzeme-Enformatigi/Otonom-Laboratuvarlar/Arastirmalar/2026-Mahiny-Artificial-Intelligence-Driven-Discovery.md) — Mahiny vd. (2026) · *ACS Materials Au* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

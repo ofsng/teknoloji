@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Penerapan Digital Signature Berbasis Algoritma RSA-2048 dan SHA-256 untuk Verifikasi Keaslian Dokumen Akademik Siswa pada Sistem Berbasis Web](Sayisal-Imzalar/Arastirmalar/2026-Fikri-Penerapan-Digital-Signature-Berbasis.md) — Fikri vd. (2026) · *Journal of Innovative and Creativity (Joecy)* · hakemli
+- [Literature Review on Secure Examination Question Paper & Answer Key Management Using Encryption, Digital Signatures, and Access Control](Sayisal-Imzalar/Arastirmalar/2026-Taware-Literature-Review-Secure-Examination.md) — Taware vd. (2026) · *International Journal of Science and Research (IJSR)* · hakemli
 - [Harmonic Lyrebird Optimization with PyramidNet for Interested Region Selection-Based Image Steganography with Elliptic Curve Cryptography](Eliptik-Egri-Kriptografisi/Arastirmalar/2026-Eswari-Harmonic-Lyrebird-Optimization-with.md) — Eswari vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
 <!-- AUTO:RECENT:END -->
 

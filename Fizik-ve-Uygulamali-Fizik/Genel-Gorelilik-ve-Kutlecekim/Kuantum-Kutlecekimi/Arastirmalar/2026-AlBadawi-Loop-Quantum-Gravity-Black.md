@@ -17,13 +17,13 @@ classification_confidence: high
 classification_method: deterministic
 keywords: ["loop quantum gravity", "black holes", "quintessence", "dark energy", "static spherically symmetric black holes", "multiple horizons", "photon sphere", "black hole shadow", "quasinormal modes", "WKB approximation", "geodesics", "weak deflection angle"]
 source_ids: ["openalex:W4417300605"]
-cited_by_count: 4
+cited_by_count: 5
 content_status: metadata_only
 abstract_license:
 retraction_status: none_reported
 related_versions: []
 collected_at: 2026-11-16
-last_checked_at: 2026-11-16
+last_checked_at: 2026-11-29
 content_verified: false
 identifier_verified: crossref
 retraction_checked: 2026-11-16
@@ -72,3 +72,4 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 - arXiv: https://arxiv.org/abs/2505.12291
 - OpenAlex: https://openalex.org/W4417300605
 - Metadata kaynakları: openalex:W4417300605 (toplama: 2026-11-16)
+

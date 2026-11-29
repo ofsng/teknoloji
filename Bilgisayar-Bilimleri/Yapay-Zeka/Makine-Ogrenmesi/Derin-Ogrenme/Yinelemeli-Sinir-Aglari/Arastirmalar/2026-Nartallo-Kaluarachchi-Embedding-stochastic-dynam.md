@@ -26,6 +26,7 @@ collected_at: 2026-11-10
 last_checked_at: 2026-11-28
 content_verified: false
 identifier_verified: arxiv
+retraction_checked: 2026-11-29
 ---
 
 # Embedding stochastic dynamics in latent manifolds of recurrent neural networks

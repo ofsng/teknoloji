@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **62**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **63**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -100,10 +100,10 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [An Adaptive Compute-and-Wait Proof-of-Work Framework for Energy-Efficient and Scalable Blockchain Consensus](Dagitik-Defter-Teknolojileri/Blokzincir/Konsensus-Mekanizmalari/Proof-of-Work/Arastirmalar/2026-Kara-Adaptive-Compute-and-Wait.md) — Kara (2026) · *Network* · hakemli
 - [Secure Data Replication in Edge and Fog Computing Environments](Kenar-ve-Sis-Hesaplama/Arastirmalar/2026-Alalibo-Secure-Data-Replication-Edge.md) — Alalibo (2026) · *INTERNATIONAL JOURNAL OF COMPUTER SCIENCE AND MATHEMATICAL THEORY E-ISSN* · hakemli
 - [Energy-Aware Scheduling Using Nature-Inspired Algorithms in Cloud Computing](Bulut-Bilisim/Arastirmalar/2026-Memon-Energy-Aware-Scheduling-Using.md) — Memon vd. (2026) · *Computers* · hakemli
+- [Digital Registry in Securing Patient Health Care Data through Blockchain Encryption](Dagitik-Defter-Teknolojileri/Blokzincir/Arastirmalar/2026-Acquah-Amoah-Digital-Registry-Securing-Patient.md) — Acquah-Amoah vd. (2026) · *African Journal Of Applied Research* · hakemli
 - [Blockchain Integrated Decentralized Cloud Storage and Immutable Smart Contract Platform for Secure and Trustworthy Collaborative BIM](Dagitik-Defter-Teknolojileri/Blokzincir/Akilli-Sozlesmeler/Arastirmalar/2026-Sonmez-Blockchain-Integrated-Decentralized-Cloud.md) — Sönmez vd. (2026) · *Journal of Construction Engineering and Management* · hakemli
 - [A Systematic Literature Review of Blockchain and Distributed Ledger Technology for the Detection and Prevention of Phishing Attacks](Dagitik-Defter-Teknolojileri/Arastirmalar/2026-Odianosen-Systematic-Literature-Review-Blockchai.md) — Odianosen vd. (2026) · *Iconic Research and Engineering Journals* · hakemli
 - [Global decentralized stock exchange: an innovative permissioned-blockchain framework for integrated capital markets](Dagitik-Defter-Teknolojileri/Blokzincir/Izinli-Blokzincirler/Arastirmalar/2026-Al-Awadhi-Global-decentralized-stock-exchange.md) — Al-Awadhi vd. (2026) · *Journal of Financial Regulation and Compliance* · hakemli
-- [RISC-V Vector Processors for Edge AI and High-Performance Computing: A Focused Review of Architectures and Performance Evaluation Methods](Yuksek-Basarimli-Hesaplama/Arastirmalar/2026-Rajab-RISC-Vector-Processors-for.md) — Rajab vd. (2026) · *AlQalam Journal of Medical and Applied Sciences* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

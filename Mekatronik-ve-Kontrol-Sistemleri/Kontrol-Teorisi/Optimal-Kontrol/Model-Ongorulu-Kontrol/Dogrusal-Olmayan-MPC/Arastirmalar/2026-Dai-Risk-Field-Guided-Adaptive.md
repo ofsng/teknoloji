@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Risk Field-Guided Adaptive Nonlinear Model Predictive Control for ROV Path Tracking

@@ -25,7 +25,8 @@ related_versions: []
 collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
+retraction_checked: 2026-11-29
 ---
 
 # Prediction of 1-year corneal transplant failure using automated machine learning: a retrospective study using the NHS blood and transplant ocular tissue registry (OTAG Study 39)

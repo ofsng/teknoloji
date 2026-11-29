@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
 Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
-- [Loop Quantum Gravity Black Holes Surrounded by Quintessence](Arastirmalar/2026-AlBadawi-Loop-Quantum-Gravity-Black.md) — Al‐Badawi vd. (2026) · *International Journal of Geometric Methods in Modern Physics* · hakemli · atıf: 4
+- [Loop Quantum Gravity Black Holes Surrounded by Quintessence](Arastirmalar/2026-AlBadawi-Loop-Quantum-Gravity-Black.md) — Al‐Badawi vd. (2026) · *International Journal of Geometric Methods in Modern Physics* · hakemli · atıf: 5
 - [Physical Predictions in Closed Quantum Gravity](Arastirmalar/2026-Nomura-Physical-Predictions-Closed-Quantum.md) — Nomura vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RESEARCH:END -->
 
@@ -88,7 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Loop Quantum Gravity Black Holes Surrounded by Quintessence](Arastirmalar/2026-AlBadawi-Loop-Quantum-Gravity-Black.md) — Al‐Badawi vd. (2026) · *International Journal of Geometric Methods in Modern Physics* · hakemli · atıf: 4
+- [Loop Quantum Gravity Black Holes Surrounded by Quintessence](Arastirmalar/2026-AlBadawi-Loop-Quantum-Gravity-Black.md) — Al‐Badawi vd. (2026) · *International Journal of Geometric Methods in Modern Physics* · hakemli · atıf: 5
 - [Physical Predictions in Closed Quantum Gravity](Arastirmalar/2026-Nomura-Physical-Predictions-Closed-Quantum.md) — Nomura vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 

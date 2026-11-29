@@ -26,6 +26,7 @@ collected_at: 2026-11-24
 last_checked_at: 2026-11-24
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-11-29
 ---
 
 # Waste-to-Energy in Malaysia: Technologies, Biomass Resources, Municipal Solid Waste Management, Techno-Economic Feasibility, Environmental Impacts and Future Prospects

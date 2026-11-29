@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **441**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **454**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
-- [The adversarial robustness of sketching and streaming algorithms](Algoritmalar-ve-Veri-Yapilari/Akis-Algoritmalari/Arastirmalar/2026-Woodruff-The-adversarial-robustness-sketching.md) — Woodruff vd. (2026) · *Foundations and Trends® in Theoretical Computer Science* · hakemli · atıf: 1
-- [Development of an Android-Based Practicum Module for the Object-Oriented Programming Subject for Grade XI Software and Game Development Students at SMK Negeri 2 Padang](Programlama-Dilleri/Programlama-Paradigmalari/Nesne-Yonelimli-Programlama/Arastirmalar/2026-Ningsih-Development-Android-Based-Practicum.md) — Ningsih vd. (2026) · *Journal of Multidisciplinary Science MIKAILALSYS* · hakemli
-- [Heuristic Search and Intelligent Problem Solving: Classical Foundations, Learning-Augmented Algorithms and Applications](Yapay-Zeka/Arama-ve-Kisit-Saglama/Sezgisel-Arama/Arastirmalar/2026-Kaur-Heuristic-Search-and-Intelligent.md) — Kaur vd. (2026) · *Journal of basic and applied research international* · hakemli
-- [Prediction of 1-year corneal transplant failure using automated machine learning: a retrospective study using the NHS blood and transplant ocular tissue registry (OTAG Study 39)](Yapay-Zeka/Makine-Ogrenmesi/Otomatik-Makine-Ogrenmesi/Arastirmalar/2026-Westcott-Prediction-year-corneal-transplant.md) — Westcott vd. (2026) · *Scientific Reports* · hakemli
-- [Applications and Trends of FPGA–SoC Integration for Low-Power Embedded Systems: A Literature Review](Bilgisayar-Mimarisi/Gomulu-Sistemler/Arastirmalar/2026-Chen-Applications-and-Trends-FPGASoC.md) — Chen (2026) · *Applied and Computational Engineering* · hakemli
-- [Leveraging Functional Programming for Real-Time Systems: A Literature Review](Bilgisayar-Mimarisi/Gomulu-Sistemler/Gercek-Zamanli-Sistemler/Arastirmalar/2026-Cenita-Leveraging-Functional-Programming-for.md) — Cenita (2026) · *An-Nahdhah Journal of Education and Culture* · hakemli
-- [A Survey on Large Language Model-Based Game Agents](Yapay-Zeka/Makine-Ogrenmesi/Temel-Modeller/Buyuk-Dil-Modelleri/Arastirmalar/2026-Hu-Survey-Large-Language-Model.md) — Hu vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 201
+- [Integration of Migration Policy for Enhanced Quality of Service Differential Evolution-Based Approach for Transfer of Tasks From Mobile Edge Computing Devices in the Mobile Edge Cloud Environment](Bilgisayar-Aglari/Hizmet-Kalitesi/Arastirmalar/2026-Dam-Integration-Migration-Policy-for.md) — Dam vd. (2026) · *Cureus Journal of Computer Science.* · hakemli
+- [Analysis of hardware-based semaphore mechanisms for concurrency control in real-time systems](Bilgisayar-Mimarisi/Gomulu-Sistemler/Gercek-Zamanli-Sistemler/Arastirmalar/2026-Walichiewicz-Analysis-hardware-based-semaphore.md) — Walichiewicz (2026) · *PRZEGLĄD ELEKTROTECHNICZNY* · hakemli
+- [SyzFSPattern: Static‐Analysis‐Based Seed Generation for Directed File System Fuzzing](Isletim-Sistemleri/Dosya-Sistemleri/Arastirmalar/2026-Xie-SyzFSPattern-StaticAnalysisBased-Seed-Genera.md) — Xie vd. (2026) · *Journal of Software Evolution and Process* · hakemli
+- [Rate–Distortion-Optimized Arithmetic Coding for Parallel JPEG](Veritabanlari-ve-Bilgi-Sistemleri/Veri-Sikistirma/Kayipsiz-Sikistirma/Entropi-Kodlama/Arastirmalar/2026-Stankowski-RateDistortion-Optimized-Arithmetic-C.md) — Stankowski vd. (2026) · *Applied Sciences* · hakemli
+- [Fuzzy Logic Control of a 1-DOF Helicopter System using The Bees Algorithm](Yapay-Zeka/Bulanik-Sistemler/Bulanik-Mantik-Denetimi/Arastirmalar/2026-Karaoglu-Fuzzy-Logic-Control-DOF.md) — Karaoğlu vd. (2026) · *Journal of Intelligent Aeronautical Systems and Sustainable Flight Technologies* · hakemli
+- [A Hybrid Fuzzy Deep Learning Framework for Arabic Part-of-Speech Tagging Using BiLSTM and AraBERT](Yapay-Zeka/Dogal-Dil-Isleme/Hesaplamali-Dilbilim-Temelleri/Sozcuk-Turu-Etiketleme/Arastirmalar/2026-Yousif-Hybrid-Fuzzy-Deep-Learning.md) — Yousif (2026) · *Artificial Intelligence & Robotics Development Journal* · hakemli
+- [A Comprehensive Survey of Neuro-Symbolic AI for Blockchain Security: Taxonomy, Critical Analysis and Open Challenges](Yapay-Zeka/Noro-Sembolik-Yapay-Zeka/Arastirmalar/2026-Qatran-Comprehensive-Survey-Neuro-Symbolic.md) — Qatran vd. (2026) · *International Journal of Innovative Science and Research Technology (IJISRT)* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

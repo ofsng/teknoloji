@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Design and experimental evaluation of a 2.4-GHz rectenna for RF energy harvesting in CubeSat applications

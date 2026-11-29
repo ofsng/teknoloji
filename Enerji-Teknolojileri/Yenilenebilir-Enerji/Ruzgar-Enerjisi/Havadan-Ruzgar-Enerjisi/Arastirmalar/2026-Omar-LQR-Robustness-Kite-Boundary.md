@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # LQR Robustness to Kite-Boundary and Fractional-Order Uncertainty in Linearized Airborne Wind Energy Tether Models

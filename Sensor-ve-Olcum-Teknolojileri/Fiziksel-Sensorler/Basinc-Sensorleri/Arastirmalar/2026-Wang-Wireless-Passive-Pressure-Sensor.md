@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-27
 last_checked_at: 2026-11-27
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Wireless Passive LC Pressure Sensor for Implantable Hemodynamic Pressure Monitoring with Long Detection Distance

@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-25
 last_checked_at: 2026-11-25
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Comparison of a touch surgery–based flipped classroom with a conventional flipped classroom on knowledge, cognitive performance, and motivation in surgical technology students: a randomized controlled trial

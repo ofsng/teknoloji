@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Tuberculosis after CAR T Cell Therapy: When Should the Differential Diagnosis Be Reopened?

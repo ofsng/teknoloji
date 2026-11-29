@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-27
 last_checked_at: 2026-11-27
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Electronic Health Record Integration and Usability of External Clinical Information Among US Office-Based Physicians: A Cross-Sectional Study

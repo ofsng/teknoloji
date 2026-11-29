@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **81**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **85**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -98,13 +98,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Advances in Minimally Invasive Approaches and Precision Medicine for the Management of Venous Thrombophlebitis: A Narrative Review](Hassas-Tip/Arastirmalar/2026-Nakum-Advances-Minimally-Invasive-Approaches.md) — Nakum vd. (2026) · *JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH* · hakemli
+- [Engineering CAR-T cell therapies for glioblastoma: overcoming tumor heterogeneity and the blood-brain barrier](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Devi-Engineering-CAR-cell-therapies.md) — Devi vd. (2026) · *Frontiers in Immunology* · hakemli
+- [CAR T cell therapy for multiple myeloma in a kidney transplant recipient: a case report](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Firestone-CAR-cell-therapy-for.md) — Firestone vd. (2026) · *Journal of Hematology & Oncology* · hakemli
+- [The dual role of interleukin-7 in CAR-T cell therapy and autoimmune pathogenesis](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Knop-The-dual-role-interleukin.md) — Knop vd. (2026) · *Frontiers in Immunology* · hakemli
 - [CD19-directed CAR T-cell therapy for relapsed/refractory follicular lymphoma: off-trial outcomes and subsequent therapy](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-RivasDelgado-CD19-directed-CAR-cell.md) — Rivas‐Delgado vd. (2026) · *Blood Cancer Journal* · hakemli
 - [Metabolic fitness of CAR T-cell therapy: an aging approach](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Sarabia-Sanchez-Metabolic-fitness-CAR-cell.md) — Sarabia-Sánchez vd. (2026) · *Frontiers in Immunology* · hakemli
 - [Tuberculosis after CAR T Cell Therapy: When Should the Differential Diagnosis Be Reopened?](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Yang-Tuberculosis-after-CAR-Cell.md) — Yang vd. (2026) · *Infectious Diseases and Therapy* · hakemli
 - [Electronic Health Record Integration and Usability of External Clinical Information Among US Office-Based Physicians: A Cross-Sectional Study](Dijital-Saglik/Saglik-Bilisimi/Elektronik-Saglik-Kayitlari/Arastirmalar/2026-Hamasaki-Electronic-Health-Record-Integration.md) — Hamasaki (2026) · *Healthcare* · hakemli
-- [Time to Flip the Script: Advanced Therapy Is Appropriate for Most Patients with Recently Diagnosed IBD](Ileri-Tedaviler/Arastirmalar/2026-Mecsas-Faxon-Time-Flip-the-Script.md) — Mecsas-Faxon vd. (2026) · *The American Journal of Gastroenterology* · hakemli
-- [Radiomics in bladder cancer: current clinical applications, translational bottlenecks, and the roadmap to translation](Tibbi-Cihazlar/Tibbi-Cihaz-Olarak-Yazilim/Arastirmalar/2026-Liu-Radiomics-bladder-cancer-current.md) — Liu vd. (2026) · *World Journal of Surgical Oncology* · hakemli
-- [CAR T-cell Therapy for Acute Myeloid Leukemia: Matching Target, Product and Treatment Context](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Su-CAR-cell-Therapy-for.md) — Su vd. (2026) · *Stem Cell Reviews and Reports* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Antibody-drug conjugates: unpacking toxicity profiles and optimized designs for enhanced safety and antitumor efficacy](Antikor-Muhendisligi/Antikor-Ilac-Konjugatlari/Arastirmalar/2026-Yin-Antibody-drug-conjugates-unpacking.md) — Yin vd. (2026) · *Signal Transduction and Targeted Therapy* · hakemli
+- [Innate immunity in pregnant women with a history of tuboperitoneal infertility](Dogal-Bagisiklik/Arastirmalar/2026-Burduli-Innate-immunity-pregnant-women.md) — Burduli vd. (2026) · *Obstetrics Gynecology and Reproduction* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -26,6 +26,7 @@ collected_at: 2026-11-26
 last_checked_at: 2026-11-26
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-11-29
 ---
 
 # Building without Cells: Integrating Biomolecules, Synthetic Materials, and Devices into Cell-Free Systems

@@ -25,7 +25,8 @@ related_versions: []
 collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
+retraction_checked: 2026-11-29
 ---
 
 # Development of an Android-Based Practicum Module for the Object-Oriented Programming Subject for Grade XI Software and Game Development Students at SMK Negeri 2 Padang

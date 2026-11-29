@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Influence of Pilot-Scale Spray- and Freeze-Drying on the Compositional, Structural, and Functional Properties of Rapeseed Protein Concentrate

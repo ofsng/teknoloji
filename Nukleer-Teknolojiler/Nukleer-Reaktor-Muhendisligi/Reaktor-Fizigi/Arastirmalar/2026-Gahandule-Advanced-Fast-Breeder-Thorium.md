@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Advanced Fast Breeder Thorium Reactor (AFBTR): A Conceptual Sodium-Cooled Fast Spectrum Reactor Integrating Reactor Physics, Thermal-Hydraulic Engineering, Passive Safety, and Educational Simulation

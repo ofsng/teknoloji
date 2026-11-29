@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Advanced Process Automation and Distributed Control Systems for Improving Operational Efficiency in Saudi Arabia's Oil and Gas Industry
