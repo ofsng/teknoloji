@@ -12,6 +12,7 @@
     "additive-manufacturing": 1,
     "biodiesel": 1,
     "electrical-and-electronic-engineering": 3,
+    "genetic-algorithms": 1,
     "greenhouse-technology": 1,
     "internet-of-things": 1,
     "lithium-ion-batteries": 1,
@@ -68,9 +69,9 @@
      "url": "https://doi.org/10.17559/tv-20260109003276"
     }
    ],
-   "first_authors": 21,
+   "first_authors": 22,
    "months": 1,
-   "papers": 23,
+   "papers": 24,
    "sources": [
     "openalex"
    ]
@@ -107,7 +108,7 @@
   "parent_uncertain": true,
   "reason": "synonym_of:neuro-fuzzy-systems",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "androgen deprivation therapy": {
   "acronyms": [
@@ -202,7 +203,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "angle resolved photoemission spectroscopy": {
   "acronyms": [
@@ -303,7 +304,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "spectroscopy"
  },
  "anion exchange membrane": {
@@ -314,15 +315,16 @@
   "alias_proposal": true,
   "category": "technology",
   "created": "2026-11-20",
-  "display": "anion exchange membrane",
+  "display": "anion exchange membranes",
   "evidence": {
    "co_classified": {
     "co2-electroreduction": 1,
     "direct-methanol-fuel-cells": 1,
-    "electrical-and-electronic-engineering": 4,
+    "electrical-and-electronic-engineering": 5,
     "fuel-cells": 2,
     "gas-lasers": 1,
     "hydrogen-production": 2,
+    "proton-exchange-membrane-fuel-cells": 1,
     "renewable-energy": 1,
     "water-electrolysis": 4
    },
@@ -364,9 +366,9 @@
      "url": "https://doi.org/10.1021/acs.nanolett.6c04157"
     }
    ],
-   "first_authors": 16,
+   "first_authors": 18,
    "months": 1,
-   "papers": 16,
+   "papers": 18,
    "sources": [
     "openalex"
    ]
@@ -403,7 +405,7 @@
   "parent_uncertain": true,
   "reason": "synonym_of:anion-exchange-membrane-electrolysis",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "antiretroviral therapy": {
   "acronyms": [
@@ -424,7 +426,7 @@
     "epigenetics": 2,
     "flow-cytometry": 2,
     "genome-wide-association-studies": 1,
-    "infectious-diseases": 66,
+    "infectious-diseases": 68,
     "innate-immunity": 1,
     "life-cycle-assessment": 1,
     "machine-learning": 1,
@@ -509,13 +511,13 @@
     "technology_id": "cell-therapy"
    }
   ],
-  "parent_reason": "co_classification (66/92)",
+  "parent_reason": "co_classification (68/94)",
   "parent_suggestion": "infectious-diseases",
   "parent_uncertain": false,
   "possible_duplicate": false,
   "reason": "category:clinical",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "aqueous zinc ion battery": {
   "acronyms": [
@@ -526,7 +528,7 @@
   "display": "Aqueous zinc-ion batteries",
   "evidence": {
    "co_classified": {
-    "electrical-and-electronic-engineering": 12,
+    "electrical-and-electronic-engineering": 13,
     "graphene-oxide": 1
    },
    "examples": [
@@ -567,9 +569,9 @@
      "url": "https://doi.org/10.1021/acsanm.6c04648"
     }
    ],
-   "first_authors": 13,
+   "first_authors": 14,
    "months": 1,
-   "papers": 13,
+   "papers": 14,
    "sources": [
     "openalex"
    ]
@@ -605,7 +607,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "artificial neural network": {
   "acronyms": [
@@ -632,13 +634,14 @@
     "advanced-oxidation-processes": 1,
     "air-quality-monitoring": 1,
     "analysis": 1,
+    "analytical-chemistry": 1,
     "animal-nutrition": 1,
     "approximate-nearest-neighbor-search": 1,
     "artificial-intelligence": 5,
     "astronomy-and-astrophysics": 1,
     "augmented-reality": 1,
     "backstepping-control": 1,
-    "biodiesel": 3,
+    "biodiesel": 4,
     "carbon-dioxide-removal": 1,
     "cellular-and-molecular-neuroscience": 1,
     "chemical-kinetics": 2,
@@ -649,13 +652,14 @@
     "computer-vision": 1,
     "continual-learning": 1,
     "convolutional-neural-networks": 3,
+    "cubesats": 1,
     "cyber-physical-systems": 1,
     "data-mining": 1,
     "deep-learning": 5,
     "digital-twins": 2,
     "dimensionality-reduction": 2,
     "early-warning-systems": 1,
-    "electrical-and-electronic-engineering": 7,
+    "electrical-and-electronic-engineering": 8,
     "energy-harvesting": 1,
     "federated-learning": 2,
     "feedforward-neural-networks": 1,
@@ -663,7 +667,7 @@
     "friction-stir-welding": 1,
     "gas-sensors": 1,
     "generative-adversarial-networks": 1,
-    "genetic-algorithms": 2,
+    "genetic-algorithms": 3,
     "global-navigation-satellite-systems": 1,
     "gradient-boosting": 1,
     "graphene": 1,
@@ -675,10 +679,10 @@
     "laser-powder-bed-fusion": 1,
     "linear-classifiers": 1,
     "linear-quadratic-regulator": 1,
-    "lithium-ion-batteries": 1,
+    "lithium-ion-batteries": 2,
     "load-flow-analysis": 1,
     "lubrication-engineering": 1,
-    "machine-learning": 40,
+    "machine-learning": 42,
     "machining-processes": 1,
     "measurement-uncertainty": 1,
     "mechanical-engineering": 1,
@@ -687,7 +691,7 @@
     "microfluidics": 1,
     "mobile-health": 1,
     "multi-objective-optimization": 5,
-    "multi-walled-carbon-nanotubes": 1,
+    "multi-walled-carbon-nanotubes": 2,
     "offshore-wind": 1,
     "optimal-control": 1,
     "particle-swarm-optimization": 1,
@@ -719,6 +723,7 @@
     "structural-engineering": 9,
     "supervised-learning": 2,
     "support-vector-machines": 9,
+    "surface-plasmon-resonance": 1,
     "sustainable-solvents": 1,
     "thermal-energy-storage": 1,
     "thermal-radiation": 2,
@@ -816,7 +821,7 @@
   "possible_duplicate": true,
   "reason": "category:generic",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "automatic identification system": {
   "acronyms": [
@@ -835,6 +840,7 @@
    "co_classified": {
     "bayesian-networks": 1,
     "direction-of-arrival-estimation": 1,
+    "genetic-algorithms": 1,
     "hidden-markov-models": 1,
     "imitation-learning": 1,
     "lidar": 1,
@@ -883,9 +889,9 @@
      "url": "https://doi.org/10.1016/j.ocecoaman.2026.108440"
     }
    ],
-   "first_authors": 11,
+   "first_authors": 12,
    "months": 1,
-   "papers": 11,
+   "papers": 12,
    "sources": [
     "arxiv",
     "openalex"
@@ -922,7 +928,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "battery energy storage system": {
   "acronyms": [
@@ -931,7 +937,7 @@
   ],
   "category": "technology",
   "created": "2026-11-08",
-  "display": "battery energy storage systems",
+  "display": "battery energy storage system",
   "evidence": {
    "co_classified": {
     "advanced-metering-infrastructure": 1,
@@ -941,13 +947,13 @@
     "electric-vehicles": 4,
     "electrical-and-electronic-engineering": 8,
     "energy-storage": 18,
-    "energy-technologies": 2,
+    "energy-technologies": 3,
     "fuel-cells": 1,
     "genetic-algorithms": 1,
     "hydrogen-production": 1,
     "lithium-ion-batteries": 2,
     "measurement-uncertainty": 1,
-    "microgrids": 4,
+    "microgrids": 5,
     "model-predictive-control": 1,
     "particle-swarm-optimization": 1,
     "phase-locked-loops": 1,
@@ -959,7 +965,7 @@
     "robust-optimization": 1,
     "sliding-mode-control": 1,
     "smart-environments": 1,
-    "smart-grids": 1,
+    "smart-grids": 2,
     "superconducting-magnetic-energy-storage": 1,
     "swarm-intelligence": 1,
     "synchronous-machines": 1,
@@ -1045,7 +1051,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "energy-storage"
  },
  "bidirectional encoder representation from transformer": {
@@ -1077,6 +1083,7 @@
     "machine-learning": 2,
     "natural-language-inference": 1,
     "non-coding-rna": 1,
+    "recurrent-neural-networks": 1,
     "retrieval-augmented-generation": 1,
     "sentiment-analysis": 1,
     "support-vector-machines": 1
@@ -1119,9 +1126,9 @@
      "url": "https://doi.org/10.56201/ijcsmt.v10.no2.2024.pg120.140"
     }
    ],
-   "first_authors": 17,
+   "first_authors": 18,
    "months": 1,
-   "papers": 17,
+   "papers": 18,
    "sources": [
     "openalex"
    ]
@@ -1156,7 +1163,7 @@
   "parent_uncertain": false,
   "reason": "covered_by_alias:encoder-only-transformers",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "bidirectional long short term memory": {
   "acronyms": [
@@ -1187,6 +1194,7 @@
     "long-short-term-memory": 15,
     "machine-learning": 2,
     "mechanical-engineering": 1,
+    "metal-oxide-gas-sensors": 1,
     "non-coding-rna": 1,
     "optical-flow": 1,
     "particle-swarm-optimization": 1,
@@ -1196,7 +1204,7 @@
     "reinforcement-learning": 1,
     "self-attention": 2,
     "sensor-fusion": 1,
-    "sentiment-analysis": 2,
+    "sentiment-analysis": 3,
     "soil-mechanics": 1,
     "structural-health-monitoring": 1,
     "transformer-architectures": 1,
@@ -1278,7 +1286,7 @@
   "parent_uncertain": false,
   "reason": "duplicate_of:long-short-term-memory",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "body mass index": {
   "acronyms": [
@@ -1314,27 +1322,28 @@
     "force-feedback": 1,
     "functional-mri": 1,
     "gene-therapy": 1,
-    "genetic-testing": 1,
+    "genetic-testing": 2,
     "genome-wide-association-studies": 1,
     "infectious-diseases": 10,
     "k-nearest-neighbors": 1,
     "machine-learning": 4,
-    "magnetic-resonance-imaging": 6,
+    "magnetic-resonance-imaging": 7,
     "magnetic-resonance-spectroscopy": 1,
     "markov-chain-monte-carlo": 1,
     "markov-chains": 1,
     "mass-spectrometry": 1,
     "medical-imaging": 2,
+    "metabolism": 1,
     "metabolomics": 2,
     "microbial-ecology": 1,
     "mixture-models": 1,
-    "molecular-biology": 6,
+    "molecular-biology": 7,
     "multi-omics": 1,
     "optical-coherence-tomography": 1,
     "pharmacokinetics-and-pharmacodynamics": 1,
     "proteomics": 1,
     "pulse-oximetry": 1,
-    "radiation-therapy": 1,
+    "radiation-therapy": 2,
     "support-vector-machines": 1,
     "transcranial-magnetic-stimulation": 1,
     "ventricular-assist-devices": 1,
@@ -1419,7 +1428,7 @@
   "possible_duplicate": false,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "bone marrow mesenchymal stem cell": {
   "acronyms": [
@@ -1439,6 +1448,7 @@
     "molecular-biology": 5,
     "molecular-docking": 2,
     "nanoparticles": 1,
+    "quantum-dots": 1,
     "tissue-engineering": 1
    },
    "examples": [
@@ -1479,9 +1489,9 @@
      "url": "https://doi.org/10.1002/advs.78615"
     }
    ],
-   "first_authors": 14,
+   "first_authors": 15,
    "months": 1,
-   "papers": 14,
+   "papers": 15,
    "sources": [
     "openalex"
    ]
@@ -1518,7 +1528,7 @@
   "parent_uncertain": false,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "cancer stem cell": {
   "acronyms": [
@@ -1629,7 +1639,7 @@
   "parent_uncertain": false,
   "reason": "category:disease",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "cardiac implantable electronic device": {
   "acronyms": [
@@ -1638,11 +1648,11 @@
   ],
   "category": "technology",
   "created": "2026-11-28",
-  "display": "cardiac implantable electronic device",
+  "display": "cardiac implantable electronic devices",
   "evidence": {
    "co_classified": {
     "computed-tomography": 1,
-    "electronic-devices": 8,
+    "electronic-devices": 9,
     "magnetic-resonance-imaging": 1
    },
    "examples": [
@@ -1683,9 +1693,9 @@
      "url": "https://doi.org/10.1186/s13014-026-02940-8"
     }
    ],
-   "first_authors": 10,
+   "first_authors": 11,
    "months": 1,
-   "papers": 10,
+   "papers": 11,
    "sources": [
     "openalex"
    ]
@@ -1721,7 +1731,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "electronic-devices"
  },
  "central nervous system": {
@@ -1746,21 +1756,21 @@
     "confocal-microscopy": 1,
     "crispr-cas9": 1,
     "decision-analysis": 1,
-    "developmental-neuroscience": 2,
+    "developmental-neuroscience": 3,
     "dna-methylation": 2,
     "dna-sequencing": 1,
     "drug-formulation": 1,
     "epigenetics": 1,
     "flow-cytometry": 2,
     "gene-therapy": 2,
-    "genetic-testing": 2,
+    "genetic-testing": 3,
     "graph-neural-networks": 1,
     "health-informatics": 1,
     "induced-pluripotent-stem-cells": 3,
-    "infectious-diseases": 10,
+    "infectious-diseases": 11,
     "lipid-nanoparticles": 1,
     "liquid-biopsy": 4,
-    "magnetic-resonance-imaging": 10,
+    "magnetic-resonance-imaging": 11,
     "medical-imaging": 2,
     "metabolism": 1,
     "molecular-biology": 10,
@@ -1865,7 +1875,7 @@
   "possible_duplicate": false,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "cerebral blood flow": {
   "acronyms": [
@@ -1967,7 +1977,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "chimeric antigen receptor t cell": {
   "acronyms": [
@@ -1975,12 +1985,12 @@
   ],
   "category": "biological_entity",
   "created": "2026-11-09",
-  "display": "chimeric antigen receptor T-cell",
+  "display": "Chimeric antigen receptor T-cell",
   "evidence": {
    "co_classified": {
     "bispecific-antibodies": 1,
     "cancer-immunotherapy": 1,
-    "car-t-cell-therapy": 26,
+    "car-t-cell-therapy": 29,
     "mathematical-biology": 1,
     "nk-cell-therapy": 1
    },
@@ -2022,9 +2032,9 @@
      "url": "https://doi.org/10.70267/emsgh.v3.117131"
     }
    ],
-   "first_authors": 30,
+   "first_authors": 33,
    "months": 1,
-   "papers": 30,
+   "papers": 33,
    "sources": [
     "openalex"
    ]
@@ -2056,12 +2066,12 @@
     "technology_id": "fuel-cells"
    }
   ],
-  "parent_reason": "co_classification (26/30)",
+  "parent_reason": "co_classification (29/33)",
   "parent_suggestion": "car-t-cell-therapy",
   "parent_uncertain": false,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "circulating tumor cell": {
   "acronyms": [
@@ -2093,6 +2103,7 @@
     "microfluidics": 1,
     "multi-omics": 3,
     "proteomics": 1,
+    "single-cell-sequencing": 1,
     "spatial-transcriptomics": 1,
     "statics-and-dynamics": 1
    },
@@ -2134,9 +2145,9 @@
      "url": "https://doi.org/10.3389/fcell.2026.1975581"
     }
    ],
-   "first_authors": 19,
+   "first_authors": 20,
    "months": 1,
-   "papers": 20,
+   "papers": 21,
    "sources": [
     "openalex"
    ]
@@ -2173,7 +2184,7 @@
   "parent_uncertain": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "controller area network": {
   "acronyms": [
@@ -2197,10 +2208,12 @@
   "evidence": {
    "co_classified": {
     "convolutional-neural-networks": 1,
+    "deep-learning": 1,
     "electric-vehicles": 1,
     "embedded-systems": 1,
     "graph-neural-networks": 1,
-    "in-vehicle-networks": 1,
+    "in-vehicle-networks": 2,
+    "internet-of-things": 1,
     "intrusion-detection-systems": 1,
     "large-language-models": 2,
     "network-security": 1,
@@ -2244,9 +2257,9 @@
      "url": "https://arxiv.org/abs/2611.22109"
     }
    ],
-   "first_authors": 10,
+   "first_authors": 13,
    "months": 1,
-   "papers": 10,
+   "papers": 13,
    "sources": [
     "arxiv",
     "openalex"
@@ -2282,7 +2295,7 @@
   "parent_uncertain": true,
   "reason": "covered_by_alias:in-vehicle-networks",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "convolutional long short term memory": {
   "acronyms": [
@@ -2379,7 +2392,7 @@
   "parent_uncertain": false,
   "reason": "duplicate_of:long-short-term-memory",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "decision support system": {
   "acronyms": [
@@ -2487,7 +2500,7 @@
   "parent_uncertain": true,
   "reason": "covered_by_alias:spread-spectrum",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "deep neural network": {
   "acronyms": [
@@ -2506,8 +2519,10 @@
     "carbon-nanomaterials": 1,
     "causal-inference": 1,
     "cognitive-neuroscience": 2,
+    "computer-networks": 1,
+    "computer-vision": 1,
     "convolutional-neural-networks": 3,
-    "deep-learning": 7,
+    "deep-learning": 9,
     "differential-privacy": 1,
     "digital-signal-processing": 1,
     "distributed-training": 1,
@@ -2529,7 +2544,7 @@
     "intrusion-detection-systems": 2,
     "large-language-models": 2,
     "lithium-ion-batteries": 1,
-    "machine-learning": 4,
+    "machine-learning": 5,
     "medical-imaging": 1,
     "mixture-of-experts": 1,
     "mosfet": 1,
@@ -2635,7 +2650,7 @@
   "possible_duplicate": true,
   "reason": "category:generic",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "deep reinforcement learning": {
   "acronyms": [
@@ -2657,17 +2672,19 @@
     "energy-technologies": 1,
     "flow-control": 1,
     "fuel-cells": 1,
+    "genetic-algorithms": 1,
     "hybrid-electric-vehicles": 1,
     "imitation-learning": 1,
     "integrated-sensing-and-communication": 2,
     "llm-based-agents": 1,
     "mixture-of-experts": 1,
+    "mobile-ad-hoc-networks": 1,
     "model-predictive-control": 1,
     "multi-agent-reinforcement-learning": 1,
     "multi-objective-optimization": 1,
     "power-distribution": 1,
     "reconfigurable-intelligent-surfaces": 1,
-    "reinforcement-learning": 35,
+    "reinforcement-learning": 37,
     "sliding-mode-control": 1,
     "visible-light-communication": 1,
     "wireless-power-transfer": 1
@@ -2749,7 +2766,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "reinforcement-learning"
  },
  "default mode network": {
@@ -2768,9 +2785,9 @@
   "evidence": {
    "co_classified": {
     "cognitive-neuroscience": 6,
-    "magnetic-resonance-imaging": 2,
+    "magnetic-resonance-imaging": 3,
     "positron-emission-tomography": 1,
-    "sensory-systems": 1,
+    "sensory-systems": 2,
     "transcranial-magnetic-stimulation": 1
    },
    "examples": [
@@ -2811,9 +2828,9 @@
      "url": "https://doi.org/10.64898/2026.11.10.765658"
     }
    ],
-   "first_authors": 11,
+   "first_authors": 13,
    "months": 1,
-   "papers": 11,
+   "papers": 13,
    "sources": [
     "openalex"
    ]
@@ -2844,12 +2861,12 @@
     "technology_id": "quantum-networks"
    }
   ],
-  "parent_reason": "co_classification (6/11)",
-  "parent_suggestion": "cognitive-neuroscience",
-  "parent_uncertain": false,
+  "parent_reason": "unknown",
+  "parent_suggestion": null,
+  "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "dendritic cell": {
   "acronyms": [
@@ -2873,7 +2890,7 @@
    "co_classified": {
     "adaptive-immunity": 3,
     "animal-science": 1,
-    "cancer-immunotherapy": 9,
+    "cancer-immunotherapy": 10,
     "car-t-cell-therapy": 1,
     "cell-biology": 1,
     "cell-cycle": 1,
@@ -2885,7 +2902,7 @@
     "molecular-biology": 3,
     "molecular-docking": 1,
     "mrna-vaccines": 2,
-    "multi-omics": 1,
+    "multi-omics": 2,
     "spatial-transcriptomics": 1
    },
    "examples": [
@@ -2926,9 +2943,9 @@
      "url": "https://doi.org/10.1631/jzus.b2500577"
     }
    ],
-   "first_authors": 30,
+   "first_authors": 32,
    "months": 1,
-   "papers": 30,
+   "papers": 32,
    "sources": [
     "openalex"
    ]
@@ -2965,7 +2982,7 @@
   "parent_uncertain": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "diffuse reflectance spectroscopy": {
   "acronyms": [
@@ -2978,7 +2995,7 @@
    "co_classified": {
     "gradient-boosting": 1,
     "nanocomposites": 1,
-    "renewable-energy": 2,
+    "renewable-energy": 4,
     "scanning-electron-microscopy": 2,
     "spectroscopy": 2,
     "transmission-electron-microscopy": 1,
@@ -3022,9 +3039,9 @@
      "url": "https://doi.org/10.1038/s41598-026-72158-x"
     }
    ],
-   "first_authors": 10,
+   "first_authors": 12,
    "months": 1,
-   "papers": 10,
+   "papers": 12,
    "sources": [
     "openalex"
    ]
@@ -3060,7 +3077,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "spectroscopy"
  },
  "diffusion tensor imaging": {
@@ -3164,7 +3181,7 @@
   "parent_uncertain": false,
   "reason": "covered_by_alias:diffusion-mri-and-tractography",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "diffusion transformer": {
   "acronyms": [
@@ -3265,7 +3282,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "power-transformers"
  },
  "diffusion weighted imaging": {
@@ -3285,9 +3302,10 @@
     "elastography": 1,
     "image-segmentation": 1,
     "long-short-term-memory": 1,
-    "magnetic-resonance-imaging": 13,
+    "magnetic-resonance-imaging": 14,
     "magnetic-resonance-spectroscopy": 1,
     "molecular-biology": 1,
+    "positron-emission-tomography": 1,
     "radiomics": 2,
     "support-vector-machines": 1
    },
@@ -3329,9 +3347,9 @@
      "url": "https://doi.org/10.1186/s43055-026-01909-7"
     }
    ],
-   "first_authors": 28,
+   "first_authors": 30,
    "months": 1,
-   "papers": 28,
+   "papers": 30,
    "sources": [
     "openalex"
    ]
@@ -3367,7 +3385,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "digital elevation model": {
   "acronyms": [
@@ -3391,10 +3409,11 @@
     "polarimetric-sar": 1,
     "principal-component-analysis": 1,
     "remote-sensing": 7,
+    "slope-stability": 1,
     "structural-engineering": 2,
     "structure-from-motion": 1,
     "support-vector-machines": 1,
-    "synthetic-aperture-radar": 1,
+    "synthetic-aperture-radar": 2,
     "underwater-acoustics": 1,
     "unmanned-aerial-vehicles": 1
    },
@@ -3436,9 +3455,9 @@
      "url": "https://doi.org/10.3390/f17111324"
     }
    ],
-   "first_authors": 28,
+   "first_authors": 30,
    "months": 1,
-   "papers": 28,
+   "papers": 30,
    "sources": [
     "arxiv",
     "openalex"
@@ -3475,7 +3494,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "directed acyclic graph": {
   "acronyms": [
@@ -3489,10 +3508,11 @@
    "co_classified": {
     "anomaly-detection": 1,
     "artificial-intelligence": 2,
+    "bayesian-networks": 1,
     "blockchain": 1,
     "cancer-immunotherapy": 1,
     "cloud-computing": 2,
-    "machine-learning": 1,
+    "machine-learning": 2,
     "multi-agent-reinforcement-learning": 1,
     "network-on-chip": 1,
     "optimal-control": 1,
@@ -3544,9 +3564,9 @@
      "url": "https://doi.org/10.3389/fonc.2026.1866263"
     }
    ],
-   "first_authors": 24,
+   "first_authors": 26,
    "months": 1,
-   "papers": 24,
+   "papers": 26,
    "sources": [
     "arxiv",
     "openalex"
@@ -3583,7 +3603,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "discrete element method": {
   "acronyms": [
@@ -3608,7 +3628,7 @@
     "in-situ-resource-utilization": 1,
     "large-language-models": 1,
     "laser-powder-bed-fusion": 1,
-    "mechanical-engineering": 1,
+    "mechanical-engineering": 2,
     "multibody-dynamics": 1,
     "powder-bed-fusion": 1,
     "predictive-maintenance": 1,
@@ -3660,9 +3680,9 @@
      "url": "https://doi.org/10.1177/09506608261494391"
     }
    ],
-   "first_authors": 36,
+   "first_authors": 37,
    "months": 1,
-   "papers": 36,
+   "papers": 37,
    "sources": [
     "openalex",
     "arxiv"
@@ -3699,7 +3719,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "distributed generation": {
   "acronyms": [
@@ -3717,6 +3737,7 @@
     "grid-integration-of-renewables": 1,
     "microgrids": 2,
     "model-predictive-control": 1,
+    "multi-objective-optimization": 1,
     "power-distribution": 1,
     "power-quality": 2,
     "renewable-energy": 2
@@ -3759,9 +3780,9 @@
      "url": "https://doi.org/10.3390/electronics15225217"
     }
    ],
-   "first_authors": 16,
+   "first_authors": 17,
    "months": 1,
-   "papers": 16,
+   "papers": 17,
    "sources": [
     "openalex"
    ]
@@ -3797,7 +3818,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "electrochemical impedance spectroscopy": {
   "acronyms": [
@@ -3811,6 +3832,7 @@
     "aluminum-alloys": 1,
     "analytical-chemistry": 1,
     "autoregressive-models": 1,
+    "controlled-radical-polymerization": 1,
     "density-functional-theory": 2,
     "direct-methanol-fuel-cells": 1,
     "electric-vehicles": 2,
@@ -3821,7 +3843,7 @@
     "hydrogen-embrittlement": 1,
     "hydrogen-technologies": 1,
     "lasers": 1,
-    "lithium-ion-batteries": 4,
+    "lithium-ion-batteries": 5,
     "magnesium-alloys": 1,
     "magnetic-materials": 1,
     "measurement-uncertainty": 1,
@@ -3833,18 +3855,20 @@
     "perovskite-solar-cells": 1,
     "proton-exchange-membrane-fuel-cells": 1,
     "quantum-dots": 1,
-    "renewable-energy": 2,
+    "renewable-energy": 3,
     "scanning-electron-microscopy": 3,
     "self-attention": 1,
     "sliding-mode-control": 1,
+    "sodium-ion-batteries": 1,
     "solid-electrolytes": 1,
     "solid-oxide-fuel-cells": 2,
     "solid-state-batteries": 1,
     "spectroscopy": 2,
-    "stainless-steels": 2,
-    "steels": 1,
+    "stainless-steels": 5,
+    "steels": 2,
     "structural-engineering": 3,
     "supercapacitors": 1,
+    "surface-plasmon-resonance": 1,
     "sustainable-solvents": 2,
     "thermal-analysis": 1,
     "thin-film-solar-cells": 1,
@@ -3929,7 +3953,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "spectroscopy"
  },
  "endothelial cell": {
@@ -4032,7 +4056,7 @@
   "parent_uncertain": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "energy dispersive spectroscopy": {
   "acronyms": [
@@ -4135,7 +4159,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "spectroscopy"
  },
  "energy dispersive x ray spectroscopy": {
@@ -4169,19 +4193,21 @@
     "inorganic-chemistry": 1,
     "lasers": 1,
     "life-cycle-assessment": 1,
-    "mechanical-engineering": 2,
+    "machining-processes": 1,
+    "magnesium-alloys": 1,
+    "mechanical-engineering": 3,
     "metal-matrix-composites": 1,
     "molecular-docking": 2,
     "multi-walled-carbon-nanotubes": 1,
     "nanocomposites": 1,
     "nanomaterials": 1,
-    "nanoparticles": 13,
+    "nanoparticles": 14,
     "photocatalysis": 1,
     "powder-bed-fusion": 1,
-    "renewable-energy": 6,
-    "scanning-electron-microscopy": 8,
+    "renewable-energy": 7,
+    "scanning-electron-microscopy": 10,
     "solid-state-lasers": 1,
-    "stainless-steels": 1,
+    "stainless-steels": 2,
     "structural-engineering": 2,
     "supercapacitors": 1,
     "surface-finishing": 1,
@@ -4272,7 +4298,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "spectroscopy"
  },
  "energy management system": {
@@ -4301,7 +4327,7 @@
     "electrical-and-electronic-engineering": 1,
     "hybrid-electric-vehicles": 2,
     "machine-learning": 1,
-    "microgrids": 1,
+    "microgrids": 2,
     "model-predictive-control": 1,
     "particle-swarm-optimization": 1,
     "renewable-energy": 2,
@@ -4347,9 +4373,9 @@
      "url": "https://doi.org/10.3390/jlpea16040055"
     }
    ],
-   "first_authors": 16,
+   "first_authors": 17,
    "months": 1,
-   "papers": 16,
+   "papers": 17,
    "sources": [
     "openalex",
     "arxiv"
@@ -4385,7 +4411,7 @@
   "parent_uncertain": true,
   "reason": "covered_by_alias:mixture-models",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "energy storage system": {
   "acronyms": [
@@ -4486,7 +4512,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "energy-storage"
  },
  "engineered cementitious composite": {
@@ -4510,6 +4536,7 @@
   "display": "engineered cementitious composites",
   "evidence": {
    "co_classified": {
+    "additive-manufacturing": 1,
     "adhesive-bonding": 1,
     "deep-learning": 1,
     "high-performance-concrete": 1,
@@ -4556,9 +4583,9 @@
      "url": "https://doi.org/10.3390/polym18222877"
     }
    ],
-   "first_authors": 11,
+   "first_authors": 12,
    "months": 1,
-   "papers": 11,
+   "papers": 12,
    "sources": [
     "openalex"
    ]
@@ -4593,7 +4620,7 @@
   "parent_uncertain": true,
   "reason": "covered_by_alias:memory-reliability",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "enzyme linked immunosorbent assay": {
   "acronyms": [
@@ -4618,7 +4645,7 @@
    "co_classified": {
     "additive-manufacturing": 1,
     "animal-science": 4,
-    "atomic-force-microscopy": 1,
+    "atomic-force-microscopy": 2,
     "cancer-immunotherapy": 1,
     "causal-inference": 1,
     "cell-biology": 2,
@@ -4639,7 +4666,7 @@
     "molecular-biology": 4,
     "molecular-diagnostics": 1,
     "molecular-docking": 2,
-    "multi-omics": 1,
+    "multi-omics": 2,
     "nanoparticles": 1,
     "neuroscience": 1,
     "non-coding-rna": 3,
@@ -4647,7 +4674,7 @@
     "point-of-care-diagnostics": 1,
     "polymerase-chain-reaction": 9,
     "protein-design": 1,
-    "tandem-mass-spectrometry": 1,
+    "tandem-mass-spectrometry": 2,
     "transcranial-magnetic-stimulation": 1
    },
    "examples": [
@@ -4727,7 +4754,7 @@
   "possible_duplicate": false,
   "reason": "covered_by_alias:immunoassays",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "extended kalman filter": {
   "acronyms": [
@@ -4751,7 +4778,7 @@
     "graph-based-slam": 1,
     "inertial-measurement-units": 1,
     "integrated-sensing-and-communication": 1,
-    "kalman-filtering": 1,
+    "kalman-filtering": 2,
     "lithium-ion-batteries": 3,
     "mobile-robots": 1,
     "model-predictive-control": 1,
@@ -4808,9 +4835,9 @@
      "url": "https://doi.org/10.3390/act15110584"
     }
    ],
-   "first_authors": 34,
+   "first_authors": 35,
    "months": 1,
-   "papers": 34,
+   "papers": 35,
    "sources": [
     "openalex",
     "arxiv"
@@ -4848,7 +4875,7 @@
   "parent_uncertain": true,
   "reason": "synonym_of:extended-and-unscented-kalman-filters",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "feed forward network": {
   "acronyms": [
@@ -4944,7 +4971,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "field emission scanning electron microscopy": {
   "acronyms": [
@@ -4978,14 +5005,15 @@
     "metallic-glasses": 1,
     "molecular-docking": 1,
     "nanofibers": 1,
-    "nanoparticles": 9,
-    "renewable-energy": 6,
+    "nanoparticles": 10,
+    "renewable-energy": 7,
     "scanning-electron-microscopy": 8,
     "solid-state-lasers": 1,
     "structural-engineering": 2,
-    "surface-plasmon-resonance": 1,
+    "surface-plasmon-resonance": 2,
     "transmission-electron-microscopy": 1,
     "wastewater-treatment": 2,
+    "water-electrolysis": 1,
     "water-treatment": 2
    },
    "examples": [
@@ -5064,7 +5092,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "scanning-electron-microscopy"
  },
  "fourier transform infrared spectroscopy": {
@@ -5079,12 +5107,12 @@
   "evidence": {
    "co_classified": {
     "additive-manufacturing": 1,
-    "analytical-chemistry": 1,
+    "analytical-chemistry": 2,
     "animal-nutrition": 1,
     "animal-science": 1,
     "astronomy-and-astrophysics": 1,
     "biochar": 1,
-    "biodegradable-polymers": 3,
+    "biodegradable-polymers": 4,
     "biodiesel": 1,
     "bioenergy": 1,
     "bioremediation": 1,
@@ -5125,8 +5153,9 @@
     "liquid-crystals": 1,
     "lithium-ion-batteries": 1,
     "magnetic-nanoparticles": 2,
-    "materials-characterization": 1,
-    "mechanical-engineering": 2,
+    "magnetic-resonance-spectroscopy": 1,
+    "materials-characterization": 2,
+    "mechanical-engineering": 3,
     "membrane-separation": 1,
     "metabolomics": 1,
     "metal-organic-frameworks": 2,
@@ -5138,7 +5167,7 @@
     "nanocomposites": 6,
     "nanofibers": 3,
     "nanomaterials": 1,
-    "nanoparticles": 24,
+    "nanoparticles": 26,
     "nuclear-magnetic-resonance-spectroscopy": 1,
     "pavement-engineering": 1,
     "pharmaceutical-sciences": 9,
@@ -5148,20 +5177,20 @@
     "polymerase-chain-reaction": 1,
     "quantum-dots": 2,
     "radiation-shielding": 1,
-    "renewable-energy": 10,
-    "scanning-electron-microscopy": 23,
+    "renewable-energy": 11,
+    "scanning-electron-microscopy": 25,
     "spectroscopy": 3,
     "stainless-steels": 1,
     "steels": 1,
-    "structural-engineering": 15,
+    "structural-engineering": 16,
     "supercapacitors": 1,
-    "surface-plasmon-resonance": 1,
+    "surface-plasmon-resonance": 2,
     "sustainable-solvents": 4,
     "tandem-mass-spectrometry": 1,
     "tissue-engineering": 1,
     "transmission-electron-microscopy": 2,
-    "wastewater-treatment": 12,
-    "water-electrolysis": 1,
+    "wastewater-treatment": 13,
+    "water-electrolysis": 2,
     "water-treatment": 3,
     "zeolite-catalysis": 1
    },
@@ -5241,7 +5270,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "spectroscopy"
  },
  "functionally graded material": {
@@ -5338,7 +5367,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "fuzzy logic controller": {
   "acronyms": [
@@ -5354,6 +5383,7 @@
     "electrical-and-electronic-engineering": 1,
     "microgrids": 1,
     "mobile-robots": 1,
+    "multilevel-inverters": 1,
     "photovoltaics": 1,
     "power-electronics": 1,
     "power-quality": 2,
@@ -5397,9 +5427,9 @@
      "url": "https://doi.org/10.3390/biomimetics11110817"
     }
    ],
-   "first_authors": 10,
+   "first_authors": 11,
    "months": 1,
-   "papers": 10,
+   "papers": 11,
    "sources": [
     "openalex"
    ]
@@ -5436,7 +5466,7 @@
   "parent_uncertain": true,
   "reason": "synonym_of:fuzzy-logic-control",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "gaussian mixture model": {
   "acronyms": [
@@ -5449,6 +5479,7 @@
   "display": "Gaussian mixture model",
   "evidence": {
    "co_classified": {
+    "continual-learning": 1,
     "face-recognition": 1,
     "food-processing": 1,
     "image-segmentation": 1,
@@ -5499,9 +5530,9 @@
      "url": "https://doi.org/10.38124/ijisrt/26oct667"
     }
    ],
-   "first_authors": 24,
+   "first_authors": 25,
    "months": 1,
-   "papers": 24,
+   "papers": 25,
    "sources": [
     "openalex",
     "arxiv"
@@ -5539,7 +5570,7 @@
   "parent_uncertain": false,
   "reason": "synonym_of:mixture-models",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "generalized additive model": {
   "acronyms": [
@@ -5553,7 +5584,7 @@
    "co_classified": {
     "early-warning-systems": 1,
     "gradient-boosting": 3,
-    "machine-learning": 2,
+    "machine-learning": 3,
     "nonlinear-control": 1,
     "optical-coherence-tomography": 1,
     "remote-sensing": 2,
@@ -5597,9 +5628,9 @@
      "url": "https://doi.org/10.5194/acp-26-16325-2026"
     }
    ],
-   "first_authors": 11,
+   "first_authors": 12,
    "months": 1,
-   "papers": 11,
+   "papers": 12,
    "sources": [
     "openalex"
    ]
@@ -5635,7 +5666,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "global positioning system": {
   "acronyms": [
@@ -5649,7 +5680,7 @@
    "co_classified": {
     "automotive-engineering": 2,
     "deep-learning": 1,
-    "global-navigation-satellite-systems": 1,
+    "global-navigation-satellite-systems": 2,
     "hidden-markov-models": 1,
     "implicit-neural-representations": 1,
     "machine-learning": 1,
@@ -5696,9 +5727,9 @@
      "url": "https://doi.org/10.1186/s43020-026-00234-8"
     }
    ],
-   "first_authors": 11,
+   "first_authors": 12,
    "months": 1,
-   "papers": 11,
+   "papers": 12,
    "sources": [
     "openalex",
     "arxiv"
@@ -5736,7 +5767,7 @@
   "parent_uncertain": true,
   "reason": "synonym_of:global-navigation-satellite-systems",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "google earth engine": {
   "acronyms": [
@@ -5750,7 +5781,7 @@
     "deep-learning": 1,
     "environmental-monitoring": 1,
     "machine-learning": 6,
-    "remote-sensing": 8,
+    "remote-sensing": 9,
     "synthetic-aperture-radar": 2
    },
    "examples": [
@@ -5791,9 +5822,9 @@
      "url": "https://doi.org/10.1007/s12518-026-00826-8"
     }
    ],
-   "first_authors": 18,
+   "first_authors": 19,
    "months": 1,
-   "papers": 18,
+   "papers": 19,
    "sources": [
     "openalex"
    ]
@@ -5829,7 +5860,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "grey wolf optimizer": {
   "acronyms": [
@@ -5848,6 +5879,7 @@
     "image-segmentation": 1,
     "intrusion-detection-systems": 1,
     "machine-learning": 1,
+    "multi-objective-optimization": 1,
     "nonlinear-programming": 1,
     "particle-swarm-optimization": 2,
     "renewable-energy": 1,
@@ -5897,9 +5929,9 @@
      "url": "https://doi.org/10.1007/s43926-026-00544-y"
     }
    ],
-   "first_authors": 19,
+   "first_authors": 20,
    "months": 1,
-   "papers": 19,
+   "papers": 20,
    "sources": [
     "openalex"
    ]
@@ -5920,7 +5952,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "group relative policy optimization": {
   "acronyms": [
@@ -5946,7 +5978,7 @@
     "natural-language-generation": 1,
     "optical-character-recognition": 1,
     "recommender-systems": 1,
-    "reinforcement-learning": 9,
+    "reinforcement-learning": 10,
     "reinforcement-learning-from-human-feedback": 1,
     "speech-synthesis": 1,
     "video-understanding": 1,
@@ -6030,7 +6062,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "optimization"
  },
  "healthy control": {
@@ -6057,8 +6089,8 @@
     "functional-near-infrared-spectroscopy": 2,
     "hidden-markov-models": 1,
     "infectious-diseases": 3,
-    "machine-learning": 2,
-    "magnetic-resonance-imaging": 12,
+    "machine-learning": 3,
+    "magnetic-resonance-imaging": 13,
     "medical-image-segmentation": 1,
     "metabolomics": 4,
     "molecular-biology": 3,
@@ -6152,7 +6184,103 @@
   "possible_duplicate": false,
   "reason": "category:population",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
+ },
+ "hematopoietic stem and progenitor cell": {
+  "acronyms": [
+   "HSPCs"
+  ],
+  "category": "biological_entity",
+  "created": "2026-11-30",
+  "display": "hematopoietic stem and progenitor cells",
+  "evidence": {
+   "co_classified": {
+    "cancer-immunotherapy": 1,
+    "cell-biology": 1,
+    "cell-cycle": 2,
+    "epigenetics": 2,
+    "gene-therapy": 2,
+    "non-coding-rna": 1,
+    "single-cell-analysis": 1
+   },
+   "examples": [
+    {
+     "date": "2026-11-03",
+     "id": "doi:10.64898/2026.11.02.763824",
+     "title": "KaryoTap-based scDNA seq assessment of aneuploidy induction by hydroquinone in hematopoietic stem cells",
+     "url": "https://doi.org/10.64898/2026.11.02.763824"
+    },
+    {
+     "date": "2026-11-03",
+     "id": "doi:10.3390/v18111217",
+     "title": "Viral Immunomodulation as a Potential Driver of Trained Immunity: Emerging Mechanisms of Innate Immune Memory and Antiviral Protection",
+     "url": "https://doi.org/10.3390/v18111217"
+    },
+    {
+     "date": "2026-11-09",
+     "id": "doi:10.1002/advs.78524",
+     "title": "Non‐Canonical Function of DDX21 in Fetal Hematopoiesis Antagonizes KDM5A‐Mediated Repression of Ribosomal and Hematopoietic Genes",
+     "url": "https://doi.org/10.1002/advs.78524"
+    },
+    {
+     "date": "2026-11-10",
+     "id": "doi:10.1182/blood.2026034088",
+     "title": "Nuclear Receptor Nur77 Orchestrates Hematopoietic Lineage Commitment to Avert Anemia in Diabetes",
+     "url": "https://doi.org/10.1182/blood.2026034088"
+    },
+    {
+     "date": "2026-11-15",
+     "id": "doi:10.1172/jci213855",
+     "title": "Neutrophils close the loop: self-sustaining splenic myelopoiesis in cancer",
+     "url": "https://doi.org/10.1172/jci213855"
+    },
+    {
+     "date": "2026-11-17",
+     "id": "doi:10.1038/s41536-026-00522-6",
+     "title": "Tracking human HSCs and MPPs in mice reveals distinct clonal dynamics and responses to pre-transplant conditioning",
+     "url": "https://doi.org/10.1038/s41536-026-00522-6"
+    }
+   ],
+   "first_authors": 10,
+   "months": 1,
+   "papers": 10,
+   "sources": [
+    "openalex"
+   ]
+  },
+  "key": "hematopoietic stem and progenitor cell",
+  "literature_count": null,
+  "notes": [
+   "Bağımsız teknoloji değil: biyolojik varlık."
+  ],
+  "overlaps": [
+   {
+    "name": "Stem Cell Therapy",
+    "similarity": 0.4,
+    "technology_id": "stem-cell-therapy"
+   },
+   {
+    "name": "Stem Cell Biology",
+    "similarity": 0.4,
+    "technology_id": "stem-cell-biology"
+   },
+   {
+    "name": "Embryonic Stem Cells",
+    "similarity": 0.4,
+    "technology_id": "embryonic-stem-cells"
+   },
+   {
+    "name": "Adult Stem Cells",
+    "similarity": 0.4,
+    "technology_id": "adult-stem-cells"
+   }
+  ],
+  "parent_reason": "variant_of_existing",
+  "parent_suggestion": "transmission-electron-microscopy",
+  "parent_uncertain": false,
+  "reason": "category:biological_entity",
+  "status": "rejected",
+  "updated": "2026-11-30"
  },
  "high resolution transmission electron microscopy": {
   "acronyms": [
@@ -6179,7 +6307,8 @@
     "thin-film-solar-cells": 1,
     "tissue-engineering": 1,
     "transmission-electron-microscopy": 6,
-    "wastewater-treatment": 1
+    "wastewater-treatment": 1,
+    "water-electrolysis": 1
    },
    "examples": [
     {
@@ -6219,9 +6348,9 @@
      "url": "https://doi.org/10.1016/j.nxmate.2026.103975"
     }
    ],
-   "first_authors": 32,
+   "first_authors": 33,
    "months": 1,
-   "papers": 32,
+   "papers": 33,
    "sources": [
     "openalex"
    ]
@@ -6257,7 +6386,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "transmission-electron-microscopy"
  },
  "human umbilical vein endothelial cell": {
@@ -6361,7 +6490,103 @@
   "parent_uncertain": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
+ },
+ "hybrid renewable energy system": {
+  "acronyms": [
+   "HRES",
+   "HRESs"
+  ],
+  "category": "technology",
+  "created": "2026-11-30",
+  "display": "hybrid renewable energy systems",
+  "evidence": {
+   "co_classified": {
+    "electrical-and-electronic-engineering": 1,
+    "energy-storage": 1,
+    "multi-objective-optimization": 1,
+    "power-quality": 1,
+    "renewable-energy": 5,
+    "water-treatment": 1
+   },
+   "examples": [
+    {
+     "date": "2026-11-03",
+     "id": "doi:10.1038/s41598-026-78654-4",
+     "title": "Demand aware optimization of hybrid energy storage systems for renewable electric vehicle charging stations under variable electricity demand",
+     "url": "https://doi.org/10.1038/s41598-026-78654-4"
+    },
+    {
+     "date": "2026-11-05",
+     "id": "doi:10.3390/en19215313",
+     "title": "Multi-Objective Optimization of a Hybrid Renewable Energy System for a Remote Mobile Telecommunication Station",
+     "url": "https://doi.org/10.3390/en19215313"
+    },
+    {
+     "date": "2026-11-12",
+     "id": "doi:10.1088/2631-8695/aec1c1",
+     "title": "Intelligent power quality enhancement in HRES -microgrids: an RNN-HHO optimized STATCOM approach.",
+     "url": "https://doi.org/10.1088/2631-8695/aec1c1"
+    },
+    {
+     "date": "2026-11-13",
+     "id": "doi:10.56201/ijemt.vol.12.no10.2026.pg168.179",
+     "title": "Techno-Economic and Environmental Assessment of a Solar Biomass Hybrid Renewable Energy System for Sustainable Electrification in Omoku, Nigeria",
+     "url": "https://doi.org/10.56201/ijemt.vol.12.no10.2026.pg168.179"
+    },
+    {
+     "date": "2026-11-06",
+     "id": "doi:10.3390/su182111335",
+     "title": "Modeling, Dynamic Simulation, and Optimization of a Renewable Energy-Based Hybrid Building Energy System Incorporating Photovoltaic/Thermal Collectors, Wind Turbine, and Energy Storage: A Case Study for Antalya, Turkey",
+     "url": "https://doi.org/10.3390/su182111335"
+    },
+    {
+     "date": "2026-11-15",
+     "id": "doi:10.1038/s41598-026-78890-8",
+     "title": "Techno-economic optimization of a grid-integrated hybrid renewable energy system with an EV charging station at a university campus",
+     "url": "https://doi.org/10.1038/s41598-026-78890-8"
+    }
+   ],
+   "first_authors": 10,
+   "months": 1,
+   "papers": 10,
+   "sources": [
+    "openalex"
+   ]
+  },
+  "key": "hybrid renewable energy system",
+  "literature_checked": "2026-11-30",
+  "literature_count": 5285,
+  "notes": [],
+  "overlaps": [
+   {
+    "name": "Renewable Energy",
+    "similarity": 0.5,
+    "technology_id": "renewable-energy"
+   },
+   {
+    "name": "Hybrid Systems Control",
+    "similarity": 0.4,
+    "technology_id": "hybrid-systems-control"
+   },
+   {
+    "name": "Energy Systems Modeling",
+    "similarity": 0.4,
+    "technology_id": "energy-systems-modeling"
+   },
+   {
+    "name": "Wind Energy",
+    "similarity": 0.2,
+    "technology_id": "wind-energy"
+   }
+  ],
+  "parent_reason": "variant_of_existing",
+  "parent_suggestion": "renewable-energy",
+  "parent_uncertain": false,
+  "possible_duplicate": true,
+  "status": "candidate",
+  "updated": "2026-11-30",
+  "variant_of": "renewable-energy"
  },
  "infection prevention and control": {
   "acronyms": [
@@ -6372,7 +6597,7 @@
   "display": "infection prevention and control",
   "evidence": {
    "co_classified": {
-    "infectious-diseases": 21,
+    "infectious-diseases": 24,
     "medical-devices": 1
    },
    "examples": [
@@ -6413,9 +6638,9 @@
      "url": "https://doi.org/10.1177/17571774261506636"
     }
    ],
-   "first_authors": 22,
+   "first_authors": 25,
    "months": 1,
-   "papers": 22,
+   "papers": 25,
    "sources": [
     "openalex"
    ]
@@ -6447,12 +6672,12 @@
     "technology_id": "process-control"
    }
   ],
-  "parent_reason": "co_classification (21/22)",
+  "parent_reason": "co_classification (24/25)",
   "parent_suggestion": "infectious-diseases",
   "parent_uncertain": false,
   "reason": "category:disease",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "interferometric synthetic aperture radar": {
   "acronyms": [
@@ -6474,7 +6699,8 @@
     "deep-learning": 1,
     "global-navigation-satellite-systems": 1,
     "machine-learning": 1,
-    "synthetic-aperture-radar": 13
+    "remote-sensing": 1,
+    "synthetic-aperture-radar": 14
    },
    "examples": [
     {
@@ -6514,9 +6740,9 @@
      "url": "https://doi.org/10.1038/s41598-026-76984-x"
     }
    ],
-   "first_authors": 17,
+   "first_authors": 19,
    "months": 1,
-   "papers": 17,
+   "papers": 19,
    "sources": [
     "openalex"
    ]
@@ -6551,7 +6777,93 @@
   "parent_uncertain": false,
   "reason": "covered_by_alias:satellite-geodesy",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
+ },
+ "interferon gamma release assay": {
+  "acronyms": [
+   "IGRA",
+   "IGRAs"
+  ],
+  "category": "method",
+  "created": "2026-11-30",
+  "display": "interferon-gamma release assay",
+  "evidence": {
+   "co_classified": {
+    "infectious-diseases": 9,
+    "magnetic-resonance-imaging": 1
+   },
+   "examples": [
+    {
+     "date": "2026-11-02",
+     "id": "doi:10.21705/mcbs.v10i3.795",
+     "title": "Immunological and Metabolic Associations of Latent Tuberculosis Infection in Type 2 Diabetes Mellitus: A Meta-Analysis of HbA1c Levels and IFN-γ Responses",
+     "url": "https://doi.org/10.21705/mcbs.v10i3.795"
+    },
+    {
+     "date": "2026-11-02",
+     "id": "doi:10.3390/microorganisms14112503",
+     "title": "Diagnostic Precision of QuantiFERON-TB Gold Plus Immunoassay Benchmarked Against Mycobacterial Cultivation and Nucleic Acid Amplification: A Retrospective Evaluation in 187 Patients",
+     "url": "https://doi.org/10.3390/microorganisms14112503"
+    },
+    {
+     "date": "2026-11-05",
+     "id": "doi:10.1111/tid.70353",
+     "title": "Indian Society of Organ Transplantation Consensus Recommendations on Latent Tuberculosis in Kidney Transplantation",
+     "url": "https://doi.org/10.1111/tid.70353"
+    },
+    {
+     "date": "2026-11-10",
+     "id": "doi:10.1007/s15010-026-03001-8",
+     "title": "Tuberculosis exposure in a German childcare setting: contact investigation findings and considerations for preventive screening",
+     "url": "https://doi.org/10.1007/s15010-026-03001-8"
+    },
+    {
+     "date": "2026-11-19",
+     "id": "doi:10.7759/cureus.119966",
+     "title": "An Elusive Diagnosis: Miliary Tuberculosis With Initially Negative Diagnostic Tests",
+     "url": "https://doi.org/10.7759/cureus.119966"
+    },
+    {
+     "date": "2026-11-19",
+     "id": "doi:10.64898/2026.11.17.26368380",
+     "title": "Using Bayesian latent class models to evaluate tuberculosis diagnostics in a pediatric cohort study in Kenya.",
+     "url": "https://doi.org/10.64898/2026.11.17.26368380"
+    }
+   ],
+   "first_authors": 10,
+   "months": 1,
+   "papers": 10,
+   "sources": [
+    "openalex"
+   ]
+  },
+  "key": "interferon gamma release assay",
+  "literature_checked": "2026-11-30",
+  "literature_count": 4279,
+  "notes": [],
+  "overlaps": [
+   {
+    "name": "Controlled-release fertilizers",
+    "similarity": 0.17,
+    "technology_id": "fertilizer-technology"
+   },
+   {
+    "name": "X-ray and Gamma-ray Telescopes",
+    "similarity": 0.14,
+    "technology_id": "x-ray-and-gamma-ray-telescopes"
+   },
+   {
+    "name": "Controlled-Release Drug Delivery",
+    "similarity": 0.14,
+    "technology_id": "controlled-release-drug-delivery"
+   }
+  ],
+  "parent_reason": "co_classification (9/10)",
+  "parent_suggestion": "infectious-diseases",
+  "parent_uncertain": false,
+  "possible_duplicate": false,
+  "status": "candidate",
+  "updated": "2026-11-30"
  },
  "interplanetary file system": {
   "acronyms": [
@@ -6648,7 +6960,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "file-systems"
  },
  "joint embedding predictive architecture": {
@@ -6746,7 +7058,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "kernel density estimation": {
   "acronyms": [
@@ -6760,7 +7072,7 @@
     "anomaly-detection": 1,
     "arc-welding": 1,
     "artificial-intelligence": 1,
-    "density-estimation": 2,
+    "density-estimation": 3,
     "electrical-and-electronic-engineering": 1,
     "electroencephalography": 1,
     "hyperspectral-imaging": 1,
@@ -6807,9 +7119,9 @@
      "url": "https://doi.org/10.5750/ijme.v168ia6(s).2034"
     }
    ],
-   "first_authors": 12,
+   "first_authors": 13,
    "months": 1,
-   "papers": 12,
+   "papers": 13,
    "sources": [
     "openalex"
    ]
@@ -6845,7 +7157,7 @@
   "parent_uncertain": false,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "density-estimation"
  },
  "kolmogorov arnold network": {
@@ -6948,7 +7260,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "language model": {
   "acronyms": [
@@ -6972,6 +7284,7 @@
   "evidence": {
    "co_classified": {
     "end-to-end-driving": 1,
+    "generative-models": 1,
     "language-modeling": 1,
     "large-language-models": 1,
     "llm-reasoning-methods": 1,
@@ -7020,9 +7333,9 @@
      "url": "https://arxiv.org/abs/2611.26450"
     }
    ],
-   "first_authors": 10,
+   "first_authors": 11,
    "months": 1,
-   "papers": 10,
+   "papers": 11,
    "sources": [
     "arxiv",
     "openalex"
@@ -7058,7 +7371,7 @@
   "parent_uncertain": true,
   "reason": "covered_by_alias:adaptive-signal-processing",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "large vision language model": {
   "acronyms": [
@@ -7152,7 +7465,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "vision-language-models"
  },
  "laser induced breakdown spectroscopy": {
@@ -7253,7 +7566,7 @@
   "parent_uncertain": false,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "lasers"
  },
  "laser interferometer space antenna": {
@@ -7347,7 +7660,7 @@
   "parent_uncertain": false,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "lasers"
  },
  "latin hypercube sampling": {
@@ -7445,7 +7758,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "leaf area index": {
   "acronyms": [
@@ -7541,7 +7854,7 @@
   "parent_uncertain": true,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "learning management system": {
   "acronyms": [
@@ -7652,7 +7965,7 @@
   "parent_uncertain": true,
   "reason": "covered_by_alias:adaptive-signal-processing",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "left ventricular assist device": {
   "acronyms": [
@@ -7664,7 +7977,7 @@
   "display": "left ventricular assist device",
   "evidence": {
    "co_classified": {
-    "ventricular-assist-devices": 21,
+    "ventricular-assist-devices": 22,
     "wireless-power-transfer": 1
    },
    "examples": [
@@ -7705,9 +8018,9 @@
      "url": "https://doi.org/10.1177/03913988261499929"
     }
    ],
-   "first_authors": 22,
+   "first_authors": 23,
    "months": 1,
-   "papers": 22,
+   "papers": 23,
    "sources": [
     "openalex"
    ]
@@ -7743,8 +8056,100 @@
   "parent_uncertain": false,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "ventricular-assist-devices"
+ },
+ "limiting oxygen index": {
+  "acronyms": [
+   "LOI"
+  ],
+  "category": "measurement",
+  "created": "2026-11-30",
+  "display": "limiting oxygen index",
+  "evidence": {
+   "co_classified": {
+    "additive-manufacturing": 1,
+    "carbon-dots": 1,
+    "composite-materials": 1,
+    "lithium-ion-batteries": 1,
+    "nanocellulose": 1,
+    "nanoparticles": 1,
+    "natural-fiber-composites": 1,
+    "scanning-electron-microscopy": 4
+   },
+   "examples": [
+    {
+     "date": "2026-11-09",
+     "id": "doi:10.1080/1023666x.2026.2753606",
+     "title": "Mechanical, dynamic mechanical, vibration, and moisture absorption on alkali-treated Phoenix sp. reinforced vinyl ester composites",
+     "url": "https://doi.org/10.1080/1023666x.2026.2753606"
+    },
+    {
+     "date": "2026-11-10",
+     "id": "doi:10.7862/rc.2026.9",
+     "title": "Fire properties of rigid polyurethane foams filled with calendula flowers",
+     "url": "https://doi.org/10.7862/rc.2026.9"
+    },
+    {
+     "date": "2026-11-10",
+     "id": "doi:10.1021/acsami.6c16811",
+     "title": "Hydrogen-Bond-Regulated PAN/PTFBZ Nanofibrous Composite Barriers for Flame-Resistant Thermal Runaway Protection",
+     "url": "https://doi.org/10.1021/acsami.6c16811"
+    },
+    {
+     "date": "2026-11-11",
+     "id": "doi:10.1177/07316844261506410",
+     "title": "Influence of Al 2 O 3 nanoparticles and eggshell powder on epoxy hybrid composite properties",
+     "url": "https://doi.org/10.1177/07316844261506410"
+    },
+    {
+     "date": "2026-11-11",
+     "id": "doi:10.1007/s42114-026-02177-9",
+     "title": "Bio-inspired interfacial engineering of carbon fabric@ZIF-67@cobalt phytate towards enhanced fire safety and mechanical properties of epoxy composites",
+     "url": "https://doi.org/10.1007/s42114-026-02177-9"
+    },
+    {
+     "date": "2026-11-13",
+     "id": "doi:10.1002/app.71800",
+     "title": "Dual‐Component Phytic Acid/Gallic Acid System for Enhancing Flame Retardancy and Multifunctional Packaging Performance of Polyvinyl Alcohol Films",
+     "url": "https://doi.org/10.1002/app.71800"
+    }
+   ],
+   "first_authors": 11,
+   "months": 1,
+   "papers": 11,
+   "sources": [
+    "openalex"
+   ]
+  },
+  "key": "limiting oxygen index",
+  "literature_count": null,
+  "notes": [
+   "Bağımsız teknoloji değil: ölçüm/gösterge."
+  ],
+  "overlaps": [
+   {
+    "name": "Learned Index Structures",
+    "similarity": 0.2,
+    "technology_id": "learned-index-structures"
+   },
+   {
+    "name": "Graph-Based ANN Indexes",
+    "similarity": 0.2,
+    "technology_id": "graph-based-ann-indexes"
+   },
+   {
+    "name": "Oxygen Reduction and Evolution Reactions",
+    "similarity": 0.17,
+    "technology_id": "oxygen-reduction-and-evolution-reactions"
+   }
+  ],
+  "parent_reason": "unknown",
+  "parent_suggestion": null,
+  "parent_uncertain": true,
+  "reason": "category:measurement",
+  "status": "rejected",
+  "updated": "2026-11-30"
  },
  "linear mixed effect model": {
   "acronyms": [
@@ -7844,7 +8249,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "mixed-effects-models"
  },
  "load frequency control": {
@@ -7939,7 +8344,7 @@
   "parent_uncertain": true,
   "reason": "category:population",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "mass spectrometry imaging": {
   "acronyms": [
@@ -8032,7 +8437,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "mass-spectrometry"
  },
  "mesenchymal stem cell": {
@@ -8057,6 +8462,7 @@
     "flow-cytometry": 7,
     "histone-modification": 1,
     "induced-pluripotent-stem-cells": 3,
+    "infectious-diseases": 1,
     "liquid-chromatography": 1,
     "molecular-biology": 8,
     "molecular-dynamics-simulation": 1,
@@ -8149,7 +8555,7 @@
   "possible_duplicate": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "transmission-electron-microscopy"
  },
  "mesenchymal stromal cell": {
@@ -8254,7 +8660,100 @@
   "parent_uncertain": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
+ },
+ "microbial fuel cell": {
+  "acronyms": [
+   "MFC",
+   "MFCs"
+  ],
+  "category": "technology",
+  "created": "2026-11-30",
+  "display": "Microbial fuel cells",
+  "evidence": {
+   "co_classified": {
+    "fuel-cells": 6,
+    "wastewater-treatment": 3,
+    "water-quality-monitoring": 1
+   },
+   "examples": [
+    {
+     "date": "2026-11-02",
+     "id": "doi:10.47469/jees.2024.v15.197",
+     "title": "Plant Microbial Fuel Cells for Sustainable source of bioelectricity Generation",
+     "url": "https://doi.org/10.47469/jees.2024.v15.197"
+    },
+    {
+     "date": "2026-11-02",
+     "id": "title:surfacedielectricbarrierdischargeplasmamodificationofwastederivedcarbonelectrodesforapplicationinmicrobialfuelcells|2026",
+     "title": "Surface Dielectric Barrier Discharge Plasma Modification of Waste-Derived Carbon Electrodes for Application in Microbial Fuel Cells",
+     "url": "https://journal.uthm.edu.my/index.php/ijie/article/view/26161"
+    },
+    {
+     "date": "2026-11-03",
+     "id": "doi:10.1007/s44373-026-00182-7",
+     "title": "Development of a multi-criteria selection method of kinetic model for substrate inhibition in ceramic separator microbial fuel cells used for wastewater treatment and bioelectricity production",
+     "url": "https://doi.org/10.1007/s44373-026-00182-7"
+    },
+    {
+     "date": "2026-11-04",
+     "id": "doi:10.1007/s11274-026-05374-2",
+     "title": "Biodegradation of Polyethylene Terephthalate (PET) microplastics in a Microbial Fuel Cell",
+     "url": "https://doi.org/10.1007/s11274-026-05374-2"
+    },
+    {
+     "date": "2026-11-04",
+     "id": "doi:10.1002/ep.70761",
+     "title": "Recent advances in design optimization and scale‐up perspectives of microbial fuel cells for sustainable wastewater treatment and bioenergy recovery",
+     "url": "https://doi.org/10.1002/ep.70761"
+    },
+    {
+     "date": "2026-11-09",
+     "id": "doi:10.3390/app162111078",
+     "title": "Harnessing Bioelectrochemical Systems for Metal Dissolution: Advances in Sustainable Recovery",
+     "url": "https://doi.org/10.3390/app162111078"
+    }
+   ],
+   "first_authors": 10,
+   "months": 1,
+   "papers": 10,
+   "sources": [
+    "openalex"
+   ]
+  },
+  "key": "microbial fuel cell",
+  "literature_checked": "2026-11-30",
+  "literature_count": 19169,
+  "notes": [],
+  "overlaps": [
+   {
+    "name": "Fuel Cells",
+    "similarity": 0.67,
+    "technology_id": "fuel-cells"
+   },
+   {
+    "name": "Alkaline Fuel Cells",
+    "similarity": 0.5,
+    "technology_id": "alkaline-fuel-cells"
+   },
+   {
+    "name": "Solid Oxide Fuel Cells",
+    "similarity": 0.4,
+    "technology_id": "solid-oxide-fuel-cells"
+   },
+   {
+    "name": "Molten Carbonate Fuel Cells",
+    "similarity": 0.4,
+    "technology_id": "molten-carbonate-fuel-cells"
+   }
+  ],
+  "parent_reason": "variant_of_existing",
+  "parent_suggestion": "fuel-cells",
+  "parent_uncertain": false,
+  "possible_duplicate": true,
+  "status": "candidate",
+  "updated": "2026-11-30",
+  "variant_of": "fuel-cells"
  },
  "microelectromechanical system": {
   "acronyms": [
@@ -8358,7 +8857,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "model context protocol": {
   "acronyms": [
@@ -8473,7 +8972,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "movable antenna": {
   "acronyms": [
@@ -8579,7 +9078,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "antennas"
  },
  "multi objective particle swarm optimization": {
@@ -8676,7 +9175,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "particle-swarm-optimization"
  },
  "multimodal large language model": {
@@ -8707,10 +9206,11 @@
     "llm-reasoning-methods": 3,
     "model-based-reinforcement-learning": 1,
     "multimodal-interaction": 1,
-    "optical-character-recognition": 1,
+    "optical-character-recognition": 2,
+    "parameter-efficient-fine-tuning": 1,
     "question-answering": 1,
     "recommender-systems": 1,
-    "reinforcement-learning": 2,
+    "reinforcement-learning": 3,
     "reinforcement-learning-from-human-feedback": 1,
     "remote-sensing": 2,
     "representation-learning": 2,
@@ -8799,7 +9299,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "large-language-models"
  },
  "multiple instance learning": {
@@ -8820,6 +9320,7 @@
     "image-classification": 3,
     "large-language-models": 1,
     "machine-learning": 1,
+    "magnetic-resonance-imaging": 1,
     "spatial-transcriptomics": 1,
     "transfer-learning": 1
    },
@@ -8861,9 +9362,9 @@
      "url": "https://arxiv.org/abs/2611.21565"
     }
    ],
-   "first_authors": 16,
+   "first_authors": 17,
    "months": 1,
-   "papers": 16,
+   "papers": 17,
    "sources": [
     "openalex",
     "arxiv"
@@ -8900,7 +9401,104 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
+ },
+ "myeloid derived suppressor cell": {
+  "acronyms": [
+   "MDSC",
+   "MDSCs"
+  ],
+  "category": "technology",
+  "created": "2026-11-30",
+  "display": "myeloid-derived suppressor cells",
+  "evidence": {
+   "co_classified": {
+    "cancer-immunotherapy": 4,
+    "dna-vaccines": 1,
+    "flow-cytometry": 1,
+    "innate-immunity": 1,
+    "molecular-biology": 1,
+    "multi-omics": 1,
+    "non-coding-rna": 1,
+    "transcriptomics": 1
+   },
+   "examples": [
+    {
+     "date": "2026-11-04",
+     "id": "doi:10.1186/s13058-026-02411-8",
+     "title": "Pharmaceutical STING activation reduces tumor recurrence of triple negative breast cancer and increases survival",
+     "url": "https://doi.org/10.1186/s13058-026-02411-8"
+    },
+    {
+     "date": "2026-11-04",
+     "id": "doi:10.1007/s42995-026-00423-z",
+     "title": "Single-cell multi-omics reveals distinct immune suppression in refractory Mycoplasma pneumoniae pneumonia",
+     "url": "https://doi.org/10.1007/s42995-026-00423-z"
+    },
+    {
+     "date": "2026-11-09",
+     "id": "doi:10.3389/fgstr.2026.1979478",
+     "title": "The dual role of Fusobacterium nucleatum in colorectal cancer: from oncogenic mechanisms to immunotherapy sensitization",
+     "url": "https://doi.org/10.3389/fgstr.2026.1979478"
+    },
+    {
+     "date": "2026-11-09",
+     "id": "doi:10.3389/fimmu.2026.1928780",
+     "title": "Extracellular vesicle-mediated immune escape in osteosarcoma: mechanisms, evidence gaps and translational priorities",
+     "url": "https://doi.org/10.3389/fimmu.2026.1928780"
+    },
+    {
+     "date": "2026-11-16",
+     "id": "doi:10.3390/v18111271",
+     "title": "Viral–Host Interactions Compromise Immunotherapy with a Conserved Elements DNA Vaccine in SIV-Infected Rhesus Macaques",
+     "url": "https://doi.org/10.3390/v18111271"
+    },
+    {
+     "date": "2026-11-17",
+     "id": "doi:10.3390/cancers18223678",
+     "title": "The Immunosuppressive Tumor Microenvironment: Cellular and Metabolic Mechanisms of Immune Evasion and Emerging Therapeutic Strategies",
+     "url": "https://doi.org/10.3390/cancers18223678"
+    }
+   ],
+   "first_authors": 11,
+   "months": 1,
+   "papers": 11,
+   "sources": [
+    "openalex"
+   ]
+  },
+  "key": "myeloid derived suppressor cell",
+  "literature_checked": "2026-11-30",
+  "literature_count": 15418,
+  "notes": [],
+  "overlaps": [
+   {
+    "name": "Load cell",
+    "similarity": 0.2,
+    "technology_id": "strain-and-force-sensors"
+   },
+   {
+    "name": "Fuel Cells",
+    "similarity": 0.2,
+    "technology_id": "fuel-cells"
+   },
+   {
+    "name": "Cell-based meat",
+    "similarity": 0.2,
+    "technology_id": "cultivated-meat"
+   },
+   {
+    "name": "Cell Therapy",
+    "similarity": 0.2,
+    "technology_id": "cell-therapy"
+   }
+  ],
+  "parent_reason": "unknown",
+  "parent_suggestion": null,
+  "parent_uncertain": true,
+  "possible_duplicate": false,
+  "status": "candidate",
+  "updated": "2026-11-30"
  },
  "near infrared spectroscopy": {
   "acronyms": [
@@ -8927,8 +9525,9 @@
     "doppler-ultrasound": 1,
     "machine-learning": 1,
     "medical-devices": 1,
+    "non-destructive-testing": 1,
     "optical-coherence-tomography": 1,
-    "spectroscopy": 9
+    "spectroscopy": 10
    },
    "examples": [
     {
@@ -8968,9 +9567,9 @@
      "url": "https://doi.org/10.3390/beverages12110133"
     }
    ],
-   "first_authors": 15,
+   "first_authors": 17,
    "months": 1,
-   "papers": 15,
+   "papers": 17,
    "sources": [
     "openalex"
    ]
@@ -9001,12 +9600,12 @@
     "technology_id": "ultrafast-spectroscopy"
    }
   ],
-  "parent_reason": "co_classification (9/15)",
+  "parent_reason": "co_classification (10/17)",
   "parent_suggestion": "spectroscopy",
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "spectroscopy"
  },
  "network intrusion detection system": {
@@ -9107,7 +9706,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "intrusion-detection-systems"
  },
  "neural network": {
@@ -9129,6 +9728,7 @@
     "data-compression": 1,
     "data-mining": 1,
     "deep-learning": 2,
+    "demand-response": 1,
     "diffusion-models": 1,
     "drinking-water-treatment": 1,
     "electrical-and-electronic-engineering": 3,
@@ -9189,9 +9789,9 @@
      "url": "https://doi.org/10.1038/s41598-026-73699-x"
     }
    ],
-   "first_authors": 38,
+   "first_authors": 39,
    "months": 1,
-   "papers": 38,
+   "papers": 39,
    "sources": [
     "openalex",
     "arxiv"
@@ -9231,7 +9831,7 @@
   "possible_duplicate": true,
   "reason": "category:generic",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "neural stem cell": {
   "acronyms": [
@@ -9330,7 +9930,7 @@
   "parent_uncertain": false,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "normalised difference vegetation index": {
   "acronyms": [
@@ -9344,7 +9944,7 @@
     "infectious-diseases": 1,
     "integrated-pest-management": 1,
     "machine-learning": 1,
-    "remote-sensing": 9
+    "remote-sensing": 11
    },
    "examples": [
     {
@@ -9384,9 +9984,9 @@
      "url": "https://doi.org/10.3389/feart.2026.1956637"
     }
    ],
-   "first_authors": 12,
+   "first_authors": 14,
    "months": 1,
-   "papers": 12,
+   "papers": 14,
    "sources": [
     "openalex"
    ]
@@ -9418,12 +10018,12 @@
     "technology_id": "finite-difference-method"
    }
   ],
-  "parent_reason": "co_classification (9/12)",
+  "parent_reason": "co_classification (11/14)",
   "parent_suggestion": "remote-sensing",
   "parent_uncertain": false,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "normalized difference vegetation index": {
   "acronyms": [
@@ -9453,7 +10053,7 @@
     "polarimetric-sar": 1,
     "power-transformers": 1,
     "precision-agriculture": 1,
-    "remote-sensing": 37,
+    "remote-sensing": 42,
     "source-coding": 1,
     "support-vector-machines": 1,
     "synthetic-aperture-radar": 2
@@ -9531,13 +10131,13 @@
     "technology_id": "finite-difference-method"
    }
   ],
-  "parent_reason": "co_classification (37/65)",
+  "parent_reason": "co_classification (42/70)",
   "parent_suggestion": "remote-sensing",
   "parent_uncertain": false,
   "possible_duplicate": false,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "on policy distillation": {
   "acronyms": [
@@ -9635,7 +10235,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "distillation"
  },
  "open radio access network": {
@@ -9743,7 +10343,7 @@
   "parent_uncertain": true,
   "reason": "covered_by_alias:open-ran",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "organic electrochemical transistor": {
   "acronyms": [
@@ -9752,14 +10352,15 @@
   ],
   "category": "technology",
   "created": "2026-11-26",
-  "display": "Organic electrochemical transistors",
+  "display": "organic electrochemical transistors",
   "evidence": {
    "co_classified": {
-    "conducting-polymers": 9,
+    "conducting-polymers": 10,
     "electrical-and-electronic-engineering": 1,
     "field-effect-transistors": 1,
     "nanofibers": 1,
-    "organic-semiconductors": 2
+    "organic-semiconductors": 2,
+    "polymer-science": 1
    },
    "examples": [
     {
@@ -9799,9 +10400,9 @@
      "url": "https://doi.org/10.1126/sciadv.aej0737"
     }
    ],
-   "first_authors": 14,
+   "first_authors": 16,
    "months": 1,
-   "papers": 14,
+   "papers": 16,
    "sources": [
     "openalex"
    ]
@@ -9832,12 +10433,12 @@
     "technology_id": "organic-chemistry"
    }
   ],
-  "parent_reason": "co_classification (9/14)",
+  "parent_reason": "co_classification (10/16)",
   "parent_suggestion": "conducting-polymers",
   "parent_uncertain": false,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "pavement condition index": {
   "acronyms": [
@@ -9850,7 +10451,7 @@
    "co_classified": {
     "digital-twins": 1,
     "predictive-maintenance": 2,
-    "structural-engineering": 7
+    "structural-engineering": 8
    },
    "examples": [
     {
@@ -9890,9 +10491,9 @@
      "url": "https://doi.org/10.47233/jsit.v6i3.5397"
     }
    ],
-   "first_authors": 10,
+   "first_authors": 11,
    "months": 1,
-   "papers": 10,
+   "papers": 11,
    "sources": [
     "openalex"
    ]
@@ -9919,12 +10520,12 @@
     "technology_id": "graph-based-ann-indexes"
    }
   ],
-  "parent_reason": "co_classification (7/10)",
+  "parent_reason": "co_classification (8/11)",
   "parent_suggestion": "structural-engineering",
   "parent_uncertain": false,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "peripheral blood mononuclear cell": {
   "acronyms": [
@@ -9937,7 +10538,8 @@
   "evidence": {
    "co_classified": {
     "advanced-therapies": 1,
-    "cancer-immunotherapy": 4,
+    "biomedical-engineering": 1,
+    "cancer-immunotherapy": 5,
     "car-t-cell-therapy": 1,
     "cell-cycle": 1,
     "cellular-and-molecular-neuroscience": 1,
@@ -9952,10 +10554,11 @@
     "molecular-biology": 2,
     "molecular-docking": 1,
     "nanoparticles": 2,
-    "non-coding-rna": 1,
+    "non-coding-rna": 2,
     "organ-on-a-chip": 1,
     "organic-chemistry": 1,
     "personalized-nutrition": 1,
+    "polymerase-chain-reaction": 1,
     "proteomics": 3,
     "quantitative-pcr": 1,
     "rna-interference": 1,
@@ -10041,7 +10644,7 @@
   "possible_duplicate": false,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "phase change material": {
   "acronyms": [
@@ -10079,7 +10682,7 @@
     "latent-heat-storage": 6,
     "lithium-ion-batteries": 2,
     "machine-learning": 2,
-    "mechanical-engineering": 6,
+    "mechanical-engineering": 7,
     "metasurfaces": 1,
     "photovoltaics": 2,
     "retrieval-augmented-generation": 1,
@@ -10170,7 +10773,7 @@
   "possible_duplicate": true,
   "reason": "covered_by_alias:thermal-energy-storage-materials",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "photodynamic therapy": {
   "acronyms": [
@@ -10273,7 +10876,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "policy optimization": {
   "acronyms": [
@@ -10298,6 +10901,7 @@
     "diffusion-models": 1,
     "direct-preference-optimization": 1,
     "drug-discovery": 1,
+    "electric-vehicles": 1,
     "graph-neural-networks": 2,
     "heat-transfer": 1,
     "imitation-learning": 1,
@@ -10394,7 +10998,7 @@
   "parent_uncertain": true,
   "reason": "covered_by_alias:trust-region-policy-methods",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "polydispersity index": {
   "acronyms": [
@@ -10407,13 +11011,14 @@
    "co_classified": {
     "graphene": 1,
     "hydrogels": 1,
-    "lipid-nanoparticles": 2,
+    "lipid-nanoparticles": 3,
     "liposomes": 2,
     "molecular-docking": 1,
     "molecular-dynamics-simulation": 1,
-    "nanoparticles": 8,
+    "nanoparticles": 11,
     "pharmaceutical-sciences": 18,
-    "quantitative-pcr": 1
+    "quantitative-pcr": 1,
+    "rna-interference": 1
    },
    "examples": [
     {
@@ -10453,9 +11058,9 @@
      "url": "https://doi.org/10.22159/ijap.2026v18i6.59930"
     }
    ],
-   "first_authors": 35,
+   "first_authors": 40,
    "months": 1,
-   "papers": 35,
+   "papers": 40,
    "sources": [
     "openalex"
    ]
@@ -10477,12 +11082,12 @@
     "technology_id": "graph-based-ann-indexes"
    }
   ],
-  "parent_reason": "co_classification (18/35)",
-  "parent_suggestion": "pharmaceutical-sciences",
-  "parent_uncertain": false,
+  "parent_reason": "unknown",
+  "parent_suggestion": null,
+  "parent_uncertain": true,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "post training quantization": {
   "acronyms": [
@@ -10584,7 +11189,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "quantization"
  },
  "proton exchange membrane": {
@@ -10687,7 +11292,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "pulse width modulation": {
   "acronyms": [
@@ -10709,7 +11314,7 @@
     "photovoltaics": 1,
     "pole-placement": 1,
     "pose-estimation": 1,
-    "power-electronics": 1,
+    "power-electronics": 2,
     "power-quality": 1,
     "wind-energy": 1
    },
@@ -10751,9 +11356,9 @@
      "url": "https://doi.org/10.48175/ijarsct-40555"
     }
    ],
-   "first_authors": 13,
+   "first_authors": 14,
    "months": 1,
-   "papers": 14,
+   "papers": 15,
    "sources": [
     "openalex",
     "arxiv"
@@ -10790,7 +11395,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "modulation"
  },
  "quadratic unconstrained binary optimization": {
@@ -10892,7 +11497,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "optimization"
  },
  "quality control": {
@@ -10919,6 +11524,7 @@
     "molecular-biology": 2,
     "molecular-diagnostics": 1,
     "next-generation-sequencing": 1,
+    "ocean-observing-systems": 1,
     "organoids": 2,
     "printed-circuit-board-design": 1,
     "radiation-protection": 1
@@ -10961,9 +11567,9 @@
      "url": "https://doi.org/10.22159/ijap.2026v18i6.61369"
     }
    ],
-   "first_authors": 21,
+   "first_authors": 22,
    "months": 1,
-   "papers": 21,
+   "papers": 22,
    "sources": [
     "openalex",
     "arxiv"
@@ -11001,7 +11607,7 @@
   "parent_uncertain": true,
   "reason": "category:population",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "radial basis function neural network": {
   "acronyms": [
@@ -11024,7 +11630,8 @@
     "photovoltaics": 1,
     "sliding-mode-control": 4,
     "solid-mechanics": 1,
-    "underwater-acoustics": 1
+    "underwater-acoustics": 1,
+    "vehicle-dynamics": 1
    },
    "examples": [
     {
@@ -11064,9 +11671,9 @@
      "url": "https://doi.org/10.1049/tje2.70250"
     }
    ],
-   "first_authors": 16,
+   "first_authors": 17,
    "months": 1,
-   "papers": 16,
+   "papers": 17,
    "sources": [
     "openalex"
    ]
@@ -11102,7 +11709,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "radio access network": {
   "acronyms": [
@@ -11212,7 +11819,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "radiopharmaceutical therapy": {
   "acronyms": [
@@ -11224,6 +11831,7 @@
   "display": "radiopharmaceutical therapy",
   "evidence": {
    "co_classified": {
+    "nuclear-medicine-imaging": 1,
     "precision-medicine": 1,
     "radiopharmaceuticals": 8,
     "spect": 1
@@ -11266,9 +11874,9 @@
      "url": "https://doi.org/10.1186/s40658-026-00972-3"
     }
    ],
-   "first_authors": 10,
+   "first_authors": 11,
    "months": 1,
-   "papers": 10,
+   "papers": 11,
    "sources": [
     "openalex"
    ]
@@ -11299,12 +11907,12 @@
     "technology_id": "gene-therapy"
    }
   ],
-  "parent_reason": "co_classification (8/10)",
+  "parent_reason": "co_classification (8/11)",
   "parent_suggestion": "radiopharmaceuticals",
   "parent_uncertain": false,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "radiopharmaceuticals"
  },
  "red blood cell": {
@@ -11405,7 +12013,7 @@
   "parent_uncertain": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "reduced order model": {
   "acronyms": [
@@ -11516,7 +12124,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "refractive index": {
   "acronyms": [
@@ -11612,7 +12220,7 @@
   "parent_uncertain": true,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "refractory high entropy alloy": {
   "acronyms": [
@@ -11702,7 +12310,7 @@
   "parent_uncertain": false,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "high-entropy-alloys"
  },
  "relative importance index": {
@@ -11715,7 +12323,7 @@
   "evidence": {
    "co_classified": {
     "building-information-modeling": 4,
-    "construction-management": 1,
+    "construction-management": 2,
     "digital-twins": 1,
     "energy-efficiency": 1,
     "machine-learning": 1,
@@ -11760,9 +12368,9 @@
      "url": "https://doi.org/10.55324/enrichment.v4i8.793"
     }
    ],
-   "first_authors": 18,
+   "first_authors": 19,
    "months": 1,
-   "papers": 18,
+   "papers": 19,
    "sources": [
     "openalex"
    ]
@@ -11794,7 +12402,7 @@
   "parent_uncertain": true,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "remote sensing ecological index": {
   "acronyms": [
@@ -11884,7 +12492,7 @@
   "parent_uncertain": false,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "rna sequencing": {
   "acronyms": [
@@ -11919,7 +12527,7 @@
     "multi-omics": 3,
     "polymerase-chain-reaction": 1,
     "transcription": 1,
-    "transcriptomics": 22
+    "transcriptomics": 24
    },
    "examples": [
     {
@@ -11959,9 +12567,9 @@
      "url": "https://doi.org/10.1186/s12882-026-05477-w"
     }
    ],
-   "first_authors": 39,
+   "first_authors": 40,
    "months": 1,
-   "papers": 39,
+   "papers": 40,
    "sources": [
     "openalex"
    ]
@@ -11991,12 +12599,12 @@
     "technology_id": "rna-interference"
    }
   ],
-  "parent_reason": "co_classification (22/39)",
+  "parent_reason": "co_classification (24/41)",
   "parent_suggestion": "transcriptomics",
   "parent_uncertain": false,
   "reason": "covered_by_alias:transcriptomics",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "scanning transmission electron microscopy": {
   "acronyms": [
@@ -12102,7 +12710,7 @@
   "parent_uncertain": false,
   "reason": "synonym_of:transmission-electron-microscopy",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "second harmonic generation": {
   "acronyms": [
@@ -12204,7 +12812,7 @@
   "parent_uncertain": false,
   "reason": "synonym_of:harmonic-generation",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "segment anything model": {
   "acronyms": [
@@ -12230,7 +12838,7 @@
     "generative-models": 1,
     "image-classification": 1,
     "image-segmentation": 5,
-    "instance-segmentation": 1,
+    "instance-segmentation": 2,
     "machine-learning": 2,
     "photovoltaics": 1,
     "semantic-segmentation": 1,
@@ -12277,9 +12885,9 @@
      "url": "https://doi.org/10.1631/jzus.a2600333"
     }
    ],
-   "first_authors": 23,
+   "first_authors": 24,
    "months": 1,
-   "papers": 23,
+   "papers": 24,
    "sources": [
     "arxiv",
     "openalex"
@@ -12316,7 +12924,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "single atom catalyst": {
   "acronyms": [
@@ -12423,7 +13031,7 @@
   "parent_uncertain": true,
   "reason": "covered_by_alias:actor-critic-methods",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "small language model": {
   "acronyms": [
@@ -12433,11 +13041,12 @@
   "alias_proposal": true,
   "category": "technology",
   "created": "2026-11-20",
-  "display": "Small Language Models",
+  "display": "small language models",
   "evidence": {
    "co_classified": {
     "artificial-intelligence": 1,
     "bayesian-networks": 1,
+    "generative-models": 1,
     "hierarchical-reinforcement-learning": 1,
     "information-extraction": 1,
     "knowledge-distillation": 1,
@@ -12489,9 +13098,9 @@
      "url": "https://doi.org/10.64898/2026.11.13.766436"
     }
    ],
-   "first_authors": 17,
+   "first_authors": 18,
    "months": 1,
-   "papers": 17,
+   "papers": 18,
    "sources": [
     "openalex",
     "arxiv"
@@ -12529,7 +13138,7 @@
   "parent_uncertain": true,
   "reason": "synonym_of:speech-language-models",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "smooth muscle cell": {
   "acronyms": [
@@ -12637,7 +13246,107 @@
   "parent_uncertain": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
+ },
+ "software defined network": {
+  "acronyms": [
+   "SDN",
+   "SDNs"
+  ],
+  "alias_proposal": true,
+  "category": "technology",
+  "created": "2026-11-30",
+  "display": "Software Defined Network",
+  "evidence": {
+   "co_classified": {
+    "ddos-mitigation": 1,
+    "intelligent-transportation-systems": 1,
+    "machine-learning": 1,
+    "multi-agent-reinforcement-learning": 1,
+    "sdn-controllers": 1,
+    "software-defined-networking": 3,
+    "software-design-patterns": 1,
+    "transfer-learning": 1
+   },
+   "examples": [
+    {
+     "date": "2026-11-03",
+     "id": "arxiv:2611.04973",
+     "title": "Software Design Patterns for Latency Measurements with eBPF in SDN Environments",
+     "url": "https://arxiv.org/abs/2611.04973"
+    },
+    {
+     "date": "2026-11-11",
+     "id": "doi:10.23939/csn2026.02.276",
+     "title": "A MULTI-AGENT REINFORCEMENT-LEARNING SYSTEM FOR DYNAMIC TRAFFIC MANAGEMENT IN SOFTWARE-DEFINED NETWORKS",
+     "url": "https://doi.org/10.23939/csn2026.02.276"
+    },
+    {
+     "date": "2026-11-12",
+     "id": "doi:10.3390/app162211215",
+     "title": "Encoder-FFN Model with Honeypot Deception for DNS Cache Poisoning Detection and Mitigation in Software-Defined Network",
+     "url": "https://doi.org/10.3390/app162211215"
+    },
+    {
+     "date": "2026-11-12",
+     "id": "doi:10.56201/ijcsmt.vol.12.no10.2026.pg117.137",
+     "title": "eBPF Based Network Functions: Utilizing XDP Programs for High-Speed Packet Filtering and Ddos Mitigation in Nigeria",
+     "url": "https://doi.org/10.56201/ijcsmt.vol.12.no10.2026.pg117.137"
+    },
+    {
+     "date": "2026-11-05",
+     "id": "doi:10.1922/comdem.v3i6s.18958",
+     "title": "Detecting Rare IoT Attacks at the Edge: An Explainable Ghost–LeNet Stacking Ensemble with Cross-Dataset Transfer Learning",
+     "url": "https://doi.org/10.1922/comdem.v3i6s.18958"
+    },
+    {
+     "date": "2026-11-15",
+     "id": "doi:10.1038/s41598-026-80460-x",
+     "title": "Enhancing the performance of multi-access edge computing based intelligent transportation system",
+     "url": "https://doi.org/10.1038/s41598-026-80460-x"
+    }
+   ],
+   "first_authors": 10,
+   "months": 1,
+   "papers": 10,
+   "sources": [
+    "arxiv",
+    "openalex"
+   ]
+  },
+  "key": "software defined network",
+  "literature_count": null,
+  "notes": [
+   "Mevcut teknolojinin (software-defined-networking) eş anlamlısı; takma ad önerisi."
+  ],
+  "overlaps": [
+   {
+    "name": "Software-Defined Radio",
+    "similarity": 0.5,
+    "technology_id": "software-defined-radio"
+   },
+   {
+    "name": "Software-Defined Networking",
+    "similarity": 0.5,
+    "technology_id": "software-defined-networking"
+   },
+   {
+    "name": "Software-defined vehicle",
+    "similarity": 0.5,
+    "technology_id": "automotive-e-e-architecture"
+   },
+   {
+    "name": "Tensor Networks",
+    "similarity": 0.25,
+    "technology_id": "tensor-networks"
+   }
+  ],
+  "parent_reason": "name_overlap (0.5)",
+  "parent_suggestion": "software-defined-radio",
+  "parent_uncertain": true,
+  "reason": "synonym_of:software-defined-networking",
+  "status": "rejected",
+  "updated": "2026-11-30"
  },
  "solid polymer electrolyte": {
   "acronyms": [
@@ -12652,7 +13361,7 @@
     "additive-manufacturing": 1,
     "electrical-and-electronic-engineering": 6,
     "graphene-oxide": 1,
-    "lithium-metal-batteries": 3,
+    "lithium-metal-batteries": 4,
     "solid-state-batteries": 1
    },
    "examples": [
@@ -12693,15 +13402,16 @@
      "url": "https://doi.org/10.1002/anie.5164505"
     }
    ],
-   "first_authors": 11,
+   "first_authors": 12,
    "months": 1,
-   "papers": 12,
+   "papers": 13,
    "sources": [
     "openalex"
    ]
   },
   "key": "solid polymer electrolyte",
-  "literature_count": null,
+  "literature_checked": "2026-11-30",
+  "literature_count": 9295,
   "notes": [],
   "overlaps": [
    {
@@ -12730,7 +13440,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "standard model": {
   "acronyms": [
@@ -12826,7 +13536,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "stereotactic body radiation therapy": {
   "acronyms": [
@@ -12847,7 +13557,7 @@
     "external-beam-radiotherapy": 1,
     "magnetic-resonance-imaging": 1,
     "positron-emission-tomography": 1,
-    "radiation-therapy": 6,
+    "radiation-therapy": 7,
     "stereotactic-radiosurgery": 1
    },
    "examples": [
@@ -12888,9 +13598,9 @@
      "url": "https://doi.org/10.1016/j.ctro.2026.101361"
     }
    ],
-   "first_authors": 10,
+   "first_authors": 11,
    "months": 1,
-   "papers": 10,
+   "papers": 11,
    "sources": [
     "openalex"
    ]
@@ -12925,7 +13635,7 @@
   "parent_uncertain": false,
   "reason": "covered_by_alias:stereotactic-radiosurgery",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "structural similarity index": {
   "acronyms": [
@@ -13035,7 +13745,7 @@
   "parent_uncertain": true,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "supplementary cementitious material": {
   "acronyms": [
@@ -13061,6 +13771,7 @@
     "gaussian-processes": 1,
     "gradient-boosting": 1,
     "life-cycle-assessment": 3,
+    "machine-learning": 1,
     "soil-mechanics": 1,
     "structural-engineering": 12,
     "thermal-processing": 1
@@ -13103,9 +13814,9 @@
      "url": "https://doi.org/10.1016/j.clay.2026.108464"
     }
    ],
-   "first_authors": 20,
+   "first_authors": 21,
    "months": 1,
-   "papers": 20,
+   "papers": 21,
    "sources": [
     "openalex"
    ]
@@ -13136,12 +13847,12 @@
     "technology_id": "superconducting-materials"
    }
   ],
-  "parent_reason": "co_classification (12/20)",
+  "parent_reason": "co_classification (12/21)",
   "parent_suggestion": "structural-engineering",
   "parent_uncertain": false,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "synthetic minority over sampling technique": {
   "acronyms": [
@@ -13165,7 +13876,7 @@
     "linear-classifiers": 1,
     "machine-learning": 1,
     "power-transformers": 1,
-    "radiomics": 1,
+    "radiomics": 2,
     "software-defined-networking": 1,
     "support-vector-machines": 3
    },
@@ -13207,9 +13918,9 @@
      "url": "https://doi.org/10.51583/ijltemas.2026.151000060"
     }
    ],
-   "first_authors": 19,
+   "first_authors": 20,
    "months": 1,
-   "papers": 19,
+   "papers": 20,
    "sources": [
     "openalex",
     "arxiv"
@@ -13246,7 +13957,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "synthetic minority oversampling technique": {
   "acronyms": [
@@ -13263,6 +13974,7 @@
     "electrocardiography": 1,
     "gradient-boosting": 1,
     "hyperparameter-optimization": 1,
+    "industrial-automation": 1,
     "intrusion-detection-systems": 1,
     "linear-classifiers": 1,
     "machine-learning": 7,
@@ -13309,9 +14021,9 @@
      "url": "https://doi.org/10.1371/journal.pone.0361400"
     }
    ],
-   "first_authors": 21,
+   "first_authors": 22,
    "months": 1,
-   "papers": 21,
+   "papers": 22,
    "sources": [
     "openalex"
    ]
@@ -13347,7 +14059,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "systemic immune inflammation index": {
   "acronyms": [
@@ -13364,7 +14076,7 @@
     "gradient-boosting": 1,
     "infectious-diseases": 3,
     "linear-classifiers": 1,
-    "machine-learning": 4,
+    "machine-learning": 5,
     "magnetic-resonance-imaging": 2,
     "molecular-biology": 1,
     "optical-coherence-tomography": 1,
@@ -13409,9 +14121,9 @@
      "url": "https://doi.org/10.64898/2026.11.05.26367393"
     }
    ],
-   "first_authors": 20,
+   "first_authors": 21,
    "months": 1,
-   "papers": 20,
+   "papers": 21,
    "sources": [
     "openalex"
    ]
@@ -13438,7 +14150,7 @@
   "parent_uncertain": true,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "tabular foundation model": {
   "acronyms": [
@@ -13532,7 +14244,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "foundation-models"
  },
  "technology acceptance model": {
@@ -13562,6 +14274,7 @@
     "generative-models": 1,
     "interaction-design": 1,
     "large-language-models": 2,
+    "machine-learning": 1,
     "mobile-health": 3,
     "multi-agent-systems": 1,
     "renewable-energy": 1,
@@ -13608,9 +14321,9 @@
      "url": "https://doi.org/10.1016/j.afres.2026.102809"
     }
    ],
-   "first_authors": 27,
+   "first_authors": 28,
    "months": 1,
-   "papers": 27,
+   "papers": 28,
    "sources": [
     "openalex"
    ]
@@ -13646,7 +14359,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "temporal convolutional network": {
   "acronyms": [
@@ -13666,13 +14379,14 @@
     "attention-mechanisms": 2,
     "automotive-engineering": 1,
     "bearings": 1,
-    "deep-learning": 7,
+    "deep-learning": 8,
     "domain-adaptation": 1,
     "electric-vehicles": 1,
     "electrical-and-electronic-engineering": 5,
     "electrocardiography": 1,
     "exoskeletons": 1,
     "feature-attribution-methods": 1,
+    "federated-learning": 1,
     "gradient-boosting": 1,
     "graph-attention-networks": 1,
     "grasping": 1,
@@ -13686,6 +14400,7 @@
     "proton-exchange-membrane-fuel-cells": 1,
     "reinforcement-learning": 1,
     "remote-sensing": 1,
+    "short-time-fourier-transform": 1,
     "smart-environments": 1,
     "speech-enhancement": 1,
     "structural-health-monitoring": 1,
@@ -13771,7 +14486,7 @@
   "possible_duplicate": true,
   "status": "candidate",
   "structural": true,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "temporal fusion transformer": {
   "acronyms": [
@@ -13874,7 +14589,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "power-transformers"
  },
  "time sery foundation model": {
@@ -13968,7 +14683,7 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "foundation-models"
  },
  "transfer matrix method": {
@@ -13986,6 +14701,7 @@
     "photonic-crystals": 3,
     "solar-energy": 1,
     "surface-plasmon-resonance": 1,
+    "tandem-solar-cells": 1,
     "ultrasonics": 1
    },
    "examples": [
@@ -14026,9 +14742,9 @@
      "url": "https://doi.org/10.1088/1674-1056/aec2c8"
     }
    ],
-   "first_authors": 9,
+   "first_authors": 10,
    "months": 1,
-   "papers": 10,
+   "papers": 11,
    "sources": [
     "openalex"
    ]
@@ -14063,7 +14779,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "unscented kalman filter": {
   "acronyms": [
@@ -14077,10 +14793,12 @@
    "co_classified": {
     "agricultural-machinery": 1,
     "artificial-intelligence": 1,
+    "bearings": 1,
     "deep-learning": 1,
     "electric-vehicles": 1,
     "electrocardiography": 1,
     "extended-and-unscented-kalman-filters": 1,
+    "intelligent-transportation-systems": 1,
     "lithium-ion-batteries": 1,
     "mobile-robots": 1,
     "model-predictive-control": 1,
@@ -14126,9 +14844,9 @@
      "url": "https://doi.org/10.3389/fenrg.2026.1949656"
     }
    ],
-   "first_authors": 12,
+   "first_authors": 14,
    "months": 1,
-   "papers": 12,
+   "papers": 14,
    "sources": [
     "openalex",
     "arxiv"
@@ -14166,7 +14884,7 @@
   "parent_uncertain": true,
   "reason": "synonym_of:extended-and-unscented-kalman-filters",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "variational quantum circuit": {
   "acronyms": [
@@ -14266,7 +14984,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "vascular smooth muscle cell": {
   "acronyms": [
@@ -14365,7 +15083,7 @@
   "parent_uncertain": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "vision foundation model": {
   "acronyms": [
@@ -14462,8 +15180,111 @@
   "parent_uncertain": false,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "foundation-models"
+ },
+ "volumetric modulated arc therapy": {
+  "acronyms": [
+   "VMAT"
+  ],
+  "alias_proposal": true,
+  "ambiguous_acronyms": [
+   {
+    "acronym": "VMAT",
+    "existing": "external-beam-radiotherapy"
+   }
+  ],
+  "category": "technology",
+  "created": "2026-11-30",
+  "display": "volumetric modulated arc therapy",
+  "evidence": {
+   "co_classified": {
+    "computed-tomography": 1,
+    "diffusion-models": 1,
+    "dosimetry": 2,
+    "external-beam-radiotherapy": 1,
+    "magnetic-resonance-imaging": 1,
+    "medical-imaging": 1,
+    "radiation-therapy": 2,
+    "statistical-process-control": 1,
+    "stereotactic-radiosurgery": 1
+   },
+   "examples": [
+    {
+     "date": "2026-11-06",
+     "id": "doi:10.1097/md.0000000000051372",
+     "title": "Linac-based cone-SRS for intracranial oligometastases: A comprehensive evaluation",
+     "url": "https://doi.org/10.1097/md.0000000000051372"
+    },
+    {
+     "date": "2026-11-11",
+     "id": "doi:10.36347/sjmcr.2026.v14i11.042",
+     "title": "Volumetric Modulated Arc Therapy for a Rare Solitary Extramedullary Plasmacytoma of the Nasopharynx: Clinical and Technical Insights",
+     "url": "https://doi.org/10.36347/sjmcr.2026.v14i11.042"
+    },
+    {
+     "date": "2026-11-05",
+     "id": "doi:10.36347/sjmcr.2026.v14i11.023",
+     "title": "Primary Gliosarcoma with a Gliomatosis Cerebri Pattern: A Case Report on Radiotherapy Challenges of a Rare Entity",
+     "url": "https://doi.org/10.36347/sjmcr.2026.v14i11.023"
+    },
+    {
+     "date": "2026-11-13",
+     "id": "doi:10.5603/rpor.115425",
+     "title": "Clinical feasibility of patient-specific head and neck VMAT QA in high-volume practice: workflow efficiency analysis and gamma-based agreement between cylindrical 3D diode detector array and portal dosimetry",
+     "url": "https://doi.org/10.5603/rpor.115425"
+    },
+    {
+     "date": "2026-11-17",
+     "id": "doi:10.1016/j.jrras.2026.102844",
+     "title": "Stereotactic centralized/core ablative radiation therapy: a dosimetric evaluation of dynamic conformal arc and volumetric modulated arc therapy",
+     "url": "https://doi.org/10.1016/j.jrras.2026.102844"
+    },
+    {
+     "date": "2026-11-19",
+     "id": "doi:10.1088/1361-6560/aec499",
+     "title": "Enhanced diffusion model with 3D structural and segmentation priors for lung cancer radiotherapy dose prediction",
+     "url": "https://doi.org/10.1088/1361-6560/aec499"
+    }
+   ],
+   "first_authors": 11,
+   "months": 1,
+   "papers": 11,
+   "sources": [
+    "openalex"
+   ]
+  },
+  "key": "volumetric modulated arc therapy",
+  "literature_count": null,
+  "notes": [],
+  "overlaps": [
+   {
+    "name": "Volumetric",
+    "similarity": 0.25,
+    "technology_id": "3d-and-holographic-displays"
+   },
+   {
+    "name": "Radiation Therapy",
+    "similarity": 0.2,
+    "technology_id": "radiation-therapy"
+   },
+   {
+    "name": "Phage Therapy",
+    "similarity": 0.2,
+    "technology_id": "phage-therapy"
+   },
+   {
+    "name": "Gene Therapy",
+    "similarity": 0.2,
+    "technology_id": "gene-therapy"
+   }
+  ],
+  "parent_reason": "variant_of_existing",
+  "parent_suggestion": "3d-and-holographic-displays",
+  "parent_uncertain": false,
+  "reason": "covered_by_alias:external-beam-radiotherapy",
+  "status": "rejected",
+  "updated": "2026-11-30"
  },
  "water quality index": {
   "acronyms": [
@@ -14561,7 +15382,105 @@
   "parent_uncertain": true,
   "reason": "category:measurement",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
+ },
+ "whale optimization algorithm": {
+  "acronyms": [
+   "WOA"
+  ],
+  "category": "technology",
+  "created": "2026-11-30",
+  "display": "whale optimization algorithm",
+  "evidence": {
+   "co_classified": {
+    "cloud-computing": 1,
+    "geotechnical-engineering": 1,
+    "high-performance-concrete": 1,
+    "hybrid-electric-vehicles": 1,
+    "microgrids": 1,
+    "particle-swarm-optimization": 1,
+    "remote-sensing": 1,
+    "renewable-energy": 1,
+    "text-summarization": 1,
+    "wave-energy": 1
+   },
+   "examples": [
+    {
+     "date": "2026-11-02",
+     "id": "doi:10.1038/s41598-026-78179-w",
+     "title": "Enhancing soil creep index prediction accuracy using optimized XGBoost and LightGBM models with bio-inspired optimization algorithms: SHAP- and LIME-based explanation methods",
+     "url": "https://doi.org/10.1038/s41598-026-78179-w"
+    },
+    {
+     "date": "2026-11-04",
+     "id": "doi:10.3390/computers15110797",
+     "title": "Synergistic Multi-Document Text Summarization via Fuzzy Logic and Whale Optimization-Based Hybridization",
+     "url": "https://doi.org/10.3390/computers15110797"
+    },
+    {
+     "date": "2026-11-13",
+     "id": "doi:10.5750/ijme.v168ia6(s).2010",
+     "title": "Optimized Power Flow and Efficient Load Sharing in DC Microgrid Systems",
+     "url": "https://doi.org/10.5750/ijme.v168ia6(s).2010"
+    },
+    {
+     "date": "2026-11-18",
+     "id": "doi:10.1016/j.nxsust.2026.100593",
+     "title": "Enhancing energy security through optimization of hybrid energy systems with improved reliability and sustainability",
+     "url": "https://doi.org/10.1016/j.nxsust.2026.100593"
+    },
+    {
+     "date": "2026-11-21",
+     "id": "doi:10.34257/gjcstb278922",
+     "title": "LJWOA: A Lévy-Flight-Enhanced Jaya–Whale Hybrid for Latency- and Power-Aware Microservice Placement in Fog-Cloud Environments",
+     "url": "https://doi.org/10.34257/gjcstb278922"
+    },
+    {
+     "date": "2026-11-24",
+     "id": "doi:10.1002/fuce.70184",
+     "title": "Meta‐Heuristic Optimization of Rule‐Based Energy Management in Fuel Cell Vehicles",
+     "url": "https://doi.org/10.1002/fuce.70184"
+    }
+   ],
+   "first_authors": 10,
+   "months": 1,
+   "papers": 10,
+   "sources": [
+    "openalex"
+   ]
+  },
+  "key": "whale optimization algorithm",
+  "literature_count": null,
+  "notes": [],
+  "overlaps": [
+   {
+    "name": "Quantum Approximate Optimization Algorithm",
+    "similarity": 0.4,
+    "technology_id": "quantum-approximate-optimization-algorithm"
+   },
+   {
+    "name": "Optimization",
+    "similarity": 0.33,
+    "technology_id": "optimization"
+   },
+   {
+    "name": "Trajectory Optimization",
+    "similarity": 0.25,
+    "technology_id": "trajectory-optimization"
+   },
+   {
+    "name": "Topology Optimization",
+    "similarity": 0.25,
+    "technology_id": "topology-optimization"
+   }
+  ],
+  "parent_reason": "name_overlap (0.4)",
+  "parent_suggestion": "quantum-approximate-optimization-algorithm",
+  "parent_uncertain": true,
+  "possible_duplicate": true,
+  "status": "candidate",
+  "updated": "2026-11-30",
+  "variant_of": "optimization"
  },
  "white blood cell": {
   "acronyms": [
@@ -14674,7 +15593,7 @@
   "parent_uncertain": true,
   "reason": "category:biological_entity",
   "status": "rejected",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "whole exome sequencing": {
   "acronyms": [
@@ -14690,6 +15609,7 @@
     "computed-tomography": 1,
     "genetic-testing": 5,
     "magnetic-resonance-imaging": 2,
+    "medical-genetics": 1,
     "molecular-biology": 1,
     "molecular-diagnostics": 1,
     "multi-omics": 1,
@@ -14737,9 +15657,9 @@
      "url": "https://doi.org/10.1186/s12920-026-02515-2"
     }
    ],
-   "first_authors": 21,
+   "first_authors": 22,
    "months": 1,
-   "papers": 21,
+   "papers": 22,
    "sources": [
     "openalex"
    ]
@@ -14775,7 +15695,97 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
+ },
+ "whole genome bisulfite sequencing": {
+  "acronyms": [
+   "WGBS"
+  ],
+  "category": "method",
+  "created": "2026-11-30",
+  "display": "whole-genome bisulfite sequencing",
+  "evidence": {
+   "co_classified": {
+    "dna-methylation": 8,
+    "graphical-user-interfaces": 1,
+    "transcriptomics": 1
+   },
+   "examples": [
+    {
+     "date": "2026-11-04",
+     "id": "doi:10.7717/peerj.21795",
+     "title": "methylEZ : a graphical user interface for differential methylation analysis in bisulfite sequencing data",
+     "url": "https://doi.org/10.7717/peerj.21795"
+    },
+    {
+     "date": "2026-11-05",
+     "id": "doi:10.1186/s12864-026-13391-6",
+     "title": "DNA methylation-mediated feminization in male Cynoglossus semilaevis with homozygous dmrt1 knockout",
+     "url": "https://doi.org/10.1186/s12864-026-13391-6"
+    },
+    {
+     "date": "2026-11-17",
+     "id": "doi:10.3390/ijms272210306",
+     "title": "Integrated Multi-Omics Analysis Reveals Tissue-Specific m6A Associated Transcriptional Responses to Low-Temperature Stress in Large Yellow Croaker",
+     "url": "https://doi.org/10.3390/ijms272210306"
+    },
+    {
+     "date": "2026-11-19",
+     "id": "doi:10.3389/fmolb.2026.2006590",
+     "title": "Preliminary identification of potential pigmentation-related candidate genes in the albino process of northern snakehead, Channa argus, by integrating whole-genome DNA methylation map and transcriptome data",
+     "url": "https://doi.org/10.3389/fmolb.2026.2006590"
+    },
+    {
+     "date": "2026-11-25",
+     "id": "doi:10.3389/frph.2026.1995577",
+     "title": "Whole-genome methylation analysis identifies differential methylation in infertile sperm",
+     "url": "https://doi.org/10.3389/frph.2026.1995577"
+    },
+    {
+     "date": "2026-11-25",
+     "id": "doi:10.1186/s13099-026-00901-w",
+     "title": "DNA hypomethylation regulates levofloxacin resistance in Helicobacter pylori by activating ABC transporters",
+     "url": "https://doi.org/10.1186/s13099-026-00901-w"
+    }
+   ],
+   "first_authors": 10,
+   "months": 1,
+   "papers": 10,
+   "sources": [
+    "openalex"
+   ]
+  },
+  "key": "whole genome bisulfite sequencing",
+  "literature_count": null,
+  "notes": [],
+  "overlaps": [
+   {
+    "name": "Sanger Sequencing",
+    "similarity": 0.2,
+    "technology_id": "sanger-sequencing"
+   },
+   {
+    "name": "Nanopore Sequencing",
+    "similarity": 0.2,
+    "technology_id": "nanopore-sequencing"
+   },
+   {
+    "name": "Genome Engineering",
+    "similarity": 0.2,
+    "technology_id": "genome-engineering"
+   },
+   {
+    "name": "Genome Assembly",
+    "similarity": 0.2,
+    "technology_id": "genome-assembly"
+   }
+  ],
+  "parent_reason": "co_classification (8/10)",
+  "parent_suggestion": "dna-methylation",
+  "parent_uncertain": false,
+  "possible_duplicate": false,
+  "status": "candidate",
+  "updated": "2026-11-30"
  },
  "whole genome sequencing": {
   "acronyms": [
@@ -14799,7 +15809,7 @@
     "genetic-testing": 1,
     "genome-assembly": 1,
     "genome-wide-association-studies": 3,
-    "infectious-diseases": 16,
+    "infectious-diseases": 17,
     "long-read-sequencing": 1,
     "machine-learning": 1,
     "marker-assisted-selection": 1,
@@ -14810,6 +15820,7 @@
     "phage-therapy": 1,
     "phylogenetics": 3,
     "sanger-sequencing": 1,
+    "sensory-systems": 1,
     "sequence-analysis": 2,
     "transcriptomics": 3,
     "variant-calling": 2,
@@ -14891,7 +15902,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "working memory": {
   "acronyms": [
@@ -14908,6 +15919,7 @@
     "convolutional-neural-networks": 1,
     "electroencephalography": 1,
     "functional-near-infrared-spectroscopy": 1,
+    "magnetic-resonance-imaging": 1,
     "neural-circuits": 1,
     "self-attention": 1,
     "transcranial-magnetic-stimulation": 1
@@ -14950,9 +15962,9 @@
      "url": "https://doi.org/10.64898/2026.11.11.765952"
     }
    ],
-   "first_authors": 11,
+   "first_authors": 12,
    "months": 1,
-   "papers": 11,
+   "papers": 12,
    "sources": [
     "openalex",
     "arxiv"
@@ -14989,7 +16001,7 @@
   "parent_uncertain": true,
   "possible_duplicate": false,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "world action model": {
   "acronyms": [
@@ -15098,7 +16110,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "x ray absorption spectroscopy": {
   "acronyms": [
@@ -15204,7 +16216,7 @@
   "parent_uncertain": true,
   "possible_duplicate": true,
   "status": "candidate",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "spectroscopy"
  },
  "x ray photoelectron spectroscopy": {
@@ -15228,6 +16240,7 @@
     "aluminum-alloys": 1,
     "analytical-chemistry": 3,
     "anode-materials": 1,
+    "atomic-layer-deposition": 1,
     "biochar": 1,
     "carbon-dots": 2,
     "carbon-nanotubes": 4,
@@ -15258,7 +16271,7 @@
     "magnetic-materials": 2,
     "mass-spectrometry": 1,
     "mechanical-engineering": 1,
-    "metal-organic-frameworks": 5,
+    "metal-organic-frameworks": 6,
     "metal-oxide-gas-sensors": 1,
     "metal-oxide-nanoparticles": 1,
     "molecular-biology": 1,
@@ -15269,19 +16282,19 @@
     "perovskite-solar-cells": 1,
     "piezoelectric-materials": 1,
     "quantum-dots": 1,
-    "renewable-energy": 14,
-    "scanning-electron-microscopy": 9,
+    "renewable-energy": 15,
+    "scanning-electron-microscopy": 10,
     "scanning-tunneling-microscopy": 1,
     "semiconductor-manufacturing": 1,
-    "stainless-steels": 1,
+    "stainless-steels": 2,
     "structural-engineering": 1,
     "surface-chemistry": 1,
     "sustainable-solvents": 1,
     "thermoelectric-materials": 1,
     "thin-film-deposition": 1,
-    "transmission-electron-microscopy": 5,
+    "transmission-electron-microscopy": 6,
     "wastewater-treatment": 3,
-    "water-electrolysis": 1,
+    "water-electrolysis": 2,
     "water-treatment": 2
    },
    "examples": [
@@ -15361,7 +16374,7 @@
   "possible_duplicate": true,
   "reason": "covered_by_alias:surface-analysis-techniques",
   "status": "rejected",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "variant_of": "spectroscopy"
  }
 }

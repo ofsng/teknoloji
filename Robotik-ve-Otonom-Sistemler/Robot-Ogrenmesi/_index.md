@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer](Benzetimden-Gercege-Aktarim/Arastirmalar/2026-Nobar-Residual-Reinforcement-Learning-for.md) — Nobar vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Online Adaptation to Latent Physical Properties for Learning from Demonstration](Gosterimden-Ogrenme/Arastirmalar/2026-Kajitsuka-Online-Adaptation-Latent-Physical.md) — Kajitsuka vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 

@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **10**, alt teknolojiler dahil: **36**.
+Arşivdeki kayıtlar — bu düğüm: **10**, alt teknolojiler dahil: **37**.
 
 - [A Survey on Large Language Model-Based Game Agents](Arastirmalar/2026-Hu-Survey-Large-Language-Model.md) — Hu vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 201
 - [An Empirical Study on the Code Refactoring Capability of Large Language Models](Arastirmalar/2024-Cordeiro-Empirical-Study-the-Code.md) — Cordeiro vd. (2024) · *arXiv* · ön baskı / hakemsiz

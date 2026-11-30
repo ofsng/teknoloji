@@ -25,7 +25,8 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: not_found
+retraction_checked: 2026-11-30
 ---
 
 # Penerapan Digital Signature Berbasis Algoritma RSA-2048 dan SHA-256 untuk Verifikasi Keaslian Dokumen Akademik Siswa pada Sistem Berbasis Web

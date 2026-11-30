@@ -21,11 +21,11 @@ cited_by_count: 1
 content_status: abstract_only
 abstract_license: cc-by
 retraction_status: none_reported
-related_versions: []
+related_versions: [{"relation": "preprint", "doi": "10.5194/egusphere-2026-4275", "source": "crossref"}]
 collected_at: 2026-11-26
 last_checked_at: 2026-11-26
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Estimating the impact of ice-sheet surface height and ice-divide variability on ice-core based climate reconstructions

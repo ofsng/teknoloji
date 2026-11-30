@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **5**.
 
 - [Proofs that yield nothing but their validity or all languages in NP have zero-knowledge proof systems](Arastirmalar/1991-Goldreich-Proofs-that-yield-nothing.md) — Goldreich vd. (1991) · *Journal of the ACM* · hakemli · atıf: 1340
 - [On the Composition of Zero-Knowledge Proof Systems](Arastirmalar/1996-Goldreich-the-Composition-Zero-Knowledge.md) — Goldreich vd. (1996) · *SIAM Journal on Computing* · hakemli · atıf: 414
@@ -102,7 +102,9 @@ Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **4**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [Revealing Semantic Gaps in Zero-Knowledge Virtual Machines via Obligation-Targeted Semantic Fuzzing](Sifir-Bilgi-Sanal-Makineleri/Arastirmalar/2026-Wen-Revealing-Semantic-Gaps-Zero.md) — Wen vd. (2026) · *arXiv*
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

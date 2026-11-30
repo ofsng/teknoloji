@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Engineering CAR-T cell therapies for glioblastoma: overcoming tumor heterogeneity and the blood-brain barrier

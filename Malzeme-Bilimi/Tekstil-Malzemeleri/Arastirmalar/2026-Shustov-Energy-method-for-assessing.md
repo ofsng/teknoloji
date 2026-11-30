@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Energy method for assessing the strength of textile materials taking into the scale account the scale factor

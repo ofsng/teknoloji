@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Asymptotic error distribution of accelerated exponential Euler method for parabolic SPDEs

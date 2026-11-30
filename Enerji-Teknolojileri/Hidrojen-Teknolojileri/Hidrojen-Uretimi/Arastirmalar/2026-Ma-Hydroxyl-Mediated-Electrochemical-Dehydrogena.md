@@ -26,6 +26,7 @@ collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-11-30
 ---
 
 # Hydroxyl-Mediated Electrochemical Dehydrogenative Coupling of 5-Aminotetrazole for Energetic Azotetrazolate Synthesis and Energy-Saving Hydrogen Production

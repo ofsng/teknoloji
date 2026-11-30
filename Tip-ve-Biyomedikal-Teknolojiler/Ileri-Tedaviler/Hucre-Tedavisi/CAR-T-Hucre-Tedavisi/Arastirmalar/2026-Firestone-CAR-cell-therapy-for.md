@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # CAR T cell therapy for multiple myeloma in a kidney transplant recipient: a case report

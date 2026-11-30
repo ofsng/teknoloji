@@ -76,9 +76,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Confidential Computing for Privacy-Preserving Machine Learning Across Distributed Enterprise Cloud Environments](Arastirmalar/2026-Kulkarni-Confidential-Computing-for-Privacy.md) — Kulkarni (2026) · *Journal of Integrated Science Technology and Management* · hakemli
+- [Mechanism or Implementation? Provable Fidelity Auditing, Defect Signatures and Attribution-Corrected Benchmarking for Privacy-Preserving Machine Learning](Arastirmalar/2026-Saha-Mechanism-Implementation-Provable-Fidelity.md) — Saha (2026) · *Electronics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Mechanism or Implementation? Provable Fidelity Auditing, Defect Signatures and Attribution-Corrected Benchmarking for Privacy-Preserving Machine Learning](Arastirmalar/2026-Saha-Mechanism-Implementation-Provable-Fidelity.md) — Saha (2026) · *Electronics* · hakemli
 - [Confidential Computing for Privacy-Preserving Machine Learning Across Distributed Enterprise Cloud Environments](Arastirmalar/2026-Kulkarni-Confidential-Computing-for-Privacy.md) — Kulkarni (2026) · *Journal of Integrated Science Technology and Management* · hakemli
 <!-- AUTO:RECENT:END -->
 

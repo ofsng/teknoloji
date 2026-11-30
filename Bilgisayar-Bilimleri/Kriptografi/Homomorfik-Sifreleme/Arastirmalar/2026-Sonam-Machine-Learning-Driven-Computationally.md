@@ -25,7 +25,8 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
+retraction_checked: 2026-11-30
 ---
 
 # A Machine Learning-Driven Computationally Efficient Encryption Framework for Secure Real-Time Data Processing with Homomorphic Encryption

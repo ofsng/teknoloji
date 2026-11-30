@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **17**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **18**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -100,9 +100,9 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Privacy-Utility Tradeoffs with Quantum Local Differential Privacy](Gizliligi-Artiran-Teknolojiler/Diferansiyel-Gizlilik/Yerel-Diferansiyel-Gizlilik/Arastirmalar/2026-Nuradha-Privacy-Utility-Tradeoffs-with.md) — Nuradha vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 3
 - [Cyber Threat Detection Dashboard a Centralized Platform for Network Security Monitoring and Threat Analysis](Ag-Guvenligi/Arastirmalar/2026-Bembade-Cyber-Threat-Detection-Dashboard.md) — Bembade vd. (2026) · *International Journal of Scientific Research in Computer Science Engineering and Information Technology* · hakemli
 - [A Zero-Trust Architecture for Multinational Military Logistics Data Exchange: A Breach-Propagation Model of Coalition Cyber Resilience](Ag-Guvenligi/Sifir-Guven-Mimarisi/Arastirmalar/2026-Chlebicki-Zero-Trust-Architecture-for.md) — Chlebicki (2026) · *Systemy Logistyczne Wojsk* · hakemli
+- [A Weak Physically Unclonable Function Security Model for Encapsulated Escherichia coli Colony-Pattern Tokens: Longitudinal Stability, Cross-Device Robustness and Registration-Gated Authentication](Sistem-Guvenligi/Donanim-Guvenligi/Fiziksel-Klonlanamaz-Fonksiyonlar/Arastirmalar/2026-Hu-Weak-Physically-Unclonable-Function.md) — Hu vd. (2026) · *Cryptography* · hakemli
 - [The Expanding Battlefield of Microarchitectural Vulnerabilities: A Survey on Defining and Reducing the Timing Side-Channel Attack Surface through Vulnerability Assessment and Simulation](Sistem-Guvenligi/Donanim-Guvenligi/Yan-Kanal-Saldirilari/Arastirmalar/2026-Khan-The-Expanding-Battlefield-Microarchitectura.md) — Khan vd. (2026) · *ACM Computing Surveys* · hakemli
 - [Liveness Detection and Biometric Authentication System (BAS)](Kimlik-ve-Erisim-Yonetimi/Biyometrik-Kimlik-Dogrulama/Arastirmalar/2026-Sixtus-Liveness-Detection-and-Biometric.md) — Sixtus (2026) · *RESEARCH JOURNAL OF MASS COMMUNICATION AND INFORMATION TECHNOLOGY* · hakemli
-- [OPTIMIZING NETWORK SECURITY USING MACHINE LEARNING-BASED INTRUSION DETECTION SYSTEMS](Ag-Guvenligi/Arastirmalar/2026-Kumari-OPTIMIZING-NETWORK-SECURITY-USING.md) — Kumari vd. (2026) · *Research* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

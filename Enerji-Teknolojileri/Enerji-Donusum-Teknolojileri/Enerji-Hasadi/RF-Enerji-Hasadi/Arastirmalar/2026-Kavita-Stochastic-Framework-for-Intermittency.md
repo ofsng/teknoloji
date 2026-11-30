@@ -26,6 +26,7 @@ collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-11-30
 ---
 
 # A Stochastic Framework for Intermittency-Aware Ambient RF Energy Harvesting for Wireless Body Area Networks

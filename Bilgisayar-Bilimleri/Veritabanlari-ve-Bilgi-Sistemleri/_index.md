@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **21**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **22**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -100,6 +100,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Measuring Blocking Precision More Accurately in Entity Resolution](Veri-Entegrasyonu/Varlik-Cozumleme/Arastirmalar/2026-Nascimento-Measuring-Blocking-Precision-More.md) — Nascimento vd. (2026) · *Journal of Information and Data Management* · hakemli
 - [Rate–Distortion-Optimized Arithmetic Coding for Parallel JPEG](Veri-Sikistirma/Kayipsiz-Sikistirma/Entropi-Kodlama/Arastirmalar/2026-Stankowski-RateDistortion-Optimized-Arithmetic-C.md) — Stankowski vd. (2026) · *Applied Sciences* · hakemli
 - [SJG: A Skyline Joint Graph for Multi-Component Approximate Nearest Neighbor Search](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Ma-SJG-Skyline-Joint-Graph.md) — Ma vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Faster and Memory-Efficient Training of Sequential Recommendation Models for Large Catalogs](Bilgi-Erisimi/Oneri-Sistemleri/Sirali-Oneri/Arastirmalar/2026-Zhelnin-Faster-and-Memory-Efficient.md) — Zhelnin vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 2
@@ -107,7 +108,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Reinforcement Learning to Rank Using Coarse-grained Rewards](Bilgi-Erisimi/Siralamayi-Ogrenme/Arastirmalar/2026-Tu-Reinforcement-Learning-Rank-Using.md) — Tu vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 7
 - [Generating interesting scientific ideas using knowledge graphs and LLMs: Evaluations with 100 research group leaders](Bilgi-Cizgeleri/Arastirmalar/2026-Gu-Generating-interesting-scientific-ideas.md) — Gu vd. (2026) · *Proceedings of the National Academy of Sciences* · hakemli · atıf: 65
 - [Pyramidal inhibitory lightweight autoassociative reconstruction for cost-constrained visual anomaly detection](Veri-Madenciligi/Anomali-Tespiti/Arastirmalar/2026-Fernandes-Pyramidal-inhibitory-lightweight-autoa.md) — Fernandes (2026) · *Discover Artificial Intelligence* · hakemli
-- [Rancang Bangun Sistem E-Commerce Koperasi Desa Merah Putih Silian Satu Berbasis Website dengan Fitur Rekomendasi Produk Menggunakan Algoritma Content-Based Filtering](Bilgi-Erisimi/Oneri-Sistemleri/Icerik-Tabanli-Filtreleme/Arastirmalar/2026-Meteng-Rancang-Bangun-Sistem-Commerce.md) — Meteng vd. (2026) · *Jurnal JTIK (Jurnal Teknologi Informasi dan Komunikasi)* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -26,6 +26,7 @@ collected_at: 2026-11-25
 last_checked_at: 2026-11-25
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-11-30
 ---
 
 # Classification Based Review of The Variants of Fast Fourier Transform (FFT) Algorithms

@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Evaluating transformer based language model robustness under low rate training data poisoning](Veri-Zehirleme/Arastirmalar/2026-Rana-Evaluating-transformer-based-language.md) — Rana vd. (2026) · *Discover Artificial Intelligence* · hakemli
 - [Adversarial example detection for image captioning models via SPC-verify](Cekismeli-Ornekler/Arastirmalar/2026-Zhang-Adversarial-example-detection-for.md) — Zhang vd. (2026) · *Frontiers in Computer Science* · hakemli
 <!-- AUTO:RECENT:END -->
 

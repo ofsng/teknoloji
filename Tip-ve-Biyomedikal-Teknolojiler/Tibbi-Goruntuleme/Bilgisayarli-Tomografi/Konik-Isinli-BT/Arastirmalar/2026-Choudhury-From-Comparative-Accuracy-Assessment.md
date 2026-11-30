@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # From 2D to 3D: A Comparative Accuracy Assessment of Periapical and Panoramic Radiography Versus Cone Beam CT for Bone Height Evaluation in Pre-surgical Implant Planning

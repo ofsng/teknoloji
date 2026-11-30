@@ -26,6 +26,7 @@ collected_at: 2026-11-27
 last_checked_at: 2026-11-27
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-11-30
 ---
 
 # Comprehensive design, modeling and performance benchmarking of front-end power factor correction converter architectures for level-2 electric vehicle charger

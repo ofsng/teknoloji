@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Programmable Double Hairpin Ligation-Initiated Loop-Mediated Isothermal Amplification for Label-Free Analysis of LncRNA in Breast Cancer Tissues](Polimeraz-Zincir-Reaksiyonu/Izotermal-Cogaltma/Arastirmalar/2026-Zhao-Programmable-Double-Hairpin-Ligation.md) — Zhao vd. (2026) · *Analytical Chemistry* · hakemli
 - [A New Era in Therapeutics: Current Status of RNA Interference-Based Drugs](Gen-Ifadesi-ve-Duzenlenmesi/RNA-Biyolojisi/RNA-Girisimi/Arastirmalar/2026-Koyluoglu-New-Era-Therapeutics-Current.md) — Köylüoğlu vd. (2026) · *Pharmata* · hakemli
 - [A Poisson-multinomial model for quantifying gene therapy vector integrity using quadplex digital PCR](Polimeraz-Zincir-Reaksiyonu/Dijital-PCR/Arastirmalar/2026-Tereshko-Poisson-multinomial-model-for.md) — Tereshko vd. (2026) · *PLoS ONE* · hakemli
 - [Beyond Structural Classification: A 4S+G Functional Framework for Non-Coding RNA Biology in Cancer and Its Therapeutic Implications](Gen-Ifadesi-ve-Duzenlenmesi/RNA-Biyolojisi/Kodlamayan-RNA/Arastirmalar/2026-Xu-Beyond-Structural-Classification-Functional.md) — Xu vd. (2026) · *Biomolecules* · hakemli

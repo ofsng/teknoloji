@@ -26,6 +26,7 @@ collected_at: 2026-11-26
 last_checked_at: 2026-11-26
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-11-30
 ---
 
 # Heat and Mass Transfer Evaluation of Geosynthetic-Insulation Cover for a Pit Thermal Energy Storage System

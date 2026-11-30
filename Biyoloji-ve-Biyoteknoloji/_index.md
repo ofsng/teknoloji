@@ -94,7 +94,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **41**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **43**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -111,7 +111,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Building without Cells: Integrating Biomolecules, Synthetic Materials, and Devices into Cell-Free Systems](Sentetik-Biyoloji/Hucresiz-Sistemler/Arastirmalar/2026-Matsuura-Building-without-Cells-Integrating.md) — Matsuura vd. (2026) · *ACS Synthetic Biology* · hakemli
 - [Dominant resistance alleles accelerate population suppression by CRISPR-based gene drive](Genetik-ve-Genomik/Genom-Muhendisligi/Gen-Suruculeri/Arastirmalar/2026-Chen-Dominant-resistance-alleles-accelerate.md) — Chen vd. (2026) · *iScience* · hakemli · atıf: 1
 - [HARICOT: De Novo Assembly of Raw Nanopore Signals using Fuzzy de Bruijn Graphs](Biyoenformatik-ve-Hesaplamali-Biyoloji/Dizi-Analizi/Genom-Birlestirme/Arastirmalar/2026-McConnell-HARICOT-Novo-Assembly-Raw.md) — McConnell vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
-- [Epigenetic Plasticity Linking Drug Resistance and Immune Evasion in Ovarian Cancer: Mechanisms and Therapeutic Opportunities](Genetik-ve-Genomik/Epigenetik/Arastirmalar/2026-Kandi-Epigenetic-Plasticity-Linking-Drug.md) — Kandi vd. (2026) · *Cancers* · hakemli
+- [GapCNV: A comprehensive framework for CNV detection in low-input DNA sequencing data](Genetik-ve-Genomik/DNA-Dizileme/Tek-Hucre-Dizileme/Arastirmalar/2026-Yu-GapCNV-comprehensive-framework-for.md) — Yu vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 2
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -25,7 +25,8 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
+retraction_checked: 2026-11-30
 ---
 
 # Literature Review on Secure Examination Question Paper & Answer Key Management Using Encryption, Digital Signatures, and Access Control

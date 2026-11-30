@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **454**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **468**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [RISC Vs. CISC Architectures: A Theoretical Analysis of Performance and Design Trade-Offs](Bilgisayar-Mimarisi/Komut-Kumesi-Mimarileri/CISC-Mimarileri/Arastirmalar/2026-Singh-RISC-CISC-Architectures-Theoretical.md) — Singh (2026) · *International Journal of Research and Innovation in Applied Science* · hakemli
+- [Measuring Blocking Precision More Accurately in Entity Resolution](Veritabanlari-ve-Bilgi-Sistemleri/Veri-Entegrasyonu/Varlik-Cozumleme/Arastirmalar/2026-Nascimento-Measuring-Blocking-Precision-More.md) — Nascimento vd. (2026) · *Journal of Information and Data Management* · hakemli
+- [Evaluating transformer based language model robustness under low rate training data poisoning](Yapay-Zeka/Guvenilir-Yapay-Zeka/Cekismeli-Makine-Ogrenmesi/Veri-Zehirleme/Arastirmalar/2026-Rana-Evaluating-transformer-based-language.md) — Rana vd. (2026) · *Discover Artificial Intelligence* · hakemli
+- [Mechanism or Implementation? Provable Fidelity Auditing, Defect Signatures and Attribution-Corrected Benchmarking for Privacy-Preserving Machine Learning](Yapay-Zeka/Guvenilir-Yapay-Zeka/Gizlilik-Korumali-Makine-Ogrenmesi/Arastirmalar/2026-Saha-Mechanism-Implementation-Provable-Fidelity.md) — Saha (2026) · *Electronics* · hakemli
+- [WSGNN: Weak-Strong Ties-Aware Graph Neural Network for Link Prediction](Yapay-Zeka/Makine-Ogrenmesi/Derin-Ogrenme/Cizge-Sinir-Aglari/Arastirmalar/2026-Han-WSGNN-Weak-Strong-Ties.md) — Han vd. (2026) · *International Journal of Interactive Multimedia and Artificial Intelligence* · hakemli
+- [A Comprehensive Survey on Spectral Clustering with Graph Structure Learning](Yapay-Zeka/Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Kumeleme/Spektral-Kumeleme/Arastirmalar/2026-Berahmand-Comprehensive-Survey-Spectral-Clusteri.md) — Berahmand vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 113
 - [Integration of Migration Policy for Enhanced Quality of Service Differential Evolution-Based Approach for Transfer of Tasks From Mobile Edge Computing Devices in the Mobile Edge Cloud Environment](Bilgisayar-Aglari/Hizmet-Kalitesi/Arastirmalar/2026-Dam-Integration-Migration-Policy-for.md) — Dam vd. (2026) · *Cureus Journal of Computer Science.* · hakemli
-- [Analysis of hardware-based semaphore mechanisms for concurrency control in real-time systems](Bilgisayar-Mimarisi/Gomulu-Sistemler/Gercek-Zamanli-Sistemler/Arastirmalar/2026-Walichiewicz-Analysis-hardware-based-semaphore.md) — Walichiewicz (2026) · *PRZEGLĄD ELEKTROTECHNICZNY* · hakemli
-- [SyzFSPattern: Static‐Analysis‐Based Seed Generation for Directed File System Fuzzing](Isletim-Sistemleri/Dosya-Sistemleri/Arastirmalar/2026-Xie-SyzFSPattern-StaticAnalysisBased-Seed-Genera.md) — Xie vd. (2026) · *Journal of Software Evolution and Process* · hakemli
-- [Rate–Distortion-Optimized Arithmetic Coding for Parallel JPEG](Veritabanlari-ve-Bilgi-Sistemleri/Veri-Sikistirma/Kayipsiz-Sikistirma/Entropi-Kodlama/Arastirmalar/2026-Stankowski-RateDistortion-Optimized-Arithmetic-C.md) — Stankowski vd. (2026) · *Applied Sciences* · hakemli
-- [Fuzzy Logic Control of a 1-DOF Helicopter System using The Bees Algorithm](Yapay-Zeka/Bulanik-Sistemler/Bulanik-Mantik-Denetimi/Arastirmalar/2026-Karaoglu-Fuzzy-Logic-Control-DOF.md) — Karaoğlu vd. (2026) · *Journal of Intelligent Aeronautical Systems and Sustainable Flight Technologies* · hakemli
-- [A Hybrid Fuzzy Deep Learning Framework for Arabic Part-of-Speech Tagging Using BiLSTM and AraBERT](Yapay-Zeka/Dogal-Dil-Isleme/Hesaplamali-Dilbilim-Temelleri/Sozcuk-Turu-Etiketleme/Arastirmalar/2026-Yousif-Hybrid-Fuzzy-Deep-Learning.md) — Yousif (2026) · *Artificial Intelligence & Robotics Development Journal* · hakemli
-- [A Comprehensive Survey of Neuro-Symbolic AI for Blockchain Security: Taxonomy, Critical Analysis and Open Challenges](Yapay-Zeka/Noro-Sembolik-Yapay-Zeka/Arastirmalar/2026-Qatran-Comprehensive-Survey-Neuro-Symbolic.md) — Qatran vd. (2026) · *International Journal of Innovative Science and Research Technology (IJISRT)* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

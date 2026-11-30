@@ -25,7 +25,8 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
+retraction_checked: 2026-11-30
 ---
 
 # Evaluation of marginal and average sectorial GHGs emissions abatement costs using an open-source energy system optimization model: the Italian case study

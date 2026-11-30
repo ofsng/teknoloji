@@ -88,7 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **11**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **14**.
 
 - [Human-Computer Interaction Insights from Web Portals in Consumer Banking](Arastirmalar/2026-Shrivastav-Human-Computer-Interaction-Insights.md) — Shrivastav (2026) · *International Journal of Medical Research And Innovation in Applied Science (IJMRIAS)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -106,8 +106,8 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Augmented Reality, Virtual Reality, and the Metaverse in Cybersecurity Education and Training: A Systematic Literature Review](Genisletilmis-Gerceklik/Arastirmalar/2026-Augmented-Reality-Virtual-Reality.md) — Λαμπρόπουλος vd. (2026) · *Information* · hakemli
 - [Bounded Adaptive Agency in Intelligent Products: Designing Scope, Control, and Non-Intrusion in Human-AI Interaction](Insan-Yapay-Zeka-Etkilesimi/Arastirmalar/2026-Wang-Bounded-Adaptive-Agency-Intelligent.md) — Wang vd. (2026) · *International Journal of Human-Computer Interaction* · hakemli
 - [User-Centered Design of Interactive Recommender Systems for Cancer Patients and Caregivers](Etkilesim-Tasarimi/Kullanici-Merkezli-Tasarim/Arastirmalar/2026-Brusilovsky-User-Centered-Design-Interactive.md) — Brusilovsky vd. (2026) · *ACM Transactions on Recommender Systems* · hakemli
+- [Design and Fabrication of mmWave Radar-Based Eye Tracking Smart Glasses](Etkilesim-Teknikleri/Goz-Izleme/Arastirmalar/2026-Ma-Design-and-Fabrication-mmWave.md) — Ma vd. (2026) · *GetMobile Mobile Computing and Communications* · hakemli
 - [Tracing Efficiency in Peri-Personal Space Using Transparent Head-Mounted Displays: A Comparison with Conventional Displays](Genisletilmis-Gerceklik/Basa-Takilan-Ekranlar/Arastirmalar/2026-Strelkov-Tracing-Efficiency-Peri-Personal.md) — Strelkov vd. (2026) · *International Journal of Human-Computer Interaction* · hakemli
-- [Human-Computer Interaction Insights from Web Portals in Consumer Banking](Arastirmalar/2026-Shrivastav-Human-Computer-Interaction-Insights.md) — Shrivastav (2026) · *International Journal of Medical Research And Innovation in Applied Science (IJMRIAS)* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

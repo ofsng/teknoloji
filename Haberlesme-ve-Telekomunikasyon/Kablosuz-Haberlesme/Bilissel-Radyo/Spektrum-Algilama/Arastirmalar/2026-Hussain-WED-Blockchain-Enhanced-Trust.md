@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # TS-WED: A Blockchain-Enhanced Trust Score Weighted Energy Detection Scheme for Reliable Spectrum Sensing in Cognitive Radio Networks

@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **37**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **38**.
 
 - [Time to Flip the Script: Advanced Therapy Is Appropriate for Most Patients with Recently Diagnosed IBD](Arastirmalar/2026-Mecsas-Faxon-Time-Flip-the-Script.md) — Mecsas-Faxon vd. (2026) · *The American Journal of Gastroenterology* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Stem cell therapy for multiple sclerosis](Hucre-Tedavisi/Kok-Hucre-Tedavisi/Arastirmalar/2026-Costa-Stem-cell-therapy-for.md) — Costa vd. (2026) · *Cochrane Database of Systematic Reviews* · hakemli
 - [Engineering CAR-T cell therapies for glioblastoma: overcoming tumor heterogeneity and the blood-brain barrier](Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Devi-Engineering-CAR-cell-therapies.md) — Devi vd. (2026) · *Frontiers in Immunology* · hakemli
 - [CAR T cell therapy for multiple myeloma in a kidney transplant recipient: a case report](Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Firestone-CAR-cell-therapy-for.md) — Firestone vd. (2026) · *Journal of Hematology & Oncology* · hakemli
 - [The dual role of interleukin-7 in CAR-T cell therapy and autoimmune pathogenesis](Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Knop-The-dual-role-interleukin.md) — Knop vd. (2026) · *Frontiers in Immunology* · hakemli
@@ -97,7 +98,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Metabolic fitness of CAR T-cell therapy: an aging approach](Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Sarabia-Sanchez-Metabolic-fitness-CAR-cell.md) — Sarabia-Sánchez vd. (2026) · *Frontiers in Immunology* · hakemli
 - [Tuberculosis after CAR T Cell Therapy: When Should the Differential Diagnosis Be Reopened?](Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Yang-Tuberculosis-after-CAR-Cell.md) — Yang vd. (2026) · *Infectious Diseases and Therapy* · hakemli
 - [Time to Flip the Script: Advanced Therapy Is Appropriate for Most Patients with Recently Diagnosed IBD](Arastirmalar/2026-Mecsas-Faxon-Time-Flip-the-Script.md) — Mecsas-Faxon vd. (2026) · *The American Journal of Gastroenterology* · hakemli
-- [CAR T-cell Therapy for Acute Myeloid Leukemia: Matching Target, Product and Treatment Context](Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Su-CAR-cell-Therapy-for.md) — Su vd. (2026) · *Stem Cell Reviews and Reports* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

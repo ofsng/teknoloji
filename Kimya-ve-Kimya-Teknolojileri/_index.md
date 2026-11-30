@@ -89,7 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **19**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **21**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,14 +99,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Synthesis of glycerol carbonate via heterogeneous catalysis for effective utilization of byproducts from plant oil-based biodiesel production](Kataliz/Heterojen-Kataliz/Arastirmalar/2026-Blyum-Synthesis-glycerol-carbonate-via.md) — Blyum vd. (2026) · *Faktori eksperimental noi evolucii organizmiv* · hakemli
+- [Gas chromatography with a twist: Enhancing separation performance through flow inertia](Analitik-Kimya/Kromatografi/Gaz-Kromatografisi/Arastirmalar/2026-Biagioni-Gas-chromatography-with-twist.md) — Biagioni vd. (2026) · *Journal of Chromatography A* · hakemli
 - [Radical Ring-Opening Polymerization of endo -Cyclic Monomers for Regioregularity Control in Vinyl Polymers](Polimer-Kimyasi/Polimerizasyon-Yontemleri/Halka-Acilma-Polimerizasyonu/Arastirmalar/2026-Son-Radical-Ring-Opening-Polymerization.md) — Son vd. (2026) · *Journal of the American Chemical Society* · hakemli
 - [Applications of Artificial Intelligence in the Fluid Catalytic Cracking Process in Petroleum Refineries](Kimya-Muhendisligi/Petrokimya-Surecleri/Akiskan-Yatakli-Katalitik-Kraking/Arastirmalar/2026-Javanbakht-Applications-Artificial-Intelligence.md) — Javanbakht vd. (2026) · *Research on Intelligent Manufacturing and Assembly* · hakemli
 - [Assessing the Representativeness of Cell Sampling in Single Cell-ICP-MS Using Ru-Based Cell Size Markers and LA-ICP-MS](Analitik-Kimya/Atomik-Spektrometri/Arastirmalar/2026-Nikolic-Assessing-the-Representativeness-Cell.md) — Nikolić vd. (2026) · *Analytical Chemistry* · hakemli
 - [From Fibrated Chrysene Networks to Molecular Machines: Registry-Programmed Geometry, Electromechanical Realization, and Constructive Existence](Polimer-Kimyasi/Supramolekuler-Kimya/Molekuler-Makineler/Arastirmalar/2026-Schaper-From-Fibrated-Chrysene-Networks.md) — Schaper (2026) · *Annals of the Chrysene Formalism* · hakemli · atıf: 4
 - [Contemporary synthetic tools for the total synthesis of natural products](Organik-Kimya/Organik-Sentez/Toplam-Sentez/Arastirmalar/2026-Blackwell-Contemporary-synthetic-tools-for.md) — Blackwell vd. (2026) · *Chemical Society Reviews* · hakemli
 - [Asymmetric Synthesis of a Small Molecule Inhibitor of TNFα via Enantioenriched 4-Substituted Tetrahydroisoquinolines](Organik-Kimya/Organik-Sentez/Asimetrik-Sentez/Arastirmalar/2026-Greszler-Asymmetric-Synthesis-Small-Molecule.md) — Greszler vd. (2026) · *Organic Letters* · hakemli
-- [Development and full validation of a UPLC-MS/MS method for the simultaneous quantification of esketamine, noresketamine, and hydroxynoresketamine in beagle dog plasma and its application to a pharmacokinetic study](Analitik-Kimya/Kutle-Spektrometrisi/Tandem-Kutle-Spektrometrisi/Arastirmalar/2026-Zhou-Development-and-full-validation.md) — Zhou vd. (2026) · *Frontiers in Pharmacology* · hakemli
-- [Green Analytical Chemistry-Oriented RPLC Method for Determining the Dissociation Constant of the Nootropic Drug Piracetam in Binary Solvent Systems](Analitik-Kimya/Arastirmalar/2026-Daldal-Green-Analytical-Chemistry-Oriented.md) — Daldal vd. (2026) · *Journal of Chemical & Engineering Data* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

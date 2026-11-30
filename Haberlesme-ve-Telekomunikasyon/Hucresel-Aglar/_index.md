@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [A 6 G-Oriented simulation framework for ultra-reliable low-latency communication in real-time skeletal tissue injury detection](5G-Yeni-Radyo/Ultra-Guvenilir-Dusuk-Gecikmeli-Haberlesme/Arastirmalar/2026-Nagappan-Oriented-simulation-framework-for.md) — Nagappan vd. (2026) · *Discover Computing* · hakemli
+- [Resource-efficient PDCCH scheduling for massive IoT in next-generation cellular networks](5G-Yeni-Radyo/Masif-Makine-Tipi-Haberlesme/Arastirmalar/2026-Andrade-Resource-efficient-PDCCH-scheduling.md) — Andrade vd. (2026) · *Annals of Telecommunications* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

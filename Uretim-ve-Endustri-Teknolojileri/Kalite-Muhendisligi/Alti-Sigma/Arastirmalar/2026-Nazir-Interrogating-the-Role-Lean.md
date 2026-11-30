@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-27
 last_checked_at: 2026-11-27
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Interrogating the Role of Lean-Six Sigma Confluence in Driving Manufacturing Excellence: A Moderated Analytical Framework

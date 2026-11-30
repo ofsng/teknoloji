@@ -21,11 +21,11 @@ cited_by_count: 9
 content_status: abstract_only
 abstract_license: cc-by
 retraction_status: none_reported
-related_versions: []
+related_versions: [{"relation": "preprint", "doi": "https://scipost.org/preprints/scipost_202605_00030v2/", "source": "crossref"}]
 collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Efficient construction of time-invariant process tensors for simulating high-dimensional non-Markovian open quantum systems

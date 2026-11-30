@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **23**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **24**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Mirror descent for constrained stochastic control problems](Kontrol-Teorisi/Stokastik-Kontrol/Arastirmalar/2026-Sethi-Mirror-descent-for-constrained.md) — Sethi vd. (2026) · *ESAIM Control Optimisation and Calculus of Variations* · hakemli · atıf: 2
 - [Risk Field-Guided Adaptive Nonlinear Model Predictive Control for ROV Path Tracking](Kontrol-Teorisi/Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Dai-Risk-Field-Guided-Adaptive.md) — Dai vd. (2026) · *Journal of Marine Science and Engineering* · hakemli
 - [In-context learning for system identification: Probabilistic formulation, long-sequence handling, and benchmark validation](Sistem-Tanilama/Arastirmalar/2026-Rufolo-context-learning-for-system.md) — Rufolo vd. (2026) · *Automatica* · hakemli
 - [Advanced Materials for Soft Pneumatic Actuators: From Elastomers to Smart Multifunctional Composites](Mekatronik-Sistem-Tasarimi/Eyleyiciler/Pnomatik-Eyleyiciler/Arastirmalar/2026-Chowdhury-Advanced-Materials-for-Soft.md) — Chowdhury vd. (2026) · *Actuators* · hakemli
@@ -97,7 +98,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Advanced Process Automation and Distributed Control Systems for Improving Operational Efficiency in Saudi Arabia's Oil and Gas Industry](Endustriyel-Otomasyon/Dagitik-Kontrol-Sistemleri/Arastirmalar/2026-Mirza-Advanced-Process-Automation-and.md) — Mirza (2026) · *Global Academic Journal of Economics and Business* · hakemli
 - [Regularity and optimal control of nonlocal Cahn–Hilliard–Brinkman system with singular potential](Kontrol-Teorisi/Optimal-Kontrol/Arastirmalar/2026-Dharmatti-Regularity-and-optimal-control.md) — Dharmatti vd. (2026) · *Zeitschrift für Analysis und ihre Anwendungen* · hakemli · atıf: 1
 - [Industrial versus human digital twins: a comparative survey of concepts, architectures, enabling technologies, and open challenges](Dijital-Ikizler/Arastirmalar/2026-Imad-Industrial-versus-human-digital.md) — Imad vd. (2026) · *Digital Twin* · hakemli
-- [LSTM Network Architecture based on Programmable Logic Controllers](Endustriyel-Otomasyon/Programlanabilir-Mantik-Denetleyicileri/Arastirmalar/2026-Shevchenko-LSTM-Network-Architecture-based.md) — Shevchenko vd. (2026) · *PROGRAMMNAYA INGENERIA* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

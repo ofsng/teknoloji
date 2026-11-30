@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-24
 last_checked_at: 2026-11-24
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Comparing the refreshing and single batch powder reuse methods for AlSi7Mg produced by laser powder bed fusion
