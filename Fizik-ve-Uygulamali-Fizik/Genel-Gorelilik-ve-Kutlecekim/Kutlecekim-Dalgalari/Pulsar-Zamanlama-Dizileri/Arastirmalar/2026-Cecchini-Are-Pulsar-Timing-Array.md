@@ -26,6 +26,7 @@ collected_at: 2026-11-27
 last_checked_at: 2026-11-27
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-01
 ---
 
 # Are Pulsar Timing Array Measurements Sensitive to Gravitational Wave Non-Gaussianities?

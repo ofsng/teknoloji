@@ -91,6 +91,78 @@
   "url": "https://doi.org/10.1016/j.trc.2026.106184"
  },
  {
+  "added": "2026-12-01",
+  "arxiv": "2602.09946",
+  "candidates": [
+   [
+    "partial-differential-equations",
+    10.57
+   ],
+   [
+    "dynamic-programming",
+    10.3
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1515/acv-2026-0048",
+  "keys": [
+   "arxiv:2602.09946",
+   "doi:10.1515/acv-2026-0048",
+   "title:aviscosityframeworkfordynamicprogrammingprinciplesandapplications|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "In this work, we introduce a viscosity-based notion of solution for general approximation schemes associated with partial differential equations, such as dynamic programming principles (DPPs). A key feature of our approach is that it bypasses any measurability requirement on solutions of the DPP, an assumption that is often difficult to verify and may even fail in relevant examples. We establish a comparison principle between classical strict supersolutions and viscosity subsolutions of the DPP, which yields stability results under minimal and natural hypotheses. As a consequence, we prove existence of viscosity solutions of the DPP and their convergence to viscosity solutions of a PDE that is consistent with the underlying approximation scheme. Moreover, we show that solutions of the limiting PDE admit an asymptotic expansion encoded by the approximation operator. Finally, we demonstrate that a broad class of local, nonlocal, and nonlinear partial differential equations fits into our framework, recovering known examples in the literature and filling gaps in the existing literature.",
+   "abstract_license": "cc-by",
+   "arxiv": "2602.09946",
+   "authors": [
+    "Félix del Teso",
+    "Julio D. Rossi",
+    "Jorge Ruiz-Cases"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 2,
+   "doi": "10.1515/acv-2026-0048",
+   "is_retracted": false,
+   "keywords": [
+    "viscosity solutions",
+    "dynamic programming principle",
+    "approximation methods",
+    "comparison principle",
+    "viscosity subsolutions",
+    "existence of solutions",
+    "stability of solutions",
+    "asymptotic expansion",
+    "nonlocal partial differential equations",
+    "nonlinear partial differential equations"
+   ],
+   "language": "en",
+   "oa_created": "2026-02-12",
+   "peer_reviewed": true,
+   "publication": "Advances in Calculus of Variations",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7128646786"
+   ],
+   "title": "A viscosity framework for dynamic programming principles and applications",
+   "topics": [
+    "Nonlinear Partial Differential Equations",
+    "Applied Mathematics"
+   ],
+   "updated_date": "2026-11-29",
+   "url": "https://doi.org/10.1515/acv-2026-0048"
+  },
+  "score": 10.57,
+  "seen": 1,
+  "suggested": "partial-differential-equations",
+  "title": "A viscosity framework for dynamic programming principles and applications",
+  "url": "https://doi.org/10.1515/acv-2026-0048"
+ },
+ {
   "added": "2026-11-20",
   "arxiv": "2501.08686",
   "candidates": [
@@ -377,6 +449,102 @@
   "suggested": "recommender-systems",
   "title": "A Blockchain-based Decentralized Deep Matrix Factorization Recommender System",
   "url": "https://doi.org/10.22266/ijies2026.1231.25"
+ },
+ {
+  "added": "2026-12-01",
+  "arxiv": "2507.16731",
+  "candidates": [
+   [
+    "llm-inference-optimization",
+    7.37
+   ],
+   [
+    "large-language-models",
+    7.18
+   ],
+   [
+    "cloud-computing",
+    3.9
+   ],
+   [
+    "computer-networks",
+    3.1
+   ],
+   [
+    "pruning",
+    2.38
+   ],
+   [
+    "laser-powder-bed-fusion",
+    0.45
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1145/3838593",
+  "keys": [
+   "arxiv:2507.16731",
+   "doi:10.1145/3838593",
+   "title:collaborativeinferenceandlearningbetweenedgeslmsandcloudllmsasurveyofalgorithmsexecutionandopenchallenges|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "As large language models (LLMs) evolve, deploying them solely in the cloud or compressing them for edge devices is increasingly inadequate due to latency, privacy, cost, and personalization concerns. This survey examines a collaborative paradigm in which cloud-based LLMs and edge-deployed small language models (SLMs) cooperate for both inference and training. We propose a unified taxonomy of edge-cloud collaboration strategies. For inference, we categorize approaches into task assignment, task division, and mixture-based collaboration at both task- and token-levels, encompassing adaptive scheduling, resource-aware offloading, speculative decoding, and modular routing. For training, we review distributed adaptation techniques, including parameter alignment, pruning, bidirectional distillation, and small-model-guided optimization. We further summarize datasets, benchmarks, and deployment practices, and highlight privacy-preserving methods and vertical applications. This survey aims to establish a systematic foundation for LLM-SLM collaboration, bridging system-algorithm co-design toward efficient, scalable, and trustworthy edge-cloud intelligence.",
+   "abstract_license": "cc-by",
+   "arxiv": "2507.16731",
+   "authors": [
+    "Senyang Li",
+    "Haozhao Wang",
+    "Wenchao Xu",
+    "Rui Zhang",
+    "Song Guo",
+    "Jingling Yuan",
+    "Xian Zhong",
+    "Tianwei Zhang",
+    "Ruixuan Li"
+   ],
+   "categories": [
+    "OpenAlex-field:Computer Science"
+   ],
+   "cited_by_count": 59,
+   "doi": "10.1145/3838593",
+   "is_retracted": false,
+   "keywords": [
+    "cloud-edge collaboration",
+    "small language models",
+    "large language models",
+    "collaborative inference",
+    "collaborative training",
+    "task offloading",
+    "speculative decoding",
+    "pruning",
+    "distributed adaptation",
+    "privacy-preserving inference",
+    "edge computing",
+    "cloud computing"
+   ],
+   "language": "en",
+   "oa_created": "2025-10-10",
+   "peer_reviewed": true,
+   "publication": "ACM Computing Surveys",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4417440855"
+   ],
+   "title": "Collaborative Inference and Learning between Edge SLMs and Cloud LLMs: A Survey of Algorithms, Execution, and Open Challenges",
+   "topics": [
+    "IoT and Edge/Fog Computing",
+    "Computer Networks and Communications"
+   ],
+   "updated_date": "2026-12-01",
+   "url": "https://doi.org/10.1145/3838593"
+  },
+  "score": 7.37,
+  "seen": 1,
+  "suggested": "llm-inference-optimization",
+  "title": "Collaborative Inference and Learning between Edge SLMs and Cloud LLMs: A Survey of Algorithms, Execution, and Open Challenges",
+  "url": "https://doi.org/10.1145/3838593"
  },
  {
   "added": "2026-11-29",
@@ -688,6 +856,96 @@
   "url": "https://arxiv.org/abs/2611.04574"
  },
  {
+  "added": "2026-12-01",
+  "arxiv": "2511.03122",
+  "candidates": [
+   [
+    "metal-organic-frameworks",
+    7.43
+   ],
+   [
+    "hydrogen-storage-materials",
+    4.8
+   ],
+   [
+    "diffusion-models",
+    4.68
+   ],
+   [
+    "transformer-architectures",
+    4.08
+   ],
+   [
+    "generative-models",
+    3.48
+   ],
+   [
+    "hydrogen-storage",
+    1.8
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1038/s41467-026-79640-0",
+  "keys": [
+   "arxiv:2511.03122",
+   "doi:10.1038/s41467-026-79640-0",
+   "title:egmofefficientgenerationofmetalorganicframeworksusingahybriddiffusiontransformerarchitecture|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Designing materials with targeted properties remains challenging due to the vast chemical space and scarce property-labeled data. While generative models offer a promising approach to inverse design, most approaches require large datasets and retraining for each target property. Here, we introduce EGMOF, a hybrid diffusion-transformer framework based on a modular, descriptor-mediated workflow. EGMOF decomposes inverse design into two steps: (1) a one-dimensional diffusion model (Prop2Desc) that maps desired properties to chemically meaningful descriptors, followed by (2) a transformer model (Desc2MOF) that generates structures from them. This modular design reduces retraining and maintains high accuracy under small-data conditions. On a hydrogen uptake dataset, EGMOF achieved over 94% structure validity and 90% hit rate, while remaining effective with only 1,000 training samples. EGMOF further performed conditional generation across 29 diverse property datasets, including CoREMOF, QMOF, and text-mined experimental datasets. This work presents a data-efficient approach and highlights the potential for broader materials discovery.",
+   "abstract_license": "cc-by-nc-nd",
+   "arxiv": "2511.03122",
+   "authors": [
+    "Seunghee Han",
+    "Yeonghun Kang",
+    "Taeun Bae",
+    "Junho Kim",
+    "Younghun Kim",
+    "Varinia Bernales",
+    "Alán Aspuru‐Guzik",
+    "Jihan Kim"
+   ],
+   "categories": [
+    "OpenAlex-field:Materials Science"
+   ],
+   "cited_by_count": 7,
+   "doi": "10.1038/s41467-026-79640-0",
+   "is_retracted": false,
+   "keywords": [
+    "metal-organic frameworks",
+    "inverse materials design",
+    "generative models",
+    "diffusion models",
+    "transformer models",
+    "hydrogen storage",
+    "materials discovery"
+   ],
+   "language": "en",
+   "oa_created": "2025-11-07",
+   "peer_reviewed": true,
+   "publication": "Nature Communications",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4416018563"
+   ],
+   "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
+   "topics": [
+    "Machine Learning in Materials Science",
+    "Materials Chemistry"
+   ],
+   "updated_date": "2026-12-01",
+   "url": "https://doi.org/10.1038/s41467-026-79640-0"
+  },
+  "score": 7.43,
+  "seen": 1,
+  "suggested": "metal-organic-frameworks",
+  "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
+  "url": "https://doi.org/10.1038/s41467-026-79640-0"
+ },
+ {
   "added": "2026-11-22",
   "arxiv": "2512.01918",
   "candidates": [
@@ -757,6 +1015,87 @@
   "suggested": "gravitational-waves",
   "title": "Tightest constraints on tidal Love numbers of black holes from GW250114",
   "url": "https://doi.org/10.1103/5xhw-xk98"
+ },
+ {
+  "added": "2026-12-01",
+  "arxiv": "2512.04562",
+  "candidates": [
+   [
+    "generative-models",
+    6.36
+   ],
+   [
+    "machine-learning",
+    2.4
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1038/s41524-026-02342-0",
+  "keys": [
+   "arxiv:2512.04562",
+   "doi:10.1038/s41524-026-02342-0",
+   "title:lematgenbenchaunifiedevaluationframeworkforcrystalgenerativemodels|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Generative machine learning (ML) models hold great promise for accelerating materials discovery through the inverse design of inorganic crystals, enabling an unprecedented exploration of chemical space. Yet, the lack of standardized evaluation frameworks makes it challenging to evaluate, compare, and further develop these ML models meaningfully. In this work, we introduce LeMat-GenBench, a unified benchmark for generative models of crystalline materials, supported by a set of evaluation metrics designed to better inform model development and downstream applications. We release both an open-source evaluation suite and a public leaderboard on Hugging Face, and benchmark 12 recent generative models. Results reveal that an increase in stability is accompanied by lower novelty and diversity on average, with no model excelling across all dimensions. Altogether, LeMat-GenBench establishes a reproducible and extensible foundation for fair model comparison and aims to guide the development of more reliable, discovery-oriented generative models for crystalline materials.",
+   "abstract_license": "cc-by",
+   "arxiv": "2512.04562",
+   "authors": [
+    "Siddharth Betala",
+    "Samuel P. Gleason",
+    "Ali Ramlaoui",
+    "Andy Xu",
+    "Georgia Channing",
+    "Daniel Levy",
+    "Clementine Fourrier",
+    "N. Kazeev",
+    "Chaitanya K. Joshi",
+    "Sékou-Oumar Kaba",
+    "Félix Therrien",
+    "Álex Hernández-García",
+    "Rocío Mercado",
+    "N. M. Anoop Krishnan",
+    "Alexandre Duval"
+   ],
+   "categories": [
+    "OpenAlex-field:Materials Science"
+   ],
+   "cited_by_count": 45,
+   "doi": "10.1038/s41524-026-02342-0",
+   "is_retracted": false,
+   "keywords": [
+    "inverse design",
+    "inorganic crystals",
+    "materials discovery",
+    "benchmark",
+    "evaluation metrics",
+    "model comparison",
+    "stability"
+   ],
+   "language": "en",
+   "oa_created": "2025-12-06",
+   "peer_reviewed": true,
+   "publication": "npj Computational Materials",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7109210909"
+   ],
+   "title": "LeMat-GenBench: a unified evaluation framework for crystal generative models",
+   "topics": [
+    "Machine Learning in Materials Science",
+    "Materials Chemistry"
+   ],
+   "updated_date": "2026-12-01",
+   "url": "https://doi.org/10.1038/s41524-026-02342-0"
+  },
+  "score": 6.36,
+  "seen": 1,
+  "suggested": "generative-models",
+  "title": "LeMat-GenBench: a unified evaluation framework for crystal generative models",
+  "url": "https://doi.org/10.1038/s41524-026-02342-0"
  },
  {
   "added": "2026-11-14",
@@ -2729,6 +3068,104 @@
   "url": "https://doi.org/10.1214/26-aap2344"
  },
  {
+  "added": "2026-12-01",
+  "arxiv": "2601.12743",
+  "candidates": [
+   [
+    "high-harmonic-generation",
+    5.76
+   ],
+   [
+    "harmonic-generation",
+    5.46
+   ],
+   [
+    "nonlinear-optics",
+    3.9
+   ],
+   [
+    "molecular-physics",
+    3.1
+   ],
+   [
+    "lasers",
+    1.85
+   ],
+   [
+    "silicon",
+    0.66
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1002/lpor.72251",
+  "keys": [
+   "arxiv:2601.12743",
+   "doi:10.1002/lpor.72251",
+   "title:twistingharmonicstransferoforbitalangularmomentuminsolidstatehighharmonicgeneration|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Solid‐state platforms underpin modern electronics, yet the interaction of intense ultrashort structured light with solids remains largely unexplored. While conventional light–matter interactions are often described within the dipole approximation, the role of optical orbital angular momentum (OAM) in nonlinear, non‐perturbative solid‐state processes has only recently become accessible due to advances in generating intense ultrashort vortex pulses, particularly in the mid‐infrared regime. Here, we systematically investigate the transfer of OAM in solid‐state high‐harmonic generation (HHG) using a versatile experimental approach applicable to different materials and generation geometries. We demonstrate that the OAM upscaling relation, a consequence of OAM conservation in HHG, is preserved across a broad range of solid‐state platforms, including zinc oxide, gallium selenide, magnesium oxide, silicon, and monolayer tungsten diselenide, and in both transmission and reflection geometries. Notably, even in monolayer tungsten diselenide, where strong spin–orbit coupling may influence the light–matter interaction and the underlying OAM selection rule, the emitted harmonic vortices follow the same OAM upscaling behavior observed in the other investigated materials within the experimentally accessible third‐harmonic response. These results establish the robustness of OAM transfer in HHG for the different solid‐state materials studied here. They also provide a systematic framework for using structured light to probe and control angular momentum dynamics in complex materials.",
+   "abstract_license": null,
+   "arxiv": "2601.12743",
+   "authors": [
+    "Debobrata Rajak",
+    "Bikash Kumar Das",
+    "Rajaram Shrestha",
+    "Bálint Kiss",
+    "E. Cormier",
+    "Carmelo Rosales‐Guzmán",
+    "Stephan Fritzsche",
+    "Qiwen Zhan",
+    "Wenlong Gao",
+    "C. Granados"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 2,
+   "doi": "10.1002/lpor.72251",
+   "is_retracted": false,
+   "keywords": [
+    "optical orbital angular momentum",
+    "high harmonic generation",
+    "solid-state materials",
+    "structured light",
+    "OAM conservation",
+    "third harmonic generation",
+    "zinc oxide",
+    "gallium selenide",
+    "magnesium oxide",
+    "silicon",
+    "spin-orbit coupling",
+    "nonlinear optics",
+    "mid-infrared"
+   ],
+   "language": "en",
+   "oa_created": "2026-01-22",
+   "peer_reviewed": true,
+   "publication": "Laser & Photonics Review",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7125235981"
+   ],
+   "title": "Twisting Harmonics: Transfer of Orbital Angular Momentum in Solid‐State High‐Harmonic Generation",
+   "topics": [
+    "Laser-Matter Interactions and Applications",
+    "Atomic and Molecular Physics, and Optics"
+   ],
+   "updated_date": "2026-12-01",
+   "url": "https://doi.org/10.1002/lpor.72251"
+  },
+  "score": 6.78,
+  "seen": 1,
+  "suggested": "nonlinear-optics",
+  "title": "Twisting Harmonics: Transfer of Orbital Angular Momentum in Solid‐State High‐Harmonic Generation",
+  "url": "https://doi.org/10.1002/lpor.72251"
+ },
+ {
   "added": "2026-11-16",
   "arxiv": "2607.15279",
   "candidates": [
@@ -2805,6 +3242,84 @@
   "suggested": "dark-matter",
   "title": "Particle production from bubble collisions",
   "url": "https://doi.org/10.1007/jhep11(2026)142"
+ },
+ {
+  "added": "2026-12-01",
+  "arxiv": "2502.13153",
+  "candidates": [
+   [
+    "dark-energy",
+    6.52
+   ],
+   [
+    "astronomy-and-astrophysics",
+    3.7
+   ],
+   [
+    "cosmology",
+    2.73
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1142/s0218271826500732",
+  "keys": [
+   "arxiv:2502.13153",
+   "doi:10.1142/s0218271826500732",
+   "title:warpdriveinadesitteruniverse|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Generalizing the result of H. Ellis who embedded a warp bubble in the background of a black hole, we introduce a warp bubble in a de Sitter universe. We show that it is possible for the bubble to have strictly nonnegative energy density, with the weak and null energy satisfied up to a total divergence term that averages to zero. However, this requires the bubble’s velocity to be equal to that of an ordinary observer comoving with the Hubble flow, which means that the bubble is technically not a real warp drive, as it creates no thrust of its own. We discuss the implications of this result and its possible applications to models of dark energy like “dark fluid” and quintessence, as well as to physical systems like Casimir cavities, vacuum decay and analogue gravity setups.",
+   "abstract_license": null,
+   "arxiv": "2502.13153",
+   "authors": [
+    "Remo Garattini",
+    "Kirill Zatrimaylov"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 4,
+   "doi": "10.1142/s0218271826500732",
+   "is_retracted": false,
+   "keywords": [
+    "warp drive",
+    "warp bubble",
+    "de Sitter universe",
+    "energy conditions",
+    "weak energy condition",
+    "null energy condition",
+    "Hubble flow",
+    "dark energy",
+    "dark fluid",
+    "quintessence",
+    "Casimir effect",
+    "vacuum decay",
+    "analogue gravity"
+   ],
+   "language": "en",
+   "oa_created": "2025-02-21",
+   "peer_reviewed": true,
+   "publication": "International Journal of Modern Physics D",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4407764004"
+   ],
+   "title": "Warp drive in a de Sitter universe",
+   "topics": [
+    "Cosmology and Gravitation Theories",
+    "Astronomy and Astrophysics"
+   ],
+   "updated_date": "2026-11-30",
+   "url": "https://doi.org/10.1142/s0218271826500732"
+  },
+  "score": 6.52,
+  "seen": 1,
+  "suggested": "dark-energy",
+  "title": "Warp drive in a de Sitter universe",
+  "url": "https://doi.org/10.1142/s0218271826500732"
  },
  {
   "added": "2026-11-22",
@@ -4975,6 +5490,84 @@
   "url": "https://doi.org/10.1016/j.renene.2026.126634"
  },
  {
+  "added": "2026-12-01",
+  "arxiv": "2607.06627",
+  "candidates": [
+   [
+    "diophantine-equations",
+    6.14
+   ],
+   [
+    "algebraic-geometry",
+    3.98
+   ],
+   [
+    "geometry-and-topology",
+    3.7
+   ],
+   [
+    "number-theory",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1142/s1793042126501460",
+  "keys": [
+   "arxiv:2607.06627",
+   "doi:10.1142/s1793042126501460",
+   "title:onthepolynomialvaluesrepresentedbybinaryquadraticforms|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Many Diophantine equations can be reduced to the question of whether, for a given non-degenerate integral binary quadratic form [Formula: see text] and a univariate polynomial [Formula: see text] with integer coefficients, [Formula: see text] can be represented by [Formula: see text] for infinitely many values of [Formula: see text]. We develop a method for answering this question for certain cubic and quartic polynomials [Formula: see text], as well as for certain polynomials of the form [Formula: see text], where [Formula: see text] and [Formula: see text] are polynomials of degrees 3 and 2, respectively. Applying this method with [Formula: see text], [Formula: see text] and [Formula: see text], we conclude that [Formula: see text] is a sum of two squares infinitely often. In turn, this implies that the equation [Formula: see text] has infinitely many integer solutions. Prior to this work, it was the shortest equation for which it was unknown whether its integer solution set is finite or infinite. We also give a list of the new shortest equations for which the finiteness problem remains open. All main results of this paper have been formalized in Lean using Aristotle.",
+   "abstract_license": null,
+   "arxiv": "2607.06627",
+   "authors": [
+    "Bogdan Grechuk",
+    "Jamal Agbanwa"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 2,
+   "doi": "10.1142/s1793042126501460",
+   "is_retracted": false,
+   "keywords": [
+    "binary quadratic forms",
+    "polynomial values",
+    "Diophantine equations",
+    "sums of two squares",
+    "cubic equations",
+    "quartic polynomials",
+    "integer solutions",
+    "finiteness problem",
+    "Lean formalization"
+   ],
+   "language": "en",
+   "oa_created": "2026-07-10",
+   "peer_reviewed": true,
+   "publication": "International Journal of Number Theory",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7167794895"
+   ],
+   "title": "On the polynomial values represented by binary quadratic forms",
+   "topics": [
+    "Algebraic Geometry and Number Theory",
+    "Geometry and Topology"
+   ],
+   "updated_date": "2026-11-30",
+   "url": "https://doi.org/10.1142/s1793042126501460"
+  },
+  "score": 6.14,
+  "seen": 1,
+  "suggested": "diophantine-equations",
+  "title": "On the polynomial values represented by binary quadratic forms",
+  "url": "https://doi.org/10.1142/s1793042126501460"
+ },
+ {
   "added": "2026-11-22",
   "arxiv": "2605.22938",
   "candidates": [
@@ -5963,6 +6556,94 @@
   "url": "https://doi.org/10.1038/s41467-026-79032-4"
  },
  {
+  "added": "2026-12-01",
+  "arxiv": null,
+  "candidates": [
+   [
+    "car-t-cell-therapy",
+    5.9
+   ],
+   [
+    "cell-therapy",
+    5.5
+   ],
+   [
+    "oncology",
+    1.85
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1016/j.celrep.2026.118397",
+  "keys": [
+   "doi:10.1016/j.celrep.2026.118397",
+   "title:proteaseactivatablesyntheticnotchreceptorsintcellsenableurinebasedearlycancerdetection|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Early cancer detection has the potential to reduce mortality, yet endogenous tumor-shed biomarkers lack sensitivity for early-stage disease. We report OncoSCOUT, a cancer detection strategy using T cells engineered with protease-activatable receptors (PARs) that conditionally recognize tumor cells and release synthetic urinary biomarkers. PARs comprise masked synthetic Notch receptors in which antigen binding is blocked by a peptide mimotope tethered via a protease-cleavable linker. We demonstrate that requiring both extracellular protease activity and tumor antigen recognition improves spatial specificity and minimizes off-tumor activation of PAR T cells in vivo. To identify tumor-selective PARs, we adoptively transfer a HER2-targeted PAR library displaying ∼160,000 4-amino-acid linkers and discover multiple variants enriched in a HER2-positive cancer xenograft model. Using a customized PAR, we show that OncoSCOUT can detect tumors as small as 10-30 mm3 with significantly greater sensitivity than the protein biomarker CA 15-3 or a 20-plex circulating tumor DNA assay.",
+   "abstract_license": "cc-by-nc-nd",
+   "arxiv": null,
+   "authors": [
+    "Hathaichanok Phuengkham",
+    "Ying Chen",
+    "Anirudh Sivakumar",
+    "Ali H. Zamat",
+    "Lena Gamboa",
+    "Quoc D. Mac",
+    "Hee Jun Lee",
+    "Leonard C. Rogers",
+    "Jicheng You",
+    "Sean A. Steele",
+    "Si-Chen Zhu",
+    "Matthew S Gollins",
+    "John Blazeck",
+    "Peng Qiu",
+    "Gabriel A. Kwong"
+   ],
+   "categories": [
+    "OpenAlex-field:Medicine"
+   ],
+   "cited_by_count": 2,
+   "doi": "10.1016/j.celrep.2026.118397",
+   "is_retracted": false,
+   "keywords": [
+    "synthetic Notch receptor",
+    "T cell engineering",
+    "early cancer detection",
+    "tumor markers",
+    "HER2",
+    "peptide mimotopes",
+    "protease-cleavable linker",
+    "adoptive T cell therapy",
+    "CA15-3",
+    "circulating tumor DNA",
+    "xenograft models"
+   ],
+   "language": "en",
+   "oa_created": "2026-01-22",
+   "peer_reviewed": true,
+   "publication": "Cell Reports",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7125198157"
+   ],
+   "title": "Protease-activatable synthetic Notch receptors in T cells enable urine-based early cancer detection",
+   "topics": [
+    "CAR-T cell therapy research",
+    "Oncology"
+   ],
+   "updated_date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.celrep.2026.118397"
+  },
+  "score": 5.9,
+  "seen": 1,
+  "suggested": "car-t-cell-therapy",
+  "title": "Protease-activatable synthetic Notch receptors in T cells enable urine-based early cancer detection",
+  "url": "https://doi.org/10.1016/j.celrep.2026.118397"
+ },
+ {
   "added": "2026-11-16",
   "arxiv": "2605.26056",
   "candidates": [
@@ -6261,6 +6942,79 @@
   "suggested": "josephson-junctions",
   "title": "Enumeration of all superconducting circuits up to 5 nodes",
   "url": "https://doi.org/10.1103/658l-x6gx"
+ },
+ {
+  "added": "2026-12-01",
+  "arxiv": "2607.03845",
+  "candidates": [
+   [
+    "quantum-mechanics",
+    5.5
+   ],
+   [
+    "molecular-physics",
+    3.1
+   ],
+   [
+    "tunneling",
+    1.44
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1016/j.physa.2026.132293",
+  "keys": [
+   "arxiv:2607.03845",
+   "doi:10.1016/j.physa.2026.132293",
+   "title:quantumtunnelingmpembaeffect|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We investigate a quantum tunneling Mpemba effect for a particle in a continuous one-dimensional symmetric double-well potential subject to irreversible boundary loss. The dissipation is described by a complex absorbing potential (CAP) and the corresponding conditional no-jump evolution. Using a biorthogonal spectral representation, we derive the exact non-Hermitian decomposition of the subnormalized density matrix and analyze the corresponding relaxation dynamics. We show that the off-diagonal coefficients exhibit a parity selection rule, leaving same-parity interference terms in general. To isolate the interplay between thermal spectral preparation and mode-dependent decay rates, we introduce a diagonal spectral relaxation measure 𝑆 ⁡ ( 𝑡 , 𝑇 𝑖 ) . For a quartic double well, numerical calculations reveal finite-time crossings of 𝑆 ⁡ ( 𝑡 , 𝑇 𝑖 ) prepared at different initial temperatures, as well as a non-monotonic temperature dependence of selected diagonal spectral weights. These features are explained by the enhanced thermal population of spatially extended, rapidly leaking excited states. In contrast, the trace distance of the normalized conditional state to the asymptotic quasi-stationary state exhibits no crossing, demonstrating that the anomalous ordering is specifically a spectral Mpemba effect rather than a universal acceleration of the complete conditional state. Our continuous-space formulation provides a real-space perspective on anomalous quantum relaxation without invoking universal nodal or topological theorems.",
+   "abstract_license": "cc-by",
+   "arxiv": "2607.03845",
+   "authors": [
+    "Hisao Hayakawa",
+    "Satoshi Takada"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 4,
+   "doi": "10.1016/j.physa.2026.132293",
+   "is_retracted": false,
+   "keywords": [
+    "quantum Mpemba effect",
+    "quantum tunneling",
+    "double-well potential",
+    "complex absorbing potential",
+    "non-Hermitian quantum mechanics",
+    "spectral relaxation",
+    "parity selection rule",
+    "trace distance"
+   ],
+   "language": "en",
+   "oa_created": "2026-07-08",
+   "peer_reviewed": true,
+   "publication": "Physica A Statistical Mechanics and its Applications",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7167645512"
+   ],
+   "title": "Quantum tunneling Mpemba effect",
+   "topics": [
+    "Quantum Mechanics and Non-Hermitian Physics",
+    "Atomic and Molecular Physics, and Optics"
+   ],
+   "updated_date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.physa.2026.132293"
+  },
+  "score": 5.5,
+  "seen": 1,
+  "suggested": "quantum-mechanics",
+  "title": "Quantum tunneling Mpemba effect",
+  "url": "https://doi.org/10.1016/j.physa.2026.132293"
  },
  {
   "added": "2026-11-08",
@@ -7324,6 +8078,108 @@
   "suggested": "mechanism-design",
   "title": "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
   "url": "https://arxiv.org/abs/2611.33627"
+ },
+ {
+  "added": "2026-12-01",
+  "arxiv": null,
+  "candidates": [
+   [
+    "tissue-engineering",
+    5.58
+   ],
+   [
+    "material-extrusion",
+    3.68
+   ],
+   [
+    "bioprinting",
+    3.65
+   ],
+   [
+    "organ-on-a-chip",
+    3.15
+   ],
+   [
+    "additive-manufacturing",
+    2.94
+   ],
+   [
+    "vat-photopolymerization",
+    2.86
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1016/j.bioactmat.2026.11.003",
+  "keys": [
+   "doi:10.1016/j.bioactmat.2026.11.003",
+   "title:3dhybridbioprintingforcomplexmultitissueengineering|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "3D bioprinting has revolutionized tissue engineering by enabling intricate, physiologically relevant constructs, yet it remains limited in its ability to integrate soft and rigid multifunctional components for complex multi-tissue applications. Here, we introduce a 3D hybrid bioprinting platform, the Hybprinter, that integrates molten material extrusion (MME) and digital light processing–based stereolithography (DLP-SLA) with an automated multi-vat bioink switching system to enable continuous, multi-material and multi-cellular fabrication. Hybrid constructs exhibit seamless mechanical integration between rigid thermoplastic scaffolds and soft hydrogels, achieving a material modulus range spanning more than six orders of magnitude, while enabling suture retention for surgical handling. Computational and experimental analyses confirm that thermal effects from MME are spatially confined and transient, preserving long-term cell viability and metabolic activity within adjacent hydrogels. Beyond viability, hybrid bioprinted constructs maintain cellular function, as demonstrated by robust chondrogenic and osteogenic differentiation of human mesenchymal stem cells, with significantly enhanced mineralization in hybrid constructs compared with gel controls. Finally, proof-of-concept, multi-material constructs fabricated with spatially patterned bioinks demonstrate the architectural feasibility of complex systems—including microfluidics, organ- and limb-on-a-chip models, vascularized bone grafts, and hybrid vertebra–disc designs—establishing a foundation for future multi-cellular and bioactive implementations. Collectively, this next-generation hybrid bioprinting strategy integrates mechanical robustness, suturability, bioactivity, and programmable bioink patterning, advancing translational multi-tissue engineering.",
+   "abstract_license": "cc-by",
+   "arxiv": null,
+   "authors": [
+    "Hossein Vahid Alizadeh",
+    "Á. Perez",
+    "Tomohiro Uno",
+    "Richard S. Muniz",
+    "Sun Hyung Kwon",
+    "Anjana Balachandar",
+    "Nicholas Riley",
+    "Chantal Aivan Le",
+    "Jiannan Li",
+    "Peng Zhao",
+    "Elaine Lui",
+    "Carolyn Kim",
+    "Seyedsina Moeinzadeh",
+    "Chi‐Chun Pan",
+    "Nidhi Bhutani",
+    "Constance R. Chu",
+    "Sungwoo Kim",
+    "Yunzhi Yang"
+   ],
+   "categories": [
+    "OpenAlex-field:Engineering"
+   ],
+   "cited_by_count": 2,
+   "doi": "10.1016/j.bioactmat.2026.11.003",
+   "is_retracted": false,
+   "keywords": [
+    "stereolithography",
+    "hydrogels",
+    "suture retention",
+    "chondrogenic differentiation",
+    "osteogenic differentiation",
+    "mesenchymal stem cells",
+    "mineralization",
+    "organ-on-a-chip",
+    "microfluidics",
+    "vascularized bone graft"
+   ],
+   "language": "en",
+   "oa_created": "2025-11-08",
+   "peer_reviewed": true,
+   "publication": "Bioactive Materials",
+   "publication_type": "article",
+   "published_date": "2026-11-28",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4416019835"
+   ],
+   "title": "3D hybrid bioprinting for complex multi-tissue engineering",
+   "topics": [
+    "3D Printing in Biomedical Research",
+    "Biomedical Engineering"
+   ],
+   "updated_date": "2026-11-30",
+   "url": "https://doi.org/10.1016/j.bioactmat.2026.11.003"
+  },
+  "score": 5.58,
+  "seen": 1,
+  "suggested": "tissue-engineering",
+  "title": "3D hybrid bioprinting for complex multi-tissue engineering",
+  "url": "https://doi.org/10.1016/j.bioactmat.2026.11.003"
  },
  {
   "added": "2026-11-29",
@@ -10748,608 +11604,5 @@
   "suggested": "robot-control",
   "title": "Large-Scale Hierarchical Decision-Making in Robot Control via ADMM",
   "url": "https://arxiv.org/abs/2611.11090"
- },
- {
-  "added": "2026-11-11",
-  "arxiv": "2611.11731",
-  "candidates": [
-   [
-    "string-theory",
-    6.3
-   ],
-   [
-    "quantum-field-theory",
-    3.7
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11731",
-   "title:thetertiaryinvariantanddiscretegreenschwarzcouplingsinheteroticstringtheory|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "The tertiary invariant is a recently introduced pairing between two-dimensional $\\mathcal{N}=(0,1)$ supersymmetric quantum field theories, motivated by topological modular forms. We evaluate it directly from its definition for the sigma models on $\\mathrm{Sp}(2)$ and $\\mathrm{SU}(3)$ with unit $H$-flux, paired with the internal theories of the non-supersymmetric $\\mathfrak{so}(16)\\oplus\\mathfrak{so}(16)$ heterotic string and of the near-horizon region of the non-supersymmetric heterotic 6-brane, respectively. Regarding the target spaces as $S^3$ bundles over spheres, we fill in every fiber with a four-disk carrying a gauge instanton and reduce the invariant to the index of a Dirac operator on the base. We find nonzero values of order three and two, which determine the Green-Schwarz couplings of the two theories on $\\mathrm{Sp}(2)$ and $\\mathrm{SU}(3)$, respectively. The former, a $\\mathbb{Z}_{3}$-valued discrete topological term of the $\\mathfrak{so}(16)\\oplus\\mathfrak{so}(16)$ theory, was previously studied through anomaly inflow to NS5-branes. Our computation, which uses only the worldsheet theories, agrees exactly with that result and thus confirms the anomaly inflow.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11731",
-   "authors": [
-    "Hiroki Wada",
-    "Kazuya Yonekura"
-   ],
-   "categories": [
-    "arXiv:hep-th"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11731"
-   ],
-   "title": "The tertiary invariant and discrete Green-Schwarz couplings in heterotic string theory",
-   "topics": [],
-   "updated_date": "2026-11-09",
-   "url": "https://arxiv.org/abs/2611.11731"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "string-theory",
-  "title": "The tertiary invariant and discrete Green-Schwarz couplings in heterotic string theory",
-  "url": "https://arxiv.org/abs/2611.11731"
- },
- {
-  "added": "2026-11-11",
-  "arxiv": "2611.11770",
-  "candidates": [
-   [
-    "pose-estimation",
-    6.3
-   ],
-   [
-    "structure-from-motion",
-    3.7
-   ],
-   [
-    "translation",
-    0.46
-   ],
-   [
-    "optimization",
-    0.33
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11770",
-   "title:towardsrotationonlyimaginggeometrymultiviewposeestimation|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Global structure-from-motion (SfM) commonly refines relative poses on individual image pairs and then estimates global rotations by rotation averaging. Pairwise refinement does not explicitly combine feature-level constraints with multi-view consistency during rotation initialization. We introduce Global Rotations from Aggregated Matches (GRAM), which estimates global rotations directly from initial relative rotations and inlier matches by minimizing edge-wise rotation-only algebraic residuals. GRAM replaces two-view relative-pose optimization and rotation averaging with a single stage. We further extend rotation- only imaging geometry to multiple views and develop Multi-view Optimization with Rotation-only Reprojection Error (MORE) for nonlinear global rotation refinement. Analytical Rotation-guided Translation (ART) derives locally scaled triplet translations from Linear Global Translation (LiGT) constraints and recovers global translations using weighted least squares. Synthetic and real-world experiments demonstrate the accuracy, robustness, and efficiency of the proposed methods.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11770",
-   "authors": [
-    "Xinrui Li",
-    "Qi Cai",
-    "Yuanxin Wu"
-   ],
-   "categories": [
-    "arXiv:cs.CV"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11770"
-   ],
-   "title": "Towards Rotation-Only Imaging Geometry: Multi-View Pose Estimation",
-   "topics": [],
-   "updated_date": "2026-11-09",
-   "url": "https://arxiv.org/abs/2611.11770"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "pose-estimation",
-  "title": "Towards Rotation-Only Imaging Geometry: Multi-View Pose Estimation",
-  "url": "https://arxiv.org/abs/2611.11770"
- },
- {
-  "added": "2026-11-12",
-  "arxiv": "2611.13402",
-  "candidates": [
-   [
-    "foundation-models",
-    6.3
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.13402",
-   "title:livingconstitutionsparticipatoryalignmentforsovereignfoundationmodels|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "In Constitutional AI, a plain-text \"constitution\" encodes values and gets incorporated into a model via post-training. However, the procedure for creating such a constitution poses significant challenges: who contributes, who decides which norms are included, and to what extent must the process be participatory or democratic? These challenges can be paralyzing. Yet, we argue that taking action is essential: without a deliberate constitution, sovereign models would risk misalignment or default to norms set by frontier model providers. We propose treating the development of a constitution as an evolving, participatory process akin to citizen science, iteratively drafted, tested, and refined. We therefore formulate five desirable principles: iterative, modular, justifiable, positional, and legitimate. We further argue that such a document must remain responsive not only over time but across the people it governs, and propose that provisions be marked as settled, contested, or underdetermined, so that durable disagreement is recorded in the constitution rather than resolved away. Empirically, we show via agent-based modelling that proposed process for maintaining living constitutions is robust against 50% bad actors among citizens - assuming a share of 75% participants with good intent in the deliberative body. This indicates that the proposed process tolerates a substantial share of adversarial participants.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.13402",
-   "authors": [
-    "Stine Lyngsø Beltoft",
-    "Jonas Vistrup",
-    "Peter Schneider-Kamp",
-    "Lukas Galke Poech"
-   ],
-   "categories": [
-    "arXiv:cs.AI"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-10",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.13402"
-   ],
-   "title": "Living constitutions: Participatory alignment for sovereign foundation models",
-   "topics": [],
-   "updated_date": "2026-11-10",
-   "url": "https://arxiv.org/abs/2611.13402"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "foundation-models",
-  "title": "Living constitutions: Participatory alignment for sovereign foundation models",
-  "url": "https://arxiv.org/abs/2611.13402"
- },
- {
-  "added": "2026-11-12",
-  "arxiv": "2611.13438",
-  "candidates": [
-   [
-    "topological-insulators",
-    6.3
-   ],
-   [
-    "altermagnetism",
-    2.2
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.13438",
-   "title:geometryselectivehigherordertopologicalinsulatorsinducedbydxyaltermagnet|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We show that proximity to a $d_{xy}$-wave altermagnet provides an effective route to engineering boundary-geometry-dependent higher-order topological phases. The boundary geometry plays a crucial role in determining the topological properties: axis-aligned edge states remain gapless, whereas diagonal edges acquire effective masses with alternating signs, giving rise to four corner modes localized at the mass domain walls. By projecting onto the edge-state subspace, we derive the effective edge Hamiltonians for different boundary geometries. Furthermore, $π$-flux defects introduced under periodic boundary conditions yield zero-energy bound states localized at the flux cores, providing complementary evidence for nontrivial topology without physical boundaries. The interplay between the Zeeman field and the altermagnetic order drives a topological transition through the closing and reopening of the edge gap, while the bulk gap remains open. These findings highlight the crucial role of boundary geometry in higher-order topology and establish proximity-induced $d_{xy}$-wave altermagnetism as a route to engineering higher-order topological phases.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.13438",
-   "authors": [
-    "Siyuan Cheng",
-    "Yuee Xie",
-    "Xiaosen Yang",
-    "Yuanping Chen"
-   ],
-   "categories": [
-    "arXiv:cond-mat.mes-hall"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-10",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.13438"
-   ],
-   "title": "Geometry-Selective Higher-order topological insulators induced by $d_{xy}$ altermagnet",
-   "topics": [],
-   "updated_date": "2026-11-10",
-   "url": "https://arxiv.org/abs/2611.13438"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "topological-insulators",
-  "title": "Geometry-Selective Higher-order topological insulators induced by $d_{xy}$ altermagnet",
-  "url": "https://arxiv.org/abs/2611.13438"
- },
- {
-  "added": "2026-11-13",
-  "arxiv": "2611.14877",
-  "candidates": [
-   [
-    "message-passing",
-    6.3
-   ],
-   [
-    "channel-estimation",
-    5.4
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.14877",
-   "title:messagepassingbasedbayesianjointchannelestimationanddatadetectionforpilotguardfreeafdm|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Existing channel estimation methods for affine frequency division multiplexing (AFDM) over doubly dispersive channels commonly isolate pilots and data with pilot guard symbols, resulting in substantial transmission overhead, while fractional Doppler introduces off-grid mismatch and complicates accurate channel estimation. This paper develops a pilot-guard-free AFDM transmission and reception scheme with a Bayesian receiver for joint channel estimation and data symbol detection. Uniformly interleaved pilots are embedded among data symbols without dedicated guard symbols, and the resulting pilot-data coupling is explicitly incorporated into the joint inference problem rather than suppressed through guard-based isolation.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.14877",
-   "authors": [
-    "Yuan Zhengdao",
-    "Guo Qinghua",
-    "Jin Ming",
-    "Liu Zilong",
-    "Xiao Pei"
-   ],
-   "categories": [
-    "arXiv:cs.IT"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-11",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.14877"
-   ],
-   "title": "Message-Passing-Based Bayesian Joint Channel Estimation and Data Detection for Pilot-Guard-Free AFDM",
-   "topics": [],
-   "updated_date": "2026-11-11",
-   "url": "https://arxiv.org/abs/2611.14877"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "message-passing",
-  "title": "Message-Passing-Based Bayesian Joint Channel Estimation and Data Detection for Pilot-Guard-Free AFDM",
-  "url": "https://arxiv.org/abs/2611.14877"
- },
- {
-  "added": "2026-11-13",
-  "arxiv": "2611.14894",
-  "candidates": [
-   [
-    "machine-learning",
-    6.3
-   ],
-   [
-    "discontinuous-galerkin-methods",
-    2.95
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.14894",
-   "title:machinelearningmomentclosurefortheboltzmanntransportequationenforcinghyperbolicity|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "The Boltzmann transport equation describes particle transport across collisional regimes, but resolving its velocity dependence is expensive. Moment methods reduce this cost by evolving finitely many velocity moments, requiring a closure for unresolved higher-order moments. Data-driven closures can represent these moments accurately, yet without structural constraints they may produce complex characteristic speeds and unstable simulations. Learned Boltzmann closures with guaranteed hyperbolicity have so far been formulated in one spatial dimension; in multiple dimensions, hyperbolicity must hold in every direction simultaneously. We develop, to the best of our knowledge, the first data-driven closure for multidimensional Hermite moment systems of the linear Boltzmann equation that is hyperbolic by construction. The network learns a symmetric positive-definite symmetrizer shared by all spatial directions and restricted to a subspace that preserves the known lower-order transport equations; the unresolved rows follow from a symmetric completion. Every directional Jacobian thus has real eigenvalues and a complete set of eigenvectors for every network output and at any truncation order. The closure is trained only on spatial derivatives of unresolved moments from kinetic reference solutions, with no solver in the training loop, and evolved by a partially conservative discontinuous Galerkin method. In two-dimensional experiments in the transition and scattering-dominated regimes, a single learned third-order system with ten moments remains stable in all cases. Averaged over time, it is more accurate than the classical P7 and P15 truncations with 36 and 136 moments in every experiment, and its density error is about two orders of magnitude smaller than that of the P3 truncation with the same moments.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.14894",
-   "authors": [
-    "Bongseok Kim",
-    "Jiahao Zhang",
-    "Guang Lin"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:math.NA"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-11",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.14894"
-   ],
-   "title": "Machine Learning Moment Closure for the Boltzmann Transport Equation: Enforcing Hyperbolicity",
-   "topics": [],
-   "updated_date": "2026-11-11",
-   "url": "https://arxiv.org/abs/2611.14894"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "machine-learning",
-  "title": "Machine Learning Moment Closure for the Boltzmann Transport Equation: Enforcing Hyperbolicity",
-  "url": "https://arxiv.org/abs/2611.14894"
- },
- {
-  "added": "2026-11-13",
-  "arxiv": "2611.14918",
-  "candidates": [
-   [
-    "motion-planning",
-    6.3
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.14918",
-   "title:divaldiffeomorphicvectorfieldalignmentfornonholonomicmotionplanning|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Conventional vector-field-based motion planners for nonholonomic robots consist of two steps: first designing a nominal vector field and then controlling the robot to follow it to approach the target. However, a nonholonomic robot cannot follow the vector field instantaneously and may collide with obstacles, due to the inevitable mismatch between the robot's initial heading and the vector field's direction. This paper proposes a diffeomorphic vector-field alignment (DIVAL) method, which aligns the vector field's direction with the robot's initial heading so the robot can follow the vector field from the start. Specifically, the nominal vector field is locally reshaped by applying a diffeomorphic deformation to the workspace, such that the reshaped vector field has the same direction as the robot's heading at the initial position and coincides with the nominal vector field outside the deformed region. Since DIVAL eliminates the initial heading mismatch, the nonholonomic robot can maintain heading alignment with the reshaped vector field throughout the motion. This heading alignment further ensures that the robot preserves the nominal vector field's properties, including obstacle avoidance, convergence to the target, and smooth control signals. Numerical simulations provide vector-field-tracking baselines where the nominal vector fields are reshaped with DIVAL. Compared to the original baselines, the proposed method achieves collision-free convergence in all trials and avoids control discontinuities. Hardware experiments on a ground vehicle further demonstrate collision-free convergence across different targets and initial conditions under real-world disturbances.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.14918",
-   "authors": [
-    "Yike Qiao",
-    "Xiaodong He",
-    "An Zhuo",
-    "Zhiyong Sun",
-    "Weimin Bao",
-    "Zhongkui Li"
-   ],
-   "categories": [
-    "arXiv:cs.RO",
-    "arXiv:eess.SY"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-11",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.14918"
-   ],
-   "title": "DIVAL: Diffeomorphic Vector-Field Alignment for Nonholonomic Motion Planning",
-   "topics": [],
-   "updated_date": "2026-11-11",
-   "url": "https://arxiv.org/abs/2611.14918"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "motion-planning",
-  "title": "DIVAL: Diffeomorphic Vector-Field Alignment for Nonholonomic Motion Planning",
-  "url": "https://arxiv.org/abs/2611.14918"
- },
- {
-  "added": "2026-11-19",
-  "arxiv": "2611.22039",
-  "candidates": [
-   [
-    "reinforcement-learning",
-    6.3
-   ],
-   [
-    "trust-region-policy-methods",
-    4.02
-   ],
-   [
-    "llm-reasoning-methods",
-    3.48
-   ],
-   [
-    "supervised-learning",
-    3.1
-   ],
-   [
-    "decoder-only-transformers",
-    2.1
-   ],
-   [
-    "probabilistic-planning",
-    2.1
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.22039",
-   "title:rldeareinforcementlearningframeworkforinterpretableiterativedocumentediting|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Improving the quality, clarity, and flow of long documents remains a challenging problem in NLP, as human editing typically occurs through iterative refinement rather than a single-pass rewrite. Most existing automated systems act as black-box generators or rely on supervised learning, limiting interpretability and failing to capture the sequential nature of revisions. In this paper, we propose RLDE, an automated end-to-end metric-driven RL framework that formulates document revision as a reference-free MDP problem (unsupervised with respect to paired document-revision targets). Working with a limited action space (NOOP, INSERT, DELETE, REPLACE), RLDE leverages Pointer Networks for dynamic span selection at the token level and sends generative actions to the frozen BART-base model to obtain context-aware suggestions. PPO agents learn to optimize a multi-objective reward function based on readability, perplexity, and grammar metrics with the help of a novel SBERT-based Semantic Preservation Penalty constraint to avoid deletion degeneracy. Evaluations on the BEA-2019 dataset showed statistically significant results (p < 0.01) across all metrics, where Flesch Reading Ease increased from 49.8 to 59.4, perplexity decreased from 63.7 to 39.8, while preserving 93% of semantic information. When compared to Chain-of-Thought (CoT) prompt-engineered models like GPT-4 and LLaMA-2, RLDE shows high performance at a very low computational inference cost. Moreover, the quality of edits generated by RLDE has been verified via human evaluations, scoring 4.9/5 for meaning preservation and 4.4/5 for edit quality.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.22039",
-   "authors": [
-    "Nikhil Parkar",
-    "M. Marimuthu",
-    "Riya Joshi",
-    "Karthikeyan N"
-   ],
-   "categories": [
-    "arXiv:cs.CL",
-    "arXiv:cs.AI",
-    "arXiv:cs.LG"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-17",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.22039"
-   ],
-   "title": "RLDE: A Reinforcement Learning Framework for Interpretable Iterative Document Editing",
-   "topics": [],
-   "updated_date": "2026-11-17",
-   "url": "https://arxiv.org/abs/2611.22039"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "reinforcement-learning",
-  "title": "RLDE: A Reinforcement Learning Framework for Interpretable Iterative Document Editing",
-  "url": "https://arxiv.org/abs/2611.22039"
- },
- {
-  "added": "2026-11-19",
-  "arxiv": "2611.22052",
-  "candidates": [
-   [
-    "reinforcement-learning",
-    6.3
-   ],
-   [
-    "diffusion-models",
-    3.1
-   ],
-   [
-    "optimization",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.22052",
-   "title:ridexrewardinformeddirectionalexplorationfordiffusionreinforcementlearning|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Reward-based diffusion post-training updates model parameters from task rewards. While existing approaches improve sampling and policy optimization, they still rely largely on isotropic random perturbations in a high-dimensional latent space for exploration. Such variation often spends the perturbation budget on changes with little influence on the target reward, making exploration inefficient. We study where diffusion models should explore and how to learn from that exploration. We introduce Reward-Informed Directional Exploration (RiDEx), which concentrates local exploration in reward-relevant subspaces of the denoising velocity field. Conditional residuals or differentiable reward gradients propose the subspace, and equal-and-opposite perturbations at the same generation state measure its terminal reward response. The reward difference supplies signed local supervision in the explored coordinates, while all generated images contribute to global DiffusionNFT learning. RiDEx thereby couples exploration-space selection with feedback about the changes it produces. On Stable Diffusion 3.5 Medium, RiDEx attains the highest peak rewards among the evaluated methods on four alignment and preference tasks. Its gradient-direction instantiation achieves 15x and 29x target-attainment speedups over DiffusionNFT on HPSv2 and PickScore, measured in H200 GPU hours. Controlled experiments confirm that reward-aligned directions elicit stronger responses at equal perturbation magnitude, and that applying their measured credit improves curve-average reward across all four tasks.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.22052",
-   "authors": [
-    "Song Yan",
-    "Chenfeng Wang",
-    "Wei Zhai",
-    "Xingchen Wang",
-    "Tao Zhang",
-    "Yawen Shao",
-    "Shi Pan",
-    "Min Li",
-    "Zheng-Jun Zha"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:cs.CV"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-17",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.22052"
-   ],
-   "title": "RiDEx: Reward-Informed Directional Exploration for Diffusion Reinforcement Learning",
-   "topics": [],
-   "updated_date": "2026-11-17",
-   "url": "https://arxiv.org/abs/2611.22052"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "reinforcement-learning",
-  "title": "RiDEx: Reward-Informed Directional Exploration for Diffusion Reinforcement Learning",
-  "url": "https://arxiv.org/abs/2611.22052"
- },
- {
-  "added": "2026-11-19",
-  "arxiv": "2611.22054",
-  "candidates": [
-   [
-    "neural-circuits",
-    6.3
-   ],
-   [
-    "gaussian-processes",
-    1.2
-   ],
-   [
-    "analysis",
-    0.39
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.22054",
-   "title:asingleinferenceprocessunderliesthebehaviorandneuralcircuitsofworkingmemory|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Working memory holds past inputs online for future behavior. Despite decades of research, accounts of working memory remain divided across levels of analysis, with long-standing debates on whether its capacity reflects discrete slots or continuous resources, how attention improves recall, and whether its representations rely on persistent neural firing or activity-silent states. Here we show that MemGP, a theory that is specified at the computational, algorithmic, and circuit levels of analysis simultaneously, can explain diverse behavioral and neural phenomena in working memory. At the computational level, MemGP casts working memory as probabilistic inference over a continuous function on feature space, with a variational objective that balances memory strength against a Gaussian-process prior. At the algorithmic level, writing, storing, and reading of memories correspond to approximating this posterior with a finite set of inducing points, the resource that all items share. In simulations, MemGP reproduces load-dependent precision loss, attentional benefits during maintenance, and inter-item attraction and repulsion, in each case revealing multiple complex computational dependencies. At the circuit level, the algorithm analytically (without training) maps onto a recurrent circuit, including its architecture and dynamics. Beyond reproducing neural phenomena such as delay-dependent drift, this analytical map deduces center--surround connectivity, a property long assumed in attractor models, and a structured combination of persistent activity and synaptic weights to hold memories. Thus, a single inference objective not only jointly predicts the behavioral and neural signatures of working memory, but also addresses, across several instances and different levels of analysis, existing competing explanations.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.22054",
-   "authors": [
-    "Dongyu Gong",
-    "Mario Belledonne",
-    "Ilker Yildirim"
-   ],
-   "categories": [
-    "arXiv:q-bio.NC",
-    "arXiv:cs.LG"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-17",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.22054"
-   ],
-   "title": "A single inference process underlies the behavior and neural circuits of working memory",
-   "topics": [],
-   "updated_date": "2026-11-17",
-   "url": "https://arxiv.org/abs/2611.22054"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "neural-circuits",
-  "title": "A single inference process underlies the behavior and neural circuits of working memory",
-  "url": "https://arxiv.org/abs/2611.22054"
  }
 ]

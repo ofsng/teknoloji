@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Water resilience in the high Andean basins of Peru and Ecuador: A synthesis of hydrological modeling, cryosphere dynamics, and ecohydrological approaches under climate change (2011–2025)

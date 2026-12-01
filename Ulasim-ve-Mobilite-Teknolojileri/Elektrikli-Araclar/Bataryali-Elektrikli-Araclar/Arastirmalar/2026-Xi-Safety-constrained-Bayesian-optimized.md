@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Safety-constrained Bayesian-optimized fuzzy regenerative braking control for a front-wheel-drive battery electric vehicle

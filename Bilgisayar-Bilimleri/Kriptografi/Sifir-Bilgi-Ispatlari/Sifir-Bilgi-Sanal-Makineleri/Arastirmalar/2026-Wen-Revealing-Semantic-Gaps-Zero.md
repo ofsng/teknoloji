@@ -25,7 +25,8 @@ related_versions: [{"relation": "published_version", "doi": "10.14722/ndss.2027.
 collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
-identifier_verified: false
+identifier_verified: not_found
+retraction_checked: 2026-12-01
 ---
 
 # Revealing Semantic Gaps in Zero-Knowledge Virtual Machines via Obligation-Targeted Semantic Fuzzing

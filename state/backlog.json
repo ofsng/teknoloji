@@ -336,6 +336,26 @@
   "source": "openalex",
   "title": "Numerical verification of the Collatz conjecture for billion digit random numbers"
  },
+ "arxiv:2503.03440": {
+  "added": "2026-12-01",
+  "cited": 1,
+  "ids": {
+   "arxiv": "2503.03440",
+   "doi": "10.1007/s00332-026-10344-x",
+   "openalex": "W4416084893"
+  },
+  "key": "arxiv:2503.03440",
+  "peer_reviewed": true,
+  "primary": "dynamical-systems",
+  "published": "2026-11-28",
+  "related": [
+   "geometry-and-topology"
+  ],
+  "score": 7.5,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Visibility of Heteroclinic Networks"
+ },
  "arxiv:2503.04702": {
   "added": "2026-11-23",
   "cited": 24,
@@ -524,6 +544,24 @@
   "seen": 1,
   "source": "openalex",
   "title": "Online Learning of Functional Principal Component Analysis for Multidimensional Functional Data"
+ },
+ "arxiv:2505.04285": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "arxiv": "2505.04285",
+   "doi": "10.3103/s1068335626601925",
+   "openalex": "W4416013382"
+  },
+  "key": "arxiv:2505.04285",
+  "peer_reviewed": true,
+  "primary": "quantum-algorithms",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.66,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Progress in the Development of Quantum Algorithms and Software"
  },
  "arxiv:2505.06347": {
   "added": "2026-11-08",
@@ -843,24 +881,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Universal sequential quantum hypothesis testing"
- },
- "arxiv:2509.03507": {
-  "added": "2026-11-27",
-  "cited": 7,
-  "ids": {
-   "arxiv": "2509.03507",
-   "doi": "10.1140/epjc/s10052-026-16612-0",
-   "openalex": "W4417414860"
-  },
-  "key": "arxiv:2509.03507",
-  "peer_reviewed": true,
-  "primary": "dark-matter",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 12.98,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Influence of perfect fluid dark matter on shadow observables of Yang–Mills modified charged black holes"
  },
  "arxiv:2509.16281": {
   "added": "2026-11-08",
@@ -1447,24 +1467,6 @@
   "source": "openalex",
   "title": "Inclusive and multiplicity-dependent pseudorapidity densities of charged particles in p p collisions at s = 13.6 TeV"
  },
- "arxiv:2602.12781": {
-  "added": "2026-11-27",
-  "cited": 6,
-  "ids": {
-   "arxiv": "2602.12781",
-   "doi": "10.1103/x9p1-rg3l",
-   "openalex": "W7129050294"
-  },
-  "key": "arxiv:2602.12781",
-  "peer_reviewed": true,
-  "primary": "gravitational-waves",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 12.9,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Statistics of time and frequency-averaged spectra in gravitational-wave background searches"
- },
  "arxiv:2602.19246": {
   "added": "2026-11-23",
   "cited": 0,
@@ -1500,26 +1502,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Physico-mathematical model of open quantum systems with varying particle number"
- },
- "arxiv:2603.04234": {
-  "added": "2026-11-28",
-  "cited": 9,
-  "ids": {
-   "arxiv": "2603.04234",
-   "doi": "10.1103/2shm-wqmf",
-   "openalex": "W7133599239"
-  },
-  "key": "arxiv:2603.04234",
-  "peer_reviewed": true,
-  "primary": "surface-codes",
-  "published": "2026-11-25",
-  "related": [
-   "color-codes"
-  ],
-  "score": 9.54,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Minimum weight decoding in the colour code is NP-hard"
  },
  "arxiv:2603.08317": {
   "added": "2026-11-22",
@@ -1617,6 +1599,24 @@
   "source": "openalex",
   "title": "Precision Spectroscopy of a Trapped Ion Using a Bath of Ultracold Atoms"
  },
+ "arxiv:2603.25574": {
+  "added": "2026-12-01",
+  "cited": 1,
+  "ids": {
+   "arxiv": "2603.25574",
+   "doi": "10.1016/j.sysconle.2026.106658",
+   "openalex": "W7141406893"
+  },
+  "key": "arxiv:2603.25574",
+  "peer_reviewed": true,
+  "primary": "recurrent-neural-networks",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 15.2,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Physics-informed structured learning of a class of recurrent neural networks with guaranteed properties"
+ },
  "arxiv:2603.27395": {
   "added": "2026-11-08",
   "cited": 0,
@@ -1670,24 +1670,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Continuous-variable two-dimensional cluster states in the microwave domain"
- },
- "arxiv:2604.07346": {
-  "added": "2026-11-29",
-  "cited": 2,
-  "ids": {
-   "arxiv": "2604.07346",
-   "doi": "10.1103/hm5z-844n",
-   "openalex": "W7152524756"
-  },
-  "key": "arxiv:2604.07346",
-  "peer_reviewed": true,
-  "primary": "open-quantum-systems",
-  "published": "2026-11-26",
-  "related": [],
-  "score": 11.4,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Interaction-mediated non-reciprocal dynamics in open quantum systems: From an exactly solvable model to generic behavior"
  },
  "arxiv:2604.09959": {
   "added": "2026-11-09",
@@ -1933,24 +1915,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Giant-atom-enabled quantum optics with valley-polarized photons"
- },
- "arxiv:2605.15658": {
-  "added": "2026-11-23",
-  "cited": 2,
-  "ids": {
-   "arxiv": "2605.15658",
-   "doi": "10.1103/d8z5-wvb2",
-   "openalex": "W7161545974"
-  },
-  "key": "arxiv:2605.15658",
-  "peer_reviewed": true,
-  "primary": "open-quantum-systems",
-  "published": "2026-11-20",
-  "related": [],
-  "score": 11.4,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Wave packet landscape for open quantum systems"
  },
  "arxiv:2605.17112": {
   "added": "2026-11-08",
@@ -2300,24 +2264,6 @@
   "source": "openalex",
   "title": "Open-source framework for GPU-accelerated numerical relativity"
  },
- "arxiv:2607.12427": {
-  "added": "2026-11-21",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2607.12427",
-   "doi": "10.1093/mnras/stag2208",
-   "openalex": "W7168419142"
-  },
-  "key": "arxiv:2607.12427",
-  "peer_reviewed": true,
-  "primary": "pulsar-timing-arrays",
-  "published": "2026-11-18",
-  "related": [],
-  "score": 15.84,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Astrophysical Population Coordinates for Supermassive Black Hole Binaries in Pulsar Timing Array Inference"
- },
  "arxiv:2607.15160": {
   "added": "2026-11-08",
   "cited": 1,
@@ -2411,6 +2357,26 @@
   "seen": 1,
   "source": "openalex",
   "title": "Compact convolutional neural networks for AI-based drone detection system"
+ },
+ "arxiv:2607.16962": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "arxiv": "2607.16962",
+   "doi": "10.1016/j.oceaneng.2026.129403",
+   "openalex": "W7169834316"
+  },
+  "key": "arxiv:2607.16962",
+  "peer_reviewed": true,
+  "primary": "structural-control-and-damping",
+  "published": "2026-11-28",
+  "related": [
+   "offshore-wind"
+  ],
+  "score": 13.53,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Structural vibration control of offshore wind turbines using tuned mass damper inerter in OpenFAST: Implementation, validation, and illustration"
  },
  "arxiv:2607.18685": {
   "added": "2026-11-12",
@@ -2984,6 +2950,24 @@
   "seen": 1,
   "source": "openalex",
   "title": "Mechanising Denotational Semantics in Agda"
+ },
+ "arxiv:2610.19485": {
+  "added": "2026-12-01",
+  "cited": 2,
+  "ids": {
+   "arxiv": "2610.19485",
+   "doi": "10.1093/ptep/ptag202",
+   "openalex": "W7222343852"
+  },
+  "key": "arxiv:2610.19485",
+  "peer_reviewed": true,
+  "primary": "quantum-electrodynamics",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 10.3,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Gauge-invariant nonperturbative Wilson action in quantum electrodynamics II"
  },
  "arxiv:2610.27088": {
   "added": "2026-11-20",
@@ -3626,22 +3610,6 @@
   "seen": 1,
   "source": "arxiv",
   "title": "Encoding Memory in World Models with Test-Time Model-Based Reinforcement Learning"
- },
- "arxiv:2611.10240": {
-  "added": "2026-11-13",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.10240"
-  },
-  "key": "arxiv:2611.10240",
-  "peer_reviewed": false,
-  "primary": "llm-inference-optimization",
-  "published": "2026-11-06",
-  "related": [],
-  "score": 8.58,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "PACE: Keeping the Right Tokens in the KV Cache Is Not Enough for Long-Horizon LLM Agents"
  },
  "arxiv:2611.10242": {
   "added": "2026-11-13",
@@ -5082,22 +5050,6 @@
   "source": "arxiv",
   "title": "Grain-size distribution characterization from single-shot x-ray diffraction using hierarchical Bayesian multi-emitter analysis"
  },
- "arxiv:2611.25112": {
-  "added": "2026-11-20",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.25112"
-  },
-  "key": "arxiv:2611.25112",
-  "peer_reviewed": false,
-  "primary": "llm-inference-optimization",
-  "published": "2026-11-18",
-  "related": [],
-  "score": 8.58,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "TripleKV: Predict, Prefetch, Protect -- KV Cache Management for AI Agents"
- },
  "arxiv:2611.25114": {
   "added": "2026-11-20",
   "cited": 0,
@@ -5329,22 +5281,6 @@
   "source": "arxiv",
   "title": "Pushdown Reachability Requires $N^2$ Time on Multitape Turing Machines"
  },
- "arxiv:2611.28177": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.28177"
-  },
-  "key": "arxiv:2611.28177",
-  "peer_reviewed": false,
-  "primary": "end-to-end-driving",
-  "published": "2026-11-20",
-  "related": [],
-  "score": 8.4,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores"
- },
  "arxiv:2611.28194": {
   "added": "2026-11-27",
   "cited": 0,
@@ -5427,22 +5363,6 @@
   "source": "arxiv",
   "title": "Correlation-aware sequential sampling for multi-output polynomial chaos expansions"
  },
- "arxiv:2611.29154": {
-  "added": "2026-11-24",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.29154"
-  },
-  "key": "arxiv:2611.29154",
-  "peer_reviewed": false,
-  "primary": "video-understanding",
-  "published": "2026-11-22",
-  "related": [],
-  "score": 8.3,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "MVAgent: Per-Video Agents under Global Coordination for Multi-Video Understanding"
- },
  "arxiv:2611.29257": {
   "added": "2026-11-24",
   "cited": 0,
@@ -5458,22 +5378,6 @@
   "seen": 1,
   "source": "arxiv",
   "title": "CFANet: Learning Conflict-Free Weather Adapters for All-Weather Image Restoration"
- },
- "arxiv:2611.29287": {
-  "added": "2026-11-24",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.29287"
-  },
-  "key": "arxiv:2611.29287",
-  "peer_reviewed": false,
-  "primary": "cellular-automata",
-  "published": "2026-11-22",
-  "related": [],
-  "score": 8.54,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Individuality from information and intervention: lineages, separation and persistence in cellular automata"
  },
  "arxiv:2611.29497": {
   "added": "2026-11-24",
@@ -5506,22 +5410,6 @@
   "seen": 1,
   "source": "arxiv",
   "title": "Quantum Amplitude Estimation for Ligand and Pose Index Retrieval"
- },
- "arxiv:2611.30038": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.30038"
-  },
-  "key": "arxiv:2611.30038",
-  "peer_reviewed": false,
-  "primary": "hypothesis-testing",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 8.35,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Super-Multiplicativity of the Noncommutative Minimum and Applications to Quantum Privacy and Hypothesis Testing"
  },
  "arxiv:2611.30169": {
   "added": "2026-11-25",
@@ -5588,22 +5476,6 @@
   "source": "arxiv",
   "title": "Boosting zero-shot learning through neuro-symbolic integration"
  },
- "arxiv:2611.30455": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.30455"
-  },
-  "key": "arxiv:2611.30455",
-  "peer_reviewed": false,
-  "primary": "llm-inference-optimization",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 8.5,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "CGSpec: Consistency-Guided Speculative Decoding with Overlap-Aware Verification Scheduling for Edge-Cloud Inference"
- },
  "arxiv:2611.30653": {
   "added": "2026-11-25",
   "cited": 0,
@@ -5619,22 +5491,6 @@
   "seen": 1,
   "source": "arxiv",
   "title": "Bayesian Optimization for Inhomogeneous Functions via Locally Adaptive Kernels"
- },
- "arxiv:2611.30704": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.30704"
-  },
-  "key": "arxiv:2611.30704",
-  "peer_reviewed": false,
-  "primary": "llm-inference-optimization",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 8.34,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Speculate in the Right Order: Efficient Self-Speculative Decoding for Autoregressive Image Generation"
  },
  "arxiv:2611.30713": {
   "added": "2026-11-25",
@@ -5652,22 +5508,6 @@
   "source": "arxiv",
   "title": "Interrupt-Aware Static Detection of Deadlocks in Rust Operating Systems"
  },
- "arxiv:2611.30739": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.30739"
-  },
-  "key": "arxiv:2611.30739",
-  "peer_reviewed": false,
-  "primary": "end-to-end-driving",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 8.4,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Coordinating Perception and Planning for Test-Time Adaptation in End-to-End Driving under Distribution Shifts"
- },
  "arxiv:2611.30769": {
   "added": "2026-11-25",
   "cited": 0,
@@ -5684,25 +5524,6 @@
   "source": "arxiv",
   "title": "Screening for nonrigidity in structure from motion using projected reprojection residuals"
  },
- "arxiv:2611.30776": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.30776"
-  },
-  "key": "arxiv:2611.30776",
-  "peer_reviewed": false,
-  "primary": "runtime-systems",
-  "published": "2026-11-23",
-  "related": [
-   "task-parallelism",
-   "message-passing"
-  ],
-  "score": 8.54,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Torcalia.jl: An MPI-based Runtime System for Asynchronous Task Parallelism in Julia"
- },
  "arxiv:2611.30787": {
   "added": "2026-11-25",
   "cited": 0,
@@ -5718,22 +5539,6 @@
   "seen": 1,
   "source": "arxiv",
   "title": "BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion"
- },
- "arxiv:2611.31105": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.31105"
-  },
-  "key": "arxiv:2611.31105",
-  "peer_reviewed": false,
-  "primary": "llm-inference-optimization",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 8.58,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "LiveLoRA: Exact KV Cache Migration Across LoRA Updates for LLM Agents"
  },
  "arxiv:2611.31129": {
   "added": "2026-11-25",
@@ -5783,22 +5588,6 @@
   "source": "arxiv",
   "title": "Two messages suffice for quantum interactive proof systems"
  },
- "arxiv:2611.31526": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.31526"
-  },
-  "key": "arxiv:2611.31526",
-  "peer_reviewed": false,
-  "primary": "neural-operators",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 8.35,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Diagnosing Epistemic Uncertainty in Neural Operators: Effects of Initialization, Discretization, and Function Sampling"
- },
  "arxiv:2611.31542": {
   "added": "2026-11-25",
   "cited": 0,
@@ -5814,38 +5603,6 @@
   "seen": 1,
   "source": "arxiv",
   "title": "Neural-operator acceleration of bidirectional phonon Boltzmann-Fourier coupling for multiscale heat transport in silicon fin arrays"
- },
- "arxiv:2611.31559": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.31559"
-  },
-  "key": "arxiv:2611.31559",
-  "peer_reviewed": false,
-  "primary": "cognitive-architectures",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 8.33,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "COGENT: A Modular Cognitive Architecture for Agentic User Simulation"
- },
- "arxiv:2611.31608": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.31608"
-  },
-  "key": "arxiv:2611.31608",
-  "peer_reviewed": false,
-  "primary": "convex-optimization",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 8.5,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Instance-Dependent Bandit Convex Optimization in One Dimension"
  },
  "arxiv:2611.31690": {
   "added": "2026-11-25",
@@ -5913,38 +5670,6 @@
   "seen": 1,
   "source": "arxiv",
   "title": "Robust Estimators for Stochastic Model-Based Derivative-Free Optimization"
- },
- "arxiv:2611.32071": {
-  "added": "2026-11-26",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.32071"
-  },
-  "key": "arxiv:2611.32071",
-  "peer_reviewed": false,
-  "primary": "stochastic-optimization",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 8.46,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "KKT Atlas: Learning Low-Dimensional Local Scenario Models for Contextual Stochastic Optimization"
- },
- "arxiv:2611.32110": {
-  "added": "2026-11-26",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.32110"
-  },
-  "key": "arxiv:2611.32110",
-  "peer_reviewed": false,
-  "primary": "robust-optimization",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 8.46,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Robust decision-dependent information discovery is harder than robust optimization"
  },
  "arxiv:2611.32277": {
   "added": "2026-11-26",
@@ -6064,24 +5789,6 @@
   "source": "openalex",
   "title": "Theory-Informed Quantum Error Mitigation for Shor Order Finding with Fourier Neural Operators"
  },
- "arxiv:2611.32954": {
-  "added": "2026-11-26",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.32954"
-  },
-  "key": "arxiv:2611.32954",
-  "peer_reviewed": false,
-  "primary": "llm-inference-optimization",
-  "published": "2026-11-24",
-  "related": [
-   "single-stage-detectors"
-  ],
-  "score": 8.48,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving"
- },
  "arxiv:2611.33111": {
   "added": "2026-11-26",
   "cited": 0,
@@ -6114,22 +5821,6 @@
   "source": "arxiv",
   "title": "Besicovitch Pseudo Almost Periodic Stochastic Processes and Their Applications to Delayed Stochastic Neural Networks"
  },
- "arxiv:2611.33464": {
-  "added": "2026-11-26",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.33464"
-  },
-  "key": "arxiv:2611.33464",
-  "peer_reviewed": false,
-  "primary": "pac-learning",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 8.43,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "PAC Learning to Sample: On Computational Aspects of Language Generation"
- },
  "arxiv:2611.33486": {
   "added": "2026-11-26",
   "cited": 0,
@@ -6145,22 +5836,6 @@
   "seen": 1,
   "source": "arxiv",
   "title": "Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries"
- },
- "arxiv:2611.33531": {
-  "added": "2026-11-26",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.33531"
-  },
-  "key": "arxiv:2611.33531",
-  "peer_reviewed": false,
-  "primary": "convex-optimization",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 8.46,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Adversarial Bandit Convex Optimization with $d^{3/2}\\sqrt{n}$ Regret"
  },
  "arxiv:2611.33666": {
   "added": "2026-11-27",
@@ -6194,38 +5869,6 @@
   "source": "arxiv",
   "title": "A fast tangential rational Krylov subspace method with randomized sketching for large Lyapunov matrix equations"
  },
- "arxiv:2611.34113": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.34113"
-  },
-  "key": "arxiv:2611.34113",
-  "peer_reviewed": false,
-  "primary": "robust-optimization",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 8.46,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "A Robust Optimization Framework for Energy System Capacity Expansion under Line Outage Uncertainty"
- },
- "arxiv:2611.34495": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.34495"
-  },
-  "key": "arxiv:2611.34495",
-  "peer_reviewed": false,
-  "primary": "robust-optimization",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 8.46,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "Efficient Data Fusion in Distributionally Robust Optimization"
- },
  "arxiv:2611.34550": {
   "added": "2026-11-27",
   "cited": 0,
@@ -6243,38 +5886,6 @@
   "seen": 1,
   "source": "arxiv",
   "title": "An Information-Theoretic Analysis of Information Hiding in Semantic Communication"
- },
- "arxiv:2611.34677": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.34677"
-  },
-  "key": "arxiv:2611.34677",
-  "peer_reviewed": false,
-  "primary": "digital-filters",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 8.58,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator"
- },
- "arxiv:2611.34768": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "arxiv": "2611.34768"
-  },
-  "key": "arxiv:2611.34768",
-  "peer_reviewed": false,
-  "primary": "hamiltonian-simulation",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 8.54,
-  "seen": 1,
-  "source": "arxiv",
-  "title": "The integrable Lie-Trotter-Suzuki decomposition for nonlinear dynamics: Efficient Hamiltonian simulation of the Stepanoff flow"
  },
  "arxiv:2611.34860": {
   "added": "2026-11-27",
@@ -7214,6 +6825,23 @@
   "source": "openalex",
   "title": "Conductive Coatings on Electrospun Nanofibers for Wearable Sensors: Materials, Processing, and Reliability"
  },
+ "doi:10.1002/advs.78934": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1002/advs.78934",
+   "openalex": "W7240929006"
+  },
+  "key": "doi:10.1002/advs.78934",
+  "peer_reviewed": true,
+  "primary": "neural-circuits",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 7.5,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Brain‐Tumor Neural Circuits in Peripheral Tumor Progression: Mechanisms and Therapeutic Implications"
+ },
  "doi:10.1002/advs.78973": {
   "added": "2026-11-30",
   "cited": 0,
@@ -7467,23 +7095,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "SCG‐VLM: Vision‐Language Model‐Assisted Shared Control for Grasping in Haptic Teleoperation"
- },
- "doi:10.1002/alds.70001": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1002/alds.70001",
-   "openalex": "W7239869726"
-  },
-  "key": "doi:10.1002/alds.70001",
-  "peer_reviewed": true,
-  "primary": "nonlinear-model-predictive-control",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 15.88,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Prestabilized Nonlinear Model Predictive Control for Robust Trajectory Tracking and Tension Regulation in Tethered UAVs"
  },
  "doi:10.1002/ange.5971003": {
   "added": "2026-11-26",
@@ -8390,22 +8001,24 @@
   "source": "openalex",
   "title": "Flow Characteristic Investigation of Jet‐in‐Crossflow Over a Ceramic Matrix Composite Surface Using Refractive‐Index‐Matching PIV"
  },
- "doi:10.1002/jsfa.71225": {
-  "added": "2026-11-20",
+ "doi:10.1002/jotu.70043": {
+  "added": "2026-12-01",
   "cited": 0,
   "ids": {
-   "doi": "10.1002/jsfa.71225",
-   "openalex": "W7236195445"
+   "doi": "10.1002/jotu.70043",
+   "openalex": "W7240561840"
   },
-  "key": "doi:10.1002/jsfa.71225",
+  "key": "doi:10.1002/jotu.70043",
   "peer_reviewed": true,
-  "primary": "molecular-docking",
-  "published": "2026-11-17",
-  "related": [],
-  "score": 7.9,
+  "primary": "heat-transfer",
+  "published": "2026-11-28",
+  "related": [
+   "gas-turbines"
+  ],
+  "score": 13.74,
   "seen": 1,
   "source": "openalex",
-  "title": "Flavor improvement of soy sauce driven by process optimization: analysis of key aroma compounds and molecular docking study"
+  "title": "Experimental Study of Local Heat Transfer in a Rectangular Channel With Dimples and Protrusions"
  },
  "doi:10.1002/jtse.70001": {
   "added": "2026-11-28",
@@ -8423,23 +8036,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Pressure Ratio and Internal Staging Selection in an Intercooled Reheat Regenerative Brayton Power Cycle: Thermodynamic, Exergy, and Cost‐Based Design Maps"
- },
- "doi:10.1002/jtse.70005": {
-  "added": "2026-11-28",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1002/jtse.70005",
-   "openalex": "W7239855329"
-  },
-  "key": "doi:10.1002/jtse.70005",
-  "peer_reviewed": true,
-  "primary": "heat-transfer",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 12.94,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Morphology‐Dependent Critical Heat Flux and Heat Transfer Coefficient Enhancement on Hierarchical Electrodeposited Porous Copper Surfaces"
  },
  "doi:10.1002/jum.70526": {
   "added": "2026-11-08",
@@ -8668,6 +8264,25 @@
   "source": "openalex",
   "title": "Importance of Background Suppression and Post Label Delay Optimization for White Matter Perfusion Imaging Using Arterial Spin Labeling at 7 Tesla"
  },
+ "doi:10.1002/nam2.70025": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1002/nam2.70025",
+   "openalex": "W7240556368"
+  },
+  "key": "doi:10.1002/nam2.70025",
+  "peer_reviewed": true,
+  "primary": "flow-batteries",
+  "published": "2026-11-28",
+  "related": [
+   "electrical-and-electronic-engineering"
+  ],
+  "score": 9.3,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Molecular Design and Structure–Property Relationships of Redox‐Active Molecules for Aqueous Organic Redox Flow Batteries"
+ },
  "doi:10.1002/nap2.70329": {
   "added": "2026-11-09",
   "cited": 0,
@@ -8701,6 +8316,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Diagnostic Performance of Magnetic Resonance Elastography Versus Vibration‐Controlled Transient Elastography for Liver Fibrosis Staging in Steatotic Liver Disea"
+ },
+ "doi:10.1002/nem.70062": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1002/nem.70062",
+   "openalex": "W7240943255"
+  },
+  "key": "doi:10.1002/nem.70062",
+  "peer_reviewed": true,
+  "primary": "sdn-controllers",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 8.26,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Stackelberg Game Theory‐Based Controller Placement in SDN‐Assisted Fog Computing"
  },
  "doi:10.1002/oca.70156": {
   "added": "2026-11-26",
@@ -8827,6 +8459,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "State of Health Estimation of Lithium‐Ion Batteries for eVTOL Aircraft Using a Physics‐Regularized Neural Network"
+ },
+ "doi:10.1002/rar2.70731": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1002/rar2.70731",
+   "openalex": "W7240539314"
+  },
+  "key": "doi:10.1002/rar2.70731",
+  "peer_reviewed": true,
+  "primary": "thermal-barrier-coatings",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.6,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Advances in High‐Entropy Materials for Thermal Barrier Coatings"
  },
  "doi:10.1002/rar2.70788": {
   "added": "2026-11-28",
@@ -9265,6 +8914,26 @@
   "source": "openalex",
   "title": "CloudSim Plus‐K8s: A Contract‐Driven Extension for Kubernetes Container Orchestration Simulation"
  },
+ "doi:10.1002/spe.70127": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1002/spe.70127",
+   "openalex": "W7240945425"
+  },
+  "key": "doi:10.1002/spe.70127",
+  "peer_reviewed": true,
+  "primary": "quantum-neural-networks",
+  "published": "2026-11-28",
+  "related": [
+   "machine-learning",
+   "artificial-intelligence"
+  ],
+  "score": 10.0,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Quantum Computing‐Based Artificial Intelligence for Robotics: A Systematic Review of Theoretical Foundations, Practical Applications, and Future Trends"
+ },
  "doi:10.1002/srin.70818": {
   "added": "2026-11-28",
   "cited": 0,
@@ -9666,23 +9335,6 @@
   "source": "openalex",
   "title": "Assessing the worthwhileness of efficiency enhancement methods mitigating buoyancy flow in high-temperature aquifer thermal energy storage"
  },
- "doi:10.1007/s10055-026-01520-1": {
-  "added": "2026-11-27",
-  "cited": 1,
-  "ids": {
-   "doi": "10.1007/s10055-026-01520-1",
-   "openalex": "W7116739059"
-  },
-  "key": "doi:10.1007/s10055-026-01520-1",
-  "peer_reviewed": true,
-  "primary": "augmented-reality",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 11.9,
-  "seen": 1,
-  "source": "openalex",
-  "title": "User experience of a custom augmented reality-based exergame for children with cerebral palsy and acquired brain injuries"
- },
  "doi:10.1007/s10055-026-01548-3": {
   "added": "2026-11-24",
   "cited": 0,
@@ -9752,6 +9404,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Sustainability in Jordan’s municipal solid waste management system: reduction of methane emissions and benefits to public health"
+ },
+ "doi:10.1007/s10207-026-01351-w": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1007/s10207-026-01351-w",
+   "openalex": "W4413044500"
+  },
+  "key": "doi:10.1007/s10207-026-01351-w",
+  "peer_reviewed": true,
+  "primary": "in-vehicle-networks",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 9.08,
+  "seen": 1,
+  "source": "openalex",
+  "title": "A chaos-enhanced trusted authentication scheme for in-vehicle networks"
  },
  "doi:10.1007/s10207-026-01357-4": {
   "added": "2026-11-24",
@@ -9855,6 +9524,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "Ontology-based knowledge representation in rehabilitation: a systematic literature review"
+ },
+ "doi:10.1007/s10462-026-11765-6": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1007/s10462-026-11765-6",
+   "openalex": "W7240547379"
+  },
+  "key": "doi:10.1007/s10462-026-11765-6",
+  "peer_reviewed": true,
+  "primary": "multi-agent-systems",
+  "published": "2026-11-28",
+  "related": [
+   "large-language-models"
+  ],
+  "score": 13.6,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Multi-agent systems for privacy-preserving healthcare IoT: architectures, challenges, and future directions"
  },
  "doi:10.1007/s10515-026-00694-x": {
   "added": "2026-11-15",
@@ -10138,23 +9826,6 @@
   "source": "openalex",
   "title": "Adaptive multi-agent deep reinforcement learning for distributed Zero Trust Architectures in global financial ecosystems"
  },
- "doi:10.1007/s10791-026-10893-5": {
-  "added": "2026-11-30",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1007/s10791-026-10893-5",
-   "openalex": "W7240266906"
-  },
-  "key": "doi:10.1007/s10791-026-10893-5",
-  "peer_reviewed": true,
-  "primary": "reinforcement-learning",
-  "published": "2026-11-27",
-  "related": [],
-  "score": 12.94,
-  "seen": 1,
-  "source": "openalex",
-  "title": "A differentiable model based reinforcement learning framework for complex continuous process optimization"
- },
  "doi:10.1007/s10792-026-04338-7": {
   "added": "2026-11-30",
   "cited": 0,
@@ -10208,6 +9879,23 @@
   "source": "openalex",
   "title": "A Unified time-continuous framework for the dynamics of irreversible and reversible Michaelis–Menten kinetics"
  },
+ "doi:10.1007/s10921-026-01473-0": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1007/s10921-026-01473-0",
+   "openalex": "W7202193679"
+  },
+  "key": "doi:10.1007/s10921-026-01473-0",
+  "peer_reviewed": true,
+  "primary": "eddy-current-testing",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 14.48,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Cross-cord Eddy Current Testing for Transverse Defect Localization and Quantification in Steel-cord Conveyor Belts"
+ },
  "doi:10.1007/s10928-026-10072-5": {
   "added": "2026-11-20",
   "cited": 0,
@@ -10241,23 +9929,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Dissecting the genetic architecture for maize prolificacy by combining QTL mapping and genome-wide association study"
- },
- "doi:10.1007/s11033-026-13199-3": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1007/s11033-026-13199-3",
-   "openalex": "W7240085943"
-  },
-  "key": "doi:10.1007/s11033-026-13199-3",
-  "peer_reviewed": true,
-  "primary": "dna-methylation",
-  "published": "2026-11-26",
-  "related": [],
-  "score": 13.09,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Non‑linear DNA methylation reprogramming of nuclear‑encoded mitochondrial genes during bovine preimplantation development"
  },
  "doi:10.1007/s11038-026-09605-2": {
   "added": "2026-11-28",
@@ -10510,22 +10181,22 @@
   "source": "openalex",
   "title": "Deep temporal features and multi-level cross-modal attention fusion for multimodal sentiment analysis"
  },
- "doi:10.1007/s12015-026-11275-6": {
-  "added": "2026-11-28",
+ "doi:10.1007/s11869-026-02163-6": {
+  "added": "2026-12-01",
   "cited": 0,
   "ids": {
-   "doi": "10.1007/s12015-026-11275-6",
-   "openalex": "W7239878640"
+   "doi": "10.1007/s11869-026-02163-6",
+   "openalex": "W7240563799"
   },
-  "key": "doi:10.1007/s12015-026-11275-6",
+  "key": "doi:10.1007/s11869-026-02163-6",
   "peer_reviewed": true,
-  "primary": "cell-therapy",
-  "published": "2026-11-25",
+  "primary": "air-quality-monitoring",
+  "published": "2026-11-28",
   "related": [],
-  "score": 12.9,
+  "score": 16.35,
   "seen": 1,
   "source": "openalex",
-  "title": "From Immune Evasion to Synthetic Immune Privilege: Residual Immune Barriers in Universal Donor Cell Therapies"
+  "title": "Deployment and use of low-cost PM2.5 sensors in Peru: a state-of-the-art review on air quality monitoring and democratization"
  },
  "doi:10.1007/s12024-026-01395-3": {
   "added": "2026-11-19",
@@ -10597,6 +10268,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "A survey of V2X communication technologies: Security challenges, solutions and future research paths"
+ },
+ "doi:10.1007/s12325-026-03808-9": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1007/s12325-026-03808-9",
+   "openalex": "W7240563760"
+  },
+  "key": "doi:10.1007/s12325-026-03808-9",
+  "peer_reviewed": true,
+  "primary": "electronic-health-records",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.78,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Algorithms to Effectively Identify Patients with Undiagnosed Hypereosinophilic Syndrome Using Claims and Electronic Health Records"
  },
  "doi:10.1007/s12559-026-10680-w": {
   "added": "2026-11-09",
@@ -10968,23 +10656,6 @@
   "source": "openalex",
   "title": "Transient impulsive energy harvesting from railway switches and crossings"
  },
- "doi:10.1007/s40725-026-00290-y": {
-  "added": "2026-11-17",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1007/s40725-026-00290-y",
-   "openalex": "W7232398936"
-  },
-  "key": "doi:10.1007/s40725-026-00290-y",
-  "peer_reviewed": true,
-  "primary": "remote-sensing",
-  "published": "2026-11-14",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Monitoring Water in Vegetation: Mind the Gap Between Satellite Remote Sensing and Field Scale Approaches"
- },
  "doi:10.1007/s40964-026-02040-9": {
   "added": "2026-11-09",
   "cited": 0,
@@ -11089,6 +10760,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "A review of the influence of rock-mass properties on TBM disc cutter wear with a focus on artificial neural network approaches"
+ },
+ "doi:10.1007/s42452-026-09780-x": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1007/s42452-026-09780-x",
+   "openalex": "W7240546440"
+  },
+  "key": "doi:10.1007/s42452-026-09780-x",
+  "peer_reviewed": true,
+  "primary": "graph-neural-networks",
+  "published": "2026-11-28",
+  "related": [
+   "anomaly-detection"
+  ],
+  "score": 16.62,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Scalable graph neural networks architectures for IOT anomaly detection in healthcare"
  },
  "doi:10.1007/s42452-026-09885-3": {
   "added": "2026-11-23",
@@ -11384,6 +11074,23 @@
   "source": "openalex",
   "title": "A scoping review of blockchain frameworks for decentralized trust and resource management in the Internet of Things"
  },
+ "doi:10.1007/s43926-026-00566-6": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1007/s43926-026-00566-6",
+   "openalex": "W7240552262"
+  },
+  "key": "doi:10.1007/s43926-026-00566-6",
+  "peer_reviewed": true,
+  "primary": "water-quality-monitoring",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.14,
+  "seen": 1,
+  "source": "openalex",
+  "title": "A systematic review of low-cost IoT sensor data verification and calibration methods in community water quality monitoring practices"
+ },
  "doi:10.1007/s43995-026-00307-4": {
   "added": "2026-11-26",
   "cited": 0,
@@ -11570,23 +11277,6 @@
   "source": "openalex",
   "title": "Human pose recognition method based on improved YOLO and graph convolutional networks"
  },
- "doi:10.1007/s44187-026-01374-1": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1007/s44187-026-01374-1",
-   "openalex": "W7239346309"
-  },
-  "key": "doi:10.1007/s44187-026-01374-1",
-  "peer_reviewed": true,
-  "primary": "sustainable-solvents",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 12.82,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Natural Deep Eutectic Solvent (NaDES)-assisted recovery and functionalization of microalgal proteins and bioactive peptides: mechanisms, applications and future"
- },
  "doi:10.1007/s44196-026-01518-2": {
   "added": "2026-11-23",
   "cited": 0,
@@ -11603,6 +11293,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "COROMER: A Multimodal Transformer for Collaborative Robots’ Skill Learning"
+ },
+ "doi:10.1007/s44196-026-01670-9": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1007/s44196-026-01670-9",
+   "openalex": "W7240556292"
+  },
+  "key": "doi:10.1007/s44196-026-01670-9",
+  "peer_reviewed": true,
+  "primary": "spiking-neural-networks",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 14.15,
+  "seen": 1,
+  "source": "openalex",
+  "title": "A Novel Loss Function Based R2U-Net for Region Segmentation and Dense Spiking Neural Network Enabled Kidney Disease Classification"
  },
  "doi:10.1007/s44196-026-01671-8": {
   "added": "2026-11-13",
@@ -11893,6 +11600,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Sparse camera trap records of brown hyena (Parahyaena brunnea) from long-term surveys in the Mid-Zambezi Valley Landscape, Zimbabwe"
+ },
+ "doi:10.1007/s44338-026-00263-2": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1007/s44338-026-00263-2",
+   "openalex": "W7240541422"
+  },
+  "key": "doi:10.1007/s44338-026-00263-2",
+  "peer_reviewed": true,
+  "primary": "environmental-dna",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 7.91,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Environmental DNA as a scalable tool for monitoring bumblebees in the Himalaya"
  },
  "doi:10.1007/s44346-026-00023-w": {
   "added": "2026-11-09",
@@ -12424,22 +12148,24 @@
   "source": "openalex",
   "title": "Novel prediction of gasoline yield via extremely randomized trees-based algorithm optimized by particle swarm optimization"
  },
- "doi:10.1016/j.asej.2026.104533": {
-  "added": "2026-11-27",
+ "doi:10.1016/j.atech.2026.102797": {
+  "added": "2026-12-01",
   "cited": 0,
   "ids": {
-   "doi": "10.1016/j.asej.2026.104533",
-   "openalex": "W7239389694"
+   "doi": "10.1016/j.atech.2026.102797",
+   "openalex": "W7240558974"
   },
-  "key": "doi:10.1016/j.asej.2026.104533",
+  "key": "doi:10.1016/j.atech.2026.102797",
   "peer_reviewed": true,
-  "primary": "large-language-models",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 16.07,
+  "primary": "object-tracking",
+  "published": "2026-11-28",
+  "related": [
+   "precision-livestock-farming"
+  ],
+  "score": 8.94,
   "seen": 1,
   "source": "openalex",
-  "title": "Median centers and inversion measures: A fuzzy framework for evaluating large language models"
+  "title": "Behavior-aware OC-SORT for continuous multi-object tracking of group-housed pigs under occlusion"
  },
  "doi:10.1016/j.autcon.2026.107395": {
   "added": "2026-11-29",
@@ -12861,23 +12587,6 @@
   "source": "openalex",
   "title": "Unmanned aerial vehicles path planning in the presence of jamming: A comprehensive survey and research directions"
  },
- "doi:10.1016/j.cplett.2026.143138": {
-  "added": "2026-11-28",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1016/j.cplett.2026.143138",
-   "openalex": "W7239789986"
-  },
-  "key": "doi:10.1016/j.cplett.2026.143138",
-  "peer_reviewed": true,
-  "primary": "sustainable-solvents",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 12.82,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Spectroscopic insights and lithium extraction performance of betaine hydrochloride (BHCl)–methanesulfonic acid (MSA) deep eutectic solvents"
- },
  "doi:10.1016/j.critrevonc.2026.105712": {
   "added": "2026-11-21",
   "cited": 0,
@@ -13017,6 +12726,23 @@
   "source": "openalex",
   "title": "Dynamic performance of a metal-supported solid oxide fuel cell for range-extended hybrid electric vehicle"
  },
+ "doi:10.1016/j.dche.2026.100358": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1016/j.dche.2026.100358",
+   "openalex": "W7240255741"
+  },
+  "key": "doi:10.1016/j.dche.2026.100358",
+  "peer_reviewed": true,
+  "primary": "membrane-bioreactors",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 11.9,
+  "seen": 1,
+  "source": "openalex",
+  "title": "A mathematical framework for fouling driven by extracellular polymeric substances in submerged membrane bioreactors"
+ },
  "doi:10.1016/j.ebiom.2026.106542": {
   "added": "2026-11-16",
   "cited": 0,
@@ -13108,23 +12834,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Carbon emission and system flexibility in integrated energy systems: Optimal scheduling via a Q-learning-based particle swarm optimization"
- },
- "doi:10.1016/j.egyr.2026.109886": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1016/j.egyr.2026.109886",
-   "openalex": "W7240064665"
-  },
-  "key": "doi:10.1016/j.egyr.2026.109886",
-  "peer_reviewed": true,
-  "primary": "renewable-energy",
-  "published": "2026-11-26",
-  "related": [],
-  "score": 12.9,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Analysis of the development trends of renewable energy in the Taiwan region and strategic priority assessment via a multilayer perceptron neural network"
  },
  "doi:10.1016/j.egyr.2026.109892": {
   "added": "2026-11-27",
@@ -13794,6 +13503,23 @@
   "source": "openalex",
   "title": "Mapping class-dependent interactions of electrolyte additives with polysulfides in lithium-sulfur batteries"
  },
+ "doi:10.1016/j.isci.2026.118291": {
+  "added": "2026-12-01",
+  "cited": 4,
+  "ids": {
+   "doi": "10.1016/j.isci.2026.118291",
+   "openalex": "W4403821723"
+  },
+  "key": "doi:10.1016/j.isci.2026.118291",
+  "peer_reviewed": true,
+  "primary": "non-coding-rna",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.6,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Spatial and single-nucleus transcriptomic analysis of long non-coding RNAs in Alzheimer’s disease"
+ },
  "doi:10.1016/j.istruc.2026.113631": {
   "added": "2026-11-28",
   "cited": 0,
@@ -14319,6 +14045,23 @@
   "source": "openalex",
   "title": "Machine learning-enhanced elmore delay modeling under process and environmental variations for robust VLSI timing analysis"
  },
+ "doi:10.1016/j.nxener.2026.101222": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1016/j.nxener.2026.101222",
+   "openalex": "W7240528682"
+  },
+  "key": "doi:10.1016/j.nxener.2026.101222",
+  "peer_reviewed": true,
+  "primary": "renewable-energy",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 14.9,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Exploring renewable energy in Bangladesh: Status, capacity, and vision for the future"
+ },
  "doi:10.1016/j.nxmate.2026.104075": {
   "added": "2026-11-30",
   "cited": 0,
@@ -14461,6 +14204,42 @@
   "seen": 1,
   "source": "openalex",
   "title": "Comparative baseline techno-economic assessment of three offshore floating photovoltaic platforms in the Spanish South Atlantic marine demarcation"
+ },
+ "doi:10.1016/j.oceaneng.2026.129674": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1016/j.oceaneng.2026.129674",
+   "openalex": "W7204212658"
+  },
+  "key": "doi:10.1016/j.oceaneng.2026.129674",
+  "peer_reviewed": true,
+  "primary": "pid-control",
+  "published": "2026-11-28",
+  "related": [
+   "pole-placement"
+  ],
+  "score": 8.7,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Virtual anchor nonlinear PID control for weather-optimal positioning of fully actuated and underactuated marine craft"
+ },
+ "doi:10.1016/j.onehlt.2026.101682": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1016/j.onehlt.2026.101682",
+   "openalex": "W7204752265"
+  },
+  "key": "doi:10.1016/j.onehlt.2026.101682",
+  "peer_reviewed": true,
+  "primary": "population-genetics",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 10.3,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Population genetics of Cryptosporidium parvum IId subtypes in cattle from Xinjiang, China: A predominantly clonal structure with subtype-specific linkage disequ"
  },
  "doi:10.1016/j.optlaseng.2026.110244": {
   "added": "2026-11-10",
@@ -14670,23 +14449,6 @@
   "source": "openalex",
   "title": "Ant colony optimization of small-bore pipe routes for reduced active input power"
  },
- "doi:10.1016/j.rineng.2026.114407": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1016/j.rineng.2026.114407",
-   "openalex": "W7239843512"
-  },
-  "key": "doi:10.1016/j.rineng.2026.114407",
-  "peer_reviewed": true,
-  "primary": "sustainable-solvents",
-  "published": "2026-11-26",
-  "related": [],
-  "score": 12.82,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Preparation and melting behavior of a novel benzyltriethylammonium bromide/1,2,4-triazole deep eutectic solvent for starch functionalization"
- },
  "doi:10.1016/j.rse.2026.115759": {
   "added": "2026-11-16",
   "cited": 0,
@@ -14756,6 +14518,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Building communities for soil health: stakeholder perspectives from a mediterranean living lab to scale up conservation agriculture"
+ },
+ "doi:10.1016/j.snr.2026.100547": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1016/j.snr.2026.100547",
+   "openalex": "W7240544987"
+  },
+  "key": "doi:10.1016/j.snr.2026.100547",
+  "peer_reviewed": true,
+  "primary": "tactile-sensors",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 9.78,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Intelligent electronic skins for sports health monitoring: Materials, multimodal sensing, artificial intelligence, and future perspectives"
  },
  "doi:10.1016/j.solener.2026.115345": {
   "added": "2026-11-12",
@@ -15068,6 +14847,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Protocol for implementing smart light-sheet microscopy workflows with navigate"
+ },
+ "doi:10.1016/j.xpro.2026.105010": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1016/j.xpro.2026.105010",
+   "openalex": "W7240549051"
+  },
+  "key": "doi:10.1016/j.xpro.2026.105010",
+  "peer_reviewed": true,
+  "primary": "gene-editing",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 7.9,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Protocol for gene editing in onion via biolistic delivery of Cas9/sgRNA RNPs and transient expression constructs"
  },
  "doi:10.1016/j.yofte.2026.104874": {
   "added": "2026-11-24",
@@ -15679,25 +15475,6 @@
   "source": "openalex",
   "title": "Property-Defining Feature Extraction in Porous Crystalline Materials Using Attention-Guided Cooperative Game Theory"
  },
- "doi:10.1021/acs.jcim.6c02916": {
-  "added": "2026-11-21",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1021/acs.jcim.6c02916",
-   "openalex": "W7236123027"
-  },
-  "key": "doi:10.1021/acs.jcim.6c02916",
-  "peer_reviewed": true,
-  "primary": "drug-discovery",
-  "published": "2026-11-18",
-  "related": [
-   "high-performance-computing"
-  ],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "TH-CADD: An Integrated High-Performance Computing Platform for Large-Scale Computer-Aided Drug Discovery"
- },
  "doi:10.1021/acs.jcim.6c03060": {
   "added": "2026-11-21",
   "cited": 0,
@@ -15872,24 +15649,22 @@
   "source": "openalex",
   "title": "Band Gaps of Halide Perovskites from an Orbital Cluster Expansion: Mechanism, Iodide Bias, and a Hybridization Channel"
  },
- "doi:10.1021/acs.jpcc.6c05588": {
-  "added": "2026-11-26",
+ "doi:10.1021/acs.jpcc.6c06884": {
+  "added": "2026-12-01",
   "cited": 0,
   "ids": {
-   "doi": "10.1021/acs.jpcc.6c05588",
-   "openalex": "W7238798015"
+   "doi": "10.1021/acs.jpcc.6c06884",
+   "openalex": "W7240532129"
   },
-  "key": "doi:10.1021/acs.jpcc.6c05588",
+  "key": "doi:10.1021/acs.jpcc.6c06884",
   "peer_reviewed": true,
-  "primary": "graphene-oxide",
-  "published": "2026-11-23",
-  "related": [
-   "scanning-electron-microscopy"
-  ],
-  "score": 13.06,
+  "primary": "nuclear-magnetic-resonance-spectroscopy",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 11.47,
   "seen": 1,
   "source": "openalex",
-  "title": "Fine Structural Features of Graphene Oxide Membranes: Spin Probe Investigation"
+  "title": "Exploiting the Framework Lability of Zeolites for Rapid, Room-Temperature, Cost-Effective 17O Enrichment and Nuclear Magnetic Resonance Spectroscopy"
  },
  "doi:10.1021/acs.jpclett.6c01826": {
   "added": "2026-11-28",
@@ -16223,6 +15998,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Brain-Inspired Tactile Sensing and Closed-Loop HMI Based on Neuromorphic Computing"
+ },
+ "doi:10.1021/acsaem.6c02326": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1021/acsaem.6c02326",
+   "openalex": "W7240545556"
+  },
+  "key": "doi:10.1021/acsaem.6c02326",
+  "peer_reviewed": true,
+  "primary": "dye-sensitized-solar-cells",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 17.54,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Carbon Paper-Supported CoFe2O4@ZnFe2O4 Nanostructures as Efficient Counter Electrodes in Dye-Sensitized Solar Cells"
  },
  "doi:10.1021/acsaem.6c02402": {
   "added": "2026-11-29",
@@ -16754,6 +16546,23 @@
   "source": "openalex",
   "title": "Microstructural Engineering of Conducting Polymer Electrodes for Chloride Ion Batteries"
  },
+ "doi:10.1021/acsbiomaterials.6c01324": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1021/acsbiomaterials.6c01324",
+   "openalex": "W7240563040"
+  },
+  "key": "doi:10.1021/acsbiomaterials.6c01324",
+  "peer_reviewed": true,
+  "primary": "powder-bed-fusion",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 14.24,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Implications of Mechanical and Microstructural Properties of Ti6Al4V Prepared by Laser-Based Powder Bed Fusion on Cell Attachment and Metabolic Activity"
+ },
  "doi:10.1021/acscatal.6c06176": {
   "added": "2026-11-13",
   "cited": 0,
@@ -16930,6 +16739,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Frozen 2D Adatom Gas at the Surface of Gold–Copper Alloys"
+ },
+ "doi:10.1021/acsnano.6c16081": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1021/acsnano.6c16081",
+   "openalex": "W7240537557"
+  },
+  "key": "doi:10.1021/acsnano.6c16081",
+  "peer_reviewed": true,
+  "primary": "light-emitting-diodes",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.6,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Molecular-Reinforced Framework of FAPbI3 Quantum Dots for High-Performance Near-Infrared Light-Emitting Diodes"
  },
  "doi:10.1021/acsnano.6c16780": {
   "added": "2026-11-21",
@@ -17343,40 +17169,6 @@
   "source": "openalex",
   "title": "Spin Exchange Enables Two-Electron TEMPO Catholytes for Aqueous Organic Flow Batteries"
  },
- "doi:10.1021/jacs.6c18784": {
-  "added": "2026-11-26",
-  "cited": 1,
-  "ids": {
-   "doi": "10.1021/jacs.6c18784",
-   "openalex": "W7125400162"
-  },
-  "key": "doi:10.1021/jacs.6c18784",
-  "peer_reviewed": true,
-  "primary": "metal-nanoparticles",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 12.05,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Turnovers Drive Supported Metal Nanoparticle Catalyst Surface Reconstruction to Kinetically Trapped Metastable Structures"
- },
- "doi:10.1021/jasms.6c00215": {
-  "added": "2026-11-28",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1021/jasms.6c00215",
-   "openalex": "W4416894481"
-  },
-  "key": "doi:10.1021/jasms.6c00215",
-  "peer_reviewed": true,
-  "primary": "mass-spectrometry",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 12.9,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Mass Spectrometry Imaging of Caenorhabditis elegans with Fluorescence Microscopy of Tissue-Specific Reporters and Oriented Cryo-Sectioning"
- },
  "doi:10.1029/2026gl126186": {
   "added": "2026-11-21",
   "cited": 0,
@@ -17410,6 +17202,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Fault‐Related Structure Revealed From Surface‐Wave Attenuation Using Distributed Acoustic Sensing on Dark Fiber"
+ },
+ "doi:10.1029/2026jh001439": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1029/2026jh001439",
+   "openalex": "W7240549405"
+  },
+  "key": "doi:10.1029/2026jh001439",
+  "peer_reviewed": true,
+  "primary": "distributed-acoustic-sensing",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.92,
+  "seen": 1,
+  "source": "openalex",
+  "title": "DASZip: Gauge‐Length‐Guided Compression of Distributed Acoustic Sensing Data"
  },
  "doi:10.1038/s41377-026-02421-3": {
   "added": "2026-11-28",
@@ -17629,23 +17438,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Super-resolution microscopy reveals distinct epigenetic states regulated by estrogen receptor activity"
- },
- "doi:10.1038/s41467-026-79602-6": {
-  "added": "2026-11-17",
-  "cited": 2,
-  "ids": {
-   "doi": "10.1038/s41467-026-79602-6",
-   "openalex": "W4386536845"
-  },
-  "key": "doi:10.1038/s41467-026-79602-6",
-  "peer_reviewed": true,
-  "primary": "gene-regulatory-networks",
-  "published": "2026-11-14",
-  "related": [],
-  "score": 11.4,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Enhancer-driven gene regulatory network of human forebrain development provides insights into autism"
  },
  "doi:10.1038/s41467-026-79825-7": {
   "added": "2026-11-30",
@@ -18097,6 +17889,25 @@
   "source": "openalex",
   "title": "Optimizing sap sampling methodologies for nutrient diagnostics in lettuce and tomato grown under controlled environment agriculture"
  },
+ "doi:10.1038/s41598-026-74329-2": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1038/s41598-026-74329-2",
+   "openalex": "W7240554013"
+  },
+  "key": "doi:10.1038/s41598-026-74329-2",
+  "peer_reviewed": true,
+  "primary": "feedback-linearization",
+  "published": "2026-11-28",
+  "related": [
+   "voltage-source-converter-hvdc"
+  ],
+  "score": 10.3,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Battery ripple current minimization in MMC-BESS via optimal THD-constrained circulating current injection with feedback linearization"
+ },
  "doi:10.1038/s41598-026-74527-y": {
   "added": "2026-11-22",
   "cited": 0,
@@ -18237,23 +18048,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Optimization of approach traffic signal control scheduling for four-phase intersections"
- },
- "doi:10.1038/s41598-026-77139-8": {
-  "added": "2026-11-30",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1038/s41598-026-77139-8",
-   "openalex": "W7240215876"
-  },
-  "key": "doi:10.1038/s41598-026-77139-8",
-  "peer_reviewed": true,
-  "primary": "sustainable-solvents",
-  "published": "2026-11-27",
-  "related": [],
-  "score": 12.82,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Novel glycerol–sugar natural deep eutectic solvents: a combined computational and experimental study of physicochemical properties"
  },
  "doi:10.1038/s41598-026-77320-z": {
   "added": "2026-11-08",
@@ -18810,6 +18604,25 @@
   "source": "openalex",
   "title": "Assessment of power quality improvement in microgrid using ReliefF-based feature selection and LSTM recurrent neural network"
  },
+ "doi:10.1038/s41598-026-80404-5": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1038/s41598-026-80404-5",
+   "openalex": "W7240551485"
+  },
+  "key": "doi:10.1038/s41598-026-80404-5",
+  "peer_reviewed": true,
+  "primary": "retrieval-augmented-generation",
+  "published": "2026-11-28",
+  "related": [
+   "linear-classifiers"
+  ],
+  "score": 16.78,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Comparative evaluation of lexical machine learning, CodeBERT fine-tuning, prompt-based large language models, and retrieval-augmented generation for self-admitt"
+ },
  "doi:10.1038/s41598-026-80408-1": {
   "added": "2026-11-13",
   "cited": 0,
@@ -18954,23 +18767,6 @@
   "source": "openalex",
   "title": "Lightweight CNN for real-time underwater image enhancement in marine environments"
  },
- "doi:10.1038/s41598-026-81406-z": {
-  "added": "2026-11-26",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1038/s41598-026-81406-z",
-   "openalex": "W7238815750"
-  },
-  "key": "doi:10.1038/s41598-026-81406-z",
-  "peer_reviewed": true,
-  "primary": "vision-language-models",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 15.89,
-  "seen": 1,
-  "source": "openalex",
-  "title": "A comparative study on vision-language models for image captioning in Lithuanian"
- },
  "doi:10.1038/s41598-026-81631-6": {
   "added": "2026-11-29",
   "cited": 0,
@@ -19059,6 +18855,40 @@
   "seen": 1,
   "source": "openalex",
   "title": "Innovative development of a multifunctional fibrous ultra-high-performance concrete (UHPC) incorporating heavyweight-borate minerals"
+ },
+ "doi:10.1038/s41598-026-82020-9": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1038/s41598-026-82020-9",
+   "openalex": "W7240564168"
+  },
+  "key": "doi:10.1038/s41598-026-82020-9",
+  "peer_reviewed": true,
+  "primary": "tunnel-fet",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 9.3,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Bio-heterojunction tunnel-FET on selective buried oxide substrate: figure-of-merit analysis"
+ },
+ "doi:10.1038/s41598-026-82035-2": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1038/s41598-026-82035-2",
+   "openalex": "W7240550085"
+  },
+  "key": "doi:10.1038/s41598-026-82035-2",
+  "peer_reviewed": true,
+  "primary": "generative-adversarial-networks",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 16.62,
+  "seen": 1,
+  "source": "openalex",
+  "title": "CSTO-Net: a generative adversarial network for skiing pose transfer with depth-aware texture optimization"
  },
  "doi:10.1038/s41598-026-82173-7": {
   "added": "2026-11-29",
@@ -19271,23 +19101,6 @@
   "source": "openalex",
   "title": "Characterization of GPR56/ADGRG1 as a target for antibody-drug conjugate therapy in triple-negative breast cancer"
  },
- "doi:10.1038/s44401-026-00123-x": {
-  "added": "2026-11-23",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1038/s44401-026-00123-x",
-   "openalex": "W4416982206"
-  },
-  "key": "doi:10.1038/s44401-026-00123-x",
-  "peer_reviewed": true,
-  "primary": "electronic-health-records",
-  "published": "2026-11-20",
-  "related": [],
-  "score": 13.6,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Problem-oriented electronic health records and their outcomes: a scoping review"
- },
  "doi:10.1038/s44406-026-00050-8": {
   "added": "2026-11-14",
   "cited": 0,
@@ -19304,23 +19117,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Potential assessment of rooftop photovoltaic in global cities considering economic feasibility"
- },
- "doi:10.1038/s44437-026-00005-2": {
-  "added": "2026-11-26",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1038/s44437-026-00005-2",
-   "openalex": "W7238826162"
-  },
-  "key": "doi:10.1038/s44437-026-00005-2",
-  "peer_reviewed": true,
-  "primary": "dna-methylation",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 12.88,
-  "seen": 1,
-  "source": "openalex",
-  "title": "High-confidence DNA methylation epigenomic markers of training status in skeletal muscle: a meta-analysis"
  },
  "doi:10.1038/s44459-026-00091-6": {
   "added": "2026-11-08",
@@ -20798,6 +20594,23 @@
   "source": "openalex",
   "title": "A profile log-likelihood function to compare inverse normal transformations in a linear model framework"
  },
+ "doi:10.1080/03639045.2026.2771936": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1080/03639045.2026.2771936",
+   "openalex": "W7240947837"
+  },
+  "key": "doi:10.1080/03639045.2026.2771936",
+  "peer_reviewed": true,
+  "primary": "ai-driven-drug-discovery",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 12.9,
+  "seen": 1,
+  "source": "openalex",
+  "title": "AI Driven Drug Discovery and Pharmaceutical Development: A Critical Review of Regulatory Validation, GMP Translation, and Industrial Pharmacy Readiness"
+ },
  "doi:10.1080/07350015.2026.2757073": {
   "added": "2026-11-08",
   "cited": 0,
@@ -20833,6 +20646,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "RNA manipulation for synthetic biology: from molecular tools to programmable cellular systems"
+ },
+ "doi:10.1080/07391102.2026.2770613": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1080/07391102.2026.2770613",
+   "openalex": "W7240558724"
+  },
+  "key": "doi:10.1080/07391102.2026.2770613",
+  "peer_reviewed": true,
+  "primary": "molecular-docking",
+  "published": "2026-11-28",
+  "related": [
+   "enzymology"
+  ],
+  "score": 8.7,
+  "seen": 1,
+  "source": "openalex",
+  "title": "From static poses to dynamic mechanisms: multi-scale computational enzymology integrating molecular docking, molecular dynamics, QM/MM, and AI for mechanism and"
  },
  "doi:10.1080/08916934.2026.2755210": {
   "added": "2026-11-29",
@@ -21111,44 +20943,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Emerging synthetic biology toolkits to control gene expression and provide therapeutic avenues in cardiovascular disease"
- },
- "doi:10.1080/13645706.2026.2767579": {
-  "added": "2026-11-25",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1080/13645706.2026.2767579",
-   "openalex": "W7237631727"
-  },
-  "key": "doi:10.1080/13645706.2026.2767579",
-  "peer_reviewed": true,
-  "primary": "foundation-models",
-  "published": "2026-11-22",
-  "related": [
-   "self-supervised-learning",
-   "vision-transformers",
-   "supervised-learning"
-  ],
-  "score": 12.94,
-  "seen": 1,
-  "source": "openalex",
-  "title": "AI foundation models for pathology and how to use them"
- },
- "doi:10.1080/13658816.2026.2756583": {
-  "added": "2026-11-28",
-  "cited": 1,
-  "ids": {
-   "doi": "10.1080/13658816.2026.2756583",
-   "openalex": "W7239911108"
-  },
-  "key": "doi:10.1080/13658816.2026.2756583",
-  "peer_reviewed": true,
-  "primary": "large-language-models",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 14.88,
-  "seen": 1,
-  "source": "openalex",
-  "title": "GeoProbe: layer-wise probing of core geospatial concepts in large language models"
  },
  "doi:10.1080/13682199.2026.2747135": {
   "added": "2026-11-09",
@@ -21711,23 +21505,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "When SCADA and automation systems meet pairings: a novel cryptographic security enhancement for OPC UA"
- },
- "doi:10.1080/21650020.2026.2692224": {
-  "added": "2026-11-20",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1080/21650020.2026.2692224",
-   "openalex": "W7234708453"
-  },
-  "key": "doi:10.1080/21650020.2026.2692224",
-  "peer_reviewed": true,
-  "primary": "electric-vehicles",
-  "published": "2026-11-17",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Understanding electric vehicle adoption and maintenance experiences in Ghana: insights from users and technicians"
  },
  "doi:10.1080/21681015.2026.2756328": {
   "added": "2026-11-08",
@@ -23709,23 +23486,6 @@
   "source": "openalex",
   "title": "Brain-computer interfaces and collaborative intelligence"
  },
- "doi:10.1093/nsr/nwag737": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1093/nsr/nwag737",
-   "openalex": "W7240023917"
-  },
-  "key": "doi:10.1093/nsr/nwag737",
-  "peer_reviewed": true,
-  "primary": "sustainable-solvents",
-  "published": "2026-11-26",
-  "related": [],
-  "score": 12.82,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Tailorable deep eutectic solvents for sustainable lignocellulose refining: from platform design to value-added products"
- },
  "doi:10.1093/plphys/kiag876": {
   "added": "2026-11-23",
   "cited": 0,
@@ -23761,23 +23521,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Transcutaneous auricular vagus nerve stimulation for fibromyalgia: a systematic review and meta-analysis"
- },
- "doi:10.1094/phyto-08-26-0252-r": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1094/phyto-08-26-0252-r",
-   "openalex": "W7240219472"
-  },
-  "key": "doi:10.1094/phyto-08-26-0252-r",
-  "peer_reviewed": true,
-  "primary": "genome-wide-association-studies",
-  "published": "2026-11-26",
-  "related": [],
-  "score": 12.88,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Genome-Wide Association Study Identifies Novel Loci Exhibiting Additive Resistance to Wheat Streak Mosaic Virus in Soft Winter Wheat"
  },
  "doi:10.1096/fj.202603496r": {
   "added": "2026-11-27",
@@ -25710,6 +25453,77 @@
   "source": "openalex",
   "title": "Geochemistry of Rare Earth Elements and Isotopic Composition (δ13C, δ18O) of Manganese Ores of the Nikopol Manganese Ore Basin (Eastern Paratethys). Communicati"
  },
+ "doi:10.1134/s1052618826700342": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1134/s1052618826700342",
+   "openalex": "W7240528623"
+  },
+  "key": "doi:10.1134/s1052618826700342",
+  "peer_reviewed": true,
+  "primary": "industrial-robots",
+  "published": "2026-11-28",
+  "related": [
+   "tactile-sensors",
+   "adaptive-control"
+  ],
+  "score": 8.7,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Application of Modern Approaches in the Field of Sensorics of Industrial Robot Manipulators: System Design"
+ },
+ "doi:10.1134/s1052618826700391": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1134/s1052618826700391",
+   "openalex": "W7240535353"
+  },
+  "key": "doi:10.1134/s1052618826700391",
+  "peer_reviewed": true,
+  "primary": "industry-4-0",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.6,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Parameters and Criteria of Production Systems’ Efficiency: Evolution of Approaches and Goals in the Context of Industry 4.0"
+ },
+ "doi:10.1134/s1052618826700482": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1134/s1052618826700482",
+   "openalex": "W7240543019"
+  },
+  "key": "doi:10.1134/s1052618826700482",
+  "peer_reviewed": true,
+  "primary": "industry-4-0",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.6,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Technological Complex for Assessing the Efficiency of Production Systems: Data, Technology, and Visualization in the Era of Industry 4.0"
+ },
+ "doi:10.1134/s1052618826700494": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1134/s1052618826700494",
+   "openalex": "W7240532067"
+  },
+  "key": "doi:10.1134/s1052618826700494",
+  "peer_reviewed": true,
+  "primary": "passive-safety-systems",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 9.08,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Structural Analysis of Technologies and Technical Solutions of Passive Safety Systems for Vehicles Based on the Morphological Approach"
+ },
  "doi:10.1134/s1063779626702023": {
   "added": "2026-11-22",
   "cited": 0,
@@ -25898,6 +25712,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Using the Mach–Sciama theory of gravitation to study dark-sector interactions and the cosmic coincidence problem"
+ },
+ "doi:10.1142/s0129183127501865": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1142/s0129183127501865",
+   "openalex": "W7228825712"
+  },
+  "key": "doi:10.1142/s0129183127501865",
+  "peer_reviewed": true,
+  "primary": "model-predictive-control",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.78,
+  "seen": 1,
+  "source": "openalex",
+  "title": "AMPC: Adaptive model predictive control for connected automated vehicles to improve stability and sustainability in mixed platoons"
  },
  "doi:10.1142/s0217732326502913": {
   "added": "2026-11-16",
@@ -26096,7 +25927,7 @@
   "published": "2026-11-12",
   "related": [],
   "score": 9.78,
-  "seen": 1,
+  "seen": 2,
   "source": "openalex",
   "title": "Nonlinear vibration of the cable-stayed shallow arch subjected to a repeatedly moving harmonic load: dynamic modeling and one-to-one internal resonance"
  },
@@ -27279,6 +27110,23 @@
   "source": "openalex",
   "title": "Development and characterization of coconut shell-derived carboxymethyl cellulose and nanocellulose as potential proton-conducting polymer electrolytes"
  },
+ "doi:10.1177/09544054261509312": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1177/09544054261509312",
+   "openalex": "W7240565866"
+  },
+  "key": "doi:10.1177/09544054261509312",
+  "peer_reviewed": true,
+  "primary": "machine-tools",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 10.3,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Deformation-information neural network modeling of machine-tool spindle thermal error considering thermal hysteresis"
+ },
  "doi:10.1177/09544062261501215": {
   "added": "2026-11-08",
   "cited": 0,
@@ -27352,23 +27200,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Cost-aware adaptive energy management system with frequency decoupling for fuel cell hybrid electric vehicles"
- },
- "doi:10.1177/09544070261506192": {
-  "added": "2026-11-30",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1177/09544070261506192",
-   "openalex": "W4416694729"
-  },
-  "key": "doi:10.1177/09544070261506192",
-  "peer_reviewed": true,
-  "primary": "hybrid-electric-vehicles",
-  "published": "2026-11-27",
-  "related": [],
-  "score": 13.04,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Data-driven-based power coordination control method for heavy-duty series hybrid electric vehicles"
  },
  "doi:10.1177/09544070261508287": {
   "added": "2026-11-26",
@@ -28103,6 +27934,23 @@
   "source": "openalex",
   "title": "The diagnostic potential of platelet-derived long non-coding RNAs in breast cancer"
  },
+ "doi:10.1186/s12886-026-05582-2": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1186/s12886-026-05582-2",
+   "openalex": "W7240560371"
+  },
+  "key": "doi:10.1186/s12886-026-05582-2",
+  "peer_reviewed": true,
+  "primary": "optical-coherence-tomography",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.6,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Microscope-integrated intraoperative optical coherence tomography in retinal detachment surgery: a systematic review with narrative synthesis"
+ },
  "doi:10.1186/s12909-026-10723-8": {
   "added": "2026-11-10",
   "cited": 0,
@@ -28204,6 +28052,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "Multidimensional characterization of cardiovascular multimorbidity using a topological data analysis framework"
+ },
+ "doi:10.1186/s12912-026-05717-2": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1186/s12912-026-05717-2",
+   "openalex": "W7240538197"
+  },
+  "key": "doi:10.1186/s12912-026-05717-2",
+  "peer_reviewed": true,
+  "primary": "radiation-protection",
+  "published": "2026-11-28",
+  "related": [
+   "computed-tomography"
+  ],
+  "score": 7.95,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Knowledge, attitudes, and practices of nurses regarding radiation protection across ionizing radiation environments: a multicentre cross-sectional study in Saud"
  },
  "doi:10.1186/s12919-026-00411-2": {
   "added": "2026-11-12",
@@ -28313,23 +28180,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Discovery and functional optimization of a fully human VH domain-based anti-FAP CAR-T cell therapy with enhanced persistence and safety"
- },
- "doi:10.1186/s12967-026-09267-8": {
-  "added": "2026-11-24",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1186/s12967-026-09267-8",
-   "openalex": "W7237343539"
-  },
-  "key": "doi:10.1186/s12967-026-09267-8",
-  "peer_reviewed": true,
-  "primary": "dna-methylation",
-  "published": "2026-11-21",
-  "related": [],
-  "score": 12.86,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Longitudinal association of epigenome-wide DNA methylation and triglyceride glucose (TyG) index: an 11-year twin study"
  },
  "doi:10.1186/s12984-026-02208-y": {
   "added": "2026-11-08",
@@ -28534,6 +28384,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Low-dose radiation therapy for refractory hand osteoarthritis: a case report"
+ },
+ "doi:10.1186/s13287-026-05316-7": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.1186/s13287-026-05316-7",
+   "openalex": "W7240563281"
+  },
+  "key": "doi:10.1186/s13287-026-05316-7",
+  "peer_reviewed": true,
+  "primary": "stem-cell-biology",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 8.5,
+  "seen": 1,
+  "source": "openalex",
+  "title": "ESCs vs iPSCs: a safety perspective for cellular therapies"
  },
  "doi:10.1186/s13561-026-00866-1": {
   "added": "2026-11-08",
@@ -29482,23 +29349,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Self-Guided Wiener Deconvolution for Annular-PSF Coded Aperture Imaging"
- },
- "doi:10.1364/ao.614979": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "doi": "10.1364/ao.614979",
-   "openalex": "W7225292544"
-  },
-  "key": "doi:10.1364/ao.614979",
-  "peer_reviewed": true,
-  "primary": "semiconductor-lasers",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 12.81,
-  "seen": 1,
-  "source": "openalex",
-  "title": "High-density multi-chip spatial beam combining and fiber coupling system for 638 nm double-ridge semiconductor lasers"
  },
  "doi:10.1364/ao.614984": {
   "added": "2026-11-22",
@@ -31035,23 +30885,6 @@
   "source": "openalex",
   "title": "AI-POWERED ARECANUT PLANT DISEASE DIAGNOSIS AND KANNADA LANGUAGE CHATBOT FOR PRECISION AGRICULTURE"
  },
- "doi:10.17148/ijarcce.2026.1511156": {
-  "added": "2026-11-21",
-  "cited": 0,
-  "ids": {
-   "doi": "10.17148/ijarcce.2026.1511156",
-   "openalex": "W7236411695"
-  },
-  "key": "doi:10.17148/ijarcce.2026.1511156",
-  "peer_reviewed": true,
-  "primary": "retrieval-augmented-generation",
-  "published": "2026-11-18",
-  "related": [],
-  "score": 16.05,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Smart Answer Sheet Analysis and Personalized Feedback Using Retrieval-Augmented Generation"
- },
  "doi:10.17148/ijarcce.2026.1511238": {
   "added": "2026-11-30",
   "cited": 0,
@@ -31445,6 +31278,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Design of a Chaos-based Cryptosystem for the Security of Sensed Data Transmission with Message Queuing Telemetry Transport-Based Industrial Internet of Things"
+ },
+ "doi:10.18502/ijm.v18i6.23309": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.18502/ijm.v18i6.23309",
+   "openalex": "W7240533514"
+  },
+  "key": "doi:10.18502/ijm.v18i6.23309",
+  "peer_reviewed": true,
+  "primary": "point-of-care-diagnostics",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 8.34,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Detection of carbapenemases in Gram-negative bacilli using in-vitro lateral flow multiplexed assay: a way forward in antimicrobial resistance"
  },
  "doi:10.18502/kss.v11i9.22034": {
   "added": "2026-11-19",
@@ -31896,25 +31746,6 @@
   "source": "openalex",
   "title": "Data Mining Public Health Social Media User Engagement Trends and Future Directions: A Systematic Literature Review"
  },
- "doi:10.20965/jaciii.2026.p1744": {
-  "added": "2026-11-23",
-  "cited": 0,
-  "ids": {
-   "doi": "10.20965/jaciii.2026.p1744",
-   "openalex": "W7236600200"
-  },
-  "key": "doi:10.20965/jaciii.2026.p1744",
-  "peer_reviewed": true,
-  "primary": "anomaly-detection",
-  "published": "2026-11-20",
-  "related": [
-   "contrastive-learning"
-  ],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Anomaly Detection in Time Series with Enhanced Privacy Using Self-Supervised Contrastive Learning"
- },
  "doi:10.20965/jaciii.2026.p1941": {
   "added": "2026-11-23",
   "cited": 0,
@@ -31948,6 +31779,44 @@
   "seen": 1,
   "source": "openalex",
   "title": "Frequency Characteristics of High-Voltage Power Semiconductor Gate Drive Circuit Using Resonant Inductive Wireless Power Transfer"
+ },
+ "doi:10.20998/2078-6840.2026.1.03": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.20998/2078-6840.2026.1.03",
+   "openalex": "W7238874320"
+  },
+  "key": "doi:10.20998/2078-6840.2026.1.03",
+  "peer_reviewed": true,
+  "primary": "internal-combustion-engines",
+  "published": "2026-11-21",
+  "related": [
+   "energy-efficiency"
+  ],
+  "score": 14.15,
+  "seen": 1,
+  "source": "openalex",
+  "title": "IMPROVING VEHICLE ENERGY EFFICIENCY BY DEACTIVATING SOME CYLINDERS OF AN INTERNAL COMBUSTION ENGINE DURING STEADY-STATE DRIVING"
+ },
+ "doi:10.20998/2078-6840.2026.1.13": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.20998/2078-6840.2026.1.13",
+   "openalex": "W7238743951"
+  },
+  "key": "doi:10.20998/2078-6840.2026.1.13",
+  "peer_reviewed": true,
+  "primary": "agricultural-robots",
+  "published": "2026-11-21",
+  "related": [
+   "vehicle-dynamics"
+  ],
+  "score": 8.7,
+  "seen": 1,
+  "source": "openalex",
+  "title": "ANALYSIS OF THE INFLUENCE GEOMETRIC PARAMETERS THE TRACKED DRIVE ON THE MANOEUVRABILITY OF THE AUTONOMOUS AGRICULTURAL ROBOT AGBOT 5.115T2"
  },
  "doi:10.21015/vtse.v14i4.2627": {
   "added": "2026-11-28",
@@ -32087,6 +31956,23 @@
   "source": "openalex",
   "title": "Computational Approaches to Photovoltaic Module Energy Generation: A Review"
  },
+ "doi:10.21275/sr261124234643": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.21275/sr261124234643",
+   "openalex": "W7240549187"
+  },
+  "key": "doi:10.21275/sr261124234643",
+  "peer_reviewed": true,
+  "primary": "digital-forensics",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 10.7,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Evaluating the Effectiveness of Maturity Models in Digital Forensics"
+ },
  "doi:10.21294/1814-4861-2026-25-5-115-127": {
   "added": "2026-11-26",
   "cited": 0,
@@ -32174,22 +32060,22 @@
   "source": "openalex",
   "title": "BUILDING INFORMATION MODELING AND EXTENDED REALITY FOR DESIGN VALIDATION, COORDINATION, AND AUTOMATED QUANTITY TAKEOFF"
  },
- "doi:10.21608/ejchem.2026.530928.13988": {
-  "added": "2026-11-25",
+ "doi:10.21608/huje.2026.487465.1031": {
+  "added": "2026-12-01",
   "cited": 0,
   "ids": {
-   "doi": "10.21608/ejchem.2026.530928.13988",
-   "openalex": "W7238823198"
+   "doi": "10.21608/huje.2026.487465.1031",
+   "openalex": "W7240551510"
   },
-  "key": "doi:10.21608/ejchem.2026.530928.13988",
+  "key": "doi:10.21608/huje.2026.487465.1031",
   "peer_reviewed": true,
-  "primary": "wastewater-treatment",
-  "published": "2026-11-15",
+  "primary": "multi-robot-path-planning",
+  "published": "2026-11-28",
   "related": [],
-  "score": 12.9,
+  "score": 14.1,
   "seen": 1,
   "source": "openalex",
-  "title": "Removal and Inactivation of Enteric Viruses in a Compact Wastewater Treatment System: Assessment of Viral Genomes and Infectious Units"
+  "title": "Fog-Based Multi-Robot Path Planning in Route-Oriented Environments: A Comprehensive Review"
  },
  "doi:10.21608/jer.2026.539237.1215": {
   "added": "2026-11-28",
@@ -32489,23 +32375,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "From Decision Support to Delegated Clinical Action: Governing the Autonomy Gradient of AI-Driven Clinical Decision Support Systems"
- },
- "doi:10.2196/85809": {
-  "added": "2026-11-15",
-  "cited": 0,
-  "ids": {
-   "doi": "10.2196/85809",
-   "openalex": "W7225910184"
-  },
-  "key": "doi:10.2196/85809",
-  "peer_reviewed": true,
-  "primary": "mobile-health",
-  "published": "2026-11-12",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Mobile Health Apps for Individuals Who Are Blind or Have Low Vision: Systematic Review of Evidence, Accessibility, and App Quality"
  },
  "doi:10.2196/87424": {
   "added": "2026-11-23",
@@ -32960,23 +32829,6 @@
   "source": "openalex",
   "title": "KLASIFIKASI KASUS GIZI BALITA PADA DATA AGREGAT DENGAN NAIVE BAYES BERBASIS PARTICLE SWARM OPTIMIZATION"
  },
- "doi:10.24425/aee.2027.8065": {
-  "added": "2026-11-15",
-  "cited": 0,
-  "ids": {
-   "doi": "10.24425/aee.2027.8065",
-   "openalex": "W7225902899"
-  },
-  "key": "doi:10.24425/aee.2027.8065",
-  "peer_reviewed": true,
-  "primary": "hybrid-electric-vehicles",
-  "published": "2026-11-12",
-  "related": [],
-  "score": 13.04,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Adaptive generator-torque-driven energy management with state-of-charge regulation for power-split hybrid electric vehicles"
- },
  "doi:10.2460/ajvr.26.07.0326": {
   "added": "2026-11-20",
   "cited": 0,
@@ -33097,6 +32949,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "In-Flight Performance of Psyche’s Integrated Solar Power and Electric Propulsion Systems"
+ },
+ "doi:10.2514/1.b40484": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.2514/1.b40484",
+   "openalex": "W7240559820"
+  },
+  "key": "doi:10.2514/1.b40484",
+  "peer_reviewed": true,
+  "primary": "rotating-detonation-engines",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.6,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Swirl Injector Effects on Rotating Detonation Engine Operating Modes and Thrust Performance"
  },
  "doi:10.2514/1.d0597": {
   "added": "2026-11-12",
@@ -33293,6 +33162,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "Tris(pyrazolyl) borate ligands in coordination chemistry: Structure, reactivity and emerging applications"
+ },
+ "doi:10.25259/ajc_760_2026": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.25259/ajc_760_2026",
+   "openalex": "W7240562982"
+  },
+  "key": "doi:10.25259/ajc_760_2026",
+  "peer_reviewed": true,
+  "primary": "molecular-dynamics-simulation",
+  "published": "2026-11-28",
+  "related": [
+   "molecular-docking"
+  ],
+  "score": 9.08,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Computational discovery of natural inhibitors against MTHFD1 for viral pneumonia treatment: Mendelian randomization, machine learning, molecular docking, molecu"
  },
  "doi:10.25259/gjcsro_40_2026": {
   "added": "2026-11-21",
@@ -33492,23 +33380,6 @@
   "source": "openalex",
   "title": "Predictive estimation of tire-road friction for autonomous driving via vision-dynamics collaborative fusion"
  },
- "doi:10.26689/jcnr.v10i10.16307": {
-  "added": "2026-11-28",
-  "cited": 0,
-  "ids": {
-   "doi": "10.26689/jcnr.v10i10.16307",
-   "openalex": "W7240072166"
-  },
-  "key": "doi:10.26689/jcnr.v10i10.16307",
-  "peer_reviewed": true,
-  "primary": "mobile-health",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Mobile Health in the Self-Management of Patients with Lung Cancer: A Scoping Review"
- },
  "doi:10.26782/jmcms.2026.11.00001": {
   "added": "2026-11-30",
   "cited": 0,
@@ -33597,23 +33468,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Uncovering kinetics of nitro-nitrito photoisomerization in [Co(NH3)5NO2]BrNO3 via time-resolved single-crystal X-ray diffraction"
- },
- "doi:10.26907/2541-7738.2026.5.150-165": {
-  "added": "2026-11-23",
-  "cited": 0,
-  "ids": {
-   "doi": "10.26907/2541-7738.2026.5.150-165",
-   "openalex": "W7235373230"
-  },
-  "key": "doi:10.26907/2541-7738.2026.5.150-165",
-  "peer_reviewed": true,
-  "primary": "wastewater-treatment",
-  "published": "2026-11-13",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Legal requirements for providing sites with decentralized wastewater treatment services"
  },
  "doi:10.28919/afpt/10253": {
   "added": "2026-11-16",
@@ -33874,6 +33728,23 @@
   "source": "openalex",
   "title": "METHOD TO SELECT AN INDUSTRIAL ROBOT FOR DRILLING"
  },
+ "doi:10.3103/s1068335626601688": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3103/s1068335626601688",
+   "openalex": "W7240541064"
+  },
+  "key": "doi:10.3103/s1068335626601688",
+  "peer_reviewed": true,
+  "primary": "fiber-optic-sensors",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 15.8,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Distributed Fiber-Optic Sensors Measuring Physical Parameters and Their Applications"
+ },
  "doi:10.3103/s1068371226701622": {
   "added": "2026-11-30",
   "cited": 0,
@@ -33926,6 +33797,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "A Robust Decision-Support Framework for Innovative Substitution Box Selection in Modern Block Ciphers"
+ },
+ "doi:10.31181/sems412026101": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.31181/sems412026101",
+   "openalex": "W7240566376"
+  },
+  "key": "doi:10.31181/sems412026101",
+  "peer_reviewed": true,
+  "primary": "wireless-sensor-networks",
+  "published": "2026-11-28",
+  "related": [
+   "temporal-difference-learning"
+  ],
+  "score": 16.44,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Adaptive Cluster Head Selection in Wireless Sensor Networks using Hybrid K-Medoids, Fuzzy TOPSIS and Q-Learning under Uncertainty"
  },
  "doi:10.31258/jbchees.7.2.101-121": {
   "added": "2026-11-25",
@@ -34105,6 +33995,45 @@
   "seen": 1,
   "source": "openalex",
   "title": "Agentic AI Framework Using Retrieval Augmented Generation for Intelligent Academic Question Answering in Higher Education"
+ },
+ "doi:10.32520/stmsi.v15i11.6941": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.32520/stmsi.v15i11.6941",
+   "openalex": "W7239722617"
+  },
+  "key": "doi:10.32520/stmsi.v15i11.6941",
+  "peer_reviewed": true,
+  "primary": "content-based-filtering",
+  "published": "2026-11-21",
+  "related": [],
+  "score": 15.2,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Implementation of Content-based Filtering in a Shoe Cleaning Service Recommendation System in Klaten Regency"
+ },
+ "doi:10.32603/1993-8985-2026-29-5-41-58": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.32603/1993-8985-2026-29-5-41-58",
+   "openalex": "W7241643405"
+  },
+  "key": "doi:10.32603/1993-8985-2026-29-5-41-58",
+  "peer_reviewed": true,
+  "primary": "fading-channels",
+  "published": "2026-11-28",
+  "related": [
+   "space-time-coding",
+   "electrical-and-electronic-engineering",
+   "wave-propagation",
+   "signal-processing"
+  ],
+  "score": 7.9,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Noncoherent Detection in Fast Rayleigh Fading Channels"
  },
  "doi:10.32628/ijsrst1313261": {
   "added": "2026-11-19",
@@ -34337,23 +34266,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Reconnaissance Litho-structural Study of the Anka Area, Northwestern Nigeria: Implications for Mineral Exploration"
- },
- "doi:10.33003/fjs-2026-1023-6541": {
-  "added": "2026-11-19",
-  "cited": 0,
-  "ids": {
-   "doi": "10.33003/fjs-2026-1023-6541",
-   "openalex": "W7234164637"
-  },
-  "key": "doi:10.33003/fjs-2026-1023-6541",
-  "peer_reviewed": true,
-  "primary": "dye-sensitized-solar-cells",
-  "published": "2026-11-16",
-  "related": [],
-  "score": 16.07,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Fabrication and Photovoltaic Performance of Dye-sensitized Solar Cells Using Cornstalk-Derived Carbon/TiO2 Composite Photoanodes"
  },
  "doi:10.33003/fjs-2026-1024si-6456": {
   "added": "2026-11-29",
@@ -36696,25 +36608,22 @@
   "source": "openalex",
   "title": "Enhancing the Environmental Sustainability of Agroecosystems Under Long-Term No-Till Management in the Ordinary Chernozems of Northern Kazakhstan"
  },
- "doi:10.3390/agronomy16222332": {
-  "added": "2026-11-21",
+ "doi:10.3390/agronomy16232359": {
+  "added": "2026-12-01",
   "cited": 0,
   "ids": {
-   "doi": "10.3390/agronomy16222332",
-   "openalex": "W7236424137"
+   "doi": "10.3390/agronomy16232359",
+   "openalex": "W7238725996"
   },
-  "key": "doi:10.3390/agronomy16222332",
+  "key": "doi:10.3390/agronomy16232359",
   "peer_reviewed": true,
-  "primary": "remote-sensing",
-  "published": "2026-11-18",
-  "related": [
-   "data-assimilation",
-   "artificial-intelligence"
-  ],
-  "score": 13.1,
+  "primary": "model-predictive-control",
+  "published": "2026-11-21",
+  "related": [],
+  "score": 13.78,
   "seen": 1,
   "source": "openalex",
-  "title": "From Remote Sensing to Smart Agricultural Decision-Making: A Systematic Review of Artificial Intelligence, Crop Models and Data Assimilation"
+  "title": "Path Tracking Control of a Rice Transplanter in Paddy Fields Using Online Steering-Delay Estimation and Model Predictive Control"
  },
  "doi:10.3390/agronomy16232368": {
   "added": "2026-11-26",
@@ -36732,23 +36641,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Genome-Wide Association Study-Based Identification of Candidate Avirulence Genes in Puccinia striiformis f. sp. tritici"
- },
- "doi:10.3390/agronomy16232399": {
-  "added": "2026-11-30",
-  "cited": 0,
-  "ids": {
-   "doi": "10.3390/agronomy16232399",
-   "openalex": "W7240268428"
-  },
-  "key": "doi:10.3390/agronomy16232399",
-  "peer_reviewed": true,
-  "primary": "remote-sensing",
-  "published": "2026-11-27",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Wheat Lodging Risk Prediction Based on Remote Sensing Time-Series Fitting"
  },
  "doi:10.3390/ai7110485": {
   "added": "2026-11-16",
@@ -36981,23 +36873,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Maintaining Coordination in Multi-Agent Reinforcement Learning Under Pairwise Asynchronous Link Failures Through Cached-Message Reuse"
- },
- "doi:10.3390/app162111045": {
-  "added": "2026-11-11",
-  "cited": 0,
-  "ids": {
-   "doi": "10.3390/app162111045",
-   "openalex": "W7225626476"
-  },
-  "key": "doi:10.3390/app162111045",
-  "peer_reviewed": true,
-  "primary": "shape-memory-alloys",
-  "published": "2026-11-08",
-  "related": [],
-  "score": 13.05,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Review of NiTi Shape Memory Alloy Applications in Robotics"
  },
  "doi:10.3390/app162211127": {
   "added": "2026-11-13",
@@ -37323,6 +37198,45 @@
   "source": "openalex",
   "title": "Energy Harvesting Using a Short Chain of Elastically Coupled Masses"
  },
+ "doi:10.3390/app162311559": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/app162311559",
+   "openalex": "W7238859773"
+  },
+  "key": "doi:10.3390/app162311559",
+  "peer_reviewed": true,
+  "primary": "feature-attribution-methods",
+  "published": "2026-11-21",
+  "related": [
+   "feedforward-neural-networks"
+  ],
+  "score": 7.98,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Vision Mamba, ViT and ResNet–Mamba Hybrids for Marble Texture Classification: A Controlled Multi-Seed Comparison with MLP and KAN Heads, Soft-Voting Ensembles a"
+ },
+ "doi:10.3390/app162311563": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/app162311563",
+   "openalex": "W7238776281"
+  },
+  "key": "doi:10.3390/app162311563",
+  "peer_reviewed": true,
+  "primary": "on-device-machine-learning",
+  "published": "2026-11-21",
+  "related": [
+   "large-language-models",
+   "risc-architectures"
+  ],
+  "score": 12.46,
+  "seen": 1,
+  "source": "openalex",
+  "title": "TinyML on Surface Electromyography: A Systematic Review of On-Device Machine Learning, Hardware, and the Deployment Reality Gap"
+ },
  "doi:10.3390/app162311655": {
   "added": "2026-11-27",
   "cited": 0,
@@ -37463,23 +37377,6 @@
   "source": "openalex",
   "title": "A Hybrid Markov–Simulation Approach for the Design of Flexible Multi-Product Manufacturing Systems"
  },
- "doi:10.3390/asi9120250": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.3390/asi9120250",
-   "openalex": "W7240056476"
-  },
-  "key": "doi:10.3390/asi9120250",
-  "peer_reviewed": true,
-  "primary": "sentiment-analysis",
-  "published": "2026-11-26",
-  "related": [],
-  "score": 12.94,
-  "seen": 1,
-  "source": "openalex",
-  "title": "MLD-FER: Multimodal Label Distribution-Guided Fusion and Expert Routing for Multimodal Sentiment Analysis"
- },
  "doi:10.3390/asi9120256": {
   "added": "2026-11-30",
   "cited": 0,
@@ -37564,25 +37461,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Weather-Aware Neuro-Fuzzy Model Predictive Control for Outdoor Microalgae Raceways"
- },
- "doi:10.3390/bioengineering13111312": {
-  "added": "2026-11-08",
-  "cited": 1,
-  "ids": {
-   "doi": "10.3390/bioengineering13111312",
-   "openalex": "W7169879757"
-  },
-  "key": "doi:10.3390/bioengineering13111312",
-  "peer_reviewed": true,
-  "primary": "continual-learning",
-  "published": "2026-11-05",
-  "related": [
-   "foundation-models"
-  ],
-  "score": 12.02,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Continual Learning in Medical Imaging: A Systematic Review of Methods, Applications, and Clinical Translation"
  },
  "doi:10.3390/bioengineering13111343": {
   "added": "2026-11-14",
@@ -38506,6 +38384,40 @@
   "source": "openalex",
   "title": "Line-of-Sight Tracking Guidance and Control for the Strapdown-Guided Fixed-Wing UAV"
  },
+ "doi:10.3390/drones10120874": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/drones10120874",
+   "openalex": "W7238875169"
+  },
+  "key": "doi:10.3390/drones10120874",
+  "peer_reviewed": true,
+  "primary": "multirotor-uavs",
+  "published": "2026-11-21",
+  "related": [],
+  "score": 7.64,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Physics-Based Comparative Sizing of Multirotor UAV Configurations for Under-Canopy Surveying Missions"
+ },
+ "doi:10.3390/drones10120875": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/drones10120875",
+   "openalex": "W7238733039"
+  },
+  "key": "doi:10.3390/drones10120875",
+  "peer_reviewed": true,
+  "primary": "multi-agent-reinforcement-learning",
+  "published": "2026-11-21",
+  "related": [],
+  "score": 17.1,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Structured Cross-Domain Multi-Agent Reinforcement Learning for Heterogeneous UAV–USV Cooperative Navigation"
+ },
  "doi:10.3390/drones10120876": {
   "added": "2026-11-25",
   "cited": 0,
@@ -38959,6 +38871,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "Feasibility Recovery for Fixed-Horizon Multi-UAV Cooperative Flight Trajectory Optimization in High-Conflict Regions"
+ },
+ "doi:10.3390/electronics15235444": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/electronics15235444",
+   "openalex": "W7238774601"
+  },
+  "key": "doi:10.3390/electronics15235444",
+  "peer_reviewed": true,
+  "primary": "energy-storage",
+  "published": "2026-11-21",
+  "related": [
+   "storage-systems"
+  ],
+  "score": 13.3,
+  "seen": 1,
+  "source": "openalex",
+  "title": "A Review of the Energy Storage Systems’ Role in Improving the Reliability of Wind-Integrated Power Systems"
  },
  "doi:10.3390/electronics15235512": {
   "added": "2026-11-28",
@@ -39450,6 +39381,23 @@
   "source": "openalex",
   "title": "Vertical-Axis Versus Horizontal-Axis Wind Turbines: A Comparative Analysis of Aerodynamic Forces, Torque, and Power Under Common Reference Conditions"
  },
+ "doi:10.3390/en19235650": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/en19235650",
+   "openalex": "W7238843209"
+  },
+  "key": "doi:10.3390/en19235650",
+  "peer_reviewed": true,
+  "primary": "multi-agent-reinforcement-learning",
+  "published": "2026-11-21",
+  "related": [],
+  "score": 17.1,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Experimental Implementation of Cooperative Multi-Agent Reinforcement Learning for Industrial Robotic Manipulation: Actuator Effort and Energy-Saving Potential"
+ },
  "doi:10.3390/en19235668": {
   "added": "2026-11-26",
   "cited": 0,
@@ -39888,23 +39836,6 @@
   "source": "openalex",
   "title": "Long-Read and Direct RNA Sequencing Illuminate Post-Transcriptional Regulation in Cell Signaling and Disease Mechanisms"
  },
- "doi:10.3390/genes17121530": {
-  "added": "2026-11-30",
-  "cited": 0,
-  "ids": {
-   "doi": "10.3390/genes17121530",
-   "openalex": "W7240245125"
-  },
-  "key": "doi:10.3390/genes17121530",
-  "peer_reviewed": true,
-  "primary": "genome-wide-association-studies",
-  "published": "2026-11-27",
-  "related": [],
-  "score": 12.88,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Brachiocephalic Trunk Length on Population-Based MRI: Genome-Wide Association Study and Significance for Personalized Medicine"
- },
  "doi:10.3390/geriatrics11060166": {
   "added": "2026-11-15",
   "cited": 0,
@@ -40269,6 +40200,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "Structural Health Monitoring of Port Rail-Mounted Gantry Cranes via Wavelet and Machine Learning-Based Algorithms"
+ },
+ "doi:10.3390/iot7040102": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/iot7040102",
+   "openalex": "W7238762391"
+  },
+  "key": "doi:10.3390/iot7040102",
+  "peer_reviewed": true,
+  "primary": "industrial-internet-of-things",
+  "published": "2026-11-21",
+  "related": [
+   "anomaly-detection"
+  ],
+  "score": 17.1,
+  "seen": 1,
+  "source": "openalex",
+  "title": "DDS-Based Real-Time Anomaly Detection Framework for Industrial Internet of Things"
  },
  "doi:10.3390/iot7040103": {
   "added": "2026-11-26",
@@ -40830,23 +40780,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Numerical Simulation of Flow and Heat Transfer Characteristics of Staggered Circular Finned-Tube Air-Cooled Heat Exchanger"
- },
- "doi:10.3390/jne7040068": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "doi": "10.3390/jne7040068",
-   "openalex": "W7239381899"
-  },
-  "key": "doi:10.3390/jne7040068",
-  "peer_reviewed": true,
-  "primary": "thermal-engineering",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 12.94,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Numerical and Experimental Investigations of Heat Transfer and Pressure Drop for Twisted-Tube Heat Exchangers"
  },
  "doi:10.3390/jsan15060087": {
   "added": "2026-11-08",
@@ -41626,6 +41559,23 @@
   "source": "openalex",
   "title": "The Future of Allogeneic NK Cell Therapy in Adoptive Cancer Immunotherapy"
  },
+ "doi:10.3390/membranes16120396": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/membranes16120396",
+   "openalex": "W7238734445"
+  },
+  "key": "doi:10.3390/membranes16120396",
+  "peer_reviewed": true,
+  "primary": "capacitive-deionization",
+  "published": "2026-11-21",
+  "related": [],
+  "score": 7.64,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Feasibility and Ecological Limits of Mangrove-Derived Carbon Electrodes for Capacitive Deionization of Brackish Water: A Critical Perspective on the Evidence an"
+ },
  "doi:10.3390/met16111236": {
   "added": "2026-11-13",
   "cited": 0,
@@ -41825,6 +41775,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "Resilient MEMS IMU/GNSS Integration Enhanced by Filtering-Collaborated Factor Graph Optimization Under Harsh Urban Canyon Scenario"
+ },
+ "doi:10.3390/mi17121380": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/mi17121380",
+   "openalex": "W7241676115"
+  },
+  "key": "doi:10.3390/mi17121380",
+  "peer_reviewed": true,
+  "primary": "tactile-sensors",
+  "published": "2026-11-28",
+  "related": [
+   "grasping"
+  ],
+  "score": 8.3,
+  "seen": 1,
+  "source": "openalex",
+  "title": "A Review of AI Intelligence Applications in Robotic Tactile Grasping: Micro/Nanostructured Tactile Sensors and Multimodal Grasping Strategies"
  },
  "doi:10.3390/microorganisms14112666": {
   "added": "2026-11-20",
@@ -42068,25 +42037,6 @@
   "source": "openalex",
   "title": "Paint-Selectable Polarity of Photothermoelectric Output in Half-Coated Single-Walled Carbon Nanotube Films"
  },
- "doi:10.3390/nano16231540": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.3390/nano16231540",
-   "openalex": "W7240044731"
-  },
-  "key": "doi:10.3390/nano16231540",
-  "peer_reviewed": true,
-  "primary": "quantum-dots",
-  "published": "2026-11-26",
-  "related": [
-   "light-emitting-diodes"
-  ],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Quantum-Dot Light-Emitting Diodes Toward Manufacturable Displays"
- },
  "doi:10.3390/nanoenergyadv6040036": {
   "added": "2026-11-08",
   "cited": 0,
@@ -42322,22 +42272,24 @@
   "source": "openalex",
   "title": "Compact Eight-Channel SOI WDM Demultiplexers Based on Cascaded Mach–Zehnder Interferometers with Adiabatic Y-Splitters"
  },
- "doi:10.3390/photonics13121098": {
-  "added": "2026-11-25",
+ "doi:10.3390/photonics13121095": {
+  "added": "2026-12-01",
   "cited": 0,
   "ids": {
-   "doi": "10.3390/photonics13121098",
-   "openalex": "W7238840805"
+   "doi": "10.3390/photonics13121095",
+   "openalex": "W7238746902"
   },
-  "key": "doi:10.3390/photonics13121098",
+  "key": "doi:10.3390/photonics13121095",
   "peer_reviewed": true,
-  "primary": "quantum-dots",
-  "published": "2026-11-22",
-  "related": [],
-  "score": 12.92,
+  "primary": "fiber-optic-sensors",
+  "published": "2026-11-21",
+  "related": [
+   "structural-health-monitoring"
+  ],
+  "score": 13.6,
   "seen": 1,
   "source": "openalex",
-  "title": "Recent Advances in Quantum Dots as Multifunctional Nanomaterials for Emerging Optoelectronic Applications"
+  "title": "Fiber-Optic Sensor Technologies for Concrete Structural Health Monitoring: Measurement Chains, Interrogation Approaches, and Research Trends"
  },
  "doi:10.3390/photonics13121113": {
   "added": "2026-11-28",
@@ -42460,23 +42412,6 @@
   "source": "openalex",
   "title": "Nutritional and Phytochemical Analysis of Lepidium sativum Seeds from Santa Maria Island: As a Functional Food and Nutraceutical Supplements"
  },
- "doi:10.3390/plants15233728": {
-  "added": "2026-11-30",
-  "cited": 0,
-  "ids": {
-   "doi": "10.3390/plants15233728",
-   "openalex": "W7240259506"
-  },
-  "key": "doi:10.3390/plants15233728",
-  "peer_reviewed": true,
-  "primary": "sustainable-solvents",
-  "published": "2026-11-27",
-  "related": [],
-  "score": 12.82,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Composition-Dependent Recovery of Rosmarinic Acid from Rosmarinus officinalis with Aqueous Choline Chloride–Lactic Acid Deep Eutectic Solvents"
- },
  "doi:10.3390/polym18212716": {
   "added": "2026-11-08",
   "cited": 0,
@@ -42549,23 +42484,6 @@
   "source": "openalex",
   "title": "Fabrication of Multi-Walled Carbon Nanotubes-Based Slippery Liquid-Infused Porous Surfaces with Efficient Anti-Icing and Photothermal De-Icing"
  },
- "doi:10.3390/polym18232986": {
-  "added": "2026-11-30",
-  "cited": 0,
-  "ids": {
-   "doi": "10.3390/polym18232986",
-   "openalex": "W7240212163"
-  },
-  "key": "doi:10.3390/polym18232986",
-  "peer_reviewed": true,
-  "primary": "additive-manufacturing",
-  "published": "2026-11-27",
-  "related": [],
-  "score": 12.9,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Poly(ethylene oxide), a Multipurpose Excipient for Pharmaceutical 3D Printing"
- },
  "doi:10.3390/pr14213539": {
   "added": "2026-11-08",
   "cited": 0,
@@ -42621,6 +42539,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Optimization of Urban DC Fast-Charging Location and Capacity Planning Using Real-World Data: A Structured Critical Review from an Industrial Engineering Perspec"
+ },
+ "doi:10.3390/pr14233842": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/pr14233842",
+   "openalex": "W7241607650"
+  },
+  "key": "doi:10.3390/pr14233842",
+  "peer_reviewed": true,
+  "primary": "membrane-separation",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 7.9,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Membrane Separation for Helium Recovery from Boil-Off Gas: Process Design and Aspen Plus HYSYS Simulation"
  },
  "doi:10.3390/purification2040018": {
   "added": "2026-11-16",
@@ -42998,6 +42933,23 @@
   "source": "openalex",
   "title": "A Lightweight Convolutional Neural Network for Environmental Sound Recognition Toward Smart Monitoring in Mountain Forest Parks"
  },
+ "doi:10.3390/s26237373": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/s26237373",
+   "openalex": "W7238860314"
+  },
+  "key": "doi:10.3390/s26237373",
+  "peer_reviewed": true,
+  "primary": "image-denoising",
+  "published": "2026-11-21",
+  "related": [],
+  "score": 8.54,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Star Image Denoising with Sector Supports and Radial-Angular Weighting"
+ },
  "doi:10.3390/s26237389": {
   "added": "2026-11-25",
   "cited": 0,
@@ -43363,6 +43315,23 @@
   "source": "openalex",
   "title": "A High–Mid–Low Triangular Echo State Network with Attention and Improved Beaver Behavior Optimizer for Photovoltaic Power Forecasting"
  },
+ "doi:10.3390/sym18121950": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/sym18121950",
+   "openalex": "W7238852404"
+  },
+  "key": "doi:10.3390/sym18121950",
+  "peer_reviewed": true,
+  "primary": "statistical-inference",
+  "published": "2026-11-21",
+  "related": [],
+  "score": 8.04,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Statistical Inference and Reliability Analysis for the Inverse Power Half-Logistic Distribution Under Adaptive Type-II Progressive Censoring with Engineering Ap"
+ },
  "doi:10.3390/sym18121967": {
   "added": "2026-11-27",
   "cited": 0,
@@ -43628,6 +43597,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "Structural Biology of LINE-1 ORF2p: Progress and Outlook"
+ },
+ "doi:10.3390/vaccines14121006": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3390/vaccines14121006",
+   "openalex": "W7238844401"
+  },
+  "key": "doi:10.3390/vaccines14121006",
+  "peer_reviewed": true,
+  "primary": "vaccine-adjuvants",
+  "published": "2026-11-21",
+  "related": [
+   "mrna-vaccines"
+  ],
+  "score": 10.9,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Advancing Vaccine Adjuvants: Regulatory Frameworks and Developmental Strategies"
  },
  "doi:10.3390/vehicles8110282": {
   "added": "2026-11-08",
@@ -44466,6 +44454,23 @@
   "source": "openalex",
   "title": "Design of an Earthquake Early Warning System Based on Vibration Sensors and IoT in Earthquake-Prone Areas of Bengkulu"
  },
+ "doi:10.37022/wjcmpr.v8i3.483": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.37022/wjcmpr.v8i3.483",
+   "openalex": "W7241599456"
+  },
+  "key": "doi:10.37022/wjcmpr.v8i3.483",
+  "peer_reviewed": true,
+  "primary": "liquid-chromatography",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 9.66,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Analytical Validation of Stability-Indicating Method for Estimation of Attention Deficit Hyperactivity Disorder Drugs (ADHD) Using Reverse Phase Ultra-Performan"
+ },
  "doi:10.37373/tekno.v14i1.2062": {
   "added": "2026-11-15",
   "cited": 0,
@@ -44609,22 +44614,22 @@
   "source": "openalex",
   "title": "Antecedent Factors of Purchase Intention Towards Battery Electric Vehicles in Indonesia"
  },
- "doi:10.38035/gijea.v4i5.1414": {
-  "added": "2026-11-30",
+ "doi:10.37936/ecti-eec.2027251.267397": {
+  "added": "2026-12-01",
   "cited": 0,
   "ids": {
-   "doi": "10.38035/gijea.v4i5.1414",
-   "openalex": "W7240564524"
+   "doi": "10.37936/ecti-eec.2027251.267397",
+   "openalex": "W7239717460"
   },
-  "key": "doi:10.38035/gijea.v4i5.1414",
+  "key": "doi:10.37936/ecti-eec.2027251.267397",
   "peer_reviewed": true,
-  "primary": "electric-vehicles",
-  "published": "2026-11-20",
+  "primary": "risc-architectures",
+  "published": "2026-11-21",
   "related": [],
-  "score": 13.1,
+  "score": 9.78,
   "seen": 1,
   "source": "openalex",
-  "title": "The Effect of Green Product Literacy on Electric Vehicle Adoption Intention in Bandung, West Java, Indonesia"
+  "title": "THERMO-SAFE-RV: A Thermal-Aware Secure RISC-V Architecture for Edge-AI Nodes"
  },
  "doi:10.38042/biotechstudies.157689": {
   "added": "2026-11-08",
@@ -44729,6 +44734,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Terrestrial mammal camera-trap monitoring in forest and floodplain ecosystems of north-eastern Kazakhstan"
+ },
+ "doi:10.3897/jucs.202976": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.3897/jucs.202976",
+   "openalex": "W7238859280"
+  },
+  "key": "doi:10.3897/jucs.202976",
+  "peer_reviewed": true,
+  "primary": "multi-agent-reinforcement-learning",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 19.9,
+  "seen": 1,
+  "source": "openalex",
+  "title": "A Gossip Learning-based Multi Agent Reinforcement Learning for Intrusion Detection"
  },
  "doi:10.3897/neotropical.21.e214641": {
   "added": "2026-11-22",
@@ -45222,23 +45244,6 @@
   "source": "openalex",
   "title": "Modelling the Adoption of Electric Vehicles in North Sumatra Using the Technology Acceptance Model (TAM) and the Theory of Planned Behaviour (TPB)"
  },
- "doi:10.47191/etj/v11i11.10": {
-  "added": "2026-11-24",
-  "cited": 0,
-  "ids": {
-   "doi": "10.47191/etj/v11i11.10",
-   "openalex": "W7237365231"
-  },
-  "key": "doi:10.47191/etj/v11i11.10",
-  "peer_reviewed": true,
-  "primary": "sentiment-analysis",
-  "published": "2026-11-21",
-  "related": [],
-  "score": 12.94,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Large-Scale Multi-Platform Product Review Dataset for Sentiment Analysis: Construction, Quality Control, And Cross-Platform Benchmarking"
- },
  "doi:10.47191/ijcsrr/v9-i11-12": {
   "added": "2026-11-17",
   "cited": 0,
@@ -45496,6 +45501,25 @@
   "source": "openalex",
   "title": "Implementing Ecological Solid Waste Management Under Republic Act No. 9003 in Maramag, Bukidnon"
  },
+ "doi:10.47772/ijriss.2026.101100470": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.47772/ijriss.2026.101100470",
+   "openalex": "W7240549490"
+  },
+  "key": "doi:10.47772/ijriss.2026.101100470",
+  "peer_reviewed": true,
+  "primary": "smart-environments",
+  "published": "2026-11-28",
+  "related": [
+   "optical-character-recognition"
+  ],
+  "score": 7.62,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Development of Camera Auto Gate System for Smart Home"
+ },
  "doi:10.47820/recima21.v7i11.9466": {
   "added": "2026-11-08",
   "cited": 0,
@@ -45598,25 +45622,6 @@
   "source": "openalex",
   "title": "Project Spear: An AI-Powered Digital Memory Assistant Using Retrieval-Augmented Generation with Secure Access Control"
  },
- "doi:10.48175/ijarsct-41173": {
-  "added": "2026-11-30",
-  "cited": 0,
-  "ids": {
-   "doi": "10.48175/ijarsct-41173",
-   "openalex": "W7240266696"
-  },
-  "key": "doi:10.48175/ijarsct-41173",
-  "peer_reviewed": true,
-  "primary": "machine-learning",
-  "published": "2026-11-27",
-  "related": [
-   "functional-programming"
-  ],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Implementation of Machine Learning Algorithms Using Scala"
- },
  "doi:10.48175/ijarsct-41182": {
   "added": "2026-11-30",
   "cited": 0,
@@ -45655,6 +45660,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "Automated Language Translation System Using Transformer Neural Machine Translation"
+ },
+ "doi:10.48175/ijarsct-41205": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.48175/ijarsct-41205",
+   "openalex": "W7240563989"
+  },
+  "key": "doi:10.48175/ijarsct-41205",
+  "peer_reviewed": true,
+  "primary": "mobility-management",
+  "published": "2026-11-28",
+  "related": [
+   "intelligent-transportation-systems"
+  ],
+  "score": 10.7,
+  "seen": 1,
+  "source": "openalex",
+  "title": "CT Applications in Transportation and Mobility Management"
  },
  "doi:10.5005/jp-journals-10028-1806": {
   "added": "2026-11-21",
@@ -45723,6 +45747,25 @@
   "seen": 1,
   "source": "openalex",
   "title": "Comparative Performance Analysis of ANN and PID Controllers for Automatic Voltage Regulation of Thermal Power Generation System"
+ },
+ "doi:10.51244/ijrsi.2026.1311000005": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.51244/ijrsi.2026.1311000005",
+   "openalex": "W7240540176"
+  },
+  "key": "doi:10.51244/ijrsi.2026.1311000005",
+  "peer_reviewed": true,
+  "primary": "convolutional-neural-networks",
+  "published": "2026-11-28",
+  "related": [
+   "self-attention"
+  ],
+  "score": 14.24,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Improving Kidney Cancer Detection Accuracy in CT Images Using a Hybrid Convolutional Neural Network and Self Attention Model"
  },
  "doi:10.51278/bce.v6i3.2826": {
   "added": "2026-11-18",
@@ -46204,6 +46247,25 @@
   "source": "openalex",
   "title": "Comparative Analysis of CatBoost and One-Dimensional Convolutional Neural Network Models for Contextual Risk Prediction in Edge-Based Access Control Systems"
  },
+ "doi:10.52710/dxjb.v38.834": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.52710/dxjb.v38.834",
+   "openalex": "W7240944686"
+  },
+  "key": "doi:10.52710/dxjb.v38.834",
+  "peer_reviewed": true,
+  "primary": "multilevel-inverters",
+  "published": "2026-11-28",
+  "related": [
+   "renewable-energy"
+  ],
+  "score": 15.29,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Simulation-Based Analysis and Hardware-Based Performance Validation Reduced-Switch 25-Level Cascaded Multilevel Inverter for Renewable Energy Conversion of a Re"
+ },
  "doi:10.5281/zenodo.23986949": {
   "added": "2026-11-08",
   "cited": 0,
@@ -46407,27 +46469,6 @@
   "source": "openalex",
   "title": "Experimental Performance Evaluation of Piezoelectric and Electromagnetic Energy Harvesting Systems in Highway Speed Breakers"
  },
- "doi:10.5281/zenodo.24393742": {
-  "added": "2026-11-23",
-  "cited": 0,
-  "ids": {
-   "doi": "10.5281/zenodo.24393742",
-   "openalex": "W7237080216"
-  },
-  "key": "doi:10.5281/zenodo.24393742",
-  "peer_reviewed": true,
-  "primary": "anomaly-detection",
-  "published": "2026-11-20",
-  "related": [
-   "deep-learning",
-   "autoencoders",
-   "long-short-term-memory"
-  ],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "A Model for Anomaly Detection in Financial Institutions Using Deep Learning"
- },
  "doi:10.5281/zenodo.24472019": {
   "added": "2026-11-26",
   "cited": 0,
@@ -46499,6 +46540,27 @@
   "seen": 1,
   "source": "openalex",
   "title": "Building communities for soil health: stakeholder perspectives from a mediterranean living lab to scale up conservation agriculture"
+ },
+ "doi:10.5281/zenodo.24624375": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.5281/zenodo.24624375",
+   "openalex": "W7240562577"
+  },
+  "key": "doi:10.5281/zenodo.24624375",
+  "peer_reviewed": true,
+  "primary": "precision-agriculture",
+  "published": "2026-11-28",
+  "related": [
+   "machine-learning",
+   "support-vector-machines",
+   "decision-trees"
+  ],
+  "score": 11.5,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Development of Machine Learning Models Using Python for Future Forecasting in Precision Agriculture Technology Adoption"
  },
  "doi:10.5306/wjco.127473": {
   "added": "2026-11-08",
@@ -47250,43 +47312,6 @@
   "source": "openalex",
   "title": "Paradigm Evolution and Engineering Selection of Retrieval-Augmented Generation for Large Language Models"
  },
- "doi:10.54254/2755-2721/2026.39250": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "doi": "10.54254/2755-2721/2026.39250",
-   "openalex": "W7239367461"
-  },
-  "key": "doi:10.54254/2755-2721/2026.39250",
-  "peer_reviewed": true,
-  "primary": "reinforcement-learning",
-  "published": "2026-11-24",
-  "related": [],
-  "score": 12.94,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Reinforcement Learning in Robotic Surgery: Applications, Challenges, and Future Directions"
- },
- "doi:10.54254/2755-2721/2026.39490": {
-  "added": "2026-11-27",
-  "cited": 0,
-  "ids": {
-   "doi": "10.54254/2755-2721/2026.39490",
-   "openalex": "W7239409793"
-  },
-  "key": "doi:10.54254/2755-2721/2026.39490",
-  "peer_reviewed": true,
-  "primary": "graph-convolutional-networks",
-  "published": "2026-11-24",
-  "related": [
-   "knowledge-graphs",
-   "anomaly-detection"
-  ],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Accounting Anomaly Detection Using Relational Graph Convolutional Networks over Heterogeneous Financial Knowledge Graphs"
- },
  "doi:10.54254/2755-2721/2026.ba38747": {
   "added": "2026-11-13",
   "cited": 0,
@@ -47866,6 +47891,59 @@
   "source": "openalex",
   "title": "A Comparison of the Finite Difference and Finite Volume Methods for the Numerical Solution of Laplace’s Equation"
  },
+ "doi:10.55606/jitek.v6i3.11906": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.55606/jitek.v6i3.11906",
+   "openalex": "W7240540358"
+  },
+  "key": "doi:10.55606/jitek.v6i3.11906",
+  "peer_reviewed": true,
+  "primary": "support-vector-machines",
+  "published": "2026-11-28",
+  "related": [
+   "sentiment-analysis"
+  ],
+  "score": 14.96,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Hybrid Algoritma Support Vector Machine (SVM) dengan TF-IDF untuk Analisis Sentimen Masyarakat terhadap Isu Redenominasi Rupiah"
+ },
+ "doi:10.55606/jitek.v6i3.11982": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.55606/jitek.v6i3.11982",
+   "openalex": "W7240558427"
+  },
+  "key": "doi:10.55606/jitek.v6i3.11982",
+  "peer_reviewed": true,
+  "primary": "naive-bayes-classifiers",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 15.34,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Klasifikasi Daerah Bencana Di Kabupaten Timor Tengah Selatan Menggunakan Metode Naïve Bayes Classifier"
+ },
+ "doi:10.55606/jitek.v6i3.12116": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.55606/jitek.v6i3.12116",
+   "openalex": "W7240529015"
+  },
+  "key": "doi:10.55606/jitek.v6i3.12116",
+  "peer_reviewed": true,
+  "primary": "retrieval-augmented-generation",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 16.69,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Analisis Komparatif Kinerja Model Chatgpt, Gemini, dan Deepseek dalam Chatbot Toko Online Menggunakan Metode Retrieval Augmented Generation"
+ },
  "doi:10.55640/irjaet-v03i11-01": {
   "added": "2026-11-22",
   "cited": 0,
@@ -48264,23 +48342,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Development Of an Integrated Medical Intelligence System Using Ontology and Virtual Data Integration Technique"
- },
- "doi:10.56201/ijcsmt.v10.no5.2024.pg114.122": {
-  "added": "2026-11-19",
-  "cited": 0,
-  "ids": {
-   "doi": "10.56201/ijcsmt.v10.no5.2024.pg114.122",
-   "openalex": "W7234090455"
-  },
-  "key": "doi:10.56201/ijcsmt.v10.no5.2024.pg114.122",
-  "peer_reviewed": true,
-  "primary": "machine-learning",
-  "published": "2026-11-16",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Challenges/ Factors Affecting Bioinformatic and Machine Learning in Detecting/ Predicting Criminals"
  },
  "doi:10.56201/ijcsmt.v10.no5.2024.pg135.154": {
   "added": "2026-11-16",
@@ -48816,25 +48877,6 @@
   "source": "openalex",
   "title": "Appraising Pilot-Scale Carbon Capture and Storage Projects: Making Informed Decisions for Realistic Modeling of Dynamic CO2 Storage Capacity"
  },
- "doi:10.5802/crmath.859": {
-  "added": "2026-11-26",
-  "cited": 0,
-  "ids": {
-   "doi": "10.5802/crmath.859",
-   "openalex": "W7238729468"
-  },
-  "key": "doi:10.5802/crmath.859",
-  "peer_reviewed": true,
-  "primary": "image-segmentation",
-  "published": "2026-11-23",
-  "related": [
-   "deep-learning"
-  ],
-  "score": 12.94,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Variational formulation of image segmentation in the deep learning era"
- },
  "doi:10.5802/msia.43": {
   "added": "2026-11-29",
   "cited": 0,
@@ -48928,22 +48970,24 @@
   "source": "openalex",
   "title": "Coupling-Aware Counterfactual Reasoning for Causal Artificial Intelligence: Identification, Learnability Limits, and Sharp Bounds with Finite-Sample Inference"
  },
- "doi:10.58578/masaliq.v6i6.12649": {
-  "added": "2026-11-26",
+ "doi:10.58578/kijst.v3i3.12805": {
+  "added": "2026-12-01",
   "cited": 0,
   "ids": {
-   "doi": "10.58578/masaliq.v6i6.12649",
-   "openalex": "W7238780822"
+   "doi": "10.58578/kijst.v3i3.12805",
+   "openalex": "W7240536167"
   },
-  "key": "doi:10.58578/masaliq.v6i6.12649",
+  "key": "doi:10.58578/kijst.v3i3.12805",
   "peer_reviewed": true,
-  "primary": "sustainable-solvents",
-  "published": "2026-11-23",
-  "related": [],
-  "score": 12.82,
+  "primary": "waste-to-energy",
+  "published": "2026-11-28",
+  "related": [
+   "life-cycle-assessment"
+  ],
+  "score": 15.03,
   "seen": 1,
   "source": "openalex",
-  "title": "Identifikasi Golongan Metabolit Sekunder Daun Ruellia tuberosa L. Hasil Ekstraksi Menggunakan Pelarut Natural Deep Eutectic Solvent (NADES)"
+  "title": "Comparative Analysis of Waste to Energy (WTE) Conversion Processes for Electricity Generation from Municipal Solid Wastes (MSW) in Kano Metropolis, Nigeria"
  },
  "doi:10.5858/arpa.2026-0090-ra": {
   "added": "2026-11-19",
@@ -49073,6 +49117,26 @@
   "source": "openalex",
   "title": "Evaluating the Predictive Performance of a Support Vector Regression Model and Optimizing It Using Particle Swarm Optimization for Scrap Price Estimation"
  },
+ "doi:10.59256/indjcst.20260503131": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.59256/indjcst.20260503131",
+   "openalex": "W7240548532"
+  },
+  "key": "doi:10.59256/indjcst.20260503131",
+  "peer_reviewed": true,
+  "primary": "quantum-machine-learning",
+  "published": "2026-11-28",
+  "related": [
+   "machine-learning",
+   "support-vector-machines"
+  ],
+  "score": 14.24,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Comparative Analysis of Classical Machine Learning and Quantum Machine Learning Algorithms"
+ },
  "doi:10.59277/rrst-ee.2026.4.2": {
   "added": "2026-11-23",
   "cited": 0,
@@ -49127,23 +49191,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "AI-assisted nanolayer-engineered solid-state electrolyte interfaces for lithium dendrite suppression in high-energy lithium metal batteries"
- },
- "doi:10.59585/ijhs.v4i4.2043": {
-  "added": "2026-11-30",
-  "cited": 0,
-  "ids": {
-   "doi": "10.59585/ijhs.v4i4.2043",
-   "openalex": "W7238355223"
-  },
-  "key": "doi:10.59585/ijhs.v4i4.2043",
-  "peer_reviewed": true,
-  "primary": "graphene-oxide",
-  "published": "2026-11-20",
-  "related": [],
-  "score": 13.09,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Graphene Oxide/Fe₃O₄ Composites for Electromagnetic Wave Absorption in Radar Absorbing Material (RAM) Applications: A Critical Review of Design Principles, Loss"
  },
  "doi:10.59953/paperasia.v42i5b.1344": {
   "added": "2026-11-13",
@@ -49632,23 +49679,6 @@
   "source": "openalex",
   "title": "Correlation between the Acidity of Butterfly Pea (Clitoria ternatea L.) Flower Extract and Carbon Nanotube Counter Electrode Concentration on the Efficiency of "
  },
- "doi:10.62225/2583049x.2026.6.6.7187": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.62225/2583049x.2026.6.6.7187",
-   "openalex": "W7239862844"
-  },
-  "key": "doi:10.62225/2583049x.2026.6.6.7187",
-  "peer_reviewed": true,
-  "primary": "thermal-radiation",
-  "published": "2026-11-19",
-  "related": [],
-  "score": 12.86,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Influence of Couple Stress on the Jeffrey Fluid Flow Over a Vertical Cone in the Presence of Non-Uniform Heat Source/Sink and Thermal Radiation"
- },
  "doi:10.62225/2583049x.2026.6.6.7191": {
   "added": "2026-11-29",
   "cited": 0,
@@ -49706,6 +49736,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "SINK RELOCATION IN MULTI-HOP WIRELESS SENSOR NETWORKS: A STATISTICALLY VALIDATED BENCHMARK AND ENERGY–LONGEVITY TRADE-OFF ANALYSIS"
+ },
+ "doi:10.62643/ijerst.2026.v22.n4.4910": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.62643/ijerst.2026.v22.n4.4910",
+   "openalex": "W7240927141"
+  },
+  "key": "doi:10.62643/ijerst.2026.v22.n4.4910",
+  "peer_reviewed": true,
+  "primary": "high-performance-concrete",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 9.21,
+  "seen": 1,
+  "source": "openalex",
+  "title": "PERFORMANCE EVALUATION OF ULTRA-HIGH-PERFORMANCE CONCRETE INCORPORATING GLASS FIBRES FOR DURABILITY AND RESILIENT STRUCTURES: A CRITICAL REVIEW IN ALIGNMENT WIT"
  },
  "doi:10.62671/suliwa.v3i3.366": {
   "added": "2026-11-10",
@@ -50762,23 +50809,6 @@
   "source": "openalex",
   "title": "Environmental DNA identifies individual free-ranging tiger sharks from a multi-use nuclear genotyping panel"
  },
- "doi:10.64898/2026.11.22.768485": {
-  "added": "2026-11-28",
-  "cited": 0,
-  "ids": {
-   "doi": "10.64898/2026.11.22.768485",
-   "openalex": "W7239804535"
-  },
-  "key": "doi:10.64898/2026.11.22.768485",
-  "peer_reviewed": false,
-  "primary": "stem-cell-biology",
-  "published": "2026-11-25",
-  "related": [],
-  "score": 8.5,
-  "seen": 1,
-  "source": "openalex",
-  "title": "RoWS Biofabrication of Neuromuscular Tubuloids from Human Neuromesodermal Progenitors"
- },
  "doi:10.64898/2026.11.23.767072": {
   "added": "2026-11-27",
   "cited": 0,
@@ -50813,25 +50843,6 @@
   "source": "openalex",
   "title": "In vivo screening identifies SLC38A3 as a metabolic booster for CAR T cell therapy"
  },
- "doi:10.64898/2026.11.25.769322": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.64898/2026.11.25.769322",
-   "openalex": "W7240072162"
-  },
-  "key": "doi:10.64898/2026.11.25.769322",
-  "peer_reviewed": false,
-  "primary": "stem-cell-biology",
-  "published": "2026-11-26",
-  "related": [
-   "non-coding-rna"
-  ],
-  "score": 8.5,
-  "seen": 1,
-  "source": "openalex",
-  "title": "H19 isoform switching during neuronal differentiation reveals a distinct pluripotency-associated non-canonical transcript"
- },
  "doi:10.64898/2026.11.26.769462": {
   "added": "2026-11-30",
   "cited": 0,
@@ -50850,6 +50861,42 @@
   "seen": 1,
   "source": "openalex",
   "title": "Conditional feature importance with error control for machine-learning-based biomarker discovery in Alzheimer's disease"
+ },
+ "doi:10.64898/2026.11.26.769492": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.64898/2026.11.26.769492",
+   "openalex": "W7240539038"
+  },
+  "key": "doi:10.64898/2026.11.26.769492",
+  "peer_reviewed": false,
+  "primary": "gene-regulatory-networks",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 15.8,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Unifying Gene Regulatory Network Inference and Sequence-to-Expression Modeling via Bilinear Sparse Regression for De Novo TF–DNA Interaction Discovery"
+ },
+ "doi:10.64898/2026.11.27.769668": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.64898/2026.11.27.769668",
+   "openalex": "W7240551212"
+  },
+  "key": "doi:10.64898/2026.11.27.769668",
+  "peer_reviewed": false,
+  "primary": "neuron-models",
+  "published": "2026-11-28",
+  "related": [
+   "ion-channels"
+  ],
+  "score": 10.7,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Selection for a shared behavior creates parameter dependence read as synergy in populations of neuron models"
  },
  "doi:10.64960/easr.2026.267018": {
   "added": "2026-11-22",
@@ -50935,6 +50982,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Food Processing Innovation, Productive Employment, and Poverty Reduction in Afghanistan: An Integrative Narrative Review"
+ },
+ "doi:10.65237/2336-3630-2026-11(2)-12": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.65237/2336-3630-2026-11(2)-12",
+   "openalex": "W7240556519"
+  },
+  "key": "doi:10.65237/2336-3630-2026-11(2)-12",
+  "peer_reviewed": true,
+  "primary": "large-language-models",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 16.16,
+  "seen": 1,
+  "source": "openalex",
+  "title": "INTEGRATING LARGE LANGUAGE MODELS INTO A FORMAL LANGUAGE LEARNING PLATFORM"
  },
  "doi:10.65327/fp20v024": {
   "added": "2026-11-27",
@@ -51023,6 +51087,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Gamma-Ray Mutation Breeding in Gaillardia pulchella Foug.: Hormetic Dose Responses, Vegetative, Flowering, and Photosynthetic and Floral Pigment Traits, and Sel"
+ },
+ "doi:10.66069/ojspub.26821108": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.66069/ojspub.26821108",
+   "openalex": "W7241596707"
+  },
+  "key": "doi:10.66069/ojspub.26821108",
+  "peer_reviewed": true,
+  "primary": "ground-improvement",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 7.98,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Adaptability and Construction Practice of High-Pressure Jet Grouting in Reservoir Seepage Control and Reinforcement"
  },
  "doi:10.66104/hn4g2n04": {
   "added": "2026-11-19",
@@ -51486,23 +51567,6 @@
   "source": "openalex",
   "title": "Analytical Quality by Design in RP-HPLC Method Development for Pharmaceutical Analysis"
  },
- "doi:10.69671/socialprism.3.9.2026.354": {
-  "added": "2026-11-29",
-  "cited": 0,
-  "ids": {
-   "doi": "10.69671/socialprism.3.9.2026.354",
-   "openalex": "W7240102891"
-  },
-  "key": "doi:10.69671/socialprism.3.9.2026.354",
-  "peer_reviewed": true,
-  "primary": "renewable-energy",
-  "published": "2026-11-26",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Renewable Energy Investment and Business Performance: The Mediating Roles of Energy Cost Savings, Supply Reliability, and Green Image in Pakistan"
- },
  "doi:10.69709/caic.2026.162361": {
   "added": "2026-11-15",
   "cited": 0,
@@ -51540,6 +51604,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Environmental Interference and Long-Term Drift in Microbial Fuel Cell Biosensors for Water Quality Monitoring"
+ },
+ "doi:10.69944/pjc.e55a2cdbf0": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.69944/pjc.e55a2cdbf0",
+   "openalex": "W7240540702"
+  },
+  "key": "doi:10.69944/pjc.e55a2cdbf0",
+  "peer_reviewed": true,
+  "primary": "cardiac-pacemakers-and-defibrillators",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 10.08,
+  "seen": 1,
+  "source": "openalex",
+  "title": "2025 Philippine Heart Rhythm Society Consensus Statement on Competencies in Cardiac Pacemaker and Defibrillator Implantation and Management"
  },
  "doi:10.70088/dy23xp94": {
   "added": "2026-11-21",
@@ -51659,23 +51740,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Analysis and Redesign of the AJAK BESTIE Interface Integrated with BKD Using the User-Centered Design Method"
- },
- "doi:10.70758/elqarar/12.35.15": {
-  "added": "2026-11-18",
-  "cited": 0,
-  "ids": {
-   "doi": "10.70758/elqarar/12.35.15",
-   "openalex": "W7233584750"
-  },
-  "key": "doi:10.70758/elqarar/12.35.15",
-  "peer_reviewed": true,
-  "primary": "artificial-intelligence",
-  "published": "2026-11-15",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Leveraging Artificial Intelligence to Promote Tolerance and Intercultural Dialogue"
  },
  "doi:10.70882/pahyh878": {
   "added": "2026-11-22",
@@ -51943,23 +52007,6 @@
   "source": "openalex",
   "title": "Patient-Reported Outcomes With 10 kHz Spinal Cord Stimulation in Routine Clinical Practice: A Real-World Study With Up to Seven Years of Follow-Up"
  },
- "doi:10.7759/cureus.119133": {
-  "added": "2026-11-08",
-  "cited": 0,
-  "ids": {
-   "doi": "10.7759/cureus.119133",
-   "openalex": "W7225231750"
-  },
-  "key": "doi:10.7759/cureus.119133",
-  "peer_reviewed": true,
-  "primary": "vagus-nerve-stimulation",
-  "published": "2026-11-04",
-  "related": [],
-  "score": 13.05,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Transauricular Vagus Nerve Stimulation Attenuates Hippocampal SRPX2 Expression and Reactive Astrocytosis in an Acrolein-Induced Alzheimer’s-Like Rat Model"
- },
  "doi:10.7759/cureus.119239": {
   "added": "2026-11-09",
   "cited": 0,
@@ -52150,6 +52197,23 @@
   "source": "openalex",
   "title": "Autonomous Agricultural Machinery and Soil Compaction Mitigation: Mechanisms, Technologies, Challenges and Future Perspectives"
  },
+ "doi:10.9734/ajfar/2026/v28i111194": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.9734/ajfar/2026/v28i111194",
+   "openalex": "W7240529228"
+  },
+  "key": "doi:10.9734/ajfar/2026/v28i111194",
+  "peer_reviewed": true,
+  "primary": "recirculating-aquaculture-systems",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 13.78,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Performance of a Pilot IBC-Based Recirculating Aquaculture System for Nursing Nile Tilapia (Oreochromis niloticus) Fingerlings during the Cold Dry Season in Zam"
+ },
  "doi:10.9734/ajsspn/2026/v12i4802": {
   "added": "2026-11-27",
   "cited": 0,
@@ -52200,6 +52264,23 @@
   "seen": 1,
   "source": "openalex",
   "title": "Preliminary Geochemical Enrichment in Zirconium, Hafnium and Rare Earth Elements of Fine-Grained and Migmatitic Gneisses from the Garango–Tenkodogo Area, Burkin"
+ },
+ "doi:10.9734/jaeri/2026/v27i6837": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "doi": "10.9734/jaeri/2026/v27i6837",
+   "openalex": "W7240529178"
+  },
+  "key": "doi:10.9734/jaeri/2026/v27i6837",
+  "peer_reviewed": true,
+  "primary": "crop-protection",
+  "published": "2026-11-28",
+  "related": [],
+  "score": 9.8,
+  "seen": 1,
+  "source": "openalex",
+  "title": "The Ecology of Insect Pest Outbreaks in Agricultural Systems: A Critical Synthesis of Population Regulation, Environmental Drivers and Management Strategies"
  },
  "doi:10.9734/jammr/2026/v38i116247": {
   "added": "2026-11-17",
@@ -52460,22 +52541,6 @@
   "source": "openalex",
   "title": "AI Incorporation of Sentiment Analysis of Customer Reviews in the Hospitality Industry Using Classical and Transformer-Based Models"
  },
- "title:analysisoftheerrororderofonestepandmultistepmethodsinsolvingordinarydifferentialequations|2026": {
-  "added": "2026-11-22",
-  "cited": 0,
-  "ids": {
-   "openalex": "W7237320407"
-  },
-  "key": "title:analysisoftheerrororderofonestepandmultistepmethodsinsolvingordinarydifferentialequations|2026",
-  "peer_reviewed": true,
-  "primary": "ordinary-differential-equations",
-  "published": "2026-11-19",
-  "related": [],
-  "score": 13.06,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Analysis Of The Error Order Of OneStep And Multistep Methods In Solving Ordinary Differential Equations"
- },
  "title:applicationofdataminingforclassificationofmaximonlinetransportationcustomersatisfactiononlinemotorcycletaxiusingc45algorithm|2026": {
   "added": "2026-11-27",
   "cited": 0,
@@ -52564,22 +52629,6 @@
   "seen": 1,
   "source": "openalex",
   "title": "Capturing Return on Investment From Artificial Intelligence: Evidence, Mechanisms, and Organizational Conditions"
- },
- "title:cloudcomputingadoptioncostefficiencyandoperationalperformanceinmsmes|2026": {
-  "added": "2026-11-19",
-  "cited": 0,
-  "ids": {
-   "openalex": "W7226045186"
-  },
-  "key": "title:cloudcomputingadoptioncostefficiencyandoperationalperformanceinmsmes|2026",
-  "peer_reviewed": true,
-  "primary": "cloud-computing",
-  "published": "2026-11-09",
-  "related": [],
-  "score": 13.1,
-  "seen": 1,
-  "source": "openalex",
-  "title": "Cloud Computing Adoption, Cost Efficiency, and Operational Performance in MSMEs"
  },
  "title:comparativemathematicalmodelingofbiphasicdrugreleasefrommatrixandcoreshellplgananoparticles|2026": {
   "added": "2026-11-09",
@@ -52813,6 +52862,22 @@
   "seen": 1,
   "source": "openalex",
   "title": "LINGUISTIC AND TECHNOLOGICAL FOUNDATIONS FOR BUILDING A LARGE-SCALE UZBEK TEXT CORPUS FOR NATURAL LANGUAGE PROCESSING"
+ },
+ "title:mediaaugmentedrealityterhadapkemampuanidentifikasistrukturbumiberdasarkangenderaugmentedrealitymediaandstudentsearthstructureidentificationabilitybasedongender|2026": {
+  "added": "2026-12-01",
+  "cited": 0,
+  "ids": {
+   "openalex": "W7239557852"
+  },
+  "key": "title:mediaaugmentedrealityterhadapkemampuanidentifikasistrukturbumiberdasarkangenderaugmentedrealitymediaandstudentsearthstructureidentificationabilitybasedongender|2026",
+  "peer_reviewed": true,
+  "primary": "augmented-reality",
+  "published": "2026-11-21",
+  "related": [],
+  "score": 13.5,
+  "seen": 1,
+  "source": "openalex",
+  "title": "Media Augmented Reality Terhadap Kemampuan Identifikasi Struktur Bumi Berdasarkan Gender: Augmented Reality Media And Students’ Earth Structure Identification A"
  },
  "title:pemberdayaankelompoktanimelaluismartirrigationsuryaperalatanproduksisertadigitalisasipemasaranuntukefisiensidankeberlanjutanusahapengabdian|2026": {
   "added": "2026-11-22",

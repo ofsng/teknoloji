@@ -25,7 +25,8 @@ related_versions: []
 collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
+retraction_checked: 2026-12-01
 ---
 
 # Evaluating transformer based language model robustness under low rate training data poisoning

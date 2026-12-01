@@ -26,6 +26,7 @@ collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-01
 ---
 
 # RISC Vs. CISC Architectures: A Theoretical Analysis of Performance and Design Trade-Offs

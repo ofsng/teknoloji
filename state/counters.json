@@ -1,52 +1,4 @@
 {
- "2026-11-23": {
-  "archived": 40,
-  "backfill": 0,
-  "by_source": {
-   "openalex": 40
-  },
-  "llm_calls": 0,
-  "llm_usd": 0.0,
-  "per_tech": {
-   "3d-reconstruction": 2,
-   "acoustic-metamaterials": 1,
-   "arc-welding": 1,
-   "beyond-the-standard-model": 1,
-   "car-t-cell-therapy": 3,
-   "carbon-fiber-reinforced-polymers": 1,
-   "centroid-based-clustering": 1,
-   "clinical-decision-support-systems": 1,
-   "depthwise-separable-convolutions": 1,
-   "dexterous-manipulation": 1,
-   "dialogue-systems": 1,
-   "diophantine-equations": 1,
-   "flow-control": 1,
-   "gas-sensors": 1,
-   "gate-all-around-fet": 1,
-   "gene-drives": 1,
-   "generalized-linear-models": 1,
-   "liquid-biopsy": 1,
-   "liquid-crystals": 1,
-   "markov-chain-monte-carlo": 1,
-   "massive-mimo": 1,
-   "microscale-heat-transfer": 1,
-   "mobile-ad-hoc-networks": 1,
-   "nonlinear-model-predictive-control": 1,
-   "numerical-weather-prediction": 1,
-   "organic-electronics": 1,
-   "particle-in-cell-simulation": 1,
-   "phage-therapy": 1,
-   "photonic-crystal-fibers": 1,
-   "quantum-communication": 1,
-   "reinforcement-learning-from-human-feedback": 1,
-   "rf-mems": 1,
-   "serverless-computing": 1,
-   "stochastic-thermodynamics": 1,
-   "theory-of-computation": 1,
-   "wireless-communications": 1,
-   "wireless-sensor-networks": 1
-  }
- },
  "2026-11-24": {
   "archived": 40,
   "backfill": 0,
@@ -383,5 +335,13 @@
    "thermal-analysis": 1,
    "zero-knowledge-virtual-machines": 1
   }
+ },
+ "2026-12-01": {
+  "archived": 0,
+  "backfill": 0,
+  "by_source": {},
+  "llm_calls": 0,
+  "llm_usd": 0.0,
+  "per_tech": {}
  }
 }

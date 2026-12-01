@@ -25,7 +25,7 @@ related_versions: []
 collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
 ---
 
 # Navigating the analytical limits of genome-edited crops: a four-class target-information guideline for regulatory governance
