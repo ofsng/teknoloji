@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **33**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **34**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Adaptive Encoding Strategy for Quantum Annealing in Mixed‐Variable Engineering Optimization](Kuantum-Hesaplama/Kuantum-Hesaplama-Modelleri/Adyabatik-Kuantum-Hesaplama/Kuantum-Tavlama/Arastirmalar/2026-Key-Adaptive-Encoding-Strategy-for.md) — Key vd. (2026) · *International Journal for Numerical Methods in Engineering* · hakemli · atıf: 1
 - [Single to mesoscopic ensemble of atoms in optical tweezer for quantum technology](Kuantum-Hesaplama/Kubit-Teknolojileri/Notr-Atom-Kubitleri/Arastirmalar/2026-Jindal-Single-mesoscopic-ensemble-atoms.md) — Jindal vd. (2026) · *Frontiers in Quantum Science and Technology* · hakemli
 - [Climbing the Clifford Hierarchy](Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Sihirli-Durum-Damitma/Arastirmalar/2026-Bastioni-Climbing-the-Clifford-Hierarchy.md) — Bastioni vd. (2026) · *Quantum* · hakemli · atıf: 3
 - [Influence of noninertial dynamics on static quantum resource theories](Kuantum-Bilgi-Teorisi/Kuantum-Kaynak-Teorileri/Arastirmalar/2026-Harikrishnan-Influence-noninertial-dynamics-stat.md) — Harikrishnan vd. (2026) · *Proceedings of the National Academy of Sciences* · hakemli · atıf: 1
@@ -96,7 +97,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Development of an Evaluation Framework for Claimed Quantum Advantage in Quantum Machine Learning Using Published Benchmark Results](Kuantum-Hesaplama/Kuantum-Algoritmalari/Kuantum-Makine-Ogrenmesi/Arastirmalar/2026-Al-Amin-Development-Evaluation-Framework-for.md) — Al-Amin (2026) · *International Journal of Innovative Research in Engineering* · hakemli
 - [Advances in Device-Independent and Semi-Device-Independent Quantum Random Number Generation](Kuantum-Iletisimi/Kuantum-Rastgele-Sayi-Uretimi/Arastirmalar/2026-Tang-Advances-Device-Independent-and.md) — Tang (2026) · *Transactions on Computer Science and Intelligent Systems Research* · hakemli
 - [Enabling quantum communication in ultra-large-scale networks](Kuantum-Iletisimi/Arastirmalar/2026-Radicchi-Enabling-quantum-communication-ultra.md) — Radicchi (2026) · *Physical Review A* · hakemli · atıf: 1
-- [Full-stack analog Gaussian optical quantum computing platform with one hundred inputs](Kuantum-Hesaplama/Arastirmalar/2026-Yokoyama-Full-stack-analog-Gaussian.md) — Yokoyama vd. (2026) · *Physical Review Applied* · hakemli · atıf: 14
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

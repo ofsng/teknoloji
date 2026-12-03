@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **4**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **5**, alt teknolojiler dahil: **5**.
 
+- [Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis](Arastirmalar/2026-Crisostomi-Beyond-diagonal-approximations-Improv.md) — Crisostomi vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 38
 - [Realization variance of gravitational wave background anisotropies from shot noise for pulsar timing arrays](Arastirmalar/2026-Lin-Realization-variance-gravitational-wave.md) — Lin vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 4
 - [Are Pulsar Timing Array Measurements Sensitive to Gravitational Wave Non-Gaussianities?](Arastirmalar/2026-Cecchini-Are-Pulsar-Timing-Array.md) — Cecchini vd. (2026) · *Physical Review Letters* · hakemli · atıf: 3
 - [High precision timing of seven binary millisecond pulsars with the European Pulsar Timing Array](Arastirmalar/2026-Liu-High-precision-timing-seven.md) — Liu vd. (2026) · *Astronomy and Astrophysics* · hakemli
@@ -90,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis](Arastirmalar/2026-Crisostomi-Beyond-diagonal-approximations-Improv.md) — Crisostomi vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 38
 - [Are Pulsar Timing Array Measurements Sensitive to Gravitational Wave Non-Gaussianities?](Arastirmalar/2026-Cecchini-Are-Pulsar-Timing-Array.md) — Cecchini vd. (2026) · *Physical Review Letters* · hakemli · atıf: 3
 - [Realization variance of gravitational wave background anisotropies from shot noise for pulsar timing arrays](Arastirmalar/2026-Lin-Realization-variance-gravitational-wave.md) — Lin vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 4
 - [High precision timing of seven binary millisecond pulsars with the European Pulsar Timing Array](Arastirmalar/2026-Liu-High-precision-timing-seven.md) — Liu vd. (2026) · *Astronomy and Astrophysics* · hakemli

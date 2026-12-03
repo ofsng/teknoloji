@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
 
 - [Explainable AI in Medical Tasks: A Systematic Review of Methods, Applications, and Modalities of Explanation](Arastirmalar/2026-Sakib-Explainable-Medical-Tasks-Systematic.md) — Sakib vd. (2026) · *Machine Learning and Knowledge Extraction* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Mechanistic Interpretability of Small-Scale Language Models: Unveiling Decision-Making in Structured Games](Mekanistik-Yorumlanabilirlik/Arastirmalar/2026-Bhimavarapu-Mechanistic-Interpretability-Small-S.md) — Bhimavarapu (2026) · *International Journal of Artificial Intelligence and Agent Systems* · hakemli
 - [Explainable AI in Medical Tasks: A Systematic Review of Methods, Applications, and Modalities of Explanation](Arastirmalar/2026-Sakib-Explainable-Medical-Tasks-Systematic.md) — Sakib vd. (2026) · *Machine Learning and Knowledge Extraction* · hakemli
 - [Constrained Actionable Counterfactual Explanations With Economic Cost Optimization for Algorithmic Recourse in Credit Scoring Systems](Karsi-Olgusal-Aciklamalar/Arastirmalar/2026-Ikermane-Constrained-Actionable-Counterfactual-E.md) — Ikermane vd. (2026) · *Expert Systems* · hakemli
 <!-- AUTO:RECENT:END -->

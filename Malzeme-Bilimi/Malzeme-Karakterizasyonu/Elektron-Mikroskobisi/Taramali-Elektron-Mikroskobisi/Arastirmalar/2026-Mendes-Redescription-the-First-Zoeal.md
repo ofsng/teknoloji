@@ -26,6 +26,7 @@ collected_at: 2026-11-26
 last_checked_at: 2026-11-26
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-03
 ---
 
 # Redescription of the First Zoeal Stage of Shrimp Cinetorhynchus rigens (Gordon, 1936) (Decapoda: Rhynchocinetidae) and New Perspectives Including Scanning Electron Microscopy

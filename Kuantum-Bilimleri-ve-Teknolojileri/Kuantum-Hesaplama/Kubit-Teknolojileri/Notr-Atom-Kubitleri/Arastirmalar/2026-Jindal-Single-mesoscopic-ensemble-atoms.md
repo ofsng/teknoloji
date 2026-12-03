@@ -26,6 +26,7 @@ collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-03
 ---
 
 # Single to mesoscopic ensemble of atoms in optical tweezer for quantum technology

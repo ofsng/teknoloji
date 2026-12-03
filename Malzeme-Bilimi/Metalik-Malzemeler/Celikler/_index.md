@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Al Effect on Liquid Metal Embrittlement in Spot Welded Advanced High Strength Steels](Ileri-Yuksek-Mukavemetli-Celikler/Arastirmalar/2026-Society-Effect-Liquid-Metal-Embrittlement.md) — Society vd. (2026) · *Welding Journal* · hakemli
 - [Fluorescence Detection of Fe(II) Senses Mechanistic Differences in Pitting Corrosion between 3D-Printed and Wrought Stainless Steel 304](Paslanmaz-Celikler/Arastirmalar/2026-Li-Fluorescence-Detection-Senses-Mechanistic.md) — Li vd. (2026) · *ACS Applied Engineering Materials* · hakemli
 <!-- AUTO:RECENT:END -->
 

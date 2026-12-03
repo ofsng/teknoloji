@@ -26,6 +26,7 @@ collected_at: 2026-11-24
 last_checked_at: 2026-11-24
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-03
 ---
 
 # Coupled-phase transmission and reflection design with Cramé–Rao bound guarantees for STAR-RIS-assisted integrated sensing and communication

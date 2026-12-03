@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **59**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **62**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,14 +103,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Crisostomi-Beyond-diagonal-approximations-Improv.md) — Crisostomi vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 38
+- [Pfaffian quantum Monte Carlo: Solution to Majorana sign ambiguity and applications](Hesaplamali-Fizik/Kuantum-Monte-Carlo/Arastirmalar/2026-Han-Pfaffian-quantum-Monte-Carlo.md) — Han vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 16
 - [Efficient construction of time-invariant process tensors for simulating high-dimensional non-Markovian open quantum systems](Kuantum-Mekanigi/Acik-Kuantum-Sistemleri/Arastirmalar/2026-Cochin-Efficient-construction-time-invariant.md) — Cochin vd. (2026) · *SciPost Physics* · hakemli · atıf: 9
 - [Are Pulsar Timing Array Measurements Sensitive to Gravitational Wave Non-Gaussianities?](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Cecchini-Are-Pulsar-Timing-Array.md) — Cecchini vd. (2026) · *Physical Review Letters* · hakemli · atıf: 3
 - [Realization variance of gravitational wave background anisotropies from shot noise for pulsar timing arrays](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Lin-Realization-variance-gravitational-wave.md) — Lin vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 4
 - [Lattice field theory for superconducting circuits](Kuantum-Mekanigi/Kuantum-Alan-Teorisi/Kafes-Alan-Teorisi/Arastirmalar/2026-Lin-Lattice-field-theory-for.md) — Lin vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 - [Comments on celestial CFT and $$AdS_{3}$$ string theory](Parcacik-Fizigi/Sicim-Teorisi/Arastirmalar/2026-Mol-Comments-celestial-CFT-and.md) — Mol (2026) · *The European Physical Journal C* · hakemli · atıf: 5
 - [Quantum Tunnelling: Quantum Mechanics Principles and its Applications in Nuclear Physics](Nukleer-Fizik/Arastirmalar/2026-Xia-Quantum-Tunnelling-Quantum-Mechanics.md) — Xia (2026) · *Transactions on Computer Science and Intelligent Systems Research* · hakemli
-- [Tunable coiled gradient nonlinear acoustic metamaterials for weak signal detection](Akustik/Akustik-Metamalzemeler/Arastirmalar/2026-Chen-Tunable-coiled-gradient-nonlinear.md) — Chen vd. (2026) · *Journal of Vibration and Control* · hakemli
-- [Magnetic Reconnection and High-speed Jets Downstream of a Parallel Shock: Full Particle-in-cell Simulations](Hesaplamali-Fizik/Hucre-Ici-Parcacik-Benzetimi/Arastirmalar/2026-Ouyang-Magnetic-Reconnection-and-High.md) — Ouyang vd. (2026) · *The Astrophysical Journal Letters* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

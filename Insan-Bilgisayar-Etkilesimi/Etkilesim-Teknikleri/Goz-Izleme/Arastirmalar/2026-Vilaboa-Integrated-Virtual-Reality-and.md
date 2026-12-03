@@ -26,6 +26,7 @@ collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-03
 ---
 
 # An Integrated Virtual Reality and Wearable Eye-Tracking Framework for Objective Characterization of Visual Behavior in Competitive Archers

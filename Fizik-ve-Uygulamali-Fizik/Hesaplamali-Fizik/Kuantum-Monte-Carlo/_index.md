@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
+- [Pfaffian quantum Monte Carlo: Solution to Majorana sign ambiguity and applications](Arastirmalar/2026-Han-Pfaffian-quantum-Monte-Carlo.md) — Han vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 16
 - [Systematic improvement of trial states in phaseless auxiliary-field quantum Monte Carlo](Arastirmalar/2025-Kjnstad-Systematic-improvement-trial-states.md) — Kjønstad vd. (2025) · *arXiv* · ön baskı / hakemsiz
 - [Can phaseless auxiliary-field quantum Monte Carlo with broken symmetry trials describe iron-sulfur clusters?](Arastirmalar/2026-Kjnstad-Can-phaseless-auxiliary-field.md) — Kjønstad vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RESEARCH:END -->
@@ -88,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Pfaffian quantum Monte Carlo: Solution to Majorana sign ambiguity and applications](Arastirmalar/2026-Han-Pfaffian-quantum-Monte-Carlo.md) — Han vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 16
 - [Can phaseless auxiliary-field quantum Monte Carlo with broken symmetry trials describe iron-sulfur clusters?](Arastirmalar/2026-Kjnstad-Can-phaseless-auxiliary-field.md) — Kjønstad vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 

@@ -26,6 +26,7 @@ collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-03
 ---
 
 # Physics-Driven Machine Learning for Predicting Elastic Moduli and Revealing Mechanistic Insights into Second Phases in Aluminum Alloys

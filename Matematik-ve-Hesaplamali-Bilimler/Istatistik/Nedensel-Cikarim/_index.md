@@ -76,8 +76,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [A causal inference framework for spatial confounding](Arastirmalar/2026-Gilbert-causal-inference-framework-for.md) — Gilbert vd. (2026) · *Journal of the Royal Statistical Society Series A (Statistics in Society)* · hakemli · atıf: 67
 - [Causal inference with real-world data in health care research: a scoping review protocol and study within a review protocol](Arastirmalar/2026-Erdmann-Causal-inference-with-real.md) — Erdmann vd. (2026) · *JBI Evidence Synthesis* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -88,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A causal inference framework for spatial confounding](Arastirmalar/2026-Gilbert-causal-inference-framework-for.md) — Gilbert vd. (2026) · *Journal of the Royal Statistical Society Series A (Statistics in Society)* · hakemli · atıf: 67
 - [Causal inference with real-world data in health care research: a scoping review protocol and study within a review protocol](Arastirmalar/2026-Erdmann-Causal-inference-with-real.md) — Erdmann vd. (2026) · *JBI Evidence Synthesis* · hakemli
 <!-- AUTO:RECENT:END -->
 

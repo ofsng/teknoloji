@@ -6,9 +6,9 @@
 - Teknoloji / alt teknoloji düğümü (ana disiplinler hariç): **3462**
 - Toplam taksonomi düğümü: **3492** (yaprak: 2650)
 - Toplam klasör (Arastirmalar/ ve tools/ dahil): **7000**
-- Markdown dosyası: **5319**
+- Markdown dosyası: **5362**
 - Maksimum hiyerarşi derinliği: **8**
-- Araştırma kaydı: **1230**
+- Araştırma kaydı: **1270**
 - Tanımlı ilişki: **359**
 - İnsan tarafından doğrulanmış içerik (`content_verified: true`): **0**
 

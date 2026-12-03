@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **10**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **11**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis](Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Crisostomi-Beyond-diagonal-approximations-Improv.md) — Crisostomi vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 38
 - [Are Pulsar Timing Array Measurements Sensitive to Gravitational Wave Non-Gaussianities?](Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Cecchini-Are-Pulsar-Timing-Array.md) — Cecchini vd. (2026) · *Physical Review Letters* · hakemli · atıf: 3
 - [Realization variance of gravitational wave background anisotropies from shot noise for pulsar timing arrays](Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Lin-Realization-variance-gravitational-wave.md) — Lin vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 4
 - [Loop Quantum Gravity Black Holes Surrounded by Quintessence](Kuantum-Kutlecekimi/Arastirmalar/2026-AlBadawi-Loop-Quantum-Gravity-Black.md) — Al‐Badawi vd. (2026) · *International Journal of Geometric Methods in Modern Physics* · hakemli · atıf: 5
@@ -95,7 +96,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Three-dimensional wave optics for weak-field lensing of gravitational waves](Kutlecekim-Dalgalari/Arastirmalar/2026-Carrillo-Gonzalez-Three-dimensional-wave-optics.md) — Carrillo-González vd. (2026) · *Monthly Notices of the Royal Astronomical Society* · hakemli · atıf: 1
 - [Exorcising ghosts with gravitational waves](Kutlecekim-Dalgalari/Arastirmalar/2026-Lambiase-Exorcising-ghosts-with-gravitational.md) — Lambiase vd. (2026) · *Physical Review Letters* · hakemli · atıf: 5
 - [Bayesian nonparametric estimation of correlated gravitational wave detector network noise using matrix-gamma process priors](Kutlecekim-Dalgalari/Arastirmalar/2026-Liu-Bayesian-nonparametric-estimation-correlated.md) — Liu vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 2
-- [Nonthermal leptogenesis via cosmological gravitational particle production is tested by inflationary gravitational waves](Kutlecekim-Dalgalari/Arastirmalar/2026-Chowdhury-Nonthermal-leptogenesis-via-cosmologic.md) — Chowdhury vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 4
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

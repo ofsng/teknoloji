@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **268**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **275**.
 
 - [Artificial Intelligence Changes Cognition Systems](Arastirmalar/2026-Vorozhikhin-Artificial-Intelligence-Changes-Cogn.md) — Vorozhikhin vd. (2026) · *Statistics and Economics* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -104,13 +104,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Mechanistic Interpretability of Small-Scale Language Models: Unveiling Decision-Making in Structured Games](Aciklanabilir-Yapay-Zeka/Mekanistik-Yorumlanabilirlik/Arastirmalar/2026-Bhimavarapu-Mechanistic-Interpretability-Small-S.md) — Bhimavarapu (2026) · *International Journal of Artificial Intelligence and Agent Systems* · hakemli
+- [EXTENDING DEEPSORT FOR 3D OBJECT TRACKING USING RGB-D INPUTS](Bilgisayarli-Goru/Nesne-Takibi/Arastirmalar/2026-Nguyen-EXTENDING-DEEPSORT-FOR-OBJECT.md) — Nguyen vd. (2026) · *Tạp chí Khoa học Đại học Công Thương.* · hakemli
+- [Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Park-Application-Self-Play-Multi.md) — Park vd. (2026) · *Journal of Next-generation Convergence Information Services Technology* · hakemli
+- [Research on U-Net Ground-Penetrating Radar Image Denoising based on Feature-Pixel Two-Level Fusion Loss](Bilgisayarli-Goru/Goruntu-Onarimi/Goruntu-Gurultu-Giderme/Arastirmalar/2026-Ji-Research-Net-Ground-Penetrating.md) — Ji vd. (2026) · *Frontiers in Computing and Intelligent Systems* · hakemli
+- [PENERAPAN NATURAL LANGUAGE PROCESSING (NLP) PADA APLIKASI MOBILE LAYANAN ROBOT AI ASISTEN BERBASIS IOT DI PROGRAM STUDI TEKNIK INFORMATIKA UNIVERSITAS ISLAM SUMATERA UTARA](Dogal-Dil-Isleme/Arastirmalar/2026-Ghifari-PENERAPAN-NATURAL-LANGUAGE-PROCESSING.md) — Ghifari vd. (2026) · *Jurnal Riset Multidisiplin Edukasi* · hakemli
+- [Klasifikasi Daerah Bencana Di Kabupaten Timor Tengah Selatan Menggunakan Metode Naïve Bayes Classifier](Makine-Ogrenmesi/Gozetimli-Ogrenme/Naive-Bayes-Siniflandiricilar/Arastirmalar/2026-Katu-Klasifikasi-Daerah-Bencana-Kabupaten.md) — Katu vd. (2026) · *Jurnal Informatika Dan Tekonologi Komputer (JITEK)* · hakemli
 - [Evaluating transformer based language model robustness under low rate training data poisoning](Guvenilir-Yapay-Zeka/Cekismeli-Makine-Ogrenmesi/Veri-Zehirleme/Arastirmalar/2026-Rana-Evaluating-transformer-based-language.md) — Rana vd. (2026) · *Discover Artificial Intelligence* · hakemli
-- [Mechanism or Implementation? Provable Fidelity Auditing, Defect Signatures and Attribution-Corrected Benchmarking for Privacy-Preserving Machine Learning](Guvenilir-Yapay-Zeka/Gizlilik-Korumali-Makine-Ogrenmesi/Arastirmalar/2026-Saha-Mechanism-Implementation-Provable-Fidelity.md) — Saha (2026) · *Electronics* · hakemli
-- [WSGNN: Weak-Strong Ties-Aware Graph Neural Network for Link Prediction](Makine-Ogrenmesi/Derin-Ogrenme/Cizge-Sinir-Aglari/Arastirmalar/2026-Han-WSGNN-Weak-Strong-Ties.md) — Han vd. (2026) · *International Journal of Interactive Multimedia and Artificial Intelligence* · hakemli
-- [A Comprehensive Survey on Spectral Clustering with Graph Structure Learning](Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Kumeleme/Spektral-Kumeleme/Arastirmalar/2026-Berahmand-Comprehensive-Survey-Spectral-Clusteri.md) — Berahmand vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 113
-- [Fuzzy Logic Control of a 1-DOF Helicopter System using The Bees Algorithm](Bulanik-Sistemler/Bulanik-Mantik-Denetimi/Arastirmalar/2026-Karaoglu-Fuzzy-Logic-Control-DOF.md) — Karaoğlu vd. (2026) · *Journal of Intelligent Aeronautical Systems and Sustainable Flight Technologies* · hakemli
-- [A Hybrid Fuzzy Deep Learning Framework for Arabic Part-of-Speech Tagging Using BiLSTM and AraBERT](Dogal-Dil-Isleme/Hesaplamali-Dilbilim-Temelleri/Sozcuk-Turu-Etiketleme/Arastirmalar/2026-Yousif-Hybrid-Fuzzy-Deep-Learning.md) — Yousif (2026) · *Artificial Intelligence & Robotics Development Journal* · hakemli
-- [A Comprehensive Survey of Neuro-Symbolic AI for Blockchain Security: Taxonomy, Critical Analysis and Open Challenges](Noro-Sembolik-Yapay-Zeka/Arastirmalar/2026-Qatran-Comprehensive-Survey-Neuro-Symbolic.md) — Qatran vd. (2026) · *International Journal of Innovative Science and Research Technology (IJISRT)* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

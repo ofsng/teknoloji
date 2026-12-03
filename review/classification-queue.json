@@ -3408,6 +3408,74 @@
   "url": "https://doi.org/10.22331/q-2026-11-19-2278"
  },
  {
+  "added": "2026-11-29",
+  "arxiv": "2203.02845",
+  "candidates": [
+   [
+    "spectral-theory",
+    5.5
+   ],
+   [
+    "modulation",
+    0.72
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.5802/pmihes.31",
+  "keys": [
+   "arxiv:2203.02845",
+   "doi:10.5802/pmihes.31",
+   "title:reversalinthestationaryprandtlequations|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We demonstrate the existence of a class of data which exhibits reversal and recirculation for the stationary Prandtl equations (data is taken in an appropriately defined product space due to the simultaneous forward and backward causality in the problem). Reversal describes the development of the solution beyond the Goldstein singularity, and is characterized by the presence of (spatio-temporal) regions in which u > 0 and u < 0. The classical point of view of regarding the system as an evolution in the tangential direction completely breaks down past the Goldstein singularity. Instead, to describe the development, we view the problem as a new mixed-type, non-local, quasilinear, free-boundary problem across the curve { u = 0 }. In a well-chosen nonlinear and self-similar coordinate system, we extract a coupled system for the bulk solution and several modulation variables describing the free boundary. Our work introduces new techniques from mixed-type problems, free-boundary problems, modulation theory, and spectral theory combined with several new points of view on the stationary Prandtl system.",
+   "abstract_license": "cc-by",
+   "arxiv": "2203.02845",
+   "authors": [
+    "Sameer Iyer",
+    "Nader Masmoudi"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 19,
+   "doi": "10.5802/pmihes.31",
+   "is_retracted": false,
+   "keywords": [
+    "reversal",
+    "recirculation",
+    "free boundary problem",
+    "mixed-type equations",
+    "modulation theory",
+    "spectral theory",
+    "boundary layer theory"
+   ],
+   "language": "en",
+   "oa_created": "2022-05-05",
+   "peer_reviewed": true,
+   "publication": "Publications mathématiques de l IHÉS",
+   "publication_type": "article",
+   "published_date": "2026-11-26",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4225968188"
+   ],
+   "title": "Reversal in the Stationary Prandtl Equations",
+   "topics": [
+    "Navier-Stokes equation solutions",
+    "Applied Mathematics"
+   ],
+   "updated_date": "2026-11-28",
+   "url": "https://doi.org/10.5802/pmihes.31"
+  },
+  "score": 5.5,
+  "seen": 2,
+  "suggested": "spectral-theory",
+  "title": "Reversal in the Stationary Prandtl Equations",
+  "url": "https://doi.org/10.5802/pmihes.31"
+ },
+ {
   "added": "2026-11-30",
   "arxiv": null,
   "candidates": [
@@ -4321,74 +4389,6 @@
   "suggested": "quantum-circuit-simulation",
   "title": "ffsim: faster simulation of fermionic quantum circuits",
   "url": "https://doi.org/10.22331/q-2026-11-27-2287"
- },
- {
-  "added": "2026-11-29",
-  "arxiv": "2203.02845",
-  "candidates": [
-   [
-    "spectral-theory",
-    5.5
-   ],
-   [
-    "modulation",
-    0.72
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.5802/pmihes.31",
-  "keys": [
-   "arxiv:2203.02845",
-   "doi:10.5802/pmihes.31",
-   "title:reversalinthestationaryprandtlequations|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We demonstrate the existence of a class of data which exhibits reversal and recirculation for the stationary Prandtl equations (data is taken in an appropriately defined product space due to the simultaneous forward and backward causality in the problem). Reversal describes the development of the solution beyond the Goldstein singularity, and is characterized by the presence of (spatio-temporal) regions in which u > 0 and u < 0. The classical point of view of regarding the system as an evolution in the tangential direction completely breaks down past the Goldstein singularity. Instead, to describe the development, we view the problem as a new mixed-type, non-local, quasilinear, free-boundary problem across the curve { u = 0 }. In a well-chosen nonlinear and self-similar coordinate system, we extract a coupled system for the bulk solution and several modulation variables describing the free boundary. Our work introduces new techniques from mixed-type problems, free-boundary problems, modulation theory, and spectral theory combined with several new points of view on the stationary Prandtl system.",
-   "abstract_license": "cc-by",
-   "arxiv": "2203.02845",
-   "authors": [
-    "Sameer Iyer",
-    "Nader Masmoudi"
-   ],
-   "categories": [
-    "OpenAlex-field:Mathematics"
-   ],
-   "cited_by_count": 19,
-   "doi": "10.5802/pmihes.31",
-   "is_retracted": false,
-   "keywords": [
-    "reversal",
-    "recirculation",
-    "free boundary problem",
-    "mixed-type equations",
-    "modulation theory",
-    "spectral theory",
-    "boundary layer theory"
-   ],
-   "language": "en",
-   "oa_created": "2022-05-05",
-   "peer_reviewed": true,
-   "publication": "Publications mathématiques de l IHÉS",
-   "publication_type": "article",
-   "published_date": "2026-11-26",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4225968188"
-   ],
-   "title": "Reversal in the Stationary Prandtl Equations",
-   "topics": [
-    "Navier-Stokes equation solutions",
-    "Applied Mathematics"
-   ],
-   "updated_date": "2026-11-28",
-   "url": "https://doi.org/10.5802/pmihes.31"
-  },
-  "score": 5.5,
-  "seen": 1,
-  "suggested": "spectral-theory",
-  "title": "Reversal in the Stationary Prandtl Equations",
-  "url": "https://doi.org/10.5802/pmihes.31"
  },
  {
   "added": "2026-11-14",
@@ -6644,6 +6644,83 @@
   "url": "https://doi.org/10.1016/j.celrep.2026.118397"
  },
  {
+  "added": "2026-11-09",
+  "arxiv": "2607.08816",
+  "candidates": [
+   [
+    "foundations-of-quantum-mechanics",
+    5.1
+   ],
+   [
+    "molecular-physics",
+    3.1
+   ],
+   [
+    "cryptography",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/nn51-zg5k",
+  "keys": [
+   "arxiv:2607.08816",
+   "doi:10.1103/nn51-zg5k",
+   "title:highenergyphotonpolarimetryatleptoncollidersquantuminformationfromconvertedphotons|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We study high-energy photons produced at a lepton collider that convert into an e + e − pair in the detector, as a tool for measuring quantum information observables. We consider single- and double-conversion processes in e + e − → γ γ and e + e − → e + e − γ. Single conversions enable an extraction of the spin-analyzing power, while double conversions probe polarization correlations. Focusing on the Belle-II detector, we show that, depending on the reconstruction resolution of the opening angle of the conversion e + e − pair, quantum correlations of the diphoton system can be probed. In particular, measurements of violations of the Bell inequality, quantum discord, concurrence, nonstabilizerness, and steerability with spatially separated GeV-scale photons can be made at high significance.",
+   "abstract_license": "cc-by",
+   "arxiv": "2607.08816",
+   "authors": [
+    "Carlos Henrique de Lima",
+    "Navin McGinnis",
+    "David McKeen"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 7,
+   "doi": "10.1103/nn51-zg5k",
+   "is_retracted": false,
+   "keywords": [
+    "lepton colliders",
+    "photon pair generation",
+    "double conversion",
+    "polarization correlation",
+    "Bell inequality violation",
+    "quantum discord",
+    "concurrence",
+    "nonstabilizerness",
+    "steerability",
+    "Belle II",
+    "quantum information"
+   ],
+   "language": "en",
+   "oa_created": "2026-07-14",
+   "peer_reviewed": true,
+   "publication": "Physical review. D/Physical review. D.",
+   "publication_type": "article",
+   "published_date": "2026-11-06",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7168173842"
+   ],
+   "title": "High energy photon polarimetry at lepton colliders: Quantum information from converted photons",
+   "topics": [
+    "Quantum Information and Cryptography",
+    "Atomic and Molecular Physics, and Optics"
+   ],
+   "updated_date": "2026-11-07",
+   "url": "https://doi.org/10.1103/nn51-zg5k"
+  },
+  "score": 5.1,
+  "seen": 2,
+  "suggested": "foundations-of-quantum-mechanics",
+  "title": "High energy photon polarimetry at lepton colliders: Quantum information from converted photons",
+  "url": "https://doi.org/10.1103/nn51-zg5k"
+ },
+ {
   "added": "2026-11-16",
   "arxiv": "2605.26056",
   "candidates": [
@@ -8308,83 +8385,6 @@
   "suggested": "k-nearest-neighbors",
   "title": "k-Nearest Neighbors estimation of the drift of an ergodic diffusion process under Osgood regularity",
   "url": "https://arxiv.org/abs/2611.33596"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": "2607.08816",
-  "candidates": [
-   [
-    "foundations-of-quantum-mechanics",
-    5.1
-   ],
-   [
-    "molecular-physics",
-    3.1
-   ],
-   [
-    "cryptography",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/nn51-zg5k",
-  "keys": [
-   "arxiv:2607.08816",
-   "doi:10.1103/nn51-zg5k",
-   "title:highenergyphotonpolarimetryatleptoncollidersquantuminformationfromconvertedphotons|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We study high-energy photons produced at a lepton collider that convert into an $e^+e^-$ pair in the detector, as a tool for measuring quantum information observables. We consider single- and double-conversion processes in $e^+e^- \\to γγ$ and $e^+e^- \\to e^+e^-γ$. Single conversions enable an in situ extraction of the spin-analyzing power, while double conversions probe polarization correlations. Focusing on the Belle-II detector, we show that, depending on the reconstruction resolution of the opening angle of the conversion $e^+e^-$ pair, quantum correlations of the diphoton system can be probed. In particular, measurements of violations of the Bell inequality, quantum discord, concurrence, nonstabilizerness, and steerability with spatially separated GeV-scale photons can be made at high significance.",
-   "abstract_license": null,
-   "arxiv": "2607.08816",
-   "authors": [
-    "Carlos Henrique de Lima",
-    "Navin McGinnis",
-    "David McKeen"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 5,
-   "doi": "10.1103/nn51-zg5k",
-   "is_retracted": false,
-   "keywords": [
-    "lepton colliders",
-    "photon pair generation",
-    "double conversion",
-    "polarization correlation",
-    "Bell inequality violation",
-    "quantum discord",
-    "concurrence",
-    "nonstabilizerness",
-    "steerability",
-    "Belle II",
-    "quantum information"
-   ],
-   "language": "en",
-   "oa_created": "2026-07-14",
-   "peer_reviewed": true,
-   "publication": "Physical review. D/Physical review. D.",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7168173842"
-   ],
-   "title": "High energy photon polarimetry at lepton colliders: Quantum information from converted photons",
-   "topics": [
-    "Quantum Information and Cryptography",
-    "Atomic and Molecular Physics, and Optics"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.1103/nn51-zg5k"
-  },
-  "score": 5.1,
-  "seen": 1,
-  "suggested": "foundations-of-quantum-mechanics",
-  "title": "High energy photon polarimetry at lepton colliders: Quantum information from converted photons",
-  "url": "https://doi.org/10.1103/nn51-zg5k"
  },
  {
   "added": "2026-11-23",

@@ -26,6 +26,7 @@ collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-03
 ---
 
 # Narrowband Internet of Thing Signal Filtering for Enhanced Software Defined Radio Receiver Performance

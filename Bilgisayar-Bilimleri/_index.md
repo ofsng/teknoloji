@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **468**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **480**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
-- [RISC Vs. CISC Architectures: A Theoretical Analysis of Performance and Design Trade-Offs](Bilgisayar-Mimarisi/Komut-Kumesi-Mimarileri/CISC-Mimarileri/Arastirmalar/2026-Singh-RISC-CISC-Architectures-Theoretical.md) — Singh (2026) · *International Journal of Research and Innovation in Applied Science* · hakemli
-- [Measuring Blocking Precision More Accurately in Entity Resolution](Veritabanlari-ve-Bilgi-Sistemleri/Veri-Entegrasyonu/Varlik-Cozumleme/Arastirmalar/2026-Nascimento-Measuring-Blocking-Precision-More.md) — Nascimento vd. (2026) · *Journal of Information and Data Management* · hakemli
-- [Evaluating transformer based language model robustness under low rate training data poisoning](Yapay-Zeka/Guvenilir-Yapay-Zeka/Cekismeli-Makine-Ogrenmesi/Veri-Zehirleme/Arastirmalar/2026-Rana-Evaluating-transformer-based-language.md) — Rana vd. (2026) · *Discover Artificial Intelligence* · hakemli
-- [Mechanism or Implementation? Provable Fidelity Auditing, Defect Signatures and Attribution-Corrected Benchmarking for Privacy-Preserving Machine Learning](Yapay-Zeka/Guvenilir-Yapay-Zeka/Gizlilik-Korumali-Makine-Ogrenmesi/Arastirmalar/2026-Saha-Mechanism-Implementation-Provable-Fidelity.md) — Saha (2026) · *Electronics* · hakemli
-- [WSGNN: Weak-Strong Ties-Aware Graph Neural Network for Link Prediction](Yapay-Zeka/Makine-Ogrenmesi/Derin-Ogrenme/Cizge-Sinir-Aglari/Arastirmalar/2026-Han-WSGNN-Weak-Strong-Ties.md) — Han vd. (2026) · *International Journal of Interactive Multimedia and Artificial Intelligence* · hakemli
-- [A Comprehensive Survey on Spectral Clustering with Graph Structure Learning](Yapay-Zeka/Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Kumeleme/Spektral-Kumeleme/Arastirmalar/2026-Berahmand-Comprehensive-Survey-Spectral-Clusteri.md) — Berahmand vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 113
-- [Integration of Migration Policy for Enhanced Quality of Service Differential Evolution-Based Approach for Transfer of Tasks From Mobile Edge Computing Devices in the Mobile Edge Cloud Environment](Bilgisayar-Aglari/Hizmet-Kalitesi/Arastirmalar/2026-Dam-Integration-Migration-Policy-for.md) — Dam vd. (2026) · *Cureus Journal of Computer Science.* · hakemli
+- [Domain-Aware Mediated Encryption for Lightweight Access Control in Fog-Assisted Industrial Internet of Things Systems](Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Benmalek-Domain-Aware-Mediated-Encryption.md) — Benmalek vd. (2026) · *Journal of Engineering Management and Systems Engineering* · hakemli
+- [Uncertainty-aware Bayesian attack trajectory inference in industrial Internet of Things networks](Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Osei-Wusu-Uncertainty-aware-Bayesian-attack.md) — Osei-Wusu vd. (2026) · *SIMULATION* · hakemli
+- [Parallel Computing Algorithm for Modeling the Spread of Dangerous Factors in Technogenic Emergencies](Dagitik-ve-Paralel-Hesaplama/Paralel-Hesaplama/Arastirmalar/2026-Pylypiuk-Parallel-Computing-Algorithm-for.md) — Pylypiuk vd. (2026) · *Mathematical and computer modelling Series Technical sciences* · hakemli
+- [Secure Boot for Automotive ECUs with Resource-Efficient ML-DSA Verification and Inter-Core Memory Isolation](Kriptografi/Kuantum-Sonrasi-Kriptografi/Kafes-Tabanli-Kriptografi/Kafes-Tabanli-Imzalar/Arastirmalar/2026-Kim-Secure-Boot-for-Automotive.md) — Kim vd. (2026) · *The Journal of Korean Institute of Information Technology* · hakemli
+- [Mechanistic Interpretability of Small-Scale Language Models: Unveiling Decision-Making in Structured Games](Yapay-Zeka/Aciklanabilir-Yapay-Zeka/Mekanistik-Yorumlanabilirlik/Arastirmalar/2026-Bhimavarapu-Mechanistic-Interpretability-Small-S.md) — Bhimavarapu (2026) · *International Journal of Artificial Intelligence and Agent Systems* · hakemli
+- [EXTENDING DEEPSORT FOR 3D OBJECT TRACKING USING RGB-D INPUTS](Yapay-Zeka/Bilgisayarli-Goru/Nesne-Takibi/Arastirmalar/2026-Nguyen-EXTENDING-DEEPSORT-FOR-OBJECT.md) — Nguyen vd. (2026) · *Tạp chí Khoa học Đại học Công Thương.* · hakemli
+- [Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Park-Application-Self-Play-Multi.md) — Park vd. (2026) · *Journal of Next-generation Convergence Information Services Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

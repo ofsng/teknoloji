@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **11**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **12**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [34.68 GHz 850 nm VCSEL with optimized carrier transport and thermal escape for 100 Gbit/s PAM-4 transmission](Yari-Iletken-Lazerler/Dikey-Kavite-Yuzey-Yayinimli-Lazerler/Arastirmalar/2026-Zhou-GHz-850-VCSEL-with.md) — Zhou vd. (2026) · *Optics Express* · hakemli
 - [Effects of different doses of high-power laser therapy combined with conventional physiotherapy in patients with nonspecific neck pain: A randomized controlled trial](Yuksek-Guclu-Lazerler/Arastirmalar/2026-Araby-Effects-different-doses-high.md) — Araby vd. (2026) · *Lasers in Medical Science* · hakemli
 - [Spatial-confined growth of tin-halide perovskite single crystals for room-temperature distributed feedback lasers](Yari-Iletken-Lazerler/Dagitik-Geri-Beslemeli-Lazerler/Arastirmalar/2026-Lu-Spatial-confined-growth-tin.md) — Lu vd. (2026) · *Optica* · hakemli
 - [Passively Q-switched Tm:YAP solid-state laser based on a NiPS 3 saturable absorber](Kati-Hal-Lazerleri/Arastirmalar/2026-Zhao-Passively-switched-YAP-solid.md) — Zhao vd. (2026) · *Applied Optics* · hakemli
@@ -100,7 +101,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Spatial shaping of ultrafast laser beams for advanced material processing](Ultrahizli-Lazerler/Arastirmalar/2026-Mauclair-Spatial-shaping-ultrafast-laser.md) — Mauclair (2026) · *Photoniques* · hakemli
 - [Ultra-low-intensity noise broadband femtosecond pulse generation in an Er-doped all-fiber laser](Fiber-Lazerler/Arastirmalar/2026-Yan-Ultra-low-intensity-noise.md) — Yan vd. (2026) · *Advanced Photonics Nexus* · hakemli
 - [Transient epitaxial dynamics and cascade continuity in long-duration terahertz quantum cascade laser growth](Yari-Iletken-Lazerler/Kuantum-Kaskad-Lazerler/Arastirmalar/2026-Li-Transient-epitaxial-dynamics-and.md) — Li vd. (2026) · *Journal of Applied Physics* · hakemli
-- [Soliton pulse generation in thulium-doped fiber laser incorporating nickel-H3BTC-MOF mode locker](Fiber-Lazerler/Arastirmalar/2026-Murad-Soliton-pulse-generation-thulium.md) — Murad vd. (2026) · *Journal of King Saud University - Science* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

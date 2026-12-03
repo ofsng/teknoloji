@@ -26,6 +26,7 @@ collected_at: 2026-11-27
 last_checked_at: 2026-11-27
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-03
 ---
 
 # A Personal Perspective on the Organometallic Chemistry of the Rare-Earth and Actinide Metals in Celebration of the 150th Anniversary of the American Chemical Society

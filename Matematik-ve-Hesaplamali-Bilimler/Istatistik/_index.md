@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -96,6 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A causal inference framework for spatial confounding](Nedensel-Cikarim/Arastirmalar/2026-Gilbert-causal-inference-framework-for.md) — Gilbert vd. (2026) · *Journal of the Royal Statistical Society Series A (Statistics in Society)* · hakemli · atıf: 67
 - [Quantitative bounds for high-dimensional nonlinear functionals of Gaussian processes](Istatistiksel-Cikarim/Bayesci-Istatistik/Bayesci-Parametrik-Olmayan-Yontemler/Gauss-Surecleri/Arastirmalar/2026-Basse-OConnor-Quantitative-bounds-for-high.md) — Basse-O’Connor vd. (2026) · *The Annals of Applied Probability* · hakemli · atıf: 1
 - [Quantum-enhanced Markov Chain Monte Carlo for Combinatorial Optimization](Istatistiksel-Cikarim/Bayesci-Istatistik/Markov-Zinciri-Monte-Carlo/Arastirmalar/2026-Marshall-Quantum-enhanced-Markov-Chain.md) — Marshall vd. (2026) · *Physical Review Research* · hakemli · atıf: 11
 - [Inference on the significance of modalities in multimodal generalized linear models](Regresyon-Analizi/Genellestirilmis-Dogrusal-Modeller/Arastirmalar/2026-Jin-Inference-the-significance-modalities.md) — Jin vd. (2026) · *Statistical Theory and Related Fields* · hakemli · atıf: 1

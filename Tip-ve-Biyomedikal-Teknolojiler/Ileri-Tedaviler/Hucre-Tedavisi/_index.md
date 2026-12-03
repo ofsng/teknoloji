@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **34**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **35**.
 
 - [Cell Therapy in Human and Veterinary Medicine: A One Health Perspective on Historical Evolution and European Regulatory Frameworks](Arastirmalar/2026-Gil-Chinchilla-Cell-Therapy-Human-and.md) — Gil-Chinchilla vd. (2026) · *Biomolecules* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -96,7 +96,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [CD19-directed CAR T-cell therapy for relapsed/refractory follicular lymphoma: off-trial outcomes and subsequent therapy](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-RivasDelgado-CD19-directed-CAR-cell.md) — Rivas‐Delgado vd. (2026) · *Blood Cancer Journal* · hakemli
 - [Metabolic fitness of CAR T-cell therapy: an aging approach](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Sarabia-Sanchez-Metabolic-fitness-CAR-cell.md) — Sarabia-Sánchez vd. (2026) · *Frontiers in Immunology* · hakemli
 - [Tuberculosis after CAR T Cell Therapy: When Should the Differential Diagnosis Be Reopened?](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Yang-Tuberculosis-after-CAR-Cell.md) — Yang vd. (2026) · *Infectious Diseases and Therapy* · hakemli
-- [CAR T-cell Therapy for Acute Myeloid Leukemia: Matching Target, Product and Treatment Context](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Su-CAR-cell-Therapy-for.md) — Su vd. (2026) · *Stem Cell Reviews and Reports* · hakemli
+- [CAR-T CELL THERAPY: A BREAKTHROUGH IN HEMATOLOGICAL MALIGNANCIES OR A PRIVILEGE FOR THE FEW? ECONOMIC BURDEN, INEQUALITIES IN ACCESS, ETHICAL CHALLENGES, AND PATIENT QUALITY OF LIFE — A NARRATIVE REVIEW](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Stepniak-CAR-CELL-THERAPY-BREAKTHROUGH.md) — Stępniak vd. (2026) · *International Journal of Innovative Technologies in Social Science* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

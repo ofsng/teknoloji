@@ -26,6 +26,7 @@ collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-03
 ---
 
 # Methodological Reporting and Reproducibility in Eye-Tracking Research on School-Age Specific Learning Disorders: A Systematic Methodological Review and Evidence Map
