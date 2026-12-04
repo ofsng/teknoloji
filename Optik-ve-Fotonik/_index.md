@@ -96,7 +96,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **10**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **37**.
+
+- [Beyond the lossless idealization: disturbance, losses, and real-air detection limits of a topological photonic crystal gas sensor](Arastirmalar/2026-Elsayed-Beyond-the-lossless-idealization.md) — Elsayed vd. (2026) · *Modern Physics Letters B* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -106,14 +108,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Mapping the High-Field Response of Superconducting Nanowire Single-Photon Detectors](Fotodedektorler/Superiletken-Nanotel-Tek-Foton-Dedektorleri/Arastirmalar/2026-Agarwal-Mapping-the-High-Field.md) — Agarwal vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [Dynamic electrical control of on-chip second-harmonic generation with ferroelectric NbOBr2](Dogrusal-Olmayan-Optik/Harmonik-Uretimi/Arastirmalar/2026-Gong-Dynamic-electrical-control-chip.md) — Gong vd. (2026) · *Nature Nanotechnology* · hakemli · atıf: 4
-- [Transient epitaxial dynamics and cascade continuity in long-duration terahertz quantum cascade laser growth](Lazerler/Yari-Iletken-Lazerler/Kuantum-Kaskad-Lazerler/Arastirmalar/2026-Li-Transient-epitaxial-dynamics-and.md) — Li vd. (2026) · *Journal of Applied Physics* · hakemli
-- [Biomass-derived bamboo photonic crystals for narrowband lasing](Fotonik-Kristaller/Arastirmalar/2026-Yao-Biomass-derived-bamboo-photonic.md) — Yao vd. (2026) · *Communications Materials* · hakemli
-- [Simulation of Electron Trapping in Polymer Light-Emitting Diodes](Isik-Kaynaklari/Isik-Yayan-Diyotlar/Arastirmalar/2026-Paltidis-Simulation-Electron-Trapping-Polymer.md) — Paltidis vd. (2026) · *ACS Omega* · hakemli
-- [Numerical Optimization of a Silica-Defect 1D Superconductor Photonic Crystal Biosensor for Refractive-Index-Based Cancer Cell Discrimination](Fotonik-Kristaller/Arastirmalar/2026-Gowda-Numerical-Optimization-Silica-Defect.md) — Gowda vd. (2026) · *Surface Review and Letters* · hakemli
-- [Pulse symmetry modulation in BBO/Cr 4+ :YAG doubly Q-switched Nd:YAG laser](Lazerler/Kati-Hal-Lazerleri/Arastirmalar/2026-Shan-Pulse-symmetry-modulation-BBO.md) — Shan vd. (2026) · *Journal of Optics* · hakemli
-- [Hybrid optical frequency comb source for 9.6 Tbit/s DWDM transmission over standard fiber](Lazerler/Optik-Frekans-Taraklari/Arastirmalar/2026-Sharma-Hybrid-optical-frequency-comb.md) — Sharma vd. (2026) · *Journal of Optics* · hakemli
+- [A Heterogeneous 200 mm Silicon Nitride Photonics Platform for Visible-to-Near-Infrared Applications via Micro-Transfer Printing](Tumlesik-Fotonik/Silisyum-Nitrur-Fotonigi/Arastirmalar/2026-Akritidis-Heterogeneous-200-Silicon-Nitride.md) — Akritidis vd. (2026) · *Optica* · hakemli · atıf: 2
+- [Monolithically Integrated Gate‐Driven Macro‐ and Micro‐Diodes for On‐Chip and Free Space Optical Interconnects](Fotonik-Hesaplama/Optik-Ara-Baglantilar/Arastirmalar/2026-Memon-Monolithically-Integrated-GateDriven-Macro.md) — Memon vd. (2026) · *Advanced Materials* · hakemli
+- [Small-molecule RGB emitters for organic light-emitting diodes: a focus on device operational lifetime](Isik-Kaynaklari/Organik-Isik-Yayan-Diyotlar/Arastirmalar/2026-Zhao-Small-molecule-RGB-emitters.md) — Zhao vd. (2026) · *Chemical Society Reviews* · hakemli
+- [34.68 GHz 850 nm VCSEL with optimized carrier transport and thermal escape for 100 Gbit/s PAM-4 transmission](Lazerler/Yari-Iletken-Lazerler/Dikey-Kavite-Yuzey-Yayinimli-Lazerler/Arastirmalar/2026-Zhou-GHz-850-VCSEL-with.md) — Zhou vd. (2026) · *Optics Express* · hakemli
+- [Microbial cell-adaptive segmentation in quantitative phase imaging](Optik-Mikroskopi/Nicel-Faz-Goruntuleme/Arastirmalar/2026-Tuson-Microbial-cell-adaptive-segmentation.md) — Tuson vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 1
+- [Effects of different doses of high-power laser therapy combined with conventional physiotherapy in patients with nonspecific neck pain: A randomized controlled trial](Lazerler/Yuksek-Guclu-Lazerler/Arastirmalar/2026-Araby-Effects-different-doses-high.md) — Araby vd. (2026) · *Lasers in Medical Science* · hakemli
+- [Recombination processes and negative capacitance in organic light-emitting diodes](Isik-Kaynaklari/Arastirmalar/2026-Azuma-Recombination-processes-and-negative.md) — Azuma vd. (2026) · *Japanese Journal of Applied Physics* · hakemli
+- [Spatial-confined growth of tin-halide perovskite single crystals for room-temperature distributed feedback lasers](Lazerler/Yari-Iletken-Lazerler/Dagitik-Geri-Beslemeli-Lazerler/Arastirmalar/2026-Lu-Spatial-confined-growth-tin.md) — Lu vd. (2026) · *Optica* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

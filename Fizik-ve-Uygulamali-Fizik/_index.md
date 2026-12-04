@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **24**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **65**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,14 +103,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [BCAT: A Block Causal Transformer for PDE Foundation Models for Fluid Dynamics](Akiskanlar-Dinamigi/Arastirmalar/2026-Liu-BCAT-Block-Causal-Transformer.md) — Liu vd. (2026) · *Journal of Artificial Intelligence Research* · hakemli · atıf: 21
-- [Rotating-Wave and Secular Approximations for Open Quantum Systems](Kuantum-Mekanigi/Acik-Kuantum-Sistemleri/Arastirmalar/2026-Burgarth-Rotating-Wave-and-Secular.md) — Burgarth vd. (2026) · *Quantum* · hakemli · atıf: 1
-- [Semiclassical picture of the Heisenberg spin glass in two dimensions](Yogun-Madde-Fizigi/Duzensiz-Sistemler/Arastirmalar/2026-Bracci-Testasecca-Semiclassical-picture-the-Heis.md) — Bracci-Testasecca vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 4
-- [Exploring Chemical Concepts and Reactivity from Conceptual Density Functional Theory in Excited States via the ΔSCF Approach](Hesaplamali-Fizik/Yogunluk-Fonksiyoneli-Teorisi/Arastirmalar/2026-Wang-Exploring-Chemical-Concepts-and.md) — Wang vd. (2026) · *Journal of Chemical Theory and Computation* · hakemli
-- [High precision timing of seven binary millisecond pulsars with the European Pulsar Timing Array](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Liu-High-precision-timing-seven.md) — Liu vd. (2026) · *Astronomy and Astrophysics* · hakemli
-- [Ion‐Modulated All‑Van Der Waals Spin–Orbit Torque Magnetic Tunnel Junctions With Multilevel Switching](Yogun-Madde-Fizigi/Manyetizma/Spintronik/Manyetik-Tunel-Eklemleri/Arastirmalar/2026-Tian-IonModulated-AllVan-Der-Waals.md) — Tian vd. (2026) · *Advanced Functional Materials* · hakemli
-- [Anisotropic response in bilayer graphene for light dark matter detection](Astronomi-ve-Astrofizik/Kozmoloji/Karanlik-Madde/Arastirmalar/2026-Sherpa-Anisotropic-response-bilayer-graphene.md) — Sherpa vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 3
-- [Three-dimensional wave optics for weak-field lensing of gravitational waves](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Arastirmalar/2026-Carrillo-Gonzalez-Three-dimensional-wave-optics.md) — Carrillo-González vd. (2026) · *Monthly Notices of the Royal Astronomical Society* · hakemli · atıf: 1
+- [Specifics of laser-plasma interaction in submicron films at moderate intensity](Plazma-Fizigi/Lazer-Plazma-Etkilesimleri/Arastirmalar/2026-Bukharskii-Specifics-laser-plasma-interaction.md) — Bukharskii vd. (2026) · *Physical review. E* · hakemli
+- [Data analysis methods for powder x-ray diffraction intensity under laser-driven dynamic compression at Omega and NIF laser facilities](Yogun-Madde-Fizigi/Kati-Hal-Fizigi/Kristalografi/Arastirmalar/2026-Millot-Data-analysis-methods-for.md) — Millot vd. (2026) · *APS Open Science* · hakemli · atıf: 3
+- [Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Crisostomi-Beyond-diagonal-approximations-Improv.md) — Crisostomi vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 38
+- [Pfaffian quantum Monte Carlo: Solution to Majorana sign ambiguity and applications](Hesaplamali-Fizik/Kuantum-Monte-Carlo/Arastirmalar/2026-Han-Pfaffian-quantum-Monte-Carlo.md) — Han vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 16
+- [Efficient construction of time-invariant process tensors for simulating high-dimensional non-Markovian open quantum systems](Kuantum-Mekanigi/Acik-Kuantum-Sistemleri/Arastirmalar/2026-Cochin-Efficient-construction-time-invariant.md) — Cochin vd. (2026) · *SciPost Physics* · hakemli · atıf: 9
+- [Are Pulsar Timing Array Measurements Sensitive to Gravitational Wave Non-Gaussianities?](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Cecchini-Are-Pulsar-Timing-Array.md) — Cecchini vd. (2026) · *Physical Review Letters* · hakemli · atıf: 3
+- [Realization variance of gravitational wave background anisotropies from shot noise for pulsar timing arrays](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Lin-Realization-variance-gravitational-wave.md) — Lin vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 4
+- [Lattice field theory for superconducting circuits](Kuantum-Mekanigi/Kuantum-Alan-Teorisi/Kafes-Alan-Teorisi/Arastirmalar/2026-Lin-Lattice-field-theory-for.md) — Lin vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

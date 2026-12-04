@@ -78,9 +78,12 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **10**.
+Arşivdeki kayıtlar — bu düğüm: **4**, alt teknolojiler dahil: **15**.
 
+- [WSGNN: Weak-Strong Ties-Aware Graph Neural Network for Link Prediction](Arastirmalar/2026-Han-WSGNN-Weak-Strong-Ties.md) — Han vd. (2026) · *International Journal of Interactive Multimedia and Artificial Intelligence* · hakemli
+- [A lightweight graph neural network with decoupled static and dynamic representations for temporal link prediction in social networks](Arastirmalar/2026-Han-lightweight-graph-neural-network.md) — Han vd. (2026) · *Scientific Reports* · hakemli
 - [Quantum Graph Neural Network for Financial Fraud Detection](Arastirmalar/2026-Jyothirmayi-Quantum-Graph-Neural-Network.md) — Jyothirmayi (2026) · *International Journal of Advanced Scientific Innovation* · hakemli
+- [Lightweight Spatio-Temporal Attention Graph Neural Networks for Construction Investment Valuation: Higher Fidelity than GAT on Large-Scale Data](Arastirmalar/2026-Mostofi-Lightweight-Spatio-Temporal-Attention.md) — Mostofi vd. (2026) · *Journal of Computing in Civil Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,10 +93,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [WSGNN: Weak-Strong Ties-Aware Graph Neural Network for Link Prediction](Arastirmalar/2026-Han-WSGNN-Weak-Strong-Ties.md) — Han vd. (2026) · *International Journal of Interactive Multimedia and Artificial Intelligence* · hakemli
+- [Lightweight Spatio-Temporal Attention Graph Neural Networks for Construction Investment Valuation: Higher Fidelity than GAT on Large-Scale Data](Arastirmalar/2026-Mostofi-Lightweight-Spatio-Temporal-Attention.md) — Mostofi vd. (2026) · *Journal of Computing in Civil Engineering* · hakemli
+- [A graph attention network-driven multi-omics framework for predicting infection severity and therapeutic outcomes in diabetes](Cizge-Dikkat-Aglari/Arastirmalar/2026-Yuan-graph-attention-network-driven.md) — Yuan vd. (2026) · *Frontiers in Immunology* · hakemli
+- [A lightweight graph neural network with decoupled static and dynamic representations for temporal link prediction in social networks](Arastirmalar/2026-Han-lightweight-graph-neural-network.md) — Han vd. (2026) · *Scientific Reports* · hakemli
+- [CC-GCN: enhancing graph convolutional networks using neighborhood interactions](Cizge-Evrisimli-Aglar/Arastirmalar/2026-Saxena-GCN-enhancing-graph-convolutional.md) — Saxena vd. (2026) · *Scientific Reports* · hakemli
 - [Quantum Graph Neural Network for Financial Fraud Detection](Arastirmalar/2026-Jyothirmayi-Quantum-Graph-Neural-Network.md) — Jyothirmayi (2026) · *International Journal of Advanced Scientific Innovation* · hakemli
 - [An Explainable Graph Attention Network for Indirect Prompt Injection Detection in RAG Systems](Cizge-Dikkat-Aglari/Arastirmalar/2026-Rudrani-Explainable-Graph-Attention-Network.md) — Rudrani vd. (2026) · *International Journal for Research in Applied Science and Engineering Technology* · hakemli
 - [MedClassNet: a novel NLP framework for automated disease classification from clinical text using transformer and graph attention networks](Cizge-Dikkat-Aglari/Arastirmalar/2026-Shivahare-MedClassNet-novel-NLP-framework.md) — Shivahare vd. (2026) · *Scientific Reports* · hakemli
-- [Leakage-free evaluation of residual graph convolutional networks for network intrusion detection](Cizge-Evrisimli-Aglar/Arastirmalar/2026-Iqbal-Leakage-free-evaluation-residual.md) — Iqbal (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

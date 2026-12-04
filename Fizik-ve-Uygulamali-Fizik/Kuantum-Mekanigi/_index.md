@@ -78,7 +78,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **7**.
+
+- [Quantum mechanics as observer-induced quotient graph dynamics](Arastirmalar/2026-Belinsky-Quantum-mechanics-observer-induced.md) — Belinsky vd. (2026) · *Laser Physics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,8 +90,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Efficient construction of time-invariant process tensors for simulating high-dimensional non-Markovian open quantum systems](Acik-Kuantum-Sistemleri/Arastirmalar/2026-Cochin-Efficient-construction-time-invariant.md) — Cochin vd. (2026) · *SciPost Physics* · hakemli · atıf: 9
+- [Lattice field theory for superconducting circuits](Kuantum-Alan-Teorisi/Kafes-Alan-Teorisi/Arastirmalar/2026-Lin-Lattice-field-theory-for.md) — Lin vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 - [Rotating-Wave and Secular Approximations for Open Quantum Systems](Acik-Kuantum-Sistemleri/Arastirmalar/2026-Burgarth-Rotating-Wave-and-Secular.md) — Burgarth vd. (2026) · *Quantum* · hakemli · atıf: 1
 - [Irreversibility of quantum field theory in de Sitter: The C, F and A theorems](Kuantum-Alan-Teorisi/Arastirmalar/2026-Abate-Irreversibility-quantum-field-theory.md) — Abate vd. (2026) · *SciPost Physics* · hakemli · atıf: 7
+- [Quantum mechanics as observer-induced quotient graph dynamics](Arastirmalar/2026-Belinsky-Quantum-mechanics-observer-induced.md) — Belinsky vd. (2026) · *Laser Physics* · hakemli
+- [Gauge-invariant nonperturbative Wilson action in quantum electrodynamics II](Kuantum-Alan-Teorisi/Kuantum-Elektrodinamigi/Arastirmalar/2026-Nagao-Gauge-invariant-nonperturbative-Wilson.md) — Nagao vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Second-order effective renormalized Hamiltonian of Quantum Chromodynamics](Kuantum-Alan-Teorisi/Kuantum-Renk-Dinamigi/Arastirmalar/2026-Serafin-Second-order-effective-renormalized.md) — Serafin vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

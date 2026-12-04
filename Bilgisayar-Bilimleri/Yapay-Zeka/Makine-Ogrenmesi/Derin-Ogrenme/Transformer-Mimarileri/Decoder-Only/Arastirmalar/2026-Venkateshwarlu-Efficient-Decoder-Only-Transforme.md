@@ -4,7 +4,7 @@ title: "Efficient Decoder-Only Transformer with Domain-Specific Byte Pair Encodi
 authors: ["P. Venkateshwarlu", "M. Srinivas", "Ravikumar Thallapalli"]
 year: 2026
 published_date: 2026-11-10
-updated_date: 2026-11-20
+updated_date: 2026-11-18
 doi: 10.51583/ijltemas.2026.151000096
 arxiv:
 url: https://doi.org/10.51583/ijltemas.2026.151000096
@@ -14,7 +14,7 @@ peer_reviewed: true
 primary_technology: decoder-only-transformers
 related_technologies: []
 classification_confidence: high
-classification_method: "deterministic+backfill-explain"
+classification_method: deterministic
 keywords: ["Python code generation", "decoder-only transformer", "byte pair encoding", "small language models", "perplexity", "GPU memory efficiency", "training time reduction"]
 source_ids: ["openalex:W7231961822"]
 cited_by_count: 0
@@ -22,10 +22,11 @@ content_status: abstract_only
 abstract_license: cc-by
 retraction_status: none_reported
 related_versions: []
-collected_at: 2026-11-23
-last_checked_at: 2026-11-23
+collected_at: 2026-11-20
+last_checked_at: 2026-11-20
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
+retraction_checked: 2026-11-20
 ---
 
 # Efficient Decoder-Only Transformer with Domain-Specific Byte Pair Encoding for Python Code Generation
@@ -70,4 +71,4 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 
 - DOI: https://doi.org/10.51583/ijltemas.2026.151000096
 - OpenAlex: https://openalex.org/W7231961822
-- Metadata kaynakları: openalex:W7231961822 (toplama: 2026-11-23)
+- Metadata kaynakları: openalex:W7231961822 (toplama: 2026-11-20)

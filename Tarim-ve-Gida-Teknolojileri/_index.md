@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **19**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,12 +93,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Ammonia excretion dynamics of the silverside (Basilichthys microlepidotus) during the juvenile-to-adult grow-out phase, under different body sizes and stocking densities in a recirculating aquaculture system (RAS)](Su-Urunleri/Devridaimli-Su-Urunleri-Sistemleri/Arastirmalar/2026-Mendez-Ammonia-excretion-dynamics-the.md) — Mendez vd. (2026) · *Latin American Journal of Aquatic Research* · hakemli
-- [From Setpoints to System Dynamics: Integrating Light, CO2 and Fertigation in Controlled-Environment Agriculture](Kontrollu-Ortam-Tarimi/Arastirmalar/2026-Phaugat-From-Setpoints-System-Dynamics.md) — Phaugat vd. (2026) · *International Journal of Molecular Sciences* · hakemli
-- [Predatory Heteropteran Bugs as Potential Tools in Integrated Pest Management: A Review](Agronomi/Bitki-Koruma/Entegre-Zararli-Yonetimi/Arastirmalar/2026-Joshi-Predatory-Heteropteran-Bugs-Potential.md) — Joshi vd. (2026) · *Annual Research & Review in Biology* · hakemli
-- [Circular Economy in Animal Nutrition: Feed Valorisation, Precision Livestock Farming, and Sustainability](Hayvan-Bilimi/Hassas-Hayvancilik/Arastirmalar/2026-Papatsiros-Circular-Economy-Animal-Nutrition.md) — Papatsiros vd. (2026) · *Sci* · hakemli
-- [Integrating physiological indicators and Precision Livestock Farming to support European animal welfare frameworks: a systematic review](Hayvan-Bilimi/Hassas-Hayvancilik/Arastirmalar/2026-Pastorelli-Integrating-physiological-indicators.md) — Pastorelli vd. (2026) · *Veterinary Quarterly* · hakemli
-- [Storage- and disorder-related metabolic changes in Chinese cabbage (Brassica rapa subsp. pekinensis) under modified atmosphere packaging and conventional storage by 1H NMR-based metabolomics](Gida-Bilimi-ve-Teknolojisi/Gida-Muhafazasi/Modifiye-Atmosfer-Ambalajlama/Arastirmalar/2026-Seong-Storage-and-disorder-related.md) — Seong vd. (2026) · *Postharvest Biology and Technology* · hakemli
+- [Regionally adapted conservation agriculture enhances global soil fertility and crop productivity](Agronomi/Koruyucu-Tarim/Arastirmalar/2026-Liu-Regionally-adapted-conservation-agriculture.md) — Liu vd. (2026) · *The Innovation* · hakemli
+- [Alternative Protein Sources in Aquaculture Feeds: Adoption, Perception, and Constraints Among Fish Farmers in Osun State, Nigeria](Gida-Bilimi-ve-Teknolojisi/Alternatif-Proteinler/Arastirmalar/2026-Ajayi-Alternative-Protein-Sources-Aquaculture.md) — Ajayi vd. (2026) · *Cureus Journal of Agriculture and Food Science* · hakemli
+- [Development of Machine Learning Models Using Python for Future Forecasting in Precision Agriculture Technology Adoption](Hassas-Tarim/Arastirmalar/2026-Kumawat-Development-Machine-Learning-Models.md) — Kumawat vd. (2026) · *International Journal of Advance Engineering and Research Development* · hakemli
+- [Navigating the analytical limits of genome-edited crops: a four-class target-information guideline for regulatory governance](Bitki-Islahi/Genom-Duzenlenmis-Bitkiler/Arastirmalar/2026-Song-Navigating-the-analytical-limits.md) — Song vd. (2026) · *GM crops & food* · hakemli
+- [High-pressure processing (HPP) mitigation of physicochemical changes and biochemical degradation in vacuum-packed sardine fillets](Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/Isil-Olmayan-Gida-Isleme/Yuksek-Basinc-Isleme/Arastirmalar/2026-Oliveira-High-pressure-processing-HPP.md) — Oliveira vd. (2026) · *Food Science and Technology International* · hakemli
+- [From Crop Residue to Groundwater: Quantifying the Transport Potential of Genetically Modified Crop-Derived Antibiotic Resistance Genes and RNA Interference Constructs in Soil](Bitki-Islahi/Genetigi-Degistirilmis-Bitkiler/Arastirmalar/2026-Contreras-From-Crop-Residue-Groundwater.md) — Contreras vd. (2026) · *ACS Agricultural Science & Technology* · hakemli
+- [EVALUATING IRRIGATION WATER DISTRIBUTION EFFICIENCY UNDER DRIP IRRIGATION SYSTEMS](Agronomi/Sulama-Teknolojisi/Damla-Sulama/Arastirmalar/2026-El-Fattah-EVALUATING-IRRIGATION-WATER-DISTRIBUTI.md) — El-Fattah vd. (2026) · *Misr journal of agricultural engineering* · hakemli
+- [Influence of Pilot-Scale Spray- and Freeze-Drying on the Compositional, Structural, and Functional Properties of Rapeseed Protein Concentrate](Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/Gida-Kurutma/Arastirmalar/2026-Schumacher-Influence-Pilot-Scale-Spray.md) — Schumacher vd. (2026) · *Foods* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

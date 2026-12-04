@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **8**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **27**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,14 +95,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Joint Clustering, Association, and Power Allocation in Cell-Free Massive MIMO-NOMA](Kablosuz-Haberlesme/MIMO-Sistemleri/Hucresiz-Masif-MIMO/Arastirmalar/2026-Hiremath-Joint-Clustering-Association-and.md) — Hiremath vd. (2026) · *International Journal of Electronics and Communication Engineering* · hakemli
-- [Towards high-capacity and robust free-space optical communications](Optik-Haberlesme/Serbest-Uzay-Optik-Haberlesme/Arastirmalar/2026-Wang-Towards-high-capacity-and.md) — Wang vd. (2026) · *Communications Physics* · hakemli
-- [Slow-Shot-Based Routing Selection for Optical Satellite Networks with Dynamical Optical Inter-Satellite Links](Uydu-Haberlesmesi/Uydular-Arasi-Baglantilar/Arastirmalar/2026-Wang-Slow-Shot-Based-Routing.md) — Wang vd. (2026) · *Electronics* · hakemli
-- [Vertical Segmented Waveguide-Enabled Pinching Antenna (V-SWAN)-Assisted EDMA-NOMA Integrated Sensing and Communication Systems](Kablosuz-Haberlesme/Butunlesik-Algilama-ve-Haberlesme/Arastirmalar/2026-Hari-Vertical-Segmented-Waveguide-Enabled.md) — Hari vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [Adaptive scrambling-based hadamard transform for peak-to-average power ratio reduction in sixth-generation orthogonal time-frequency space waveforms](Haberlesme-Kurami/Modulasyon/Cok-Tasiyicili-Modulasyon/Dik-Zaman-Frekans-Uzayi/Arastirmalar/2026-Kumar-Adaptive-scrambling-based-hadamard.md) — Kumar vd. (2026) · *PeerJ Computer Science* · hakemli
-- [Performance analysis of dual-IRS-assisted NOMA for underwater visible light communication in turbulent channels](Kablosuz-Haberlesme/Gorunur-Isik-Haberlesmesi/Arastirmalar/2026-Praharsha-Performance-analysis-dual-IRS.md) — Praharsha vd. (2026) · *Scientific Reports* · hakemli
-- [Neuromorphic Camera for Multi-Target Pointing Acquisition and Tracking in Free Space Optical Communication](Optik-Haberlesme/Serbest-Uzay-Optik-Haberlesme/Arastirmalar/2026-Nardo-Neuromorphic-Camera-for-Multi.md) — Nardo vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [Spatial SWIPT multiplexing and physical layer security enabled by near-field focusing and wavefront precoding](Kablosuz-Haberlesme/Fiziksel-Katman-Guvenligi/Arastirmalar/2026-Ayestaran-Spatial-SWIPT-multiplexing-and.md) — Ayestarán (2026) · *Physical Communication* · hakemli
+- [High-rate long-range 256QAM underwater acoustic communication via cascaded soft-information-guided Turbo equalization](Sualti-Haberlesmesi/Sualti-Akustik-Haberlesmesi/Arastirmalar/2026-Zheng-High-rate-long-range.md) — Zheng vd. (2026) · *National Science Review* · hakemli
+- [Performance analysis of secure multi-backscatter communications with short and long-packet transmissions](Kablosuz-Haberlesme/Geri-Sacilim-Haberlesmesi/Arastirmalar/2026-Tran-Performance-analysis-secure-multi.md) — Tran vd. (2026) · *Journal of Information and Telecommunication* · hakemli
+- [Reinforcement learning assisted utility optimization for adaptive cross domain rf visible light and underwater acoustic communications in 6G networks](Sualti-Haberlesmesi/Sualti-Akustik-Haberlesmesi/Arastirmalar/2026-Sathishkumar-Reinforcement-learning-assisted-uti.md) — Sathishkumar vd. (2026) · *Discover Applied Sciences* · hakemli
+- [Narrowband Internet of Thing Signal Filtering for Enhanced Software Defined Radio Receiver Performance](Kablosuz-Haberlesme/Yazilim-Tanimli-Radyo/Arastirmalar/2026-Kumar-Narrowband-Internet-Thing-Signal.md) — Kumar vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
+- [Sensing-Assisted Cross-Domain Channel Estimation for UAV-OFDM Systems Under Impulsive Noise](Haberlesme-Kurami/Haberlesmede-Sezim-ve-Kestirim/Kanal-Kestirimi/Arastirmalar/2026-Luo-Sensing-Assisted-Cross-Domain.md) — Luo vd. (2026) · *Sensors* · hakemli
+- [A 6 G-Oriented simulation framework for ultra-reliable low-latency communication in real-time skeletal tissue injury detection](Hucresel-Aglar/5G-Yeni-Radyo/Ultra-Guvenilir-Dusuk-Gecikmeli-Haberlesme/Arastirmalar/2026-Nagappan-Oriented-simulation-framework-for.md) — Nagappan vd. (2026) · *Discover Computing* · hakemli
+- [Dynamic multi-user optical wireless communication across a wide field-of-view enabled by a metasurface beam router](Kablosuz-Haberlesme/Arastirmalar/2026-Chen-Dynamic-multi-user-optical.md) — Chen vd. (2026) · *Optics Letters* · hakemli
+- [Recent Trends and Challenges in Deep Learning-Based CSI Feedback in Massive MIMO Systems](Kablosuz-Haberlesme/MIMO-Sistemleri/Masif-MIMO/Arastirmalar/2026-Kim-Recent-Trends-and-Challenges.md) — Kim vd. (2026) · *한국통신학회논문지* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

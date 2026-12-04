@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **15**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **17**.
 
 - [Opportunities and challenges of diffusion models for generative AI](Arastirmalar/2024-Chen-Opportunities-and-challenges-diffusion.md) — Chen vd. (2024) · *National Science Review* · hakemli · atıf: 270
 - [Diffusion models for robotic manipulation: a survey](Arastirmalar/2025-Wolf-Diffusion-models-for-robotic.md) — Wolf vd. (2025) · *Frontiers in Robotics and AI* · hakemli · atıf: 113
@@ -93,6 +93,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Lossless Latent Diffusion Models](Gizil-Difuzyon-Modelleri/Arastirmalar/2026-Xu-Lossless-Latent-Diffusion-Models.md) — Xu vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Frequency-Adaptive Flow Matching for High-Fidelity Text-to-Speech Synthesis](Akis-Esleme/Arastirmalar/2026-Liu-Frequency-Adaptive-Flow-Matching.md) — Liu vd. (2026) · *Electronics* · hakemli
 - [Quantum Flow Matching](Akis-Esleme/Arastirmalar/2026-Cui-Quantum-Flow-Matching.md) — Cui vd. (2026) · *PRX Intelligence* · hakemli · atıf: 9
 - [Generative models of cell dynamics: from Neural ODEs to flow matching](Akis-Esleme/Arastirmalar/2026-Richter-Generative-models-cell-dynamics.md) — Richter vd. (2026) · *Communications Biology* · hakemli · atıf: 11
 - [Latent Diffusion Model for Social Recommendation](Gizil-Difuzyon-Modelleri/Arastirmalar/2026-He-Latent-Diffusion-Model-for.md) — He vd. (2026) · *IEEE Transactions on Systems Man and Cybernetics Systems* · hakemli · atıf: 35

@@ -75,7 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+
+- [Self-Reflection Often Fails to Address Hallucination in Classical Natural Language Generation Tasks: An Empirical Study](Arastirmalar/2026-Xun-Self-Reflection-Often-Fails.md) — Xun vd. (2026) · *Transactions of the Association for Computational Linguistics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -83,7 +85,9 @@ Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [Self-Reflection Often Fails to Address Hallucination in Classical Natural Language Generation Tasks: An Empirical Study](Arastirmalar/2026-Xun-Self-Reflection-Often-Fails.md) — Xun vd. (2026) · *Transactions of the Association for Computational Linguistics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

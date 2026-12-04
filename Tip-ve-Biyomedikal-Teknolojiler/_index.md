@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **32**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **93**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,14 +97,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [IP10 armoring enhances CLDN-18.2–directed CAR-T cell therapy in pancreatic cancer by promoting T cell infiltration and vascular remodeling, with additive benefits from IL-15 co-modification](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Hu-IP10-armoring-enhances-CLDN.md) — Hu vd. (2026) · *Frontiers in Immunology* · hakemli
-- [Outcomes of CAR T cell therapy in diffuse large B cell lymphoma transformed from follicular lymphoma: a single center retrospective analysis](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Xiong-Outcomes-CAR-cell-therapy.md) — Xiong vd. (2026) · *Frontiers in Immunology* · hakemli
-- [Beyond ICANS: Cellular and Molecular Mechanisms Linking CAR T-Cell Therapy to Long-Term Neurocognitive Outcomes](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Fleischer-Beyond-ICANS-Cellular-and.md) — Fleischer vd. (2026) · *Cells* · hakemli
-- [REPROCESSING OF REUSABLE MEDICAL DEVICES USED IN ROBOTIC SURGERY: SPECIFICITIES, CHALLENGES, RISK MANAGEMENT AND AREAS FOR IMPROVEMENT](Tibbi-Cihazlar/Arastirmalar/2026-Soufiane1-REPROCESSING-REUSABLE-MEDICAL-DEVICES.md) — Soufiane1 (2026) · *European Journal Pharmaceutical and Medical Research* · hakemli
-- [11 | Surveillance of communicable diseases and antimicrobial resistance through wastewater-based epidemiology: experiences in the Sicilian Region](Epidemiyoloji/Atik-Su-Tabanli-Epidemiyoloji/Arastirmalar/2026-Maida-Surveillance-communicable-diseases-and.md) — Maida vd. (2026) · *EuroMediterranean Biomedical Journal* · hakemli
-- [Clinical and Mechanistic Insights into Non-ICANS Neurotoxicity Following BCMA CAR T-Cell Therapy](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Mueller-Jensen-Clinical-and-Mechanistic-Insights.md) — Mueller-Jensen vd. (2026) · *Neurology* · hakemli
-- [Miv-cel CD19 CAR T-Cell Therapy Shows Efficacy and Safety in Stiff Person Syndrome in a Pivotal, Multicenter, Phase 2 Study (KYSA-8)](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Piquet-Miv-cel-CD19-CAR.md) — Piquet vd. (2026) · *Neurology* · hakemli
-- [Safety and efficacy of transurethral resection of the prostate before external beam radiotherapy in patients with prostate cancer and lower urinary tract symptoms.](Radyasyon-Tedavisi/Dis-Isin-Radyoterapisi/Arastirmalar/2026-Vrij-Safety-and-efficacy-transurethral.md) — Vrij vd. (2026) · *The Journal of Urology* · hakemli
+- [Toward automated detection of documentation inconsistencies in electronic health records](Dijital-Saglik/Saglik-Bilisimi/Elektronik-Saglik-Kayitlari/Arastirmalar/2026-Lu-Toward-automated-detection-documentation.md) — Lu vd. (2026) · *Journal of the American Medical Informatics Association* · hakemli · atıf: 2
+- [Advances in Minimally Invasive Approaches and Precision Medicine for the Management of Venous Thrombophlebitis: A Narrative Review](Hassas-Tip/Arastirmalar/2026-Nakum-Advances-Minimally-Invasive-Approaches.md) — Nakum vd. (2026) · *JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH* · hakemli
+- [Analysis of color Doppler ultrasound imaging features and influencing factors for deep myometrial invasion in endometrial cancer](Tibbi-Goruntuleme/Ultrason-Goruntuleme/Doppler-Ultrason/Arastirmalar/2026-Li-Analysis-color-Doppler-ultrasound.md) — Li vd. (2026) · *Journal of Radiation Research and Applied Sciences* · hakemli
+- [Software as a medical device in diagnostic and therapeutic care: trends, opportunities and concerns](Tibbi-Cihazlar/Tibbi-Cihaz-Olarak-Yazilim/Arastirmalar/2026-Kumar-Software-medical-device-diagnostic.md) — Kumar vd. (2026) · *Frontiers in Medical Technology* · hakemli
+- [Deep Learning Approach in Medical Image Analysis: A Review of Techniques and Applications](Tibbi-Goruntuleme/Tibbi-Goruntu-Analizi/Arastirmalar/2026-Arefin-Deep-Learning-Approach-Medical.md) — Arefin (2026) · *International Journal of Preventive Medicine and Health* · hakemli
+- [AI Driven Drug Discovery and Pharmaceutical Development: A Critical Review of Regulatory Validation, GMP Translation, and Industrial Pharmacy Readiness](Eczacilik-Bilimleri/Ilac-Kesfi/Yapay-Zeka-Destekli-Ilac-Kesfi/Arastirmalar/2026-Chauhan-Driven-Drug-Discovery-and.md) — Chauhan vd. (2026) · *Drug Development and Industrial Pharmacy* · hakemli
+- [Stem cell therapy for multiple sclerosis](Ileri-Tedaviler/Hucre-Tedavisi/Kok-Hucre-Tedavisi/Arastirmalar/2026-Costa-Stem-cell-therapy-for.md) — Costa vd. (2026) · *Cochrane Database of Systematic Reviews* · hakemli
+- [Engineering CAR-T cell therapies for glioblastoma: overcoming tumor heterogeneity and the blood-brain barrier](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Devi-Engineering-CAR-cell-therapies.md) — Devi vd. (2026) · *Frontiers in Immunology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Flexible short term charge trap flash memory based on DPP-DTT semiconductor and HfO2 /Parylene-C charge trap layer](NAND-Flash/Yuk-Tuzakli-Flash/Arastirmalar/2026-Choi-Flexible-short-term-charge.md) — Choi vd. (2026) · *Scientific Reports* · hakemli
 - [Read-reference voltage adaptation for 3D NAND flash memory via RBER-aware few-shot transfer learning](NAND-Flash/3B-NAND/Arastirmalar/2026-Li-Read-reference-voltage-adaptation.md) — Li vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RECENT:END -->
 

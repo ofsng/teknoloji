@@ -17,13 +17,13 @@ classification_confidence: high
 classification_method: deterministic
 keywords: ["fourth-order gravity", "quadratic gravity", "ghost-free gravity", "gravitational wave emission", "orbital decay", "PSR B1913+16", "GW170817", "chirp mass", "non-unitarity", "torsion", "non-metricity", "modified gravity"]
 source_ids: ["openalex:W4415966856"]
-cited_by_count: 5
-content_status: metadata_only
-abstract_license:
+cited_by_count: 6
+content_status: abstract_only
+abstract_license: cc-by
 retraction_status: none_reported
 related_versions: []
 collected_at: 2026-11-07
-last_checked_at: 2026-11-08
+last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: crossref
 retraction_checked: 2026-11-08
@@ -33,7 +33,9 @@ retraction_checked: 2026-11-08
 
 ## 1. Araştırmanın özeti
 
-_Özet kaynakta mevcut; yeniden yayım lisansı doğrulanamadığından depoya kopyalanmadı. Özet için kaynağa bakın: https://doi.org/10.1103/2shh-sstq_
+> Gravitational wave (GW) observations place stringent constraints on fourth-order gravity. In the vanishing mode-mass limit, energy loss cancellations among the massless graviton and extra massive spin-2 ghost and scalar modes prevent recovery of the general relativity quadrupole formula, in direct conflict with precision binary measurements. Using pulsar binaries and GW170817, we derive a lower bound m > 4.6 × 10 − 12 eV on the massive modes in ghostful theory and also obtain mass-dependent coupling constraints on ghost-free fourth-order gravity. Our results serve the first GW test of fourth-order gravity and can be extended to alternative gravity theories.
+
+*Özet kaynağı: openalex:W4415966856 — lisans: cc-by. Tam metin incelenmedi.*
 
 ## 2. Ele aldığı problem
 

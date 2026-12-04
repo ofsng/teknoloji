@@ -96,7 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **163**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **209**.
 
 - [Improving the Methodological, Information and Software Technology Support for Statistics Using the Analytical Capabilities of Artificial Intelligence and Machine Learning](Arastirmalar/2026-Khoroshilov-Improving-the-Methodological-Informa.md) — Khoroshilov vd. (2026) · *Statistics and Economics* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -108,14 +108,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Stein discrepancy for unsupervised domain adaptation](Aktarim-Ogrenmesi/Alan-Uyarlama/Arastirmalar/2026-Seeger-Stein-discrepancy-for-unsupervised.md) — Seeger vd. (2026) · *Statistics and Computing* · hakemli · atıf: 1
-- [Applying ranked set sampling to Gaussian mixture models of Glasgow Coma Scale scores in intracerebral hemorrhage](Gozetimsiz-Ogrenme/Kumeleme/Karisim-Modelleri/Arastirmalar/2026-Ahmed-Applying-ranked-set-sampling.md) — Ahmed vd. (2026) · *Scientific Reports* · hakemli
-- [Calibration and Cross-Dataset Behavior in Malaria Microscopy with Parameter-Efficient Fine-Tuning: A Matched LoRA–PiSSA Evaluation](Temel-Modeller/Buyuk-Dil-Modelleri/Parametre-Verimli-Ince-Ayar/Arastirmalar/2026-Boit-Calibration-and-Cross-Dataset.md) — Boit vd. (2026) · *Diagnostics* · hakemli
-- [Multi-Armed Bandit-Based Model Selection for Incremental Phishing Detection: An Empirical Study of Accuracy, Cost, and Concept Drift](Pekistirmeli-Ogrenme/Cok-Kollu-Haydutlar/Arastirmalar/2026-Al-Tarawneh-Multi-Armed-Bandit-Based.md) — Al-Tarawneh vd. (2026) · *Information* · hakemli
-- [Efficient Decoder-Only Transformer with Domain-Specific Byte Pair Encoding for Python Code Generation](Derin-Ogrenme/Transformer-Mimarileri/Decoder-Only/Arastirmalar/2026-Venkateshwarlu-Efficient-Decoder-Only-Transforme.md) — Venkateshwarlu vd. (2026) · *International Journal of Latest Technology in Engineering Management & Applied Science* · hakemli
-- [Few-Shot Learning for Ransomware Detection: A Narrative Review of Machine Learning, Deep Learning and Siamese Neural Network Approaches](Aktarim-Ogrenmesi/Az-Ornekle-Ogrenme/Arastirmalar/2026-Bello-Few-Shot-Learning-for.md) — Bello vd. (2026) · *FUDMA Journal of Sciences* · hakemli
-- [Community benchmarking of generative models for privacy-preserving synthetic bulk RNA-seq data generation](Derin-Ogrenme/Uretken-Modeller/Arastirmalar/2026-Ozturk-Community-benchmarking-generative-models.md) — Öztürk vd. (2026) · *Genome biology* · hakemli · atıf: 3
-- [DreamLander: A 6-DOF World Model based Reinforcement Learning Planetary Lander](Pekistirmeli-Ogrenme/Model-Tabanli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Nehma-DreamLander-DOF-World-Model.md) — Nehma vd. (2026) · *Nehma, G.M., Quinn, P., Tiwari, M., & Riano-Rios, C. (2026). DreamLander: A 6-DOF World Model Based Reinforcement Learning Planetary Lander. AIAA SCITECH 2026 Forum* · hakemli
+- [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior](Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Park-Application-Self-Play-Multi.md) — Park vd. (2026) · *Journal of Next-generation Convergence Information Services Technology* · hakemli
+- [Klasifikasi Daerah Bencana Di Kabupaten Timor Tengah Selatan Menggunakan Metode Naïve Bayes Classifier](Gozetimli-Ogrenme/Naive-Bayes-Siniflandiricilar/Arastirmalar/2026-Katu-Klasifikasi-Daerah-Bencana-Kabupaten.md) — Katu vd. (2026) · *Jurnal Informatika Dan Tekonologi Komputer (JITEK)* · hakemli
+- [WSGNN: Weak-Strong Ties-Aware Graph Neural Network for Link Prediction](Derin-Ogrenme/Cizge-Sinir-Aglari/Arastirmalar/2026-Han-WSGNN-Weak-Strong-Ties.md) — Han vd. (2026) · *International Journal of Interactive Multimedia and Artificial Intelligence* · hakemli
+- [A Comprehensive Survey on Spectral Clustering with Graph Structure Learning](Gozetimsiz-Ogrenme/Kumeleme/Spektral-Kumeleme/Arastirmalar/2026-Berahmand-Comprehensive-Survey-Spectral-Clusteri.md) — Berahmand vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 113
+- [Prediction of 1-year corneal transplant failure using automated machine learning: a retrospective study using the NHS blood and transplant ocular tissue registry (OTAG Study 39)](Otomatik-Makine-Ogrenmesi/Arastirmalar/2026-Westcott-Prediction-year-corneal-transplant.md) — Westcott vd. (2026) · *Scientific Reports* · hakemli
+- [A Survey on Large Language Model-Based Game Agents](Temel-Modeller/Buyuk-Dil-Modelleri/Arastirmalar/2026-Hu-Survey-Large-Language-Model.md) — Hu vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 201
+- [Distinct mechanisms underlying in-context learning in transformers](Temel-Modeller/Buyuk-Dil-Modelleri/Baglam-Ici-Ogrenme/Arastirmalar/2026-Gibson-Distinct-mechanisms-underlying-context.md) — Gibson vd. (2026) · *Physical Review X* · hakemli · atıf: 5
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

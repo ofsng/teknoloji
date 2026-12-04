@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,7 +86,11 @@ Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [Quantitative bounds for high-dimensional nonlinear functionals of Gaussian processes](Bayesci-Parametrik-Olmayan-Yontemler/Gauss-Surecleri/Arastirmalar/2026-Basse-OConnor-Quantitative-bounds-for-high.md) — Basse-O’Connor vd. (2026) · *The Annals of Applied Probability* · hakemli · atıf: 1
+- [Quantum-enhanced Markov Chain Monte Carlo for Combinatorial Optimization](Markov-Zinciri-Monte-Carlo/Arastirmalar/2026-Marshall-Quantum-enhanced-Markov-Chain.md) — Marshall vd. (2026) · *Physical Review Research* · hakemli · atıf: 11
+- [Bayesian parameter estimation of SIR and SIRD models for COVID-19 in Indonesia using Metropolis–Hastings and Hamiltonian Monte Carlo](Markov-Zinciri-Monte-Carlo/Hamilton-Monte-Carlo/Arastirmalar/2026-Naftali-Bayesian-parameter-estimation-SIR.md) — Naftali vd. (2026) · *Communications in Mathematical Biology and Neuroscience* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

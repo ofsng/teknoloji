@@ -89,7 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **18**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,12 +99,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [MXene-PS-Based Soft Actuator with Deformation Reversal Capability through Time-Sequence Difference of Asymmetric Water Absorption Kinetics](Robot-Turleri/Yumusak-Robotik/Yumusak-Eyleyiciler/Arastirmalar/2026-Chen-MXene-Based-Soft-Actuator.md) — Chen vd. (2026) · *ACS Nano* · hakemli
-- [LumiTac: Compact, High-Rate Six-Axis Optical Tactile Sensing for Human-Robot Interaction](Insan-Robot-Etkilesimi/Arastirmalar/2026-Wu-LumiTac-Compact-High-Rate.md) — Wu vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [Reflection-Robust Stereo Visual-Inertial Odometry via Kalman-Filtered Ground-Height Estimation](Robot-Algilama/Eszamanli-Konum-Belirleme-ve-Haritalama/Gorsel-Ataletsel-Odometri/Arastirmalar/2026-Hwang-Reflection-Robust-Stereo-Visual.md) — Hwang vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [Online Adaptation to Latent Physical Properties for Learning from Demonstration](Robot-Ogrenmesi/Gosterimden-Ogrenme/Arastirmalar/2026-Kajitsuka-Online-Adaptation-Latent-Physical.md) — Kajitsuka vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [A human-centric large language model interface for monitoring and control of autonomous mobile robots via digital twins in industry 5.0](Robot-Turleri/Mobil-Robotlar/Otonom-Mobil-Robotlar/Arastirmalar/2026-Pitel-human-centric-large-language.md) — Piteľ vd. (2026) · *Production & Manufacturing Research* · hakemli
-- [A Unified Whole-Body Control Method for 3D Target Visual Tracking with a Mobile Manipulator](Robot-Kontrolu/Tum-Govde-Kontrolu/Arastirmalar/2026-Guo-Unified-Whole-Body-Control.md) — Guo vd. (2026) · *Machines* · hakemli
+- [The effect of material optical properties and illuminance on the performance of an ai system in a bin-picking task involving 3D-printed parts using a collaborative robot](Robot-Turleri/Isbirlikci-Robotlar/Arastirmalar/2026-Dabrowski-The-effect-material-optical.md) — Dąbrowski vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli · atıf: 1
+- [Safe and Effective Physical Human-Robot Interaction via Directional Kinetic Energy Limitation](Insan-Robot-Etkilesimi/Fiziksel-Insan-Robot-Etkilesimi/Arastirmalar/2026-Zanella-Safe-and-Effective-Physical.md) — Zanella vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Fog-Based Multi-Robot Path Planning in Route-Oriented Environments: A Comprehensive Review](Robot-Hareket-Planlama/Cok-Robotlu-Yol-Planlama/Arastirmalar/2026-ElSayyad-Fog-Based-Multi-Robot.md) — ElSayyad (2026) · *Horus University Journal of Engineering* · hakemli
+- [Data-Driven Modeling and Force Control of a Fin-Ray Soft Robotic Gripper Using Deep Neural Networks and Metaheuristic PID Optimization](Robot-Turleri/Yumusak-Robotik/Arastirmalar/2026-EL-Nour-Data-Driven-Modeling-and.md) — EL-Nour vd. (2026) · *Engineering Research Journal* · hakemli
+- [A Single Human Video as a Motion Prior: Residual Reinforcement Learning and Diffusion Distillation for Vision-Based Dexterous Manipulation](Robot-Manipulasyonu/Becerikli-Manipulasyon/Arastirmalar/2026-Huang-Single-Human-Video-Motion.md) — Huang vd. (2026) · *Electronics* · hakemli
+- [Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer](Robot-Ogrenmesi/Benzetimden-Gercege-Aktarim/Arastirmalar/2026-Nobar-Residual-Reinforcement-Learning-for.md) — Nobar vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Taylor-free exact-trigonometric dynamic modeling and PSO-tuned adaptive super-twisting control of a two-section spatial continuum robot: a simulation study](Robot-Turleri/Yumusak-Robotik/Sureklilik-Robotlari/Arastirmalar/2026-Djeffal-Taylor-free-exact-trigonometric.md) — Djeffal vd. (2026) · *Frontiers in Robotics and AI* · hakemli
+- [Visibility-Aware Task and Motion Planning with Task-Centric Perception](Robot-Hareket-Planlama/Gorev-ve-Hareket-Planlama/Arastirmalar/2026-Chintalapudi-Visibility-Aware-Task-and.md) — Chintalapudi vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

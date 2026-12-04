@@ -75,11 +75,12 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **4**, alt teknolojiler dahil: **4**.
 
 - [A CNN Accelerator on FPGA Using Depthwise Separable Convolution](Arastirmalar/2018-Bai-CNN-Accelerator-FPGA-Using.md) — Bai vd. (2018) · *IEEE Transactions on Circuits & Systems II Express Briefs* · hakemli · atıf: 306
 - [An FPGA-Based CNN Accelerator Integrating Depthwise Separable Convolution](Arastirmalar/2019-Liu-FPGA-Based-CNN-Accelerator.md) — Liu vd. (2019) · *Electronics* · hakemli · atıf: 119
 - [Optimizing Depthwise Separable Convolution Operations on GPUs](Arastirmalar/2021-Lu-Optimizing-Depthwise-Separable-Convolution.md) — Lu vd. (2021) · *IEEE Transactions on Parallel and Distributed Systems* · hakemli · atıf: 104
+- [An Improved Systolic Array for Efficient Depthwise Separable Convolution](Arastirmalar/2026-Jo-Improved-Systolic-Array-for.md) — Jo vd. (2026) · *한국통신학회논문지* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,7 +88,9 @@ Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [An Improved Systolic Array for Efficient Depthwise Separable Convolution](Arastirmalar/2026-Jo-Improved-Systolic-Array-for.md) — Jo vd. (2026) · *한국통신학회논문지* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

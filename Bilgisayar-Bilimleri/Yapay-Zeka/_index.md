@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **189**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **279**.
 
 - [Artificial Intelligence Changes Cognition Systems](Arastirmalar/2026-Vorozhikhin-Artificial-Intelligence-Changes-Cogn.md) — Vorozhikhin vd. (2026) · *Statistics and Economics* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,14 +103,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Motorcycle Rider Face Detection: An Experiment with R-CNN and Faster R-CNN](Bilgisayarli-Goru/Nesne-Tespiti/Iki-Asamali-Dedektorler/Arastirmalar/2026-Muhaqiqin-Motorcycle-Rider-Face-Detection.md) — Muhaqiqin vd. (2026) · *Journal of Artificial Intelligence and Technology Information (JAITI)* · hakemli
-- [Securing Agentic AI Enterprise Workflows Against Prompt Injection Tool Poisoning Memory Manipulation and Excessive Agency Threats](Cok-Etmenli-Sistemler/LLM-Tabanli-Etmenler/Arastirmalar/2026-Nwakamma-Securing-Agentic-Enterprise-Workflows.md) — Nwakamma (2026) · *WORLD JOURNAL OF INNOVATION AND MODERN TECHNOLOGY* · hakemli · atıf: 18
-- [Stein discrepancy for unsupervised domain adaptation](Makine-Ogrenmesi/Aktarim-Ogrenmesi/Alan-Uyarlama/Arastirmalar/2026-Seeger-Stein-discrepancy-for-unsupervised.md) — Seeger vd. (2026) · *Statistics and Computing* · hakemli · atıf: 1
-- [Applying ranked set sampling to Gaussian mixture models of Glasgow Coma Scale scores in intracerebral hemorrhage](Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Kumeleme/Karisim-Modelleri/Arastirmalar/2026-Ahmed-Applying-ranked-set-sampling.md) — Ahmed vd. (2026) · *Scientific Reports* · hakemli
-- [Calibration and Cross-Dataset Behavior in Malaria Microscopy with Parameter-Efficient Fine-Tuning: A Matched LoRA–PiSSA Evaluation](Makine-Ogrenmesi/Temel-Modeller/Buyuk-Dil-Modelleri/Parametre-Verimli-Ince-Ayar/Arastirmalar/2026-Boit-Calibration-and-Cross-Dataset.md) — Boit vd. (2026) · *Diagnostics* · hakemli
-- [Multi-Armed Bandit-Based Model Selection for Incremental Phishing Detection: An Empirical Study of Accuracy, Cost, and Concept Drift](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Kollu-Haydutlar/Arastirmalar/2026-Al-Tarawneh-Multi-Armed-Bandit-Based.md) — Al-Tarawneh vd. (2026) · *Information* · hakemli
-- [Machine Translation: Evolution, Multilingual Models, Evaluation, and Challenges](Dogal-Dil-Isleme/Makine-Cevirisi/Arastirmalar/2026-Sivakumar-Machine-Translation-Evolution-Multilin.md) — Sivakumar vd. (2026) · *Indian Journal of Computer Science and Technology* · hakemli
-- [Evaluation of Mamba Architecture Design Choices for Real-Time Speech Enhancement](Konusma-ve-Ses-Isleme/Konusma-Iyilestirme/Arastirmalar/2026-Korvel-Evaluation-Mamba-Architecture-Design.md) — Korvel vd. (2026) · *Applied Sciences* · hakemli
+- [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration](Bilgisayarli-Goru/Goruntu-Onarimi/Arastirmalar/2026-Cui-OmniIR-Bio-Inspired-Network.md) — Cui vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
+- [Uncertainty-Aware Classification Using Conformal Prediction for Reliable Data Mining Applications](Guvenilir-Yapay-Zeka/Derin-Ogrenmede-Belirsizlik/Arastirmalar/2026-Prabowo-Uncertainty-Aware-Classification-Using.md) — Prabowo vd. (2026) · *Journal of Data Sciences* · hakemli
+- [Expert system for motorcycle damage diagnosis using certainty factor and case-based reasoning methods](Uzman-Sistemler/Arastirmalar/2026-Anggrawan-Expert-system-for-motorcycle.md) — Anggrawan vd. (2026) · *International Journal of Informatics and Communication Technology (IJ-ICT)* · hakemli
+- [Mechanistic Interpretability of Small-Scale Language Models: Unveiling Decision-Making in Structured Games](Aciklanabilir-Yapay-Zeka/Mekanistik-Yorumlanabilirlik/Arastirmalar/2026-Bhimavarapu-Mechanistic-Interpretability-Small-S.md) — Bhimavarapu (2026) · *International Journal of Artificial Intelligence and Agent Systems* · hakemli
+- [EXTENDING DEEPSORT FOR 3D OBJECT TRACKING USING RGB-D INPUTS](Bilgisayarli-Goru/Nesne-Takibi/Arastirmalar/2026-Nguyen-EXTENDING-DEEPSORT-FOR-OBJECT.md) — Nguyen vd. (2026) · *Tạp chí Khoa học Đại học Công Thương.* · hakemli
+- [Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Park-Application-Self-Play-Multi.md) — Park vd. (2026) · *Journal of Next-generation Convergence Information Services Technology* · hakemli
+- [Research on U-Net Ground-Penetrating Radar Image Denoising based on Feature-Pixel Two-Level Fusion Loss](Bilgisayarli-Goru/Goruntu-Onarimi/Goruntu-Gurultu-Giderme/Arastirmalar/2026-Ji-Research-Net-Ground-Penetrating.md) — Ji vd. (2026) · *Frontiers in Computing and Intelligent Systems* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

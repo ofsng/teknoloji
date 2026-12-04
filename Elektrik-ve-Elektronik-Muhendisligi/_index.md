@@ -87,7 +87,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **33**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **73**.
+
+- [Research Group Introduction: Electric System Design Laboratory, Department of Electrical and Electronic Engineering, Faculty of Science and Engineering, Hosei University](Arastirmalar/2026-Sasaki-Research-Group-Introduction-Electric.md) — Sasaki (2026) · *IEEJ Transactions on Industry Applications* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,14 +99,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [A blockchain-secured multi-agent GNN–XGBoost framework for intelligent energy coordination in IoT-enabled sustainable smart grids](Elektrik-Guc-Sistemleri/Akilli-Sebekeler/Arastirmalar/2026-Kommerla-blockchain-secured-multi-agent.md) — Kommerla vd. (2026) · *Scientific Reports* · hakemli
-- [Alternating Methods for Large-Scale AC Optimal Power Flow with Unit Commitment](Elektrik-Guc-Sistemleri/Elektrik-Piyasalari/Arastirmalar/2026-Brun-Alternating-Methods-for-Large.md) — Brun vd. (2026) · *Operations Research* · hakemli · atıf: 3
-- [Phased Array Antenna Surface Deformation Reconstruction Based on Modal Low-Rank Correction and Gaussian Process Data Migration](Elektromanyetik/Antenler/Faz-Dizili-Antenler/Arastirmalar/2026-Yan-Phased-Array-Antenna-Surface.md) — Yan vd. (2026) · *Micromachines* · hakemli
-- [A flexible language model-assisted electronic design automation framework](Entegre-Devre-Tasarimi/Elektronik-Tasarim-Otomasyonu/Arastirmalar/2026-Sestito-flexible-language-model-assisted.md) — Sestito vd. (2026) · *Scientific Reports* · hakemli · atıf: 4
-- [Design and Simulation of a Bidirectional Two-Stage DC/DC Converter with Partial Switch Sharing for Vehicle-to-Vehicle Charging Applications](Guc-Elektronigi/DA-DA-Donusturuculer/Arastirmalar/2026-Kagan-Design-and-Simulation-Bidirectional.md) — Kağan vd. (2026) · *International journal of engineering inventions.* · hakemli
-- [Digital twin–guided graph-transformer with meta-reinforcement learning for real-time adaptive cyber-attack mitigation in smart grids](Elektrik-Guc-Sistemleri/Akilli-Sebekeler/Arastirmalar/2026-Manogaran-Digital-twinguided-graph-transformer.md) — Manogaran vd. (2026) · *Scientific Reports* · hakemli
-- [Phase-Locked Loop Bandwidth Design and Partial Compensation Strategy for PMSM Position Estimation Based on Embedded Linear Hall Sensors](Entegre-Devre-Tasarimi/Analog-Entegre-Devre-Tasarimi/Faz-Kilitlemeli-Donguler/Arastirmalar/2026-Zhao-Phase-Locked-Loop-Bandwidth.md) — Zhao vd. (2026) · *Sensors* · hakemli
-- [Artificial Intelligence-Assisted Multi-Objective Design and Dynamic Validation of High-Efficiency Solid-State Transformers for Electric Vehicle Integration](Guc-Elektronigi/Kati-Hal-Transformatorleri/Arastirmalar/2026-Asiegbu-Artificial-Intelligence-Assisted-Multi.md) — Asiegbu vd. (2026) · *World Electric Vehicle Journal* · hakemli
+- [Smart Grid-Based Enhancement of Renewable Energy Hosting Capacity and Power Quality in Distribution Feeders](Elektrik-Guc-Sistemleri/Arastirmalar/2026-Lohar-Smart-Grid-Based-Enhancement.md) — Lohar vd. (2026) · *Iconic Research and Engineering Journals* · hakemli
+- [Research Group Introduction: Electric System Design Laboratory, Department of Electrical and Electronic Engineering, Faculty of Science and Engineering, Hosei University](Arastirmalar/2026-Sasaki-Research-Group-Introduction-Electric.md) — Sasaki (2026) · *IEEJ Transactions on Industry Applications* · hakemli
+- [Quasi-three-phase phasor shielding via receiver–shield tuning in LCC-S wireless power transfer](Guc-Elektronigi/Kablosuz-Guc-Aktarimi/Arastirmalar/2026-Woo-Quasi-three-phase-phasor.md) — Woo vd. (2026) · *Scientific Reports* · hakemli
+- [Principles and Prospects of Ultra-High Voltage Direct Current Transmission Technology](Elektrik-Guc-Sistemleri/Guc-Iletimi/Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ye-Principles-and-Prospects-Ultra.md) — Ye (2026) · *International Journal of Mechanical and Electrical Engineering* · hakemli
+- [Effects of cosmic radiation on cardiac implantable electronic devices](Elektronik-Cihazlar/Arastirmalar/2026-Plettenberg-Effects-cosmic-radiation-cardiac.md) — Plettenberg vd. (2026) · *Scientific Reports* · hakemli
+- [Thermal Resistance Analysis of AlGaN/GaN/AlN High Electron Mobility Transistors Based on SiC and AlN Substrates](Elektronik-Cihazlar/Alan-Etkili-Transistorler/Yuksek-Elektron-Hareketlilikli-Transistorler/Arastirmalar/2026-Modica-Thermal-Resistance-Analysis-AlGaN.md) — Modica vd. (2026) · *physica status solidi (a)* · hakemli
+- [Particle swarm optimization based design optimization for enhanced breakdown voltage in GaN high electron mobility transistors](Elektronik-Cihazlar/Alan-Etkili-Transistorler/Yuksek-Elektron-Hareketlilikli-Transistorler/Arastirmalar/2026-Mohankumar-Particle-swarm-optimization-based.md) — Mohankumar vd. (2026) · *Scientific Reports* · hakemli
+- [Design and Analysis of an Operational-Amplifier-Based 50 Hz Notch Filter for Biomedical Signal Processing](Sinyal-Isleme/Biyomedikal-Sinyal-Isleme/Arastirmalar/2026-Kalange-Design-and-Analysis-Operational.md) — Kalange (2026) · *International Journal of Latest Technology in Engineering Management & Applied Science* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

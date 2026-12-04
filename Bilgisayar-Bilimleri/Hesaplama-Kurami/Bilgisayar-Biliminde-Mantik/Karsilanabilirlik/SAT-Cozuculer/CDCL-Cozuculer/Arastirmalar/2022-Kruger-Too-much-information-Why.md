@@ -25,7 +25,8 @@ related_versions: []
 collected_at: 2026-11-23
 last_checked_at: 2026-11-23
 content_verified: false
-identifier_verified: false
+identifier_verified: crossref
+retraction_checked: 2026-11-26
 ---
 
 # Too much information: Why CDCL solvers need to forget learned clauses

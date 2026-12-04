@@ -90,7 +90,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **313**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **489**.
+
+- [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -100,14 +102,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Reinforcement Learning to Rank Using Coarse-grained Rewards](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Siralamayi-Ogrenme/Arastirmalar/2026-Tu-Reinforcement-Learning-Rank-Using.md) — Tu vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 7
-- [Motorcycle Rider Face Detection: An Experiment with R-CNN and Faster R-CNN](Yapay-Zeka/Bilgisayarli-Goru/Nesne-Tespiti/Iki-Asamali-Dedektorler/Arastirmalar/2026-Muhaqiqin-Motorcycle-Rider-Face-Detection.md) — Muhaqiqin vd. (2026) · *Journal of Artificial Intelligence and Technology Information (JAITI)* · hakemli
-- [Securing Agentic AI Enterprise Workflows Against Prompt Injection Tool Poisoning Memory Manipulation and Excessive Agency Threats](Yapay-Zeka/Cok-Etmenli-Sistemler/LLM-Tabanli-Etmenler/Arastirmalar/2026-Nwakamma-Securing-Agentic-Enterprise-Workflows.md) — Nwakamma (2026) · *WORLD JOURNAL OF INNOVATION AND MODERN TECHNOLOGY* · hakemli · atıf: 18
-- [Stein discrepancy for unsupervised domain adaptation](Yapay-Zeka/Makine-Ogrenmesi/Aktarim-Ogrenmesi/Alan-Uyarlama/Arastirmalar/2026-Seeger-Stein-discrepancy-for-unsupervised.md) — Seeger vd. (2026) · *Statistics and Computing* · hakemli · atıf: 1
-- [Applying ranked set sampling to Gaussian mixture models of Glasgow Coma Scale scores in intracerebral hemorrhage](Yapay-Zeka/Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Kumeleme/Karisim-Modelleri/Arastirmalar/2026-Ahmed-Applying-ranked-set-sampling.md) — Ahmed vd. (2026) · *Scientific Reports* · hakemli
-- [Calibration and Cross-Dataset Behavior in Malaria Microscopy with Parameter-Efficient Fine-Tuning: A Matched LoRA–PiSSA Evaluation](Yapay-Zeka/Makine-Ogrenmesi/Temel-Modeller/Buyuk-Dil-Modelleri/Parametre-Verimli-Ince-Ayar/Arastirmalar/2026-Boit-Calibration-and-Cross-Dataset.md) — Boit vd. (2026) · *Diagnostics* · hakemli
-- [Multi-Armed Bandit-Based Model Selection for Incremental Phishing Detection: An Empirical Study of Accuracy, Cost, and Concept Drift](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Kollu-Haydutlar/Arastirmalar/2026-Al-Tarawneh-Multi-Armed-Bandit-Based.md) — Al-Tarawneh vd. (2026) · *Information* · hakemli
-- [Blockchain Integrated Decentralized Cloud Storage and Immutable Smart Contract Platform for Secure and Trustworthy Collaborative BIM](Dagitik-ve-Paralel-Hesaplama/Dagitik-Defter-Teknolojileri/Blokzincir/Akilli-Sozlesmeler/Arastirmalar/2026-Sonmez-Blockchain-Integrated-Decentralized-Cloud.md) — Sönmez vd. (2026) · *Journal of Construction Engineering and Management* · hakemli
+- [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation](Kriptografi/Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Yuca-PriVELA-Privacy-Preserving-Vehicular.md) — Yuca vd. (2026) · *Cryptology and Network Security (CANS 2026), Proceedings, Part I, Lecture Notes in Computer Science, vol. 17133, pp. 383-411, Springer, Singapore (2027)* · hakemli
+- [Evaluating value approximation and Q-routing for intelligent network on chip performance and efficiency](Bilgisayar-Mimarisi/Paralel-Mimariler/Yonga-Ustu-Ag/Arastirmalar/2026-Srivastava-Evaluating-value-approximation-and.md) — Srivastava vd. (2026) · *IAES International Journal of Artificial Intelligence* · hakemli
+- [Enhancing X.509 certificate revocation through Bitcoin UTXO](Kriptografi/Acik-Anahtar-Altyapisi/Arastirmalar/2026-Rodriguez-Enhancing-509-certificate-revocation.md) — Rodríguez vd. (2026) · *Journal of Information Security and Applications* · hakemli
+- [SoK: Bridging Secure Multi-Party Computation Protocols and Open-Source Frameworks](Kriptografi/Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Wang-SoK-Bridging-Secure-Multi.md) — Wang vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration](Yapay-Zeka/Bilgisayarli-Goru/Goruntu-Onarimi/Arastirmalar/2026-Cui-OmniIR-Bio-Inspired-Network.md) — Cui vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
+- [Uncertainty-Aware Classification Using Conformal Prediction for Reliable Data Mining Applications](Yapay-Zeka/Guvenilir-Yapay-Zeka/Derin-Ogrenmede-Belirsizlik/Arastirmalar/2026-Prabowo-Uncertainty-Aware-Classification-Using.md) — Prabowo vd. (2026) · *Journal of Data Sciences* · hakemli
+- [Expert system for motorcycle damage diagnosis using certainty factor and case-based reasoning methods](Yapay-Zeka/Uzman-Sistemler/Arastirmalar/2026-Anggrawan-Expert-system-for-motorcycle.md) — Anggrawan vd. (2026) · *International Journal of Informatics and Communication Technology (IJ-ICT)* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

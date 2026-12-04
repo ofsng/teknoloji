@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **8**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **9**.
 
 - [VoIP Performance over Different Interior Gateway Protocols](Arastirmalar/2009-Che-VoIP-Performance-over-Different.md) — Che vd. (2009) · *International Journal of Computer Network and Information Security* · hakemli · atıf: 24
 - [A Comparative Analysis of Interior Gateway Protocols in Large-Scale Enterprise Topologies](Arastirmalar/2024-Taha-Comparative-Analysis-Interior-Gateway.md) — Taha vd. (2024) · *Journal of Engineering Research and Sciences* · hakemli
@@ -87,7 +87,9 @@ Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **8**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [Paving the Way for Link-State Routing in Satellite Networks with Fast and Seamless Ground Station Handovers](Baglanti-Durumu-Yonlendirme/Arastirmalar/2026-Rybowski-Paving-the-Way-for.md) — Rybowski vd. (2026) · *Proceedings of the ACM on Networking* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

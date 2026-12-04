@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
 
 - [SoK: Post-Quantum Cryptography (PQC) Integration in Software Development: Approaches, Gaps, and Future Directions](Arastirmalar/2026-N-SoK-Post-Quantum-Cryptography.md) — N. vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RESEARCH:END -->
@@ -92,7 +92,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Secure Boot for Automotive ECUs with Resource-Efficient ML-DSA Verification and Inter-Core Memory Isolation](Kafes-Tabanli-Kriptografi/Kafes-Tabanli-Imzalar/Arastirmalar/2026-Kim-Secure-Boot-for-Automotive.md) — Kim vd. (2026) · *The Journal of Korean Institute of Information Technology* · hakemli
 - [SoK: Post-Quantum Cryptography (PQC) Integration in Software Development: Approaches, Gaps, and Future Directions](Arastirmalar/2026-N-SoK-Post-Quantum-Cryptography.md) — N. vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [A Systems-Level Performance Study of Post-Quantum TLS with ML-KEM and ML-DSA in Modern OpenSSL](Kafes-Tabanli-Kriptografi/Arastirmalar/2026-Dubetskyy-Systems-Level-Performance-Study.md) — Dubetskyy vd. (2026) · *Information* · hakemli
+- [Deep-learning side-channel analysis of embedded ML-KEM: Single-trace message recovery, cross-device generalization, and frequency-band leakage characterization](Kafes-Tabanli-Kriptografi/Hatalarla-Ogrenme/Arastirmalar/2026-Kuo-Deep-learning-side-channel.md) — Kuo vd. (2026) · *PLoS ONE* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

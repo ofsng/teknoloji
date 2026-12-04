@@ -78,9 +78,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **3**.
 
 - [Smart Manufacturing of Industrial Fire Detection and Suppression Equipment: An Industry 4.0 Transformation Framework for Saudi Arabia](Arastirmalar/2026-Jilani-Smart-Manufacturing-Industrial-Fire.md) — Jilani vd. (2026) · *Global Academic Journal of Economics and Business* · hakemli
+- [A Composite Mechanical Sustainability Index for Evaluating Smart Manufacturing Performance under Industry 4.0 Environments](Arastirmalar/2026-Mazari-Composite-Mechanical-Sustainability-Index.md) — Mazari (2026) · *Advances in Mechanical Engineering and Applications* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Composite Mechanical Sustainability Index for Evaluating Smart Manufacturing Performance under Industry 4.0 Environments](Arastirmalar/2026-Mazari-Composite-Mechanical-Sustainability-Index.md) — Mazari (2026) · *Advances in Mechanical Engineering and Applications* · hakemli
 - [Smart Manufacturing of Industrial Fire Detection and Suppression Equipment: An Industry 4.0 Transformation Framework for Saudi Arabia](Arastirmalar/2026-Jilani-Smart-Manufacturing-Industrial-Fire.md) — Jilani vd. (2026) · *Global Academic Journal of Economics and Business* · hakemli
 - [EdgeTwin as a Deployment-Aware Edge AI Digital Twin for Predictive Maintenance and Visual Anomaly Detection in SME Smart Manufacturing](Kestirimci-Bakim/Arastirmalar/2026-KAFANTOGIAS-EdgeTwin-Deployment-Aware-Edge.md) — KAFANTOGIAS (2026) · *Journal of Information and Computing* · hakemli
 <!-- AUTO:RECENT:END -->

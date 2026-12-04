@@ -77,7 +77,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+
+- [A Machine Learning-Driven Computationally Efficient Encryption Framework for Secure Real-Time Data Processing with Homomorphic Encryption](Arastirmalar/2026-Sonam-Machine-Learning-Driven-Computationally.md) — Sonam vd. (2026) · *International journal of research and scientific innovation* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +89,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Feasibility of fully homomorphic encryption in mental health risk detection via text messages](Tam-Homomorfik-Sifreleme/Arastirmalar/2026-Wang-Feasibility-fully-homomorphic-encryption.md) — Wang vd. (2026) · *Frontiers in Digital Health* · hakemli
+- [A Machine Learning-Driven Computationally Efficient Encryption Framework for Secure Real-Time Data Processing with Homomorphic Encryption](Arastirmalar/2026-Sonam-Machine-Learning-Driven-Computationally.md) — Sonam vd. (2026) · *International journal of research and scientific innovation* · hakemli
 - [Fully homomorphic encryption on LlaMA 3 model for partial privacy preserving LLM inference](Tam-Homomorfik-Sifreleme/Arastirmalar/2026-Abdennebi-Fully-homomorphic-encryption-LlaMA.md) — Abdennebi vd. (2026) · *Journal of Systems Architecture* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 

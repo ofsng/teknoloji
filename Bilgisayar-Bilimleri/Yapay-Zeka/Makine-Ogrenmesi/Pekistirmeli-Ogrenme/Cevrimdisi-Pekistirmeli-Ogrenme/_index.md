@@ -75,9 +75,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
 - [Ratio-Constrained Offline Reinforcement Learning: Consensus-Gated Policy Improvement via Critic Gradient Agreement](Arastirmalar/2026-Gao-Ratio-Constrained-Offline-Reinforcement.md) — Gao (2026) · *Symmetry* · hakemli
+- [PVSR-IQL: Offline Reinforcement Learning With Predictive Vehicle State Representation for Off-road Path Tracking](Arastirmalar/2026-Moon-PVSR-IQL-Offline-Reinforcement.md) — Moon vd. (2026) · *Journal of Institute of Control Robotics and Systems* · hakemli
+- [HeteroGrad-DT: Gradient Flow Transformer for heterogeneous multi-task offline reinforcement learning](Arastirmalar/2026-Wang-HeteroGrad-Gradient-Flow-Transformer.md) — Wang vd. (2026) · *PLoS ONE* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +89,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [HeteroGrad-DT: Gradient Flow Transformer for heterogeneous multi-task offline reinforcement learning](Arastirmalar/2026-Wang-HeteroGrad-Gradient-Flow-Transformer.md) — Wang vd. (2026) · *PLoS ONE* · hakemli
+- [PVSR-IQL: Offline Reinforcement Learning With Predictive Vehicle State Representation for Off-road Path Tracking](Arastirmalar/2026-Moon-PVSR-IQL-Offline-Reinforcement.md) — Moon vd. (2026) · *Journal of Institute of Control Robotics and Systems* · hakemli
 - [Ratio-Constrained Offline Reinforcement Learning: Consensus-Gated Policy Improvement via Critic Gradient Agreement](Arastirmalar/2026-Gao-Ratio-Constrained-Offline-Reinforcement.md) — Gao (2026) · *Symmetry* · hakemli
 <!-- AUTO:RECENT:END -->
 

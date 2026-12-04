@@ -80,7 +80,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+
+- [Radar Systems and Applications: Principles, Technologies, and Emerging Trends](Arastirmalar/2026-K-Radar-Systems-and-Applications.md) — K. (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,7 +90,11 @@ Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [Radar Systems and Applications: Principles, Technologies, and Emerging Trends](Arastirmalar/2026-K-Radar-Systems-and-Applications.md) — K. (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
+- [Thin Water Layer Induced Signal Degradation in Autonomous FMCW Radar Systems](FMCW-Radar/Arastirmalar/2026-Farah-Thin-Water-Layer-Induced.md) — Farah vd. (2026) · *Electronics* · hakemli
+- [Enhancing FMCW radar accuracy for adaptive cruise control using CFAR algorithms in adverse weather](FMCW-Radar/Arastirmalar/2026-Zaman-Enhancing-FMCW-radar-accuracy.md) — Zaman vd. (2026) · *Journal of Electrical Systems and Information Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

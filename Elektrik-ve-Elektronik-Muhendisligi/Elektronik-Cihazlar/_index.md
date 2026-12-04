@@ -86,7 +86,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **10**.
+
+- [Effects of cosmic radiation on cardiac implantable electronic devices](Arastirmalar/2026-Plettenberg-Effects-cosmic-radiation-cardiac.md) — Plettenberg vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -96,10 +98,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Effects of cosmic radiation on cardiac implantable electronic devices](Arastirmalar/2026-Plettenberg-Effects-cosmic-radiation-cardiac.md) — Plettenberg vd. (2026) · *Scientific Reports* · hakemli
+- [Thermal Resistance Analysis of AlGaN/GaN/AlN High Electron Mobility Transistors Based on SiC and AlN Substrates](Alan-Etkili-Transistorler/Yuksek-Elektron-Hareketlilikli-Transistorler/Arastirmalar/2026-Modica-Thermal-Resistance-Analysis-AlGaN.md) — Modica vd. (2026) · *physica status solidi (a)* · hakemli
+- [Particle swarm optimization based design optimization for enhanced breakdown voltage in GaN high electron mobility transistors](Alan-Etkili-Transistorler/Yuksek-Elektron-Hareketlilikli-Transistorler/Arastirmalar/2026-Mohankumar-Particle-swarm-optimization-based.md) — Mohankumar vd. (2026) · *Scientific Reports* · hakemli
+- [Cross-sectional geometry and doping co-optimization in triangular-channel gate-all-around FETs for the 2nm technology node](Alan-Etkili-Transistorler/MOSFET/Kapi-Cevrelemeli-FET/Arastirmalar/2026-Cho-Cross-sectional-geometry-and.md) — Cho vd. (2026) · *Engineering Research Express* · hakemli
+- [Sustainable Alumina/Silk Fibroin Hybrid Dielectrics for Low-Temperature Fabrication of Flexible Organic Electronics](Organik-Elektronik/Arastirmalar/2026-Natali-Sustainable-Alumina-Silk-Fibroin.md) — Natali vd. (2026) · *ACS Omega* · hakemli
+- [Research Progress on All-Inorganic Bismuth-Based Halide Perovskite Cs3Bi2X9 (X = Cl, Br, I) and Its Applications in Optoelectronic Devices](Optoelektronik-Cihazlar/Arastirmalar/2026-Zhao-Research-Progress-All-Inorganic.md) — Zhao vd. (2026) · *Processes* · hakemli
 - [Localized Trap-State Engineering of Subthreshold Swing in Amorphous In–Ga–O Thin-Film Transistors via Vertically Positioned Sn δ-Doping](Alan-Etkili-Transistorler/Ince-Film-Transistorler/Arastirmalar/2026-Lee-Localized-Trap-State-Engineering.md) — Lee vd. (2026) · *ACS Applied Materials & Interfaces* · hakemli
 - [High-performance annealing-free wurtzite ferroelectric field-effect transistors with ultrathin oxide semiconductors for neuromorphic computing](Alan-Etkili-Transistorler/Arastirmalar/2026-Wang-High-performance-annealing-free.md) — Wang vd. (2026) · *Nature Communications* · hakemli
-- [Sustainable and secure thin-film transistor platform with integrated optical–acoustic anticounterfeiting features for smart electronics](Alan-Etkili-Transistorler/Ince-Film-Transistorler/Arastirmalar/2026-Biswas-Sustainable-and-secure-thin.md) — Biswas vd. (2026) · *Discover Applied Sciences* · hakemli
-- [Effect of Vacuum Annealing Temperature on Optoelectrical Performance of IGZTO Films and Thin-Film Transistors](Alan-Etkili-Transistorler/Ince-Film-Transistorler/Arastirmalar/2026-Cao-Effect-Vacuum-Annealing-Temperature.md) — Cao vd. (2026) · *Materials* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

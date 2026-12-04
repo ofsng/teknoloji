@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [AI Driven Drug Discovery and Pharmaceutical Development: A Critical Review of Regulatory Validation, GMP Translation, and Industrial Pharmacy Readiness](Ilac-Kesfi/Yapay-Zeka-Destekli-Ilac-Kesfi/Arastirmalar/2026-Chauhan-Driven-Drug-Discovery-and.md) — Chauhan vd. (2026) · *Drug Development and Industrial Pharmacy* · hakemli
+- [Targeted Protein Degradation as a Novel Drug Discovery Platform for Antimicrobial Resistance: PROTACs, BacPROTACs, and Beyond](Ilac-Kesfi/Hedefli-Protein-Yikimi/Arastirmalar/2026-Eker-Targeted-Protein-Degradation-Novel.md) — Eker vd. (2026) · *Current Pharmaceutical Design* · hakemli
 - [High-Throughput Screening and Fragment-Based Approach for Flavivirus Antiviral Discovery](Ilac-Kesfi/Yuksek-Verimli-Tarama/Arastirmalar/2026-Casarin-High-Throughput-Screening-and.md) — Casarin vd. (2026) · *Microorganisms* · hakemli
 - [From Generative Molecular Design to Agentic Artificial Intelligence in Drug Discovery](Ilac-Kesfi/Arastirmalar/2026-Mastropietro-From-Generative-Molecular-Design.md) — Mastropietro vd. (2026) · *ChemMedChem* · hakemli
 - [Perspectives for building a computational drug discovery program in resource-limited settings](Ilac-Kesfi/Arastirmalar/2026-Betow-Perspectives-for-building-computational.md) — Betow vd. (2026) · *Frontiers in Drug Discovery* · hakemli

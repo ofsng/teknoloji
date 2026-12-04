@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **19**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **37**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,14 +89,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Optimal learning of quantum channels in diamond distance](Kuantum-Bilgi-Teorisi/Kuantum-Kanallari/Arastirmalar/2026-Mele-Optimal-learning-quantum-channels.md) — Mele vd. (2026) · *Nature Physics* · hakemli · atıf: 33
-- [Quantum approximate optimization algorithm with cat qubits](Kuantum-Hesaplama/Kuantum-Algoritmalari/Varyasyonel-Kuantum-Algoritmalari/Kuantum-Yaklasik-Optimizasyon-Algoritmasi/Arastirmalar/2026-Vikstal-Quantum-approximate-optimization-algorit.md) — Vikstål vd. (2026) · *Scientific Reports* · hakemli · atıf: 6
-- [Statistical benchmarking of optimization methods for a variational quantum eigensolver under quantum noise](Kuantum-Hesaplama/Kuantum-Algoritmalari/Varyasyonel-Kuantum-Algoritmalari/Varyasyonel-Kuantum-Ozdeger-Cozucu/Arastirmalar/2026-Illesova-Statistical-benchmarking-optimization-m.md) — Illésová vd. (2026) · *Physical Review A* · hakemli · atıf: 14
-- [Clinical Translation of Optically Pumped Magnetometer-Based Magnetoencephalography: Current Evidence, Implementation Challenges, and Future Pathways](Kuantum-Algilama-ve-Metroloji/Kuantum-Manyetometri/Optik-Pompali-Manyetometreler/Arastirmalar/2026-Peng-Clinical-Translation-Optically-Pumped.md) — Peng vd. (2026) · *Brain Sciences* · hakemli
-- [A Variational Quantum Algorithm for Multi-Skill Project Scheduling](Kuantum-Hesaplama/Kuantum-Algoritmalari/Varyasyonel-Kuantum-Algoritmalari/Arastirmalar/2026-Martinez-Variational-Quantum-Algorithm-for.md) — Martinez vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [Remote Adiabatic Controlled-Z Gate between Distant Superconducting Qubits](Kuantum-Hesaplama/Kubit-Teknolojileri/Superiletken-Kubitler/Arastirmalar/2026-Xu-Remote-Adiabatic-Controlled-Gate.md) — Xu vd. (2026) · *Chinese Physics B* · hakemli · atıf: 1
-- [Scalable entanglement distribution framework for hybrid quantum networks](Kuantum-Iletisimi/Kuantum-Aglari/Arastirmalar/2026-Zhao-Scalable-entanglement-distribution-framewor.md) — Zhao vd. (2026) · *Physical Review A* · hakemli
-- [QECert: Formal Foundations for Quantum Error-Correction Theory in Lean](Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Arastirmalar/2026-He-QECert-Formal-Foundations-for.md) — He vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Fault-Tolerant Quantum Computation with Static Atomic Buses](Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Arastirmalar/2026-Bergonzoni-Fault-Tolerant-Quantum-Computation.md) — Bergonzoni vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
+- [Gaussian boson sampling for asset clustering in statistical arbitrage portfolios](Kuantum-Hesaplama/Kubit-Teknolojileri/Fotonik-Kubitler/Bozon-Ornekleme/Arastirmalar/2026-Lopena-Gaussian-boson-sampling-for.md) — Lopena vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 1
+- [Adaptive Encoding Strategy for Quantum Annealing in Mixed‐Variable Engineering Optimization](Kuantum-Hesaplama/Kuantum-Hesaplama-Modelleri/Adyabatik-Kuantum-Hesaplama/Kuantum-Tavlama/Arastirmalar/2026-Key-Adaptive-Encoding-Strategy-for.md) — Key vd. (2026) · *International Journal for Numerical Methods in Engineering* · hakemli · atıf: 1
+- [Analytical modeling of single-photon-interference quantum repeaters](Kuantum-Iletisimi/Kuantum-Tekrarlayicilar/Arastirmalar/2026-Ren-Analytical-modeling-single-photon.md) — Ren vd. (2026) · *Physical Review A* · hakemli
+- [Single to mesoscopic ensemble of atoms in optical tweezer for quantum technology](Kuantum-Hesaplama/Kubit-Teknolojileri/Notr-Atom-Kubitleri/Arastirmalar/2026-Jindal-Single-mesoscopic-ensemble-atoms.md) — Jindal vd. (2026) · *Frontiers in Quantum Science and Technology* · hakemli
+- [Climbing the Clifford Hierarchy](Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Sihirli-Durum-Damitma/Arastirmalar/2026-Bastioni-Climbing-the-Clifford-Hierarchy.md) — Bastioni vd. (2026) · *Quantum* · hakemli · atıf: 3
+- [Influence of noninertial dynamics on static quantum resource theories](Kuantum-Bilgi-Teorisi/Kuantum-Kaynak-Teorileri/Arastirmalar/2026-Harikrishnan-Influence-noninertial-dynamics-stat.md) — Harikrishnan vd. (2026) · *Proceedings of the National Academy of Sciences* · hakemli · atıf: 1
+- [Physics-informed quantum algorithms for glueball-like excitations in a Z 2 lattice gauge theory](Kuantum-Hesaplama/Kuantum-Algoritmalari/Arastirmalar/2026-Zhang-Physics-informed-quantum-algorithms.md) — Zhang (2026) · *Physical review. D/Physical review. D.* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar
