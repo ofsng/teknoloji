@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **12**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **14**.
 
 - [Solar Energy Transition in a Pilgrimage City: A Document-Based Assessment of Renewable Energy Planning and Tourism Growth in Ayodhya, India](Arastirmalar/2026-Kumar-Solar-Energy-Transition-Pilgrimage.md) — Kumar vd. (2026) · *Physical Science International Journal* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -90,14 +90,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Fabrication and machine learning-predicted configuration for efficient CdTe solar cell](Fotovoltaik/Ince-Film-Gunes-Hucreleri/CdTe-Gunes-Hucreleri/Arastirmalar/2026-Abir-Fabrication-and-machine-learning.md) — Abir vd. (2026) · *Next Energy* · hakemli · atıf: 1
+- [The Role of Solar Thermal Collectors and Heat Storage in a Hybrid Geothermal Heat Pump System with Auxiliary Electric Heater](Gunes-Termal-Kolektorleri/Arastirmalar/2026-Dragusha-The-Role-Solar-Thermal.md) — Dragusha vd. (2026) · *International Journal of Thermodynamics* · hakemli
 - [2D-TMDC Hole Transport Layers for Back-Surface Passivation in Thin-Film Solar Cells](Fotovoltaik/Ince-Film-Gunes-Hucreleri/Arastirmalar/2026-Haridas-TMDC-Hole-Transport-Layers.md) — Haridas vd. (2026) · *Nanomaterials* · hakemli
 - [Optimizing the Performance of Perovskite Solar Cells through Triple-Diode Model: Achieving Maximum Power Conversion Efficiency and Minimizing Statistical Errors](Fotovoltaik/Perovskit-Gunes-Hucreleri/Arastirmalar/2026-Subash-Optimizing-the-Performance-Perovskite.md) — Subash vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
 - [Modelling annual wave-induced loss for floating photovoltaics under realistic weather conditions](Fotovoltaik/Yuzer-Fotovoltaik/Arastirmalar/2026-Nysted-Modelling-annual-wave-induced.md) — Nysted vd. (2026) · *Solar Energy* · hakemli
 - [Breaking the 35% Efficiency Milestone: Material Innovations and Interface Mechanisms in Monolithic Perovskite/Silicon Tandem Solar Cells](Fotovoltaik/Tandem-Gunes-Hucreleri/Arastirmalar/2026-Xue-Breaking-the-Efficiency-Milestone.md) — Xue vd. (2026) · *Advanced Functional Materials* · hakemli
 - [Physics-informed neural modeling of TiO2 photoanode thickness-dependent electron transport and photovoltaic performance in dye-sensitized solar cells](Fotovoltaik/Boya-Duyarli-Gunes-Hucreleri/Arastirmalar/2026-Naidu-Physics-informed-neural-modeling.md) — Naidu vd. (2026) · *Journal of Computational Electronics* · hakemli
 - [Robust Multi-Objective Sizing and Operation of an Autonomous Bifacial Photovoltaic Water-Supply Pumping System](Fotovoltaik/Cift-Yuzlu-Fotovoltaik/Arastirmalar/2026-Belsky-Robust-Multi-Objective-Sizing.md) — Belsky vd. (2026) · *Energies* · hakemli
-- [Solar Energy Transition in a Pilgrimage City: A Document-Based Assessment of Renewable Energy Planning and Tourism Growth in Ayodhya, India](Arastirmalar/2026-Kumar-Solar-Energy-Transition-Pilgrimage.md) — Kumar vd. (2026) · *Physical Science International Journal* · hakemli
-- [Conventional and Emerging Counter Electrode Materials for Dye-Sensitized Solar Cells: A Comprehensive Review](Fotovoltaik/Boya-Duyarli-Gunes-Hucreleri/Arastirmalar/2026-Akhtaruzzaman-Conventional-and-Emerging-Counter.md) — Akhtaruzzaman vd. (2026) · *Materials* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

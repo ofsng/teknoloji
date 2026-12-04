@@ -5,25 +5,25 @@ authors: ["Toshikaze Kariyado", "Yusuf Wicaksono", "Ashvin Vishwanath", "Pavel V
 year: 2026
 published_date: 2026-03-11
 updated_date: 2026-11-17
-doi:
+doi: 10.1103/jccp-qdx7
 arxiv: 2603.11153
 url: https://arxiv.org/abs/2603.11153
-publication: arXiv
-publication_type: preprint
-peer_reviewed: false
+publication: "Physical review. B./Physical review. B"
+publication_type: article
+peer_reviewed: true
 primary_technology: iron-based-superconductors
 related_technologies: ["high-temperature-superconductors"]
 classification_confidence: high
 classification_method: deterministic
 keywords: []
-source_ids: ["arxiv:2603.11153"]
-cited_by_count:
+source_ids: ["arxiv:2603.11153", "openalex:W7135171219"]
+cited_by_count: 4
 content_status: abstract_only
 abstract_license: "cc0-1.0 (arxiv metadata)"
 retraction_status: none_reported
-related_versions: []
+related_versions: [{"relation": "preprint", "arxiv": "2603.11153", "source": "merge"}]
 collected_at: 2026-11-24
-last_checked_at: 2026-11-24
+last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: arxiv
 ---
@@ -69,5 +69,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 
 ## 9. Kaynaklar
 
+- DOI: https://doi.org/10.1103/jccp-qdx7
 - arXiv: https://arxiv.org/abs/2603.11153
-- Metadata kaynakları: arxiv:2603.11153 (toplama: 2026-11-24)
+- OpenAlex: https://openalex.org/W7135171219
+- Ön baskı sürümü: https://arxiv.org/abs/2603.11153
+- Metadata kaynakları: arxiv:2603.11153, openalex:W7135171219 (toplama: 2026-11-24)
+

@@ -83,7 +83,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **13**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **14**.
+
+- [Smart Grid-Based Enhancement of Renewable Energy Hosting Capacity and Power Quality in Distribution Feeders](Arastirmalar/2026-Lohar-Smart-Grid-Based-Enhancement.md) — Lohar vd. (2026) · *Iconic Research and Engineering Journals* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +95,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Smart Grid-Based Enhancement of Renewable Energy Hosting Capacity and Power Quality in Distribution Feeders](Arastirmalar/2026-Lohar-Smart-Grid-Based-Enhancement.md) — Lohar vd. (2026) · *Iconic Research and Engineering Journals* · hakemli
 - [Principles and Prospects of Ultra-High Voltage Direct Current Transmission Technology](Guc-Iletimi/Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ye-Principles-and-Prospects-Ultra.md) — Ye (2026) · *International Journal of Mechanical and Electrical Engineering* · hakemli
 - [Real World Measurement Errors in Smart Meters](Akilli-Sebekeler/Gelismis-Olcum-Altyapisi/Arastirmalar/2026-Zhang-Real-World-Measurement-Errors.md) — Zhang (2026) · *Applied and Computational Engineering* · hakemli
 - [Centralized vehicle-to-grid coordination for behind-the-meter value in commercial fleets: Evidence and deployment lessons from a pilot demonstration](Akilli-Sebekeler/Aractan-Sebekeye/Arastirmalar/2026-Egunjobi-Centralized-vehicle-grid-coordination.md) — Egunjobi vd. (2026) · *Energy Reports* · hakemli
@@ -100,7 +103,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Alternating Methods for Large-Scale AC Optimal Power Flow with Unit Commitment](Elektrik-Piyasalari/Arastirmalar/2026-Brun-Alternating-Methods-for-Large.md) — Brun vd. (2026) · *Operations Research* · hakemli · atıf: 3
 - [Digital twin–guided graph-transformer with meta-reinforcement learning for real-time adaptive cyber-attack mitigation in smart grids](Akilli-Sebekeler/Arastirmalar/2026-Manogaran-Digital-twinguided-graph-transformer.md) — Manogaran vd. (2026) · *Scientific Reports* · hakemli
 - [Hierarchical Reinforcement Learning for Degradation-Aware and Coordinated Control of Virtual Power Plants](Akilli-Sebekeler/Sanal-Guc-Santralleri/Arastirmalar/2026-Arjun-Hierarchical-Reinforcement-Learning-for.md) — Arjun vd. (2026) · *Industrial & Engineering Chemistry Research* · hakemli
-- [GridXAI-diffusion an adaptive graph intelligence framework for interpretable data integrity analysis in smart grid cybersecurity systems](Akilli-Sebekeler/Arastirmalar/2026-Issac-GridXAI-diffusion-adaptive-graph.md) — Issac vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

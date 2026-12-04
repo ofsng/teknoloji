@@ -89,7 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **17**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **18**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,6 +99,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [The effect of material optical properties and illuminance on the performance of an ai system in a bin-picking task involving 3D-printed parts using a collaborative robot](Robot-Turleri/Isbirlikci-Robotlar/Arastirmalar/2026-Dabrowski-The-effect-material-optical.md) — Dąbrowski vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli · atıf: 1
 - [Safe and Effective Physical Human-Robot Interaction via Directional Kinetic Energy Limitation](Insan-Robot-Etkilesimi/Fiziksel-Insan-Robot-Etkilesimi/Arastirmalar/2026-Zanella-Safe-and-Effective-Physical.md) — Zanella vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Fog-Based Multi-Robot Path Planning in Route-Oriented Environments: A Comprehensive Review](Robot-Hareket-Planlama/Cok-Robotlu-Yol-Planlama/Arastirmalar/2026-ElSayyad-Fog-Based-Multi-Robot.md) — ElSayyad (2026) · *Horus University Journal of Engineering* · hakemli
 - [Data-Driven Modeling and Force Control of a Fin-Ray Soft Robotic Gripper Using Deep Neural Networks and Metaheuristic PID Optimization](Robot-Turleri/Yumusak-Robotik/Arastirmalar/2026-EL-Nour-Data-Driven-Modeling-and.md) — EL-Nour vd. (2026) · *Engineering Research Journal* · hakemli
@@ -106,7 +107,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer](Robot-Ogrenmesi/Benzetimden-Gercege-Aktarim/Arastirmalar/2026-Nobar-Residual-Reinforcement-Learning-for.md) — Nobar vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Taylor-free exact-trigonometric dynamic modeling and PSO-tuned adaptive super-twisting control of a two-section spatial continuum robot: a simulation study](Robot-Turleri/Yumusak-Robotik/Sureklilik-Robotlari/Arastirmalar/2026-Djeffal-Taylor-free-exact-trigonometric.md) — Djeffal vd. (2026) · *Frontiers in Robotics and AI* · hakemli
 - [Visibility-Aware Task and Motion Planning with Task-Centric Perception](Robot-Hareket-Planlama/Gorev-ve-Hareket-Planlama/Arastirmalar/2026-Chintalapudi-Visibility-Aware-Task-and.md) — Chintalapudi vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [Performance- and Mechanical-Work-Aware Control Reconfiguration of a Mecanum-Wheeled Mobile Robot After Complete Wheel Actuator Failure](Robot-Turleri/Mobil-Robotlar/Arastirmalar/2026-Nguyen-Performance-and-Mechanical-Work.md) — Nguyen vd. (2026) · *Automation* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

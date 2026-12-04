@@ -17,13 +17,13 @@ classification_confidence: high
 classification_method: deterministic
 keywords: ["Heisenberg spin glass", "two-dimensional spin glass", "semiclassical expansion", "hydrodynamic modes", "localized modes", "eigenfunction localization", "renormalization group", "spin-rotation symmetry breaking", "universality class", "ergodicity", "spin-wave interactions"]
 source_ids: ["openalex:W7140231607"]
-cited_by_count: 4
-content_status: metadata_only
-abstract_license:
+cited_by_count: 5
+content_status: abstract_only
+abstract_license: cc-by
 retraction_status: none_reported
 related_versions: []
 collected_at: 2026-11-13
-last_checked_at: 2026-11-13
+last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: crossref
 retraction_checked: 2026-11-13
@@ -33,7 +33,9 @@ retraction_checked: 2026-11-13
 
 ## 1. Araştırmanın özeti
 
-_Özet kaynakta mevcut; yeniden yayım lisansı doğrulanamadığından depoya kopyalanmadı. Özet için kaynağa bakın: https://doi.org/10.1103/xw63-jvtv_
+> The two-dimensional Heisenberg spin-glass model is investigated by means of a semiclassical expansion around classical states. At leading order, we obtain an effective quadratic spin-wave Hamiltonian and study the localization properties of its spectrum and eigenfunctions. We find that the nature of the spin-wave excitations, whether they are hydrodynamic or localized modes, depends crucially on the relevance or irrelevance—in the renormalization-group sense—of the correlations induced by the underlying classical order in the spin-wave Hamiltonian matrix elements: low-energy excitations around magnetically ordered states are delocalized, whereas those around spin-glass ordered states are localized, albeit weakly. We interpret this phenomenology by relating the spontaneous breaking of spin-rotation symmetry in the original Heisenberg model to the symmetry and universality class of the resulting quadratic spin-wave Hamiltonian. We conjecture that the hydrodynamic picture can be recovered through the inclusion of interactions among the spin-wave excitations at higher order in the semiclassical expansion, favoring the onset of ergodic behavior.
+
+*Özet kaynağı: openalex:W7140231607 — lisans: cc-by. Tam metin incelenmedi.*
 
 ## 2. Ele aldığı problem
 
@@ -71,3 +73,4 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 - arXiv: https://arxiv.org/abs/2603.22077
 - OpenAlex: https://openalex.org/W7140231607
 - Metadata kaynakları: openalex:W7140231607 (toplama: 2026-11-13)
+

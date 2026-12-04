@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **24**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **27**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,14 +95,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [High-rate long-range 256QAM underwater acoustic communication via cascaded soft-information-guided Turbo equalization](Sualti-Haberlesmesi/Sualti-Akustik-Haberlesmesi/Arastirmalar/2026-Zheng-High-rate-long-range.md) — Zheng vd. (2026) · *National Science Review* · hakemli
+- [Performance analysis of secure multi-backscatter communications with short and long-packet transmissions](Kablosuz-Haberlesme/Geri-Sacilim-Haberlesmesi/Arastirmalar/2026-Tran-Performance-analysis-secure-multi.md) — Tran vd. (2026) · *Journal of Information and Telecommunication* · hakemli
+- [Reinforcement learning assisted utility optimization for adaptive cross domain rf visible light and underwater acoustic communications in 6G networks](Sualti-Haberlesmesi/Sualti-Akustik-Haberlesmesi/Arastirmalar/2026-Sathishkumar-Reinforcement-learning-assisted-uti.md) — Sathishkumar vd. (2026) · *Discover Applied Sciences* · hakemli
 - [Narrowband Internet of Thing Signal Filtering for Enhanced Software Defined Radio Receiver Performance](Kablosuz-Haberlesme/Yazilim-Tanimli-Radyo/Arastirmalar/2026-Kumar-Narrowband-Internet-Thing-Signal.md) — Kumar vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
 - [Sensing-Assisted Cross-Domain Channel Estimation for UAV-OFDM Systems Under Impulsive Noise](Haberlesme-Kurami/Haberlesmede-Sezim-ve-Kestirim/Kanal-Kestirimi/Arastirmalar/2026-Luo-Sensing-Assisted-Cross-Domain.md) — Luo vd. (2026) · *Sensors* · hakemli
 - [A 6 G-Oriented simulation framework for ultra-reliable low-latency communication in real-time skeletal tissue injury detection](Hucresel-Aglar/5G-Yeni-Radyo/Ultra-Guvenilir-Dusuk-Gecikmeli-Haberlesme/Arastirmalar/2026-Nagappan-Oriented-simulation-framework-for.md) — Nagappan vd. (2026) · *Discover Computing* · hakemli
 - [Dynamic multi-user optical wireless communication across a wide field-of-view enabled by a metasurface beam router](Kablosuz-Haberlesme/Arastirmalar/2026-Chen-Dynamic-multi-user-optical.md) — Chen vd. (2026) · *Optics Letters* · hakemli
 - [Recent Trends and Challenges in Deep Learning-Based CSI Feedback in Massive MIMO Systems](Kablosuz-Haberlesme/MIMO-Sistemleri/Masif-MIMO/Arastirmalar/2026-Kim-Recent-Trends-and-Challenges.md) — Kim vd. (2026) · *한국통신학회논문지* · hakemli
-- [Noncoherent polarization optical code division multiple access system using 2-D Aopatric codes with two-code keying](Haberlesme-Kurami/Coklu-Erisim-Teknikleri/Kod-Bolmeli-Coklu-Erisim/Arastirmalar/2026-Yeh-Noncoherent-polarization-optical-code.md) — Yeh (2026) · *Engineering Research Express* · hakemli
-- [Turbulence-aware free-space optical communication system hybrid CNN–LSTM channel modeling, adaptive prediction, and real-time mitigation](Optik-Haberlesme/Serbest-Uzay-Optik-Haberlesme/Arastirmalar/2026-Mokonnen-Turbulence-aware-free-space.md) — Mokonnen vd. (2026) · *Journal of Optical Communications* · hakemli
-- [Robust Adaptive Beamforming for LEO Satellite Constellations Under Joint Doppler, Position, and CSI Uncertainty](Uydu-Haberlesmesi/Alcak-Yorunge-Uydu-Takimyildizlari/Arastirmalar/2026-Elnashar-Robust-Adaptive-Beamforming-for.md) — Elnashar (2026) · *International Journal of Satellite Communications and Networking* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

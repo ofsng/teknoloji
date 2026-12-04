@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
 Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
 
-- [Moiré Engineering of Square-Lattice Hubbard Models for Copper- and Iron-Based Superconductors](Arastirmalar/2026-Kariyado-Moire-Engineering-Square-Lattice.md) — Kariyado vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Moiré Engineering of Square-Lattice Hubbard Models for Copper- and Iron-Based Superconductors](Arastirmalar/2026-Kariyado-Moire-Engineering-Square-Lattice.md) — Kariyado vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 4
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Moiré Engineering of Square-Lattice Hubbard Models for Copper- and Iron-Based Superconductors](Arastirmalar/2026-Kariyado-Moire-Engineering-Square-Lattice.md) — Kariyado vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Moiré Engineering of Square-Lattice Hubbard Models for Copper- and Iron-Based Superconductors](Arastirmalar/2026-Kariyado-Moire-Engineering-Square-Lattice.md) — Kariyado vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 4
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

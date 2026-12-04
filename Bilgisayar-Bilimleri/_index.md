@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **480**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **489**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
-- [Domain-Aware Mediated Encryption for Lightweight Access Control in Fog-Assisted Industrial Internet of Things Systems](Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Benmalek-Domain-Aware-Mediated-Encryption.md) — Benmalek vd. (2026) · *Journal of Engineering Management and Systems Engineering* · hakemli
-- [Uncertainty-aware Bayesian attack trajectory inference in industrial Internet of Things networks](Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Osei-Wusu-Uncertainty-aware-Bayesian-attack.md) — Osei-Wusu vd. (2026) · *SIMULATION* · hakemli
-- [Parallel Computing Algorithm for Modeling the Spread of Dangerous Factors in Technogenic Emergencies](Dagitik-ve-Paralel-Hesaplama/Paralel-Hesaplama/Arastirmalar/2026-Pylypiuk-Parallel-Computing-Algorithm-for.md) — Pylypiuk vd. (2026) · *Mathematical and computer modelling Series Technical sciences* · hakemli
-- [Secure Boot for Automotive ECUs with Resource-Efficient ML-DSA Verification and Inter-Core Memory Isolation](Kriptografi/Kuantum-Sonrasi-Kriptografi/Kafes-Tabanli-Kriptografi/Kafes-Tabanli-Imzalar/Arastirmalar/2026-Kim-Secure-Boot-for-Automotive.md) — Kim vd. (2026) · *The Journal of Korean Institute of Information Technology* · hakemli
-- [Mechanistic Interpretability of Small-Scale Language Models: Unveiling Decision-Making in Structured Games](Yapay-Zeka/Aciklanabilir-Yapay-Zeka/Mekanistik-Yorumlanabilirlik/Arastirmalar/2026-Bhimavarapu-Mechanistic-Interpretability-Small-S.md) — Bhimavarapu (2026) · *International Journal of Artificial Intelligence and Agent Systems* · hakemli
-- [EXTENDING DEEPSORT FOR 3D OBJECT TRACKING USING RGB-D INPUTS](Yapay-Zeka/Bilgisayarli-Goru/Nesne-Takibi/Arastirmalar/2026-Nguyen-EXTENDING-DEEPSORT-FOR-OBJECT.md) — Nguyen vd. (2026) · *Tạp chí Khoa học Đại học Công Thương.* · hakemli
-- [Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Park-Application-Self-Play-Multi.md) — Park vd. (2026) · *Journal of Next-generation Convergence Information Services Technology* · hakemli
+- [PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation](Kriptografi/Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Yuca-PriVELA-Privacy-Preserving-Vehicular.md) — Yuca vd. (2026) · *Cryptology and Network Security (CANS 2026), Proceedings, Part I, Lecture Notes in Computer Science, vol. 17133, pp. 383-411, Springer, Singapore (2027)* · hakemli
+- [Evaluating value approximation and Q-routing for intelligent network on chip performance and efficiency](Bilgisayar-Mimarisi/Paralel-Mimariler/Yonga-Ustu-Ag/Arastirmalar/2026-Srivastava-Evaluating-value-approximation-and.md) — Srivastava vd. (2026) · *IAES International Journal of Artificial Intelligence* · hakemli
+- [Enhancing X.509 certificate revocation through Bitcoin UTXO](Kriptografi/Acik-Anahtar-Altyapisi/Arastirmalar/2026-Rodriguez-Enhancing-509-certificate-revocation.md) — Rodríguez vd. (2026) · *Journal of Information Security and Applications* · hakemli
+- [SoK: Bridging Secure Multi-Party Computation Protocols and Open-Source Frameworks](Kriptografi/Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Wang-SoK-Bridging-Secure-Multi.md) — Wang vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration](Yapay-Zeka/Bilgisayarli-Goru/Goruntu-Onarimi/Arastirmalar/2026-Cui-OmniIR-Bio-Inspired-Network.md) — Cui vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
+- [Uncertainty-Aware Classification Using Conformal Prediction for Reliable Data Mining Applications](Yapay-Zeka/Guvenilir-Yapay-Zeka/Derin-Ogrenmede-Belirsizlik/Arastirmalar/2026-Prabowo-Uncertainty-Aware-Classification-Using.md) — Prabowo vd. (2026) · *Journal of Data Sciences* · hakemli
+- [Expert system for motorcycle damage diagnosis using certainty factor and case-based reasoning methods](Yapay-Zeka/Uzman-Sistemler/Arastirmalar/2026-Anggrawan-Expert-system-for-motorcycle.md) — Anggrawan vd. (2026) · *International Journal of Informatics and Communication Technology (IJ-ICT)* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

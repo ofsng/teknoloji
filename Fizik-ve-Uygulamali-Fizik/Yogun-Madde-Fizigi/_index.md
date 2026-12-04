@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **16**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **17**.
 
 - [Modelling Emergent Phenomena in Quantum Materials: Theoretical and Computational Advances in Condensed Matter Physics](Arastirmalar/2026-Arshad-Modelling-Emergent-Phenomena-Quantum.md) — Arshad vd. (2026) · *Asian Journal of Advanced Research and Reports* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -96,14 +96,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Data analysis methods for powder x-ray diffraction intensity under laser-driven dynamic compression at Omega and NIF laser facilities](Kati-Hal-Fizigi/Kristalografi/Arastirmalar/2026-Millot-Data-analysis-methods-for.md) — Millot vd. (2026) · *APS Open Science* · hakemli · atıf: 3
 - [Symmetry breaking by interfacial dead layers: Self-induced spin-orbit torque in symmetric ferromagnets](Manyetizma/Spintronik/Spin-Yorunge-Torku/Arastirmalar/2026-K-Symmetry-breaking-interfacial-dead.md) — K vd. (2026) · *Physical Review Applied* · hakemli
 - [Excitonic order tuned by electric fields and driven by interorbital Coulomb interactions in twisted bilayer graphene](Moire-ve-Twistronik/Arastirmalar/2026-Fang-Excitonic-order-tuned-electric.md) — Fang vd. (2026) · *Journal of Physics Condensed Matter* · hakemli
 - [Computational complexity of Berry phase estimation in topological phases of matter](Maddenin-Topolojik-Fazlari/Arastirmalar/2026-Hayakawa-Computational-complexity-Berry-phase.md) — Hayakawa vd. (2026) · *Quantum* · hakemli · atıf: 6
 - [Carrier transport mechanism of GaN vertical Schottky barrier diodes with p-GaN termination](Yari-Iletken-Fizigi/Tasiyici-Iletimi/Arastirmalar/2026-Wang-Carrier-transport-mechanism-GaN.md) — Wang vd. (2026) · *Journal of Physics D Applied Physics* · hakemli
 - [Modelling Emergent Phenomena in Quantum Materials: Theoretical and Computational Advances in Condensed Matter Physics](Arastirmalar/2026-Arshad-Modelling-Emergent-Phenomena-Quantum.md) — Arshad vd. (2026) · *Asian Journal of Advanced Research and Reports* · hakemli
-- [Semiclassical picture of the Heisenberg spin glass in two dimensions](Duzensiz-Sistemler/Arastirmalar/2026-Bracci-Testasecca-Semiclassical-picture-the-Heis.md) — Bracci-Testasecca vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 4
+- [Semiclassical picture of the Heisenberg spin glass in two dimensions](Duzensiz-Sistemler/Arastirmalar/2026-Bracci-Testasecca-Semiclassical-picture-the-Heis.md) — Bracci-Testasecca vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 5
 - [Agile spatiospectral and spatiotemporal optical vortices and skyrmions\\from liquid crystal textures](Yumusak-Yogun-Madde/Sivi-Kristaller/Arastirmalar/2026-Alonso-Agile-spatiospectral-and-spatiotemporal.md) — Alonso vd. (2026) · *Optica* · hakemli · atıf: 1
-- [Ion‐Modulated All‑Van Der Waals Spin–Orbit Torque Magnetic Tunnel Junctions With Multilevel Switching](Manyetizma/Spintronik/Manyetik-Tunel-Eklemleri/Arastirmalar/2026-Tian-IonModulated-AllVan-Der-Waals.md) — Tian vd. (2026) · *Advanced Functional Materials* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

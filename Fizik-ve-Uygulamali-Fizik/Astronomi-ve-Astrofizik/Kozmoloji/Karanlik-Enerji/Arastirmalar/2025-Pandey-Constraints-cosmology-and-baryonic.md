@@ -5,25 +5,25 @@ authors: ["S. Pandey", "J. C. Hill", "A. Alarcon", "O. Alves", "A. Amon", "D. An
 year: 2025
 published_date: 2025-06-09
 updated_date: 2025-06-09
-doi:
+doi: 10.1103/zbwq-mjq5
 arxiv: 2506.07432
 url: https://arxiv.org/abs/2506.07432
-publication: arXiv
-publication_type: preprint
-peer_reviewed: false
+publication: "Physical review. D/Physical review. D."
+publication_type: article
+peer_reviewed: true
 primary_technology: dark-energy
 related_technologies: []
 classification_confidence: high
 classification_method: deterministic
 keywords: []
-source_ids: ["arxiv:2506.07432"]
-cited_by_count:
+source_ids: ["arxiv:2506.07432", "openalex:W4414576068"]
+cited_by_count: 45
 content_status: abstract_only
 abstract_license: "cc0-1.0 (arxiv metadata)"
 retraction_status: none_reported
-related_versions: []
+related_versions: [{"relation": "preprint", "arxiv": "2506.07432", "source": "merge"}]
 collected_at: 2026-11-24
-last_checked_at: 2026-11-24
+last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: arxiv
 authors_truncated: true
@@ -69,5 +69,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 
 ## 9. Kaynaklar
 
+- DOI: https://doi.org/10.1103/zbwq-mjq5
 - arXiv: https://arxiv.org/abs/2506.07432
-- Metadata kaynakları: arxiv:2506.07432 (toplama: 2026-11-24)
+- OpenAlex: https://openalex.org/W4414576068
+- Ön baskı sürümü: https://arxiv.org/abs/2506.07432
+- Metadata kaynakları: arxiv:2506.07432, openalex:W4414576068 (toplama: 2026-11-24)
+

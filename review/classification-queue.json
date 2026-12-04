@@ -9560,6 +9560,97 @@
   "url": "https://arxiv.org/abs/2611.23680"
  },
  {
+  "added": "2026-12-04",
+  "arxiv": "2612.02989",
+  "candidates": [
+   [
+    "quantum-neural-networks",
+    5.44
+   ],
+   [
+    "quantum-machine-learning",
+    5.44
+   ],
+   [
+    "molecular-physics",
+    3.1
+   ],
+   [
+    "quantum-computing",
+    3.1
+   ],
+   [
+    "image-classification",
+    3.0
+   ],
+   [
+    "machine-learning",
+    1.8
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.02989",
+   "doi:10.1088/1402-4896/aec90d",
+   "title:mitigatingbarrenplateauswithmeasurementnormalization|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Training variational quantum circuits (VQCs) can be hindered by barren plateaus (BPs), where gradients become exponentially suppressed as the system size increases. Here, we introduce the measurement-normalized variational quantum circuit (MNVQC), which applies normalization directly to the vector of quantum measurement outcomes without modifying the underlying circuit ansatz. We show theoretically that, in a simplified Haar-random setting, the gradient variance of an unnormalized objective scales as $\\Theta(2^{-n_q})$, whereas $L_2$ measurement normalization changes this scaling to $\\Theta(1)$. Numerical experiments on both MNVQCs and random parameterized quantum circuits further demonstrate that measurement normalization substantially suppresses system-size-dependent gradient decay across a wide range of circuit depths. In image-classification tasks on MNIST, Fashion-MNIST, and CIFAR-10, normalized models consistently achieve improved trainability and higher test accuracy than their unnormalized counterparts, particularly for more challenging multi-class tasks. These results identify measurement normalization as a simple classical post-processing strategy for mitigating gradient suppression in VQCs and improving their trainability without altering the quantum circuit architecture.",
+   "abstract_license": "cc-by",
+   "arxiv": "2612.02989",
+   "authors": [
+    "Sheng-Chieh Tseng",
+    "Samuel Yen-Chi Chen",
+    "Ying-Jer Kao"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy",
+    "arXiv:quant-ph"
+   ],
+   "cited_by_count": 0,
+   "doi": "10.1088/1402-4896/aec90d",
+   "is_retracted": false,
+   "keywords": [
+    "barren plateaus",
+    "variational quantum circuits",
+    "quantum machine learning",
+    "image classification",
+    "classical post-processing"
+   ],
+   "language": "en",
+   "oa_created": "2026-12-02",
+   "peer_reviewed": true,
+   "publication": "Physica Scripta",
+   "publication_type": "article",
+   "published_date": "2026-12-01",
+   "related_versions": [
+    {
+     "arxiv": "2612.02989",
+     "relation": "preprint",
+     "source": "merge"
+    }
+   ],
+   "source_ids": [
+    "openalex:W7241992588",
+    "arxiv:2612.02989"
+   ],
+   "title": "Mitigating barren plateaus with measurement normalization",
+   "topics": [
+    "Quantum Computing Algorithms and Architecture",
+    "Atomic and Molecular Physics, and Optics"
+   ],
+   "updated_date": "2026-12-03",
+   "url": "https://doi.org/10.1088/1402-4896/aec90d"
+  },
+  "score": 5.44,
+  "seen": 2,
+  "suggested": "quantum-neural-networks",
+  "title": "Mitigating Barren Plateaus with Measurement Normalization",
+  "url": "https://arxiv.org/abs/2612.02989"
+ },
+ {
   "added": "2026-11-09",
   "arxiv": "2606.21439",
   "candidates": [
@@ -10386,6 +10477,70 @@
   "suggested": "electrical-and-electronic-engineering",
   "title": "Modeling the Impact of Impedance Mismatch on Wireless Link Performance: A Framework for Prototype Development and System Optimization",
   "url": "https://doi.org/10.56201/ijcsmt.v10.no2.2024.pg62.116"
+ },
+ {
+  "added": "2026-12-04",
+  "arxiv": "2612.02967",
+  "candidates": [
+   [
+    "generative-models",
+    6.46
+   ],
+   [
+    "artificial-intelligence",
+    3.1
+   ],
+   [
+    "decoder-only-transformers",
+    2.74
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.02967",
+   "title:amultimodaldatasetofacademicwritingundergenerativeaihumanteacherandrulebasedanalyticssupport|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Self-regulated learning (SRL) involves planning, monitoring, and adjusting learning activities, including decisions about seeking and using support. The growing use of generative artificial intelligence (GenAI) in education changes these decisions by allowing learners to delegate aspects of cognitive and metacognitive work to AI. Academic writing provides a setting for examining these changes because students repeatedly evaluate evidence, develop arguments, and revise drafts. Yet essay quality alone cannot reveal how students regulate writing with AI, and digital traces about student interaction alone cannot establish underlying SRL processes. We present a multimodal dataset from 117 university students who completed a common reading-and-writing task and revised essays with GPT-4, a human teacher, writing analytics, or no additional support. The dataset includes 3,820,220 platform trace events, 351 student-AI question-answer pairs, 989 student-teacher messages, initial and revised essays, questionnaires, self-, GPT- and human-assigned rubric scores, three interview waves for 117 participants (two brief reflective interviews after initial writing and revision, respectively, one longer online interview on task experiences after task completion), eye gaze records for 96 participants, and audiovisual recordings capturing participants' body posture and facial expressions during the tasks. These records support research on SRL, support use, and multimodal validation of trace-based indicators.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.02967",
+   "authors": [
+    "Xinyu Li",
+    "Luzhen Tang",
+    "Mengyu Xia",
+    "Zijian Li",
+    "Dragan Gašević",
+    "Yizhou Fan"
+   ],
+   "categories": [
+    "arXiv:cs.HC",
+    "arXiv:cs.AI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-02",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.02967"
+   ],
+   "title": "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
+   "topics": [],
+   "updated_date": "2026-12-02",
+   "url": "https://arxiv.org/abs/2612.02967"
+  },
+  "score": 6.46,
+  "seen": 1,
+  "suggested": "generative-models",
+  "title": "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
+  "url": "https://arxiv.org/abs/2612.02967"
  },
  {
   "added": "2026-11-09",
@@ -11461,148 +11616,5 @@
   "suggested": "vision-transformers",
   "title": "Differentiable Virtual-Slot Partitioning for Adaptive Tokenization in Vision Transformers",
   "url": "https://arxiv.org/abs/2611.11058"
- },
- {
-  "added": "2026-11-10",
-  "arxiv": "2611.11084",
-  "candidates": [
-   [
-    "quantum-computing",
-    6.3
-   ],
-   [
-    "molecular-dynamics-simulation",
-    4.95
-   ],
-   [
-    "qubit-technologies",
-    4.86
-   ],
-   [
-    "hartree-fock-and-post-hartree-fock-methods",
-    1.35
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11084",
-   "title:towardslargescaleabinitiomoleculardynamicssimulationwithefficientsamplingbasedquantumcomputingalgorithms|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Ab initio molecular dynamics (AIMD) requires the calculation of highly accurate electronic-structure energies and nuclear forces at every time step, which can quickly become computationally expensive. Sample-based quantum diagonalization offers a route to such calculations on quantum hardware, but its use in AIMD simulations has so far been limited to active spaces of about 20 qubits. In these spaces, exact diagonalization is tractable, and the quantum circuits are typically built from standard coupled-cluster amplitudes. Here, we introduce SqDRIFT-AIMD, which combines randomized sample-based Krylov quantum diagonalization (SqDRIFT) with analytical nuclear gradients. With SqDRIFT-AIMD, we obtain more accurate ground-state energies than the conventional coupled-cluster singles and doubles (CCSD) driven AIMD simulation for the $40$-qubit active space. We apply SqDRIFT-AIMD to study the dynamics of proton transfer in the Zundel cation, using circuits executed on IBM Heron r3 quantum processors. SqDRIFT energies fall below CCSD across the $40$-qubit double-well PES and stay within a few m$E_\\text{h}$ of CCSD at 52 qubits. The $40$-qubit SqDRIFT-AIMD trajectory tracks the SHCI-driven proton transfer to within $1.33$ mÅ and exhibits excellent total energy conservation, with a standard deviation of only $0.245$ m$E_\\text{h}$. These results extend quantum-centric AIMD to active spaces beyond the reach of exact diagonalization.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11084",
-   "authors": [
-    "Ankit Khandelwal",
-    "Nirmal M R",
-    "Aaryav Mishra",
-    "Debasmita Bhoumik",
-    "Dhinakaran Vinayagamurthy",
-    "M Girish Chandra"
-   ],
-   "categories": [
-    "arXiv:quant-ph"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11084"
-   ],
-   "title": "Towards large-scale ab initio Molecular Dynamics Simulation with Efficient Sampling-based Quantum Computing Algorithms",
-   "topics": [],
-   "updated_date": "2026-11-08",
-   "url": "https://arxiv.org/abs/2611.11084"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "quantum-computing",
-  "title": "Towards large-scale ab initio Molecular Dynamics Simulation with Efficient Sampling-based Quantum Computing Algorithms",
-  "url": "https://arxiv.org/abs/2611.11084"
- },
- {
-  "added": "2026-11-10",
-  "arxiv": "2611.11090",
-  "candidates": [
-   [
-    "robot-control",
-    6.3
-   ],
-   [
-    "interior-point-methods",
-    3.5
-   ],
-   [
-    "linear-algebra",
-    2.49
-   ],
-   [
-    "nonlinear-programming",
-    2.35
-   ],
-   [
-    "natural-language-processing",
-    2.1
-   ],
-   [
-    "algebra",
-    1.1
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11090",
-   "title:largescalehierarchicaldecisionmakinginrobotcontrolviaadmm|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Sparse hierarchical nonlinear programming (SH-NLP) based on the $\\ell_0$-norm provides a powerful framework for integrated, efficient hierarchical decision-making in robot kinematic control, for example in the presence of a large set of possible end-effector candidate locations. While Sequential Sparse Hierarchical Quadratic Programming (S-SHQP) with interior-point method based SHQP sub-problem solvers exploit the hierarchical, sparse structure of such problems, they are less amenable to effective warm-starting between subsequent, coherent control steps. In this work, we formulate an Alternating Direction Method of Multipliers (ADMM) to efficiently solve related SHQP sub-problems. We introduce efficient substitutions for auxiliary variables representing $\\ell_0$-norm surrogates. The solver efficiently handles separable decision functions by evaluating linear algebra expressions in the appropriate order. Results in large-scale kinematic and dynamic control show reduced computation times of up to 23.5% compared with a structure-exploiting interior-point method in low- to moderate-accuracy regimes. Furthermore, hierarchical decision-making is extended to whole-body dynamic control for humanoid walking, where the need for high-accuracy solutions is highlighted.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11090",
-   "authors": [
-    "Kai Pfeiffer",
-    "Jia Wang",
-    "Gordon Owusu Boateng",
-    "Yuquan Wang",
-    "Vincent Bonnet",
-    "Abderrahmane Kheddar"
-   ],
-   "categories": [
-    "arXiv:cs.RO",
-    "arXiv:math.OC"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11090"
-   ],
-   "title": "Large-Scale Hierarchical Decision-Making in Robot Control via ADMM",
-   "topics": [],
-   "updated_date": "2026-11-08",
-   "url": "https://arxiv.org/abs/2611.11090"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "robot-control",
-  "title": "Large-Scale Hierarchical Decision-Making in Robot Control via ADMM",
-  "url": "https://arxiv.org/abs/2611.11090"
  }
 ]

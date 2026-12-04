@@ -78,7 +78,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+
+- [A Practical Guide to Thermodynamically Grounded Primer Design for Multiplex and Ultra-Multiplex Polymerase Chain Reaction](Arastirmalar/2026-Kalendar-Practical-Guide-Thermodynamically-Groun.md) — Kalendar vd. (2026) · *ACS Measurement Science Au* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Practical Guide to Thermodynamically Grounded Primer Design for Multiplex and Ultra-Multiplex Polymerase Chain Reaction](Arastirmalar/2026-Kalendar-Practical-Guide-Thermodynamically-Groun.md) — Kalendar vd. (2026) · *ACS Measurement Science Au* · hakemli
 - [Programmable Double Hairpin Ligation-Initiated Loop-Mediated Isothermal Amplification for Label-Free Analysis of LncRNA in Breast Cancer Tissues](Izotermal-Cogaltma/Arastirmalar/2026-Zhao-Programmable-Double-Hairpin-Ligation.md) — Zhao vd. (2026) · *Analytical Chemistry* · hakemli
 - [A Poisson-multinomial model for quantifying gene therapy vector integrity using quadplex digital PCR](Dijital-PCR/Arastirmalar/2026-Tereshko-Poisson-multinomial-model-for.md) — Tereshko vd. (2026) · *PLoS ONE* · hakemli
 <!-- AUTO:RECENT:END -->

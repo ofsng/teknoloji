@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **25**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **26**.
 
 - [Transformers in computer vision: a PRISMA-based systematic review, taxonomy and future perspectives](Arastirmalar/2026-Rony-Transformers-computer-vision-PRISMA.md) — Rony vd. (2026) · *Artificial Intelligence Review* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -102,6 +102,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration](Goruntu-Onarimi/Arastirmalar/2026-Cui-OmniIR-Bio-Inspired-Network.md) — Cui vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
 - [EXTENDING DEEPSORT FOR 3D OBJECT TRACKING USING RGB-D INPUTS](Nesne-Takibi/Arastirmalar/2026-Nguyen-EXTENDING-DEEPSORT-FOR-OBJECT.md) — Nguyen vd. (2026) · *Tạp chí Khoa học Đại học Công Thương.* · hakemli
 - [Research on U-Net Ground-Penetrating Radar Image Denoising based on Feature-Pixel Two-Level Fusion Loss](Goruntu-Onarimi/Goruntu-Gurultu-Giderme/Arastirmalar/2026-Ji-Research-Net-Ground-Penetrating.md) — Ji vd. (2026) · *Frontiers in Computing and Intelligent Systems* · hakemli
 - [GSAlign: Optical Alignment for Photorealistic Dynamic 3D Reconstruction from UGC in Web3](3B-Bilgisayarli-Goru/3B-Yeniden-Yapilandirma/Arastirmalar/2026-Ding-GSAlign-Optical-Alignment-for.md) — Ding vd. (2026) · *ACM Transactions on Multimedia Computing Communications and Applications* · hakemli · atıf: 1
@@ -109,7 +110,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Real-time instance segmentation of spine endoscopy images using a YOLO-V11 deep convolutional neural network](Goruntu-Bolutleme/Ornek-Bolutleme/Arastirmalar/2026-Jung-Real-time-instance-segmentation.md) — Jung vd. (2026) · *PLoS ONE* · hakemli
 - [Refraction-aware calibration and rectification for accurate underwater stereo 3D reconstruction](3B-Bilgisayarli-Goru/3B-Yeniden-Yapilandirma/Arastirmalar/2026-Zhang-Refraction-aware-calibration-and.md) — Zhang vd. (2026) · *Measurement Science and Technology* · hakemli
 - [An anatomy aware Mamba framework for video based 3D human pose estimation](Poz-Kestirimi/Arastirmalar/2026-Song-anatomy-aware-Mamba-framework.md) — Song vd. (2026) · *Scientific Reports* · hakemli
-- [Plane-Informed Dynamic Visual SLAM in Low-Texture Indoor Construction Environments](Gorsel-SLAM/Arastirmalar/2026-Li-Plane-Informed-Dynamic-Visual.md) — Li vd. (2026) · *Journal of Computing in Civil Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

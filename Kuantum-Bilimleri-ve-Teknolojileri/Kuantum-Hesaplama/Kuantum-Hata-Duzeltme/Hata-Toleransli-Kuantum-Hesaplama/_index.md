@@ -76,7 +76,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+
+- [Fault-Tolerant Quantum Computation with Static Atomic Buses](Arastirmalar/2026-Bergonzoni-Fault-Tolerant-Quantum-Computation.md) — Bergonzoni vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Fault-Tolerant Quantum Computation with Static Atomic Buses](Arastirmalar/2026-Bergonzoni-Fault-Tolerant-Quantum-Computation.md) — Bergonzoni vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 - [Climbing the Clifford Hierarchy](Sihirli-Durum-Damitma/Arastirmalar/2026-Bastioni-Climbing-the-Clifford-Hierarchy.md) — Bastioni vd. (2026) · *Quantum* · hakemli · atıf: 3
 <!-- AUTO:RECENT:END -->
 

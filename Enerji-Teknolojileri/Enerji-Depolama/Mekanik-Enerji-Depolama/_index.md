@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
 
 - [Ultrahigh-Performance Mechanical Energy Storage in Helical Molecular Springs](Arastirmalar/2026-Ma-Ultrahigh-Performance-Mechanical-Energy.md) — Ma vd. (2026) · *The Journal of Physical Chemistry Letters* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -89,6 +89,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Wellbore Temperature-Pressure Evolution and Casing Stress Response in Compressed Air Energy Storage Using Idle Oil and Gas Wells](Basincli-Hava-Enerji-Depolama/Arastirmalar/2026-Du-Wellbore-Temperature-Pressure-Evolution.md) — Du vd. (2026) · *Processes* · hakemli
+- [Unlocking Industrial Demand Flexibility Using Flywheel Energy Storage and Incentive Stacking](Volan-Enerji-Depolama/Arastirmalar/2026-DeHaan-Unlocking-Industrial-Demand-Flexibility.md) — DeHaan vd. (2026) · *Sustainable Energy Grids and Networks* · hakemli
 - [Ultrahigh-Performance Mechanical Energy Storage in Helical Molecular Springs](Arastirmalar/2026-Ma-Ultrahigh-Performance-Mechanical-Energy.md) — Ma vd. (2026) · *The Journal of Physical Chemistry Letters* · hakemli
 - [Capacity optimisation configuration of air–electricity–hydrogen hybrid energy storage systems incorporating advanced adiabatic compressed air energy storage](Basincli-Hava-Enerji-Depolama/Arastirmalar/2026-Zhang-Capacity-optimisation-configuration-airele.md) — Zhang vd. (2026) · *Energy Reports* · hakemli
 <!-- AUTO:RECENT:END -->

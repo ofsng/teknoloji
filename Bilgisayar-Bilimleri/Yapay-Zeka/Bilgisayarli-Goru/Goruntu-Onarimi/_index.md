@@ -76,7 +76,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+
+- [OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration](Arastirmalar/2026-Cui-OmniIR-Bio-Inspired-Network.md) — Cui vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration](Arastirmalar/2026-Cui-OmniIR-Bio-Inspired-Network.md) — Cui vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
 - [Research on U-Net Ground-Penetrating Radar Image Denoising based on Feature-Pixel Two-Level Fusion Loss](Goruntu-Gurultu-Giderme/Arastirmalar/2026-Ji-Research-Net-Ground-Penetrating.md) — Ji vd. (2026) · *Frontiers in Computing and Intelligent Systems* · hakemli
 - [FuseSR+: Spatial-Temporal Fusion for High-Scale Super-Resolution](Super-Cozunurluk/Arastirmalar/2026-Huo-FuseSR-Spatial-Temporal-Fusion.md) — Huo vd. (2026) · *ACM Transactions on Graphics* · hakemli
 <!-- AUTO:RECENT:END -->

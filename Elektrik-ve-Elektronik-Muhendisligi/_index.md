@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **71**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **73**.
 
 - [Research Group Introduction: Electric System Design Laboratory, Department of Electrical and Electronic Engineering, Faculty of Science and Engineering, Hosei University](Arastirmalar/2026-Sasaki-Research-Group-Introduction-Electric.md) — Sasaki (2026) · *IEEJ Transactions on Industry Applications* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -99,14 +99,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Smart Grid-Based Enhancement of Renewable Energy Hosting Capacity and Power Quality in Distribution Feeders](Elektrik-Guc-Sistemleri/Arastirmalar/2026-Lohar-Smart-Grid-Based-Enhancement.md) — Lohar vd. (2026) · *Iconic Research and Engineering Journals* · hakemli
 - [Research Group Introduction: Electric System Design Laboratory, Department of Electrical and Electronic Engineering, Faculty of Science and Engineering, Hosei University](Arastirmalar/2026-Sasaki-Research-Group-Introduction-Electric.md) — Sasaki (2026) · *IEEJ Transactions on Industry Applications* · hakemli
+- [Quasi-three-phase phasor shielding via receiver–shield tuning in LCC-S wireless power transfer](Guc-Elektronigi/Kablosuz-Guc-Aktarimi/Arastirmalar/2026-Woo-Quasi-three-phase-phasor.md) — Woo vd. (2026) · *Scientific Reports* · hakemli
 - [Principles and Prospects of Ultra-High Voltage Direct Current Transmission Technology](Elektrik-Guc-Sistemleri/Guc-Iletimi/Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ye-Principles-and-Prospects-Ultra.md) — Ye (2026) · *International Journal of Mechanical and Electrical Engineering* · hakemli
 - [Effects of cosmic radiation on cardiac implantable electronic devices](Elektronik-Cihazlar/Arastirmalar/2026-Plettenberg-Effects-cosmic-radiation-cardiac.md) — Plettenberg vd. (2026) · *Scientific Reports* · hakemli
 - [Thermal Resistance Analysis of AlGaN/GaN/AlN High Electron Mobility Transistors Based on SiC and AlN Substrates](Elektronik-Cihazlar/Alan-Etkili-Transistorler/Yuksek-Elektron-Hareketlilikli-Transistorler/Arastirmalar/2026-Modica-Thermal-Resistance-Analysis-AlGaN.md) — Modica vd. (2026) · *physica status solidi (a)* · hakemli
 - [Particle swarm optimization based design optimization for enhanced breakdown voltage in GaN high electron mobility transistors](Elektronik-Cihazlar/Alan-Etkili-Transistorler/Yuksek-Elektron-Hareketlilikli-Transistorler/Arastirmalar/2026-Mohankumar-Particle-swarm-optimization-based.md) — Mohankumar vd. (2026) · *Scientific Reports* · hakemli
 - [Design and Analysis of an Operational-Amplifier-Based 50 Hz Notch Filter for Biomedical Signal Processing](Sinyal-Isleme/Biyomedikal-Sinyal-Isleme/Arastirmalar/2026-Kalange-Design-and-Analysis-Operational.md) — Kalange (2026) · *International Journal of Latest Technology in Engineering Management & Applied Science* · hakemli
-- [Prediction of Oscillations in Nonlinear Circuits with Real Memristors via the Harmonic Balance Approach](Devre-Teorisi/Dogrusal-Olmayan-Devreler/Arastirmalar/2026-Marco-Prediction-Oscillations-Nonlinear-Circuits.md) — Marco vd. (2026) · *International Journal of Bifurcation and Chaos* · hakemli
-- [A time-frequency signal processing and improved autoencoder approach for chatter detection in milling](Sinyal-Isleme/Zaman-Frekans-Analizi/Kisa-Zamanli-Fourier-Donusumu/Arastirmalar/2026-Matthew-time-frequency-signal-processing.md) — Matthew vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part C Journal of Mechanical Engineering Science* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

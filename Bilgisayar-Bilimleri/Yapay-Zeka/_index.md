@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **275**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **279**.
 
 - [Artificial Intelligence Changes Cognition Systems](Arastirmalar/2026-Vorozhikhin-Artificial-Intelligence-Changes-Cogn.md) — Vorozhikhin vd. (2026) · *Statistics and Economics* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -104,13 +104,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration](Bilgisayarli-Goru/Goruntu-Onarimi/Arastirmalar/2026-Cui-OmniIR-Bio-Inspired-Network.md) — Cui vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
+- [Uncertainty-Aware Classification Using Conformal Prediction for Reliable Data Mining Applications](Guvenilir-Yapay-Zeka/Derin-Ogrenmede-Belirsizlik/Arastirmalar/2026-Prabowo-Uncertainty-Aware-Classification-Using.md) — Prabowo vd. (2026) · *Journal of Data Sciences* · hakemli
+- [Expert system for motorcycle damage diagnosis using certainty factor and case-based reasoning methods](Uzman-Sistemler/Arastirmalar/2026-Anggrawan-Expert-system-for-motorcycle.md) — Anggrawan vd. (2026) · *International Journal of Informatics and Communication Technology (IJ-ICT)* · hakemli
 - [Mechanistic Interpretability of Small-Scale Language Models: Unveiling Decision-Making in Structured Games](Aciklanabilir-Yapay-Zeka/Mekanistik-Yorumlanabilirlik/Arastirmalar/2026-Bhimavarapu-Mechanistic-Interpretability-Small-S.md) — Bhimavarapu (2026) · *International Journal of Artificial Intelligence and Agent Systems* · hakemli
 - [EXTENDING DEEPSORT FOR 3D OBJECT TRACKING USING RGB-D INPUTS](Bilgisayarli-Goru/Nesne-Takibi/Arastirmalar/2026-Nguyen-EXTENDING-DEEPSORT-FOR-OBJECT.md) — Nguyen vd. (2026) · *Tạp chí Khoa học Đại học Công Thương.* · hakemli
 - [Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Park-Application-Self-Play-Multi.md) — Park vd. (2026) · *Journal of Next-generation Convergence Information Services Technology* · hakemli
 - [Research on U-Net Ground-Penetrating Radar Image Denoising based on Feature-Pixel Two-Level Fusion Loss](Bilgisayarli-Goru/Goruntu-Onarimi/Goruntu-Gurultu-Giderme/Arastirmalar/2026-Ji-Research-Net-Ground-Penetrating.md) — Ji vd. (2026) · *Frontiers in Computing and Intelligent Systems* · hakemli
-- [PENERAPAN NATURAL LANGUAGE PROCESSING (NLP) PADA APLIKASI MOBILE LAYANAN ROBOT AI ASISTEN BERBASIS IOT DI PROGRAM STUDI TEKNIK INFORMATIKA UNIVERSITAS ISLAM SUMATERA UTARA](Dogal-Dil-Isleme/Arastirmalar/2026-Ghifari-PENERAPAN-NATURAL-LANGUAGE-PROCESSING.md) — Ghifari vd. (2026) · *Jurnal Riset Multidisiplin Edukasi* · hakemli
-- [Klasifikasi Daerah Bencana Di Kabupaten Timor Tengah Selatan Menggunakan Metode Naïve Bayes Classifier](Makine-Ogrenmesi/Gozetimli-Ogrenme/Naive-Bayes-Siniflandiricilar/Arastirmalar/2026-Katu-Klasifikasi-Daerah-Bencana-Kabupaten.md) — Katu vd. (2026) · *Jurnal Informatika Dan Tekonologi Komputer (JITEK)* · hakemli
-- [Evaluating transformer based language model robustness under low rate training data poisoning](Guvenilir-Yapay-Zeka/Cekismeli-Makine-Ogrenmesi/Veri-Zehirleme/Arastirmalar/2026-Rana-Evaluating-transformer-based-language.md) — Rana vd. (2026) · *Discover Artificial Intelligence* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **7**.
 
 - [Green Analytical Chemistry-Oriented RPLC Method for Determining the Dissociation Constant of the Nootropic Drug Piracetam in Binary Solvent Systems](Arastirmalar/2026-Daldal-Green-Analytical-Chemistry-Oriented.md) — Daldal vd. (2026) · *Journal of Chemical & Engineering Data* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [The Case for Radial Flow Stream Splitting in Liquid Chromatography: An Alternative Approach to Improving Column Performance](Kromatografi/Sivi-Kromatografisi/Arastirmalar/2026-Cravino-The-Case-for-Radial.md) — Cravino vd. (2026) · *Processes* · hakemli
 - [Gas chromatography with a twist: Enhancing separation performance through flow inertia](Kromatografi/Gaz-Kromatografisi/Arastirmalar/2026-Biagioni-Gas-chromatography-with-twist.md) — Biagioni vd. (2026) · *Journal of Chromatography A* · hakemli
 - [Assessing the Representativeness of Cell Sampling in Single Cell-ICP-MS Using Ru-Based Cell Size Markers and LA-ICP-MS](Atomik-Spektrometri/Arastirmalar/2026-Nikolic-Assessing-the-Representativeness-Cell.md) — Nikolić vd. (2026) · *Analytical Chemistry* · hakemli
 - [Development and full validation of a UPLC-MS/MS method for the simultaneous quantification of esketamine, noresketamine, and hydroxynoresketamine in beagle dog plasma and its application to a pharmacokinetic study](Kutle-Spektrometrisi/Tandem-Kutle-Spektrometrisi/Arastirmalar/2026-Zhou-Development-and-full-validation.md) — Zhou vd. (2026) · *Frontiers in Pharmacology* · hakemli

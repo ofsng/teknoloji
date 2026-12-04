@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **21**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **24**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -101,14 +101,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation](Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Yuca-PriVELA-Privacy-Preserving-Vehicular.md) — Yuca vd. (2026) · *Cryptology and Network Security (CANS 2026), Proceedings, Part I, Lecture Notes in Computer Science, vol. 17133, pp. 383-411, Springer, Singapore (2027)* · hakemli
+- [Enhancing X.509 certificate revocation through Bitcoin UTXO](Acik-Anahtar-Altyapisi/Arastirmalar/2026-Rodriguez-Enhancing-509-certificate-revocation.md) — Rodríguez vd. (2026) · *Journal of Information Security and Applications* · hakemli
+- [SoK: Bridging Secure Multi-Party Computation Protocols and Open-Source Frameworks](Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Wang-SoK-Bridging-Secure-Multi.md) — Wang vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Secure Boot for Automotive ECUs with Resource-Efficient ML-DSA Verification and Inter-Core Memory Isolation](Kuantum-Sonrasi-Kriptografi/Kafes-Tabanli-Kriptografi/Kafes-Tabanli-Imzalar/Arastirmalar/2026-Kim-Secure-Boot-for-Automotive.md) — Kim vd. (2026) · *The Journal of Korean Institute of Information Technology* · hakemli
 - [A Traceable and Revocable Ciphertext-Policy Attribute-Based Encryption Scheme Based on Dual Key-Encryption-Key Trees](Acik-Anahtarli-Kriptografi/Oznitelik-Tabanli-Sifreleme/Arastirmalar/2026-Gao-Traceable-and-Revocable-Ciphertext.md) — Gao vd. (2026) · *Frontiers in Computing and Intelligent Systems* · hakemli
 - [Feasibility of fully homomorphic encryption in mental health risk detection via text messages](Homomorfik-Sifreleme/Tam-Homomorfik-Sifreleme/Arastirmalar/2026-Wang-Feasibility-fully-homomorphic-encryption.md) — Wang vd. (2026) · *Frontiers in Digital Health* · hakemli
 - [A Machine Learning-Driven Computationally Efficient Encryption Framework for Secure Real-Time Data Processing with Homomorphic Encryption](Homomorfik-Sifreleme/Arastirmalar/2026-Sonam-Machine-Learning-Driven-Computationally.md) — Sonam vd. (2026) · *International journal of research and scientific innovation* · hakemli
 - [Penerapan Digital Signature Berbasis Algoritma RSA-2048 dan SHA-256 untuk Verifikasi Keaslian Dokumen Akademik Siswa pada Sistem Berbasis Web](Acik-Anahtarli-Kriptografi/Sayisal-Imzalar/Arastirmalar/2026-Fikri-Penerapan-Digital-Signature-Berbasis.md) — Fikri vd. (2026) · *Journal of Innovative and Creativity (Joecy)* · hakemli
-- [Revealing Semantic Gaps in Zero-Knowledge Virtual Machines via Obligation-Targeted Semantic Fuzzing](Sifir-Bilgi-Ispatlari/Sifir-Bilgi-Sanal-Makineleri/Arastirmalar/2026-Wen-Revealing-Semantic-Gaps-Zero.md) — Wen vd. (2026) · *arXiv*
-- [Literature Review on Secure Examination Question Paper & Answer Key Management Using Encryption, Digital Signatures, and Access Control](Acik-Anahtarli-Kriptografi/Sayisal-Imzalar/Arastirmalar/2026-Taware-Literature-Review-Secure-Examination.md) — Taware vd. (2026) · *International Journal of Science and Research (IJSR)* · hakemli
-- [A Nonce-Bound Lightweight Mutual Authentication Protocol for UAV-Assisted Smart Mining Systems](Kriptografik-Protokoller/Kimlik-Dogrulama-Protokolleri/Arastirmalar/2026-Li-Nonce-Bound-Lightweight-Mutual.md) — Li vd. (2026) · *Electronics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

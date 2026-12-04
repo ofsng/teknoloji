@@ -26,6 +26,7 @@ collected_at: 2026-12-03
 last_checked_at: 2026-12-03
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-04
 ---
 
 # Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior

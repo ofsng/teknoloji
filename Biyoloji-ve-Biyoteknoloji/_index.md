@@ -94,7 +94,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **44**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **47**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -104,14 +104,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [CRISPR-Cas Systems in Modern Biotechnology: Molecular Mechanisms, Genome Engineering Applications, and Clinical Perspectives in Personalized Medicine](Genetik-ve-Genomik/Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Hadian-CRISPR-Cas-Systems-Modern.md) — Hadian (2026) · *High Yield Medical Reviews* · hakemli
+- [Multiplexed detection technology based on the CRISPR-Cas system: current status, strategies, and challenges](Genetik-ve-Genomik/Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Wang-Multiplexed-detection-technology-based.md) — Wang vd. (2026) · *Analytical Methods* · hakemli
 - [Real-world supportive-care and treatment-delivery burdens during bispecific antibody therapy for hematologic malignancies: a single-center retrospective cohort study](Immunoloji/Antikor-Muhendisligi/Bispesifik-Antikorlar/Arastirmalar/2026-Nishimura-Real-world-supportive-care.md) — Nishimura vd. (2026) · *BMC Cancer* · hakemli
+- [A Practical Guide to Thermodynamically Grounded Primer Design for Multiplex and Ultra-Multiplex Polymerase Chain Reaction](Molekuler-Biyoloji/Polimeraz-Zincir-Reaksiyonu/Arastirmalar/2026-Kalendar-Practical-Guide-Thermodynamically-Groun.md) — Kalendar vd. (2026) · *ACS Measurement Science Au* · hakemli
 - [Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder](Genetik-ve-Genomik/Fonksiyonel-Genomik/Transkriptomik/Arastirmalar/2026-Kim-Generating-scRNA-seq-data.md) — Kim vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 2
 - [Genetic circuit design across species and contexts: progress and future directions](Sentetik-Biyoloji/Genetik-Devreler/Arastirmalar/2026-Adams-Genetic-circuit-design-across.md) — Adams vd. (2026) · *Frontiers in Bioengineering and Biotechnology* · hakemli
 - [BoolFunc-EA: A Boolean–evolutionary approach for accurate inference of gene regulatory networks from time-series gene expression data](Biyoenformatik-ve-Hesaplamali-Biyoloji/Sistem-Biyolojisi/Gen-Duzenleyici-Aglar/Arastirmalar/2026-Barman-BoolFunc-Booleanevolutionary-approach-for.md) — Barman vd. (2026) · *PLoS ONE* · hakemli
 - [NanoHIV-DR: a Nextflow workflow for consensus and read level HIV-1 drug resistance profiling from Oxford Nanopore sequencing](Genetik-ve-Genomik/DNA-Dizileme/Uzun-Okuma-Dizileme/Nanopor-Dizileme/Arastirmalar/2026-Bugembe-NanoHIV-Nextflow-workflow-for.md) — Bugembe vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
-- [Building without Cells: Integrating Biomolecules, Synthetic Materials, and Devices into Cell-Free Systems](Sentetik-Biyoloji/Hucresiz-Sistemler/Arastirmalar/2026-Matsuura-Building-without-Cells-Integrating.md) — Matsuura vd. (2026) · *ACS Synthetic Biology* · hakemli
-- [Dominant resistance alleles accelerate population suppression by CRISPR-based gene drive](Genetik-ve-Genomik/Genom-Muhendisligi/Gen-Suruculeri/Arastirmalar/2026-Chen-Dominant-resistance-alleles-accelerate.md) — Chen vd. (2026) · *iScience* · hakemli · atıf: 1
-- [HARICOT: De Novo Assembly of Raw Nanopore Signals using Fuzzy de Bruijn Graphs](Biyoenformatik-ve-Hesaplamali-Biyoloji/Dizi-Analizi/Genom-Birlestirme/Arastirmalar/2026-McConnell-HARICOT-Novo-Assembly-Raw.md) — McConnell vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

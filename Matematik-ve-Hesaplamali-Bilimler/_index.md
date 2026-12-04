@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **36**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **37**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,6 +103,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Uncertainty quantification of engineering structures by polynomial chaos expansion and multivariate active learning](Sayisal-Analiz/Belirsizlik-Nicelemesi/Polinom-Kaos-Acilimi/Arastirmalar/2026-Lu-Uncertainty-quantification-engineering-struct.md) — Lu vd. (2026) · *Computers & Structures* · hakemli
 - [A causal inference framework for spatial confounding](Istatistik/Nedensel-Cikarim/Arastirmalar/2026-Gilbert-causal-inference-framework-for.md) — Gilbert vd. (2026) · *Journal of the Royal Statistical Society Series A (Statistics in Society)* · hakemli · atıf: 67
 - [Random matrix theory signatures in free field theory](Olasilik-Teorisi/Rastgele-Matris-Teorisi/Arastirmalar/2026-Ageev-Random-matrix-theory-signatures.md) — Ageev vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 5
 - [Asymptotic error distribution of accelerated exponential Euler method for parabolic SPDEs](Analiz/Arastirmalar/2026-Hong-Asymptotic-error-distribution-accelerated.md) — Hong vd. (2026) · *The Annals of Applied Probability* · hakemli · atıf: 9
@@ -110,7 +111,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A sequential ensemble approach to epidemic modelling: combining Hawkes and susceptible-exposed-infectious-removed models using sequential Monte Carlo squared](Monte-Carlo-Yontemleri/Sirali-Monte-Carlo/Arastirmalar/2026-Temfack-sequential-ensemble-approach-epidemic.md) — Temfack vd. (2026) · *Journal of the Royal Statistical Society Series C (Applied Statistics)* · hakemli
 - [Synthesizing mixed-integer linear programming models from natural language descriptions](Optimizasyon/Dogrusal-Programlama/Arastirmalar/2026-Li-Synthesizing-mixed-integer-linear.md) — Li vd. (2026) · *INFOR Information Systems and Operational Research* · hakemli · atıf: 46
 - [Spatio-temporal Hawkes point processes: statistical inference and simulation strategies](Olasilik-Teorisi/Stokastik-Surecler/Nokta-Surecleri/Arastirmalar/2026-Bernabeu-Spatio-temporal-Hawkes-point.md) — Bernabeu vd. (2026) · *Communications in Statistics - Simulation and Computation* · hakemli · atıf: 3
-- [Quantum-enhanced Markov Chain Monte Carlo for Combinatorial Optimization](Istatistik/Istatistiksel-Cikarim/Bayesci-Istatistik/Markov-Zinciri-Monte-Carlo/Arastirmalar/2026-Marshall-Quantum-enhanced-Markov-Chain.md) — Marshall vd. (2026) · *Physical Review Research* · hakemli · atıf: 11
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar
