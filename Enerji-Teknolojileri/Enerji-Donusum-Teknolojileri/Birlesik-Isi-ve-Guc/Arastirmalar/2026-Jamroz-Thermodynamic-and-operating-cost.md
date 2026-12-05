@@ -26,6 +26,7 @@ collected_at: 2026-12-04
 last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-05
 ---
 
 # Thermodynamic and operating-cost assessment of boiler and combined heat and power pathways for coal-based district heating modernization

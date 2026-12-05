@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
 
 - [Sustainability in the Brewing Industry: A Review of Brewing Waste Valorization and Wastewater Treatment](Arastirmalar/2026-Drosou-Sustainability-the-Brewing-Industry.md) — Drosou vd. (2026) · *Sustainability* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Equation-free probabilistic forecasting of activated sludge process dynamics for N 2O-aware aeration decision support](Aktif-Camur-Sureci/Arastirmalar/2026-Kandris-Equation-free-probabilistic-forecasting.md) — Kandris vd. (2026) · *Open Research Europe* · hakemli
 - [A mathematical framework for fouling driven by extracellular polymeric substances in submerged membrane bioreactors](Membran-Biyoreaktorler/Arastirmalar/2026-Gonzalez-Hernandez-mathematical-framework-for-fo.md) — González-Hernández vd. (2026) · *Digital Chemical Engineering* · hakemli
 - [Seasonal Evaluation of Nutrient Removal from Simulated Wastewater Using Aquatic Plants in South Texas](Besin-Elementi-Giderimi/Arastirmalar/2026-Shrestha-Seasonal-Evaluation-Nutrient-Removal.md) — Shrestha vd. (2026) · *Environments* · hakemli
 - [Sustainability in the Brewing Industry: A Review of Brewing Waste Valorization and Wastewater Treatment](Arastirmalar/2026-Drosou-Sustainability-the-Brewing-Industry.md) — Drosou vd. (2026) · *Sustainability* · hakemli

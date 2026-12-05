@@ -26,6 +26,7 @@ collected_at: 2026-11-25
 last_checked_at: 2026-11-25
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-05
 ---
 
 # Reactor physics and thermal hydraulics analysis of lead-cooled fast reactors

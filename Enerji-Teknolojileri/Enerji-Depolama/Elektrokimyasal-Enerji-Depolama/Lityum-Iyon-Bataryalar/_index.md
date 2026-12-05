@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
 
 - [The Technology of Lithium-Ion Batteries: An Alternative and Future Option to Meet Pakistan’s Energy Demands](Arastirmalar/2026-Hussain-The-Technology-Lithium-Ion.md) — Hussain vd. (2026) · *The Nucleus* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -96,6 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Sb-based metal oxide and sulfide anode materials for alkali-ion batteries](Anot-Malzemeleri/Arastirmalar/2026-Wu-based-metal-oxide-and.md) — Wu vd. (2026) · *RSC Advances* · hakemli · atıf: 3
 - [The Technology of Lithium-Ion Batteries: An Alternative and Future Option to Meet Pakistan’s Energy Demands](Arastirmalar/2026-Hussain-The-Technology-Lithium-Ion.md) — Hussain vd. (2026) · *The Nucleus* · hakemli
 <!-- AUTO:RECENT:END -->
 

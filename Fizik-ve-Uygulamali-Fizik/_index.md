@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **65**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **68**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,14 +103,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Strong constraints on Higgsino dark matter from solar capture](Astronomi-ve-Astrofizik/Kozmoloji/Karanlik-Madde/Arastirmalar/2026-Pospelov-Strong-constraints-Higgsino-dark.md) — Pospelov vd. (2026) · *Physical Review Letters* · hakemli · atıf: 108
+- [End-to-end differentiable calibration and reconstruction for optical particle detectors](Parcacik-Fizigi/Parcacik-Dedektorleri/Arastirmalar/2026-Alterkait-End-end-differentiable-calibration.md) — Alterkait vd. (2026) · *Physical Review X* · hakemli · atıf: 4
 - [Specifics of laser-plasma interaction in submicron films at moderate intensity](Plazma-Fizigi/Lazer-Plazma-Etkilesimleri/Arastirmalar/2026-Bukharskii-Specifics-laser-plasma-interaction.md) — Bukharskii vd. (2026) · *Physical review. E* · hakemli
 - [Data analysis methods for powder x-ray diffraction intensity under laser-driven dynamic compression at Omega and NIF laser facilities](Yogun-Madde-Fizigi/Kati-Hal-Fizigi/Kristalografi/Arastirmalar/2026-Millot-Data-analysis-methods-for.md) — Millot vd. (2026) · *APS Open Science* · hakemli · atıf: 3
 - [Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Crisostomi-Beyond-diagonal-approximations-Improv.md) — Crisostomi vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 38
 - [Pfaffian quantum Monte Carlo: Solution to Majorana sign ambiguity and applications](Hesaplamali-Fizik/Kuantum-Monte-Carlo/Arastirmalar/2026-Han-Pfaffian-quantum-Monte-Carlo.md) — Han vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 16
 - [Efficient construction of time-invariant process tensors for simulating high-dimensional non-Markovian open quantum systems](Kuantum-Mekanigi/Acik-Kuantum-Sistemleri/Arastirmalar/2026-Cochin-Efficient-construction-time-invariant.md) — Cochin vd. (2026) · *SciPost Physics* · hakemli · atıf: 9
 - [Are Pulsar Timing Array Measurements Sensitive to Gravitational Wave Non-Gaussianities?](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Cecchini-Are-Pulsar-Timing-Array.md) — Cecchini vd. (2026) · *Physical Review Letters* · hakemli · atıf: 3
-- [Realization variance of gravitational wave background anisotropies from shot noise for pulsar timing arrays](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Lin-Realization-variance-gravitational-wave.md) — Lin vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 4
-- [Lattice field theory for superconducting circuits](Kuantum-Mekanigi/Kuantum-Alan-Teorisi/Kafes-Alan-Teorisi/Arastirmalar/2026-Lin-Lattice-field-theory-for.md) — Lin vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -26,6 +26,7 @@ collected_at: 2026-12-04
 last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-05
 ---
 
 # Experimental investigation of piezoelectric energy harvesting in a thin composite shell under dynamic effects

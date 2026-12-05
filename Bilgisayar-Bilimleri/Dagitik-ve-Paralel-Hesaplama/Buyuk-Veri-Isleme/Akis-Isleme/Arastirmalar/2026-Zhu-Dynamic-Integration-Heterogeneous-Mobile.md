@@ -26,6 +26,7 @@ collected_at: 2026-12-04
 last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-05
 ---
 
 # Dynamic Integration of Heterogeneous Mobile Interaction Data Based on Change Data Capture and Stream Processing

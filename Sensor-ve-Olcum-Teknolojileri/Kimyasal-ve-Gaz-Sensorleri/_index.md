@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Influence of the Electronic Structure of Nanostructured Metal Oxides on the Performance of Gas Sensors](Gaz-Sensorleri/Metal-Oksit-Gaz-Sensorleri/Arastirmalar/2026-Anatolevich-Influence-the-Electronic-Structure.md) — Anatolevich vd. (2026) · *International Journal of Molecular Sciences* · hakemli
 - [From Resistive to FET-Type Gas Sensors: Enhanced Capability through the Addition of Terminals](Gaz-Sensorleri/Arastirmalar/2026-Yuan-From-Resistive-FET-Type.md) — Yuan vd. (2026) · *Nano Letters* · hakemli
 <!-- AUTO:RECENT:END -->
 

@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **73**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **78**.
 
 - [Research Group Introduction: Electric System Design Laboratory, Department of Electrical and Electronic Engineering, Faculty of Science and Engineering, Hosei University](Arastirmalar/2026-Sasaki-Research-Group-Introduction-Electric.md) — Sasaki (2026) · *IEEJ Transactions on Industry Applications* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -99,14 +99,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Effect of Placing High Voltage Direct Current on The Stability of Power System Generator Oscillation Damping Ratio](Elektrik-Guc-Sistemleri/Guc-Iletimi/Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ajenikoko-Effect-Placing-High-Voltage.md) — Ajenikoko (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
+- [Power System Protection and Relay Coordination in NTA 33/11KV Injection Substation](Elektrik-Guc-Sistemleri/Guc-Sistemi-Koruma/Arastirmalar/2026-Believe-Power-System-Protection-and.md) — Believe (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
+- [Secure Embedded AI for Reconfigurable Intelligent Surfaces (RIS) in 6G networks.](Elektromanyetik/Antenler/Yeniden-Yapilandirilabilir-Akilli-Yuzeyler/Arastirmalar/2026-Ekpah-Secure-Embedded-for-Reconfigurable.md) — Ekpah vd. (2026) · *International Journal of Research and Innovation in Applied Science* · hakemli
+- [Signal processing foundations of reconfigurable antennas in the tri-hybrid MIMO architecture](Sinyal-Isleme/Arastirmalar/2026-Deshpande-Signal-processing-foundations-reconfig.md) — Deshpande vd. (2026) · *npj Wireless Technology* · hakemli · atıf: 6
 - [Smart Grid-Based Enhancement of Renewable Energy Hosting Capacity and Power Quality in Distribution Feeders](Elektrik-Guc-Sistemleri/Arastirmalar/2026-Lohar-Smart-Grid-Based-Enhancement.md) — Lohar vd. (2026) · *Iconic Research and Engineering Journals* · hakemli
+- [AI-assisted design and control of a landsman converter for electric vehicle charging applications with advanced power factor correction](Guc-Elektronigi/Dogrultucular/Guc-Faktoru-Duzeltme/Arastirmalar/2026-Kollati-assisted-design-and-control.md) — Kollati vd. (2026) · *International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering* · hakemli
 - [Research Group Introduction: Electric System Design Laboratory, Department of Electrical and Electronic Engineering, Faculty of Science and Engineering, Hosei University](Arastirmalar/2026-Sasaki-Research-Group-Introduction-Electric.md) — Sasaki (2026) · *IEEJ Transactions on Industry Applications* · hakemli
 - [Quasi-three-phase phasor shielding via receiver–shield tuning in LCC-S wireless power transfer](Guc-Elektronigi/Kablosuz-Guc-Aktarimi/Arastirmalar/2026-Woo-Quasi-three-phase-phasor.md) — Woo vd. (2026) · *Scientific Reports* · hakemli
-- [Principles and Prospects of Ultra-High Voltage Direct Current Transmission Technology](Elektrik-Guc-Sistemleri/Guc-Iletimi/Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ye-Principles-and-Prospects-Ultra.md) — Ye (2026) · *International Journal of Mechanical and Electrical Engineering* · hakemli
-- [Effects of cosmic radiation on cardiac implantable electronic devices](Elektronik-Cihazlar/Arastirmalar/2026-Plettenberg-Effects-cosmic-radiation-cardiac.md) — Plettenberg vd. (2026) · *Scientific Reports* · hakemli
-- [Thermal Resistance Analysis of AlGaN/GaN/AlN High Electron Mobility Transistors Based on SiC and AlN Substrates](Elektronik-Cihazlar/Alan-Etkili-Transistorler/Yuksek-Elektron-Hareketlilikli-Transistorler/Arastirmalar/2026-Modica-Thermal-Resistance-Analysis-AlGaN.md) — Modica vd. (2026) · *physica status solidi (a)* · hakemli
-- [Particle swarm optimization based design optimization for enhanced breakdown voltage in GaN high electron mobility transistors](Elektronik-Cihazlar/Alan-Etkili-Transistorler/Yuksek-Elektron-Hareketlilikli-Transistorler/Arastirmalar/2026-Mohankumar-Particle-swarm-optimization-based.md) — Mohankumar vd. (2026) · *Scientific Reports* · hakemli
-- [Design and Analysis of an Operational-Amplifier-Based 50 Hz Notch Filter for Biomedical Signal Processing](Sinyal-Isleme/Biyomedikal-Sinyal-Isleme/Arastirmalar/2026-Kalange-Design-and-Analysis-Operational.md) — Kalange (2026) · *International Journal of Latest Technology in Engineering Management & Applied Science* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

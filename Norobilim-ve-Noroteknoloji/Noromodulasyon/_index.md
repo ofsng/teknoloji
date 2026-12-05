@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Electroactive nerve conduits for intelligent peripheral nerve repair: bioelectrical reconstruction, wireless stimulation, and closed-loop neuromodulation](Kapali-Dongu-Noromodulasyon/Arastirmalar/2026-Xue-Electroactive-nerve-conduits-for.md) — Xue vd. (2026) · *Journal of Nanobiotechnology* · hakemli
 - [Axonal spike-count regimes link spinal cord stimulation periodicity to artificial sensory detection and discrimination in rodents](Omurilik-Stimulasyonu/Arastirmalar/2026-Tvrdy-Axonal-spike-count-regimes.md) — Tvrdy vd. (2026) · *Journal of Neural Engineering* · hakemli
 - [The influence of the 1/f component in non-invasive transcranial electrical stimulation waveforms on neural oscillations](Transkraniyal-Elektrik-Stimulasyonu/Arastirmalar/2026-Nakazono-The-influence-the-component.md) — Nakazono vd. (2026) · *Journal of NeuroEngineering and Rehabilitation* · hakemli
 - [Focused ultrasound neuromodulation of mediodorsal thalamus disrupts decision flexibility during reward learning](Odaklanmis-Ultrason-Noromodulasyonu/Arastirmalar/2026-Mackenzie-Focused-ultrasound-neuromodulation-med.md) — Mackenzie vd. (2026) · *Nature Communications* · hakemli · atıf: 2

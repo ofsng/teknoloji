@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Intelligent Energy Management of Renewable Energy–Integrated Hybrid Electric Vehicles](Arastirmalar/2026-Lakshminarayana-Intelligent-Energy-Management-Re.md) — Lakshminarayana (2026) · *International journal of research and scientific innovation* · hakemli
 - [A Dual-Evaluation Collaborative Decision Deep Reinforcement Learning Strategy for Multi-Constraint Energy Management of Hybrid Electric Vehicles](Arastirmalar/2026-Zeng-Dual-Evaluation-Collaborative-Decision.md) — Zeng vd. (2026) · *Energies* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -88,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [A Dual-Evaluation Collaborative Decision Deep Reinforcement Learning Strategy for Multi-Constraint Energy Management of Hybrid Electric Vehicles](Arastirmalar/2026-Zeng-Dual-Evaluation-Collaborative-Decision.md) — Zeng vd. (2026) · *Energies* · hakemli
+- [Intelligent Energy Management of Renewable Energy–Integrated Hybrid Electric Vehicles](Arastirmalar/2026-Lakshminarayana-Intelligent-Energy-Management-Re.md) — Lakshminarayana (2026) · *International journal of research and scientific innovation* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

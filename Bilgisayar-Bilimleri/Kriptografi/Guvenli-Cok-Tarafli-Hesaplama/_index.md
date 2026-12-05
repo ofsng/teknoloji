@@ -79,8 +79,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **5**.
 
+- [Secure Multi-Party Computation for Efficient Deep Learning Inference](Arastirmalar/2026-Procacci-Secure-Multi-Party-Computation.md) — Procacci vd. (2026) · *Journal of Advanced Artificial Intelligence Research* · hakemli
 - [SoK: Bridging Secure Multi-Party Computation Protocols and Open-Source Frameworks](Arastirmalar/2026-Wang-SoK-Bridging-Secure-Multi.md) — Wang vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation](Arastirmalar/2026-Yuca-PriVELA-Privacy-Preserving-Vehicular.md) — Yuca vd. (2026) · *Cryptology and Network Security (CANS 2026), Proceedings, Part I, Lecture Notes in Computer Science, vol. 17133, pp. 383-411, Springer, Singapore (2027)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -96,6 +97,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [SoK: Bridging Secure Multi-Party Computation Protocols and Open-Source Frameworks](Arastirmalar/2026-Wang-SoK-Bridging-Secure-Multi.md) — Wang vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Flash: Fast, Lightweight Private Set Intersection with Malicious Security Almost for Free](Ozel-Kume-Kesisimi/Arastirmalar/2026-Jiang-Flash-Fast-Lightweight-Private.md) — Jiang vd. (2026) · *Journal of Machine Learning and Information Security* · hakemli
 - [Resultant-based verifiable threshold secret sharing for secure AI–blockchain ecosystems: towards quantum-safe cryptography](Gizli-Paylasim/Arastirmalar/2026-Rasheed-Resultant-based-verifiable-threshold.md) — Rasheed vd. (2026) · *Frontiers in Blockchain* · hakemli
+- [Secure Multi-Party Computation for Efficient Deep Learning Inference](Arastirmalar/2026-Procacci-Secure-Multi-Party-Computation.md) — Procacci vd. (2026) · *Journal of Advanced Artificial Intelligence Research* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

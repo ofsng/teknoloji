@@ -26,6 +26,7 @@ collected_at: 2026-12-04
 last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-05
 ---
 
 # A Practical Guide to Thermodynamically Grounded Primer Design for Multiplex and Ultra-Multiplex Polymerase Chain Reaction

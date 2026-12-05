@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **13**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **15**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -96,6 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [AI-Enhanced Energy Management Strategies for Hydrogen Fuel Cell Electric Vehicles](Elektrikli-Araclar/Yakit-Hucreli-Elektrikli-Araclar/Arastirmalar/2026-Elabbassi-Enhanced-Energy-Management-Strategies.md) — Elabbassi vd. (2026) · *Journal of Energy and Power Technology* · hakemli
 - [Recurrent neural network-driven power management for bidirectional wireless EV charging in DC microgrids](Elektrikli-Araclar/EA-Sarj-Teknolojileri/Kablosuz-EA-Sarji/Arastirmalar/2026-Kumar-Recurrent-neural-network-driven.md) — Kumar vd. (2026) · *Scientific Reports* · hakemli
 - [Safety-constrained Bayesian-optimized fuzzy regenerative braking control for a front-wheel-drive battery electric vehicle](Elektrikli-Araclar/Bataryali-Elektrikli-Araclar/Arastirmalar/2026-Xi-Safety-constrained-Bayesian-optimized.md) — Xi vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering* · hakemli
 - [Sustainable Fresh-Food Electric Vehicle Routing with Load-Dependent Energy Consumption and Battery Swapping: A PSO-Guided Adaptive Multi-Operator Genetic Algorithm](Elektrikli-Araclar/EA-Sarj-Teknolojileri/Batarya-Degisimi/Arastirmalar/2026-Li-Sustainable-Fresh-Food-Electric.md) — Li vd. (2026) · *Sustainability* · hakemli
@@ -103,7 +104,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A Type-2 Fuzzy Traffic Signal Control Method based on Short-Term Traffic Flow Prediction Using LSTM](Akilli-Ulasim-Sistemleri/Trafik-Sinyal-Kontrolu/Arastirmalar/2026-Yunrui-Type-Fuzzy-Traffic-Signal.md) — Yunrui vd. (2026) · *Journal of Imaging Science and Technology* · hakemli
 - [A Power-speed Performance Analysis Approach for the Optimization of Hull Geometry in Autonomous Underwater Vehicles](Gemi-ve-Deniz-Muhendisligi/Sualti-Araclari/Arastirmalar/2026-Power-speed-Performance-Analysis.md) — Курдюк vd. (2026) · *Periodica Polytechnica Transportation Engineering* · hakemli
 - [Integrated Lane Departure Warning and Adaptive Cruise Control for Enhanced Driving Safety in Advanced Driver Assistance Systems: A Simulation Study](Otonom-Surus/Ileri-Surucu-Destek-Sistemleri/Arastirmalar/2026-Mongkondatsawat-Integrated-Lane-Departure-Warnin.md) — Mongkondatsawat vd. (2026) · *INTERNATIONAL SCIENTIFIC JOURNAL OF ENGINEERING AND TECHNOLOGY (ISJET)* · hakemli
-- [A Dual-Evaluation Collaborative Decision Deep Reinforcement Learning Strategy for Multi-Constraint Energy Management of Hybrid Electric Vehicles](Elektrikli-Araclar/Hibrit-Elektrikli-Araclar/Arastirmalar/2026-Zeng-Dual-Evaluation-Collaborative-Decision.md) — Zeng vd. (2026) · *Energies* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

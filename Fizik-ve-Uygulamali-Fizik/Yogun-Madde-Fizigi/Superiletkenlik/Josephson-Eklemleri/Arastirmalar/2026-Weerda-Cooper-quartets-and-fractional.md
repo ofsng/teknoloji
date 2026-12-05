@@ -5,25 +5,25 @@ authors: ["Erik Lennart Weerda", "Olav F. Syljuåsen", "Matteo Rizzi", "Michele 
 year: 2026
 published_date: 2026-06-03
 updated_date: 2026-06-03
-doi:
+doi: 10.1103/nvwh-8qxt
 arxiv: 2606.04958
 url: https://arxiv.org/abs/2606.04958
-publication: arXiv
-publication_type: preprint
-peer_reviewed: false
+publication: "Physical review. B./Physical review. B"
+publication_type: article
+peer_reviewed: true
 primary_technology: josephson-junctions
 related_technologies: []
 classification_confidence: high
 classification_method: deterministic
 keywords: []
-source_ids: ["arxiv:2606.04958"]
-cited_by_count:
+source_ids: ["arxiv:2606.04958", "openalex:W7163566808"]
+cited_by_count: 2
 content_status: abstract_only
 abstract_license: "cc0-1.0 (arxiv metadata)"
 retraction_status: none_reported
-related_versions: []
+related_versions: [{"relation": "preprint", "arxiv": "2606.04958", "source": "merge"}]
 collected_at: 2026-11-14
-last_checked_at: 2026-11-14
+last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: arxiv
 ---
@@ -68,5 +68,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 
 ## 9. Kaynaklar
 
+- DOI: https://doi.org/10.1103/nvwh-8qxt
 - arXiv: https://arxiv.org/abs/2606.04958
-- Metadata kaynakları: arxiv:2606.04958 (toplama: 2026-11-14)
+- OpenAlex: https://openalex.org/W7163566808
+- Ön baskı sürümü: https://arxiv.org/abs/2606.04958
+- Metadata kaynakları: arxiv:2606.04958, openalex:W7163566808 (toplama: 2026-11-14)
+

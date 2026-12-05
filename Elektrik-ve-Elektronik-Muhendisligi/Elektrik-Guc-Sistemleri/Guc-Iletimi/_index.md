@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Effect of Placing High Voltage Direct Current on The Stability of Power System Generator Oscillation Damping Ratio](Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ajenikoko-Effect-Placing-High-Voltage.md) — Ajenikoko (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
 - [Principles and Prospects of Ultra-High Voltage Direct Current Transmission Technology](Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ye-Principles-and-Prospects-Ultra.md) — Ye (2026) · *International Journal of Mechanical and Electrical Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 

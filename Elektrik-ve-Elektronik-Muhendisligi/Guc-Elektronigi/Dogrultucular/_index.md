@@ -75,7 +75,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -85,6 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [AI-assisted design and control of a landsman converter for electric vehicle charging applications with advanced power factor correction](Guc-Faktoru-Duzeltme/Arastirmalar/2026-Kollati-assisted-design-and-control.md) — Kollati vd. (2026) · *International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering* · hakemli
 - [Comprehensive design, modeling and performance benchmarking of front-end power factor correction converter architectures for level-2 electric vehicle charger](Guc-Faktoru-Duzeltme/Arastirmalar/2026-Tiruneh-Comprehensive-design-modeling-and.md) — Tiruneh vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RECENT:END -->
 

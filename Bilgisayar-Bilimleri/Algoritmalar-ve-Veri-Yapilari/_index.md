@@ -88,7 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -98,6 +98,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Evaluating Massively Parallel Algorithms for DFA Minimisation, Equivalence Checking and Inclusion Checking](Paralel-Algoritmalar/Arastirmalar/2026-Heemstra-Evaluating-Massively-Parallel-Algorithm.md) — Heemstra vd. (2026) · *Logical Methods in Computer Science* · hakemli · atıf: 1
+- [PENGGUNAAN HASH TABLE DALAM DETEKSI DUPLIKASI DATA PENERIMA BANTUAN SOSIAL](Veri-Yapilari/Karma-Tablolari/Arastirmalar/2026-Siregar-PENGGUNAAN-HASH-TABLE-DALAM.md) — Siregar vd. (2026) · *ACADEMIA Jurnal Inovasi Riset Akademik* · hakemli
 - [The adversarial robustness of sketching and streaming algorithms](Akis-Algoritmalari/Arastirmalar/2026-Woodruff-The-adversarial-robustness-sketching.md) — Woodruff vd. (2026) · *Foundations and Trends® in Theoretical Computer Science* · hakemli · atıf: 1
 - [Proposed approach to a chemical reaction that based on B+Tree](Veri-Yapilari/Arama-Agaclari/B-Agaclari/Arastirmalar/2026-Kadhem-Proposed-approach-chemical-reaction.md) — Kadhem (2026) · *Open Academic Journal of Advanced Science and Technology* · hakemli
 - [Divide-and-conquer neural-network surrogates for quantum sampling: Accelerating Markov-chain Monte Carlo in large-scale constrained optimization problems](Algoritma-Tasarim-Paradigmalari/Bol-ve-Yonet/Arastirmalar/2026-Kawamata-Divide-and-conquer-neural.md) — Kawamata vd. (2026) · *Physical Review Applied* · hakemli · atıf: 2

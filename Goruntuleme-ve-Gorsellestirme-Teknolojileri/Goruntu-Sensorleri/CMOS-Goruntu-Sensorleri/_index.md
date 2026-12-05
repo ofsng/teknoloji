@@ -77,8 +77,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Modeling the modulation transfer function of front-side and back-side illuminated CMOS image sensors](Arastirmalar/2026-Cao-Modeling-the-modulation-transfer.md) — Cao vd. (2026) · *Applied Optics* · hakemli
 - [All-dielectric TiO₂ and Poly-Si grating RGB color filters for CMOS image sensor](Arastirmalar/2026-El-Metwally-All-dielectric-TiO2-and.md) — El-Metwally vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Modeling the modulation transfer function of front-side and back-side illuminated CMOS image sensors](Arastirmalar/2026-Cao-Modeling-the-modulation-transfer.md) — Cao vd. (2026) · *Applied Optics* · hakemli
 - [All-dielectric TiO₂ and Poly-Si grating RGB color filters for CMOS image sensor](Arastirmalar/2026-El-Metwally-All-dielectric-TiO2-and.md) — El-Metwally vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RECENT:END -->
 

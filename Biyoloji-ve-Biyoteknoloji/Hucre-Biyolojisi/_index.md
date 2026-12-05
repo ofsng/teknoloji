@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Establishment of primary cell culture and karyotype description of the critically endangered Spider Tortoise Pyxis arachnoides arachnoides Bell, 1827 (Reptilia, Testudinidae)](Hucre-Kulturu-Teknolojisi/Primer-Hucre-Kulturu/Arastirmalar/2026-DiNizo-Establishment-primary-cell-culture.md) — Di‐Nizo vd. (2026) · *Comparative Cytogenetics* · hakemli
 - [Toward Dynamic Biointerface Toxicology of Micro- and Nanoplastics Using Organoids and Organ-on-a-Chip Models](Hucre-Kulturu-Teknolojisi/Cip-Ustunde-Organ/Arastirmalar/2026-Xie-Toward-Dynamic-Biointerface-Toxicology.md) — Xie vd. (2026) · *Environmental Science & Technology* · hakemli
 - [Modeling Venezuelan Equine Encephalitis Virus Infection of the Liver and Evaluation of a Host-Directed Therapeutic in an Organ-on-a-Chip Platform](Hucre-Kulturu-Teknolojisi/Cip-Ustunde-Organ/Arastirmalar/2026-Galarza-Modeling-Venezuelan-Equine-Encephalitis.md) — Galarza vd. (2026) · *Viruses* · hakemli
 - [Lectin flow cytometry for cell surface glycan profiling: an accessible approach to Glycophenotyping](Akis-Sitometrisi/Arastirmalar/2026-Tenorio-Lectin-flow-cytometry-for.md) — Tenorio vd. (2026) · *Glycobiology* · hakemli

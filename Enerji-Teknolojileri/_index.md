@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **70**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **72**.
 
 - [The Role of Civil Engineering in Renewable Energy Storage: Contributions and Challenges](Arastirmalar/2026-Yao-The-Role-Civil-Engineering.md) — Yao (2026) · *Applied and Computational Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -96,6 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Sb-based metal oxide and sulfide anode materials for alkali-ion batteries](Enerji-Depolama/Elektrokimyasal-Enerji-Depolama/Lityum-Iyon-Bataryalar/Anot-Malzemeleri/Arastirmalar/2026-Wu-based-metal-oxide-and.md) — Wu vd. (2026) · *RSC Advances* · hakemli · atıf: 3
 - [Wellbore Temperature-Pressure Evolution and Casing Stress Response in Compressed Air Energy Storage Using Idle Oil and Gas Wells](Enerji-Depolama/Mekanik-Enerji-Depolama/Basincli-Hava-Enerji-Depolama/Arastirmalar/2026-Du-Wellbore-Temperature-Pressure-Evolution.md) — Du vd. (2026) · *Processes* · hakemli
 - [Unlocking Industrial Demand Flexibility Using Flywheel Energy Storage and Incentive Stacking](Enerji-Depolama/Mekanik-Enerji-Depolama/Volan-Enerji-Depolama/Arastirmalar/2026-DeHaan-Unlocking-Industrial-Demand-Flexibility.md) — DeHaan vd. (2026) · *Sustainable Energy Grids and Networks* · hakemli
 - [Thermodynamic and operating-cost assessment of boiler and combined heat and power pathways for coal-based district heating modernization](Enerji-Donusum-Teknolojileri/Birlesik-Isi-ve-Guc/Arastirmalar/2026-Jamroz-Thermodynamic-and-operating-cost.md) — Jamróz vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli
@@ -103,7 +104,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Fabrication and machine learning-predicted configuration for efficient CdTe solar cell](Yenilenebilir-Enerji/Gunes-Enerjisi/Fotovoltaik/Ince-Film-Gunes-Hucreleri/CdTe-Gunes-Hucreleri/Arastirmalar/2026-Abir-Fabrication-and-machine-learning.md) — Abir vd. (2026) · *Next Energy* · hakemli · atıf: 1
 - [The Role of Solar Thermal Collectors and Heat Storage in a Hybrid Geothermal Heat Pump System with Auxiliary Electric Heater](Yenilenebilir-Enerji/Gunes-Enerjisi/Gunes-Termal-Kolektorleri/Arastirmalar/2026-Dragusha-The-Role-Solar-Thermal.md) — Dragusha vd. (2026) · *International Journal of Thermodynamics* · hakemli
 - [An activation–encapsulation strategy enables closed-pore modulation of hard carbon toward high plateau capacity for sodium-ion batteries](Enerji-Depolama/Elektrokimyasal-Enerji-Depolama/Sodyum-Iyon-Bataryalar/Arastirmalar/2026-Yang-activationencapsulation-strategy-enables-cl.md) — Yang vd. (2026) · *Nanoscale* · hakemli
-- [ENHANCING SOLAR STILL THERMAL PERFORMANCE USING WASTE HEAT RECOVERY AND OPTIMIZED FIN CONFIGURATIONS](Enerji-Donusum-Teknolojileri/Atik-Isi-Geri-Kazanimi/Arastirmalar/2026-mustafa-ENHANCING-SOLAR-STILL-THERMAL.md) — mustafa vd. (2026) · *Journal of Al-Azhar University Engineering Sector* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

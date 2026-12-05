@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [PENGGUNAAN HASH TABLE DALAM DETEKSI DUPLIKASI DATA PENERIMA BANTUAN SOSIAL](Karma-Tablolari/Arastirmalar/2026-Siregar-PENGGUNAAN-HASH-TABLE-DALAM.md) — Siregar vd. (2026) · *ACADEMIA Jurnal Inovasi Riset Akademik* · hakemli
 - [Proposed approach to a chemical reaction that based on B+Tree](Arama-Agaclari/B-Agaclari/Arastirmalar/2026-Kadhem-Proposed-approach-chemical-reaction.md) — Kadhem (2026) · *Open Academic Journal of Advanced Science and Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 

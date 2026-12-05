@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **32**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **33**.
 
 - [Life cycle assessment (LCA) in municipal solid waste management: public policies and regulation](Arastirmalar/2026-Schneider-Life-cycle-assessment-LCA.md) — Schneider vd. (2026) · *YACHAQ* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -98,6 +98,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Equation-free probabilistic forecasting of activated sludge process dynamics for N 2O-aware aeration decision support](Su-Aritma/Atik-Su-Aritma/Aktif-Camur-Sureci/Arastirmalar/2026-Kandris-Equation-free-probabilistic-forecasting.md) — Kandris vd. (2026) · *Open Research Europe* · hakemli
 - [A mathematical framework for fouling driven by extracellular polymeric substances in submerged membrane bioreactors](Su-Aritma/Atik-Su-Aritma/Membran-Biyoreaktorler/Arastirmalar/2026-Gonzalez-Hernandez-mathematical-framework-for-fo.md) — González-Hernández vd. (2026) · *Digital Chemical Engineering* · hakemli
 - [Enhancing DACCS flexibility: Evaluating hardware modifications for cost-effective carbon dioxide removal](Karbon-Yonetimi/Karbondioksit-Giderimi/Arastirmalar/2026-Postweiler-Enhancing-DACCS-flexibility-Evaluatin.md) — Postweiler vd. (2026) · *International journal of greenhouse gas control* · hakemli · atıf: 3
 - [Systematic review of proactive key performance indicators for monitoring and evaluating effective municipal solid waste management performance in Sub-Saharan Africa](Kati-Atik-Yonetimi/Arastirmalar/2026-Dube-Systematic-review-proactive-key.md) — Dube vd. (2026) · *Discover Sustainability* · hakemli
@@ -105,7 +106,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Simultaneous Ammonia Nitrogen Removal and COD Reduction from Flue-Gas-Desulfurization Wastewater Using KH-550-Modified Tourmaline: Performance and Mechanisms](Hava-Kirliligi-Kontrolu/Baca-Gazi-Kukurt-Giderimi/Arastirmalar/2026-Zhao-Simultaneous-Ammonia-Nitrogen-Removal.md) — Zhao vd. (2026) · *Materials* · hakemli
 - [From waste management to carbon removal: Assessing municipal solid waste-based BECCS options in the UAE](Karbon-Yonetimi/Karbondioksit-Giderimi/BECCS/Arastirmalar/2026-Shbeeb-From-waste-management-carbon.md) — Shbeeb vd. (2026) · *Sustainable Energy Technologies and Assessments* · hakemli
 - [Seasonal Evaluation of Nutrient Removal from Simulated Wastewater Using Aquatic Plants in South Texas](Su-Aritma/Atik-Su-Aritma/Besin-Elementi-Giderimi/Arastirmalar/2026-Shrestha-Seasonal-Evaluation-Nutrient-Removal.md) — Shrestha vd. (2026) · *Environments* · hakemli
-- [Advances in Nanomaterials and Green Chemistry for Sustainable Chemical Engineering: Applications in Environmental Remediation and Energy Storage](Cevresel-Iyilestirme/Arastirmalar/2026-Swati-Advances-Nanomaterials-and-Green.md) — Swati vd. (2026) · *Journal of Global Social Transformation* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

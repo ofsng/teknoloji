@@ -26,6 +26,7 @@ collected_at: 2026-12-04
 last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-05
 ---
 
 # Wellbore Temperature-Pressure Evolution and Casing Stress Response in Compressed Air Energy Storage Using Idle Oil and Gas Wells

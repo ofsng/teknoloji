@@ -17,13 +17,13 @@ classification_confidence: high
 classification_method: deterministic
 keywords: ["atmospheric optical communication", "free-space optical communication", "aerosol extinction", "Rayleigh scattering", "Mie scattering", "multiple scattering", "atmospheric transmission", "optical navigation", "radiative transfer modeling", "discrete dipole approximation", "transition matrix method", "atmospheric turbulence"]
 source_ids: ["openalex:W7225654276"]
-cited_by_count: 0
+cited_by_count: 2
 content_status: metadata_only
 abstract_license:
 retraction_status: none_reported
 related_versions: []
 collected_at: 2026-11-24
-last_checked_at: 2026-11-24
+last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: crossref
 retraction_checked: 2026-12-03
@@ -70,3 +70,4 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 - DOI: https://doi.org/10.15407/iopt.2026.61.103
 - OpenAlex: https://openalex.org/W7225654276
 - Metadata kaynakları: openalex:W7225654276 (toplama: 2026-11-24)
+

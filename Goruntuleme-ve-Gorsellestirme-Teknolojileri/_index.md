@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **8**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,6 +95,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Exploring Event-assisted Ultra High Dynamic Range Imaging for Dynamic Scenes](Renk-Bilimi/Yuksek-Dinamik-Aralikli-Goruntuleme/Arastirmalar/2026-Guo-Exploring-Event-assisted-Ultra.md) — Guo vd. (2026) · *IEEE Transactions on Image Processing* · hakemli · atıf: 5
+- [Modeling the modulation transfer function of front-side and back-side illuminated CMOS image sensors](Goruntu-Sensorleri/CMOS-Goruntu-Sensorleri/Arastirmalar/2026-Cao-Modeling-the-modulation-transfer.md) — Cao vd. (2026) · *Applied Optics* · hakemli
 - [Slim super multi-view virtual reality near-eye display using micro-lens array and dynamically driven point light source array](Ekran-Teknolojileri/Goze-Yakin-Ekranlar/Arastirmalar/2026-Kim-Slim-super-multi-view.md) — Kim vd. (2026) · *Optics & Laser Technology* · hakemli
 - [Liquid Crystal Display Equipment Development for Body Mass Index, Blood Pressure, Temperature and Sugar Level](Ekran-Teknolojileri/Sivi-Kristal-Ekranlar/Arastirmalar/2026-Ejiko-Liquid-Crystal-Display-Equipment.md) — Ejiko (2026) · *INTERNATIONAL JOURNAL OF MEDICAL EVALUATION AND PHYSICAL REPORT* · hakemli
 - [Transient measurement recovery via spatiotemporal correlations for under-scanning non-line-of-sight imaging](Hesaplamali-Goruntuleme/Gorus-Hatti-Disi-Goruntuleme/Arastirmalar/2026-Liu-Transient-measurement-recovery-via.md) — Liu vd. (2026) · *Optics Express* · hakemli

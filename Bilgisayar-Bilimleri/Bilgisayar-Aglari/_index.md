@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **44**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **45**.
 
 - [A Method for Identifying Insiders in Corporate Computer Networks](Arastirmalar/2026-Ushakov-Method-for-Identifying-Insiders.md) — Ushakov (2026) · *Proceedings of Telecommunication Universities* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -97,6 +97,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Delay-Tolerant Networking Approach to Distributed Wildfire Simulation](Ag-Mimarisi/Gecikmeye-Toleransli-Aglar/Arastirmalar/2026-Karakonstantis-Delay-Tolerant-Networking-Approac.md) — Karakonstantis vd. (2026) · *Network* · hakemli
 - [Domain-Aware Mediated Encryption for Lightweight Access Control in Fog-Assisted Industrial Internet of Things Systems](Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Benmalek-Domain-Aware-Mediated-Encryption.md) — Benmalek vd. (2026) · *Journal of Engineering Management and Systems Engineering* · hakemli
 - [Uncertainty-aware Bayesian attack trajectory inference in industrial Internet of Things networks](Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Osei-Wusu-Uncertainty-aware-Bayesian-attack.md) — Osei-Wusu vd. (2026) · *SIMULATION* · hakemli
 - [Integration of Migration Policy for Enhanced Quality of Service Differential Evolution-Based Approach for Transfer of Tasks From Mobile Edge Computing Devices in the Mobile Edge Cloud Environment](Hizmet-Kalitesi/Arastirmalar/2026-Dam-Integration-Migration-Policy-for.md) — Dam vd. (2026) · *Cureus Journal of Computer Science.* · hakemli
@@ -104,7 +105,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A composable weather-aware NS-3 module for compound environmental modelling in mobile ad hoc network search-and-rescue simulation](Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Ghanem-composable-weather-aware-module.md) — Ghanem vd. (2026) · *SIMULATION* · hakemli
 - [Paving the Way for Link-State Routing in Satellite Networks with Fast and Seamless Ground Station Handovers](Ag-Protokolleri/Ag-Katmani-Protokolleri/Yonlendirme-Protokolleri/Ic-Ag-Gecidi-Protokolleri/Baglanti-Durumu-Yonlendirme/Arastirmalar/2026-Rybowski-Paving-the-Way-for.md) — Rybowski vd. (2026) · *Proceedings of the ACM on Networking* · hakemli
 - [Digital Learning Optimization Through Strategic Implementation of Content Delivery Networks (CDN) and Customized Learning Management Systems in School Settings](Icerik-Dagitim-Aglari/Arastirmalar/2026-Syambas-Digital-Learning-Optimization-Through.md) — Syambas vd. (2026) · *Engagement Jurnal Pengabdian Kepada Masyarakat* · hakemli
-- [A hybrid bio-inspired and machine learning framework for adaptive congestion control and multi-objective QoS optimization in heterogeneous network](Ag-Protokolleri/Tasima-Katmani-Protokolleri/Tikaniklik-Denetimi/Arastirmalar/2026-Jagadish-hybrid-bio-inspired-and.md) — Jagadish vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **19**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **20**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Cold Sintering for Pathosystem-Adapted Biological Delivery in Crop Protection: A Perspective](Agronomi/Bitki-Koruma/Arastirmalar/2026-Alikarami-Cold-Sintering-for-Pathosystem.md) — Alikarami vd. (2026) · *Agricultural Environment and Sustainability* · hakemli
 - [Regionally adapted conservation agriculture enhances global soil fertility and crop productivity](Agronomi/Koruyucu-Tarim/Arastirmalar/2026-Liu-Regionally-adapted-conservation-agriculture.md) — Liu vd. (2026) · *The Innovation* · hakemli
 - [Alternative Protein Sources in Aquaculture Feeds: Adoption, Perception, and Constraints Among Fish Farmers in Osun State, Nigeria](Gida-Bilimi-ve-Teknolojisi/Alternatif-Proteinler/Arastirmalar/2026-Ajayi-Alternative-Protein-Sources-Aquaculture.md) — Ajayi vd. (2026) · *Cureus Journal of Agriculture and Food Science* · hakemli
 - [Development of Machine Learning Models Using Python for Future Forecasting in Precision Agriculture Technology Adoption](Hassas-Tarim/Arastirmalar/2026-Kumawat-Development-Machine-Learning-Models.md) — Kumawat vd. (2026) · *International Journal of Advance Engineering and Research Development* · hakemli
@@ -100,7 +101,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [High-pressure processing (HPP) mitigation of physicochemical changes and biochemical degradation in vacuum-packed sardine fillets](Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/Isil-Olmayan-Gida-Isleme/Yuksek-Basinc-Isleme/Arastirmalar/2026-Oliveira-High-pressure-processing-HPP.md) — Oliveira vd. (2026) · *Food Science and Technology International* · hakemli
 - [From Crop Residue to Groundwater: Quantifying the Transport Potential of Genetically Modified Crop-Derived Antibiotic Resistance Genes and RNA Interference Constructs in Soil](Bitki-Islahi/Genetigi-Degistirilmis-Bitkiler/Arastirmalar/2026-Contreras-From-Crop-Residue-Groundwater.md) — Contreras vd. (2026) · *ACS Agricultural Science & Technology* · hakemli
 - [EVALUATING IRRIGATION WATER DISTRIBUTION EFFICIENCY UNDER DRIP IRRIGATION SYSTEMS](Agronomi/Sulama-Teknolojisi/Damla-Sulama/Arastirmalar/2026-El-Fattah-EVALUATING-IRRIGATION-WATER-DISTRIBUTI.md) — El-Fattah vd. (2026) · *Misr journal of agricultural engineering* · hakemli
-- [Influence of Pilot-Scale Spray- and Freeze-Drying on the Compositional, Structural, and Functional Properties of Rapeseed Protein Concentrate](Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/Gida-Kurutma/Arastirmalar/2026-Schumacher-Influence-Pilot-Scale-Spray.md) — Schumacher vd. (2026) · *Foods* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

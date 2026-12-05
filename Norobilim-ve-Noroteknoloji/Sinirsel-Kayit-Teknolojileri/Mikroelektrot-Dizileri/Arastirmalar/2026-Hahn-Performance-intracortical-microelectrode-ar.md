@@ -27,6 +27,7 @@ last_checked_at: 2026-11-29
 content_verified: false
 identifier_verified: crossref
 authors_truncated: true
+retraction_checked: 2026-12-05
 ---
 
 # Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period

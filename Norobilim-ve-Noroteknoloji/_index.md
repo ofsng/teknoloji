@@ -89,7 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **13**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **15**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,14 +99,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Electroactive nerve conduits for intelligent peripheral nerve repair: bioelectrical reconstruction, wireless stimulation, and closed-loop neuromodulation](Noromodulasyon/Kapali-Dongu-Noromodulasyon/Arastirmalar/2026-Xue-Electroactive-nerve-conduits-for.md) — Xue vd. (2026) · *Journal of Nanobiotechnology* · hakemli
+- [Neural circuits and their roles in neurological functions and diseases in the brain](Sistem-Norobilimi/Sinir-Devreleri/Arastirmalar/2026-Song-Neural-circuits-and-their.md) — Song vd. (2026) · *Frontiers in Aging Neuroscience* · hakemli
 - [Axonal spike-count regimes link spinal cord stimulation periodicity to artificial sensory detection and discrimination in rodents](Noromodulasyon/Omurilik-Stimulasyonu/Arastirmalar/2026-Tvrdy-Axonal-spike-count-regimes.md) — Tvrdy vd. (2026) · *Journal of Neural Engineering* · hakemli
 - [Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period](Sinirsel-Kayit-Teknolojileri/Mikroelektrot-Dizileri/Arastirmalar/2026-Hahn-Performance-intracortical-microelectrode-ar.md) — Hahn vd. (2026) · *Nature Medicine* · hakemli · atıf: 24
 - [Altered prefrontal hemodynamic response during a working memory task in individuals with psychotic spectrum disorders and a history of aggression measured by functional near-infrared spectroscopy](Norogoruntuleme/Fonksiyonel-Yakin-Kizilotesi-Spektroskopi/Arastirmalar/2026-Ljungberg-Altered-prefrontal-hemodynamic-respons.md) — Ljungberg vd. (2026) · *Frontiers in Psychiatry* · hakemli
 - [Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in Drosophila melanogaster](Sinirsel-Kayit-Teknolojileri/Kalsiyum-Goruntuleme/Arastirmalar/2026-Okuno-Applying-functional-MRI-analysis.md) — Okuno vd. (2026) · *eLife* · hakemli · atıf: 1
 - [The influence of the 1/f component in non-invasive transcranial electrical stimulation waveforms on neural oscillations](Noromodulasyon/Transkraniyal-Elektrik-Stimulasyonu/Arastirmalar/2026-Nakazono-The-influence-the-component.md) — Nakazono vd. (2026) · *Journal of NeuroEngineering and Rehabilitation* · hakemli
 - [Focused ultrasound neuromodulation of mediodorsal thalamus disrupts decision flexibility during reward learning](Noromodulasyon/Odaklanmis-Ultrason-Noromodulasyonu/Arastirmalar/2026-Mackenzie-Focused-ultrasound-neuromodulation-med.md) — Mackenzie vd. (2026) · *Nature Communications* · hakemli · atıf: 2
-- [Revolutionizing mobility: Brain computer interfaces and their applications in prosthetics](Beyin-Bilgisayar-Arayuzleri/Arastirmalar/2026-Ryuzaki-Revolutionizing-mobility-Brain-computer.md) — Ryuzaki (2026) · *Proceedings of the Nova Scotian Institute of Science* · hakemli
-- [Low Ouabain Concentration Differentially Modulates Spontaneous and Evoked Synaptic Transmission: Role of NCX Subtypes](Hucresel-ve-Molekuler-Norobilim/Sinaptik-Iletim/Arastirmalar/2026-Stepanenko-Low-Ouabain-Concentration-Differentia.md) — Stepanenko vd. (2026) · *Current Issues in Molecular Biology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

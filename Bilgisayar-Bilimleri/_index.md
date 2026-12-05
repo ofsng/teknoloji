@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **489**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **496**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Evaluating Massively Parallel Algorithms for DFA Minimisation, Equivalence Checking and Inclusion Checking](Algoritmalar-ve-Veri-Yapilari/Paralel-Algoritmalar/Arastirmalar/2026-Heemstra-Evaluating-Massively-Parallel-Algorithm.md) — Heemstra vd. (2026) · *Logical Methods in Computer Science* · hakemli · atıf: 1
+- [PENGGUNAAN HASH TABLE DALAM DETEKSI DUPLIKASI DATA PENERIMA BANTUAN SOSIAL](Algoritmalar-ve-Veri-Yapilari/Veri-Yapilari/Karma-Tablolari/Arastirmalar/2026-Siregar-PENGGUNAAN-HASH-TABLE-DALAM.md) — Siregar vd. (2026) · *ACADEMIA Jurnal Inovasi Riset Akademik* · hakemli
 - [PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation](Kriptografi/Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Yuca-PriVELA-Privacy-Preserving-Vehicular.md) — Yuca vd. (2026) · *Cryptology and Network Security (CANS 2026), Proceedings, Part I, Lecture Notes in Computer Science, vol. 17133, pp. 383-411, Springer, Singapore (2027)* · hakemli
+- [Training Machine Learning Models at the Edge: A Survey](Yapay-Zeka/Makine-Ogrenmesi/Arastirmalar/2026-Khouas-Training-Machine-Learning-Models.md) — Khouas vd. (2026) · *ACM Transactions on Intelligent Systems and Technology* · hakemli · atıf: 62
+- [VF-CS: Validation-free calibrated stacking via a quantile-gap estimator for generalized zero-shot learning](Yapay-Zeka/Makine-Ogrenmesi/Aktarim-Ogrenmesi/Sifir-Ornekle-Ogrenme/Arastirmalar/2026-Tariq-Validation-free-calibrated-stacking.md) — Tariq vd. (2026) · *Neurocomputing* · hakemli
+- [Toward adaptable multi-agent reinforcement learning: an assumption-aware review](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Hu-Toward-adaptable-multi-agent.md) — Hu vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 5
 - [Evaluating value approximation and Q-routing for intelligent network on chip performance and efficiency](Bilgisayar-Mimarisi/Paralel-Mimariler/Yonga-Ustu-Ag/Arastirmalar/2026-Srivastava-Evaluating-value-approximation-and.md) — Srivastava vd. (2026) · *IAES International Journal of Artificial Intelligence* · hakemli
-- [Enhancing X.509 certificate revocation through Bitcoin UTXO](Kriptografi/Acik-Anahtar-Altyapisi/Arastirmalar/2026-Rodriguez-Enhancing-509-certificate-revocation.md) — Rodríguez vd. (2026) · *Journal of Information Security and Applications* · hakemli
-- [SoK: Bridging Secure Multi-Party Computation Protocols and Open-Source Frameworks](Kriptografi/Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Wang-SoK-Bridging-Secure-Multi.md) — Wang vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration](Yapay-Zeka/Bilgisayarli-Goru/Goruntu-Onarimi/Arastirmalar/2026-Cui-OmniIR-Bio-Inspired-Network.md) — Cui vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
-- [Uncertainty-Aware Classification Using Conformal Prediction for Reliable Data Mining Applications](Yapay-Zeka/Guvenilir-Yapay-Zeka/Derin-Ogrenmede-Belirsizlik/Arastirmalar/2026-Prabowo-Uncertainty-Aware-Classification-Using.md) — Prabowo vd. (2026) · *Journal of Data Sciences* · hakemli
-- [Expert system for motorcycle damage diagnosis using certainty factor and case-based reasoning methods](Yapay-Zeka/Uzman-Sistemler/Arastirmalar/2026-Anggrawan-Expert-system-for-motorcycle.md) — Anggrawan vd. (2026) · *International Journal of Informatics and Communication Technology (IJ-ICT)* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

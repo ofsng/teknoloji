@@ -27,6 +27,7 @@ last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: arxiv
 authors_truncated: true
+retraction_checked: 2026-12-05
 ---
 
 # Constraints on cosmology and baryonic feedback with joint analysis of Dark Energy Survey Year 3 lensing data and ACT DR6 thermal Sunyaev-Zel'dovich effect observations

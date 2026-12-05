@@ -96,8 +96,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **209**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **212**.
 
+- [Training Machine Learning Models at the Edge: A Survey](Arastirmalar/2026-Khouas-Training-Machine-Learning-Models.md) — Khouas vd. (2026) · *ACM Transactions on Intelligent Systems and Technology* · hakemli · atıf: 62
 - [Improving the Methodological, Information and Software Technology Support for Statistics Using the Analytical Capabilities of Artificial Intelligence and Machine Learning](Arastirmalar/2026-Khoroshilov-Improving-the-Methodological-Informa.md) — Khoroshilov vd. (2026) · *Statistics and Economics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -109,13 +110,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Training Machine Learning Models at the Edge: A Survey](Arastirmalar/2026-Khouas-Training-Machine-Learning-Models.md) — Khouas vd. (2026) · *ACM Transactions on Intelligent Systems and Technology* · hakemli · atıf: 62
+- [VF-CS: Validation-free calibrated stacking via a quantile-gap estimator for generalized zero-shot learning](Aktarim-Ogrenmesi/Sifir-Ornekle-Ogrenme/Arastirmalar/2026-Tariq-Validation-free-calibrated-stacking.md) — Tariq vd. (2026) · *Neurocomputing* · hakemli
+- [Toward adaptable multi-agent reinforcement learning: an assumption-aware review](Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Hu-Toward-adaptable-multi-agent.md) — Hu vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 5
 - [Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior](Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Park-Application-Self-Play-Multi.md) — Park vd. (2026) · *Journal of Next-generation Convergence Information Services Technology* · hakemli
 - [Klasifikasi Daerah Bencana Di Kabupaten Timor Tengah Selatan Menggunakan Metode Naïve Bayes Classifier](Gozetimli-Ogrenme/Naive-Bayes-Siniflandiricilar/Arastirmalar/2026-Katu-Klasifikasi-Daerah-Bencana-Kabupaten.md) — Katu vd. (2026) · *Jurnal Informatika Dan Tekonologi Komputer (JITEK)* · hakemli
 - [WSGNN: Weak-Strong Ties-Aware Graph Neural Network for Link Prediction](Derin-Ogrenme/Cizge-Sinir-Aglari/Arastirmalar/2026-Han-WSGNN-Weak-Strong-Ties.md) — Han vd. (2026) · *International Journal of Interactive Multimedia and Artificial Intelligence* · hakemli
 - [A Comprehensive Survey on Spectral Clustering with Graph Structure Learning](Gozetimsiz-Ogrenme/Kumeleme/Spektral-Kumeleme/Arastirmalar/2026-Berahmand-Comprehensive-Survey-Spectral-Clusteri.md) — Berahmand vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 113
-- [Prediction of 1-year corneal transplant failure using automated machine learning: a retrospective study using the NHS blood and transplant ocular tissue registry (OTAG Study 39)](Otomatik-Makine-Ogrenmesi/Arastirmalar/2026-Westcott-Prediction-year-corneal-transplant.md) — Westcott vd. (2026) · *Scientific Reports* · hakemli
-- [A Survey on Large Language Model-Based Game Agents](Temel-Modeller/Buyuk-Dil-Modelleri/Arastirmalar/2026-Hu-Survey-Large-Language-Model.md) — Hu vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 201
-- [Distinct mechanisms underlying in-context learning in transformers](Temel-Modeller/Buyuk-Dil-Modelleri/Baglam-Ici-Ogrenme/Arastirmalar/2026-Gibson-Distinct-mechanisms-underlying-context.md) — Gibson vd. (2026) · *Physical Review X* · hakemli · atıf: 5
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

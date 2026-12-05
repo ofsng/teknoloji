@@ -6556,6 +6556,73 @@
   "url": "https://doi.org/10.1038/s41467-026-79032-4"
  },
  {
+  "added": "2026-12-05",
+  "arxiv": "2506.21236",
+  "candidates": [
+   [
+    "electron-beam-lithography",
+    7.46
+   ],
+   [
+    "monte-carlo-methods",
+    1.65
+   ],
+   [
+    "lithography",
+    1.12
+   ],
+   [
+    "silicon",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2506.21236",
+   "title:measurementssimulationsandmodelsofthepointspreadfunctionofelectronbeamlithography|2025"
+  ],
+  "reason": "backlog'dan: güven düştü (taksonomi değişmiş olabilir)",
+  "record": {
+   "abstract": "When a sample is exposed using electron-beam lithography, the electrons scatter deep and far in the substrate, resulting in unwanted deposition of dose at both the nano- and the microscale. This proximity effect can be mitigated by proximity effect correction provided that accurate and validated models of the point-spread function of the electron scattering are available. Most works so far considered a double-Gaussian model of the electron point-spread function, which is very inaccurate for modern electron-beam writers with high acceleration voltages. We present measurements of the process point-spread function for chemically semi-amplified resist on silicon and indium phosphide substrates using a 150 kV electron-beam lithography system. We find that the double-Gaussian model deviates from experiments by up to four orders of magnitude. We propose instead a model comprising the sum of a power-law and a Gaussian, which is in excellent agreement with simulations of the electron scattering obtained by a Monte Carlo method. We apply the power-law plus Gaussian model to quantify the electron scattering and proximity effect correction parameters across material stacks, processing, and voltages from 5 kV to 150 kV. We find that the power-law term remains remarkably constant, whereas the long-range dose contributions and the clearing dose are significantly affected by the substrate and the acceleration voltage. Combined, the results imply that reliance on the double-Gaussian approximation in proximity-effect correction has become a limiting factor for resolution in fabrication at the nanoscale.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2506.21236",
+   "authors": [
+    "Nikolaj B. Hougs",
+    "Kristian S. Knudsen",
+    "Marcus Albrechtsen",
+    "Taichi Suhara",
+    "Christian A. Rosiek",
+    "Søren Stobbe"
+   ],
+   "categories": [
+    "arXiv:physics.app-ph"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2025-06-26",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2506.21236"
+   ],
+   "title": "Measurements, simulations, and models of the point-spread function of electron-beam lithography",
+   "topics": [],
+   "updated_date": "2026-09-04",
+   "url": "https://arxiv.org/abs/2506.21236"
+  },
+  "score": 7.46,
+  "seen": 1,
+  "suggested": "electron-beam-lithography",
+  "title": "Measurements, simulations, and models of the point-spread function of electron-beam lithography",
+  "url": "https://arxiv.org/abs/2506.21236"
+ },
+ {
   "added": "2026-12-01",
   "arxiv": null,
   "candidates": [
@@ -7019,6 +7086,81 @@
   "suggested": "josephson-junctions",
   "title": "Enumeration of all superconducting circuits up to 5 nodes",
   "url": "https://doi.org/10.1103/658l-x6gx"
+ },
+ {
+  "added": "2026-11-09",
+  "arxiv": "2606.21439",
+  "candidates": [
+   [
+    "gravitational-waves",
+    4.7
+   ],
+   [
+    "astronomy-and-astrophysics",
+    3.7
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/r6ys-4mhk",
+  "keys": [
+   "arxiv:2606.21439",
+   "doi:10.1103/r6ys-4mhk",
+   "title:relativisticeffectsinextrememassratioinspiralswithinscalarcloudseccentricandinclinedorbits|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We study extreme-mass-ratio inspirals (EMRIs) evolving in a scalar cloud environment that may form through superradiant instabilities, using a fully relativistic perturbative framework that allows for eccentric and inclined orbits. EMRIs, consisting of a stellar-mass compact object inspiraling into a supermassive black hole, are key sources for space-based gravitational-wave detectors such as LISA. Previous relativistic studies of EMRIs in scalar clouds have been restricted to circular, equatorial motion. Here, instead, we focus on a Schwarzschild black hole background to incorporate eccentricity and orbital inclination. By computing the scalar energy and angular momentum scattered off to spatial infinity and absorbed at the event horizon, we show that orbital eccentricity can induce a dense spectrum of resonances near the last stable orbit, associated with strong relativistic apsidal precession. We further find that orbital inclination can significantly modify the orbital energy and angular momentum losses. In particular, we identify a critical inclination angle below which, at sufficiently small orbital radii, there is a net transfer of energy from the scalar cloud to the orbit. Moreover, for sufficiently large eccentricities, resonances associated with relativistic apsidal precession persist across the full range of inclinations, although their structure changes significantly between prograde and retrograde orbits. These results provide a foundation for future studies of EMRIs in scalar cloud environments on fully generic orbits around spinning black holes.",
+   "abstract_license": null,
+   "arxiv": "2606.21439",
+   "authors": [
+    "Qi-Xuan Xu",
+    "Richard Brito",
+    "Riccardo Della Monica",
+    "Rodrigo Vicente",
+    "Chen Yuan"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 13,
+   "doi": "10.1103/r6ys-4mhk",
+   "is_retracted": false,
+   "keywords": [
+    "extreme mass ratio inspirals",
+    "scalar clouds",
+    "superradiant instability",
+    "eccentric orbits",
+    "inclined orbits",
+    "Schwarzschild black hole",
+    "apsidal precession",
+    "orbital resonance",
+    "last stable orbit",
+    "prograde and retrograde orbits",
+    "scalar field scattering"
+   ],
+   "language": "en",
+   "oa_created": "2026-06-24",
+   "peer_reviewed": true,
+   "publication": "Physical review. D/Physical review. D.",
+   "publication_type": "article",
+   "published_date": "2026-11-06",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7165643042"
+   ],
+   "title": "Relativistic effects in extreme-mass-ratio inspirals within scalar clouds: Eccentric and inclined orbits",
+   "topics": [
+    "Pulsars and Gravitational Waves Research",
+    "Astronomy and Astrophysics"
+   ],
+   "updated_date": "2026-11-07",
+   "url": "https://doi.org/10.1103/r6ys-4mhk"
+  },
+  "score": 4.7,
+  "seen": 2,
+  "suggested": "gravitational-waves",
+  "title": "Relativistic effects in extreme-mass-ratio inspirals within scalar clouds: Eccentric and inclined orbits",
+  "url": "https://doi.org/10.1103/r6ys-4mhk"
  },
  {
   "added": "2026-12-01",
@@ -8157,6 +8299,114 @@
   "url": "https://arxiv.org/abs/2611.33627"
  },
  {
+  "added": "2026-12-05",
+  "arxiv": "2612.04833",
+  "candidates": [
+   [
+    "model-based-reinforcement-learning",
+    7.15
+   ],
+   [
+    "artificial-intelligence",
+    2.35
+   ],
+   [
+    "magnetic-resonance-imaging",
+    1.79
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.04833",
+   "title:ageneralistworldmodelofhumananatomyfromsparsemedicalobservations|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Medical images provide partial observations of human anatomy, yet whether artificial intelligence can model the underlying anatomy of an individual patient from incomplete observations remains largely unexplored. Here we introduce VESALIUS, a generalist anatomical world model that infers a spatially grounded, patient-specific anatomical state from sparse medical observations. This shared representation supports prediction of unobserved views across space, imaging conditions and time, clinical measurement, reliability assessment and acquisition guidance. The 1.4-billion-parameter model was pretrained on 918,998 single-acquisition records and 60,302 multi-examination sets from 547 datasets spanning 18 anatomical regions, the whole body and seven imaging categories. VESALIUS performed better in all 118 reported head-to-head comparisons with 45 published methods under sparse-input conditions. From six brain magnetic resonance imaging (MRI) slices spaced 30 mm apart, peak signal-to-noise ratio (PSNR) was 4.77-6.35 dB higher than with three established methods. From three cardiac cine MRI views, left ventricular ejection fraction was estimated with a mean absolute error of 2.47 percentage points relative to automated measurements of complete examinations. Examination-level reliability scores correlated with observed PSNRs (Spearman's $ρ$=0.86-0.95 across 16 settings). In retrospective slice-selection experiments, two additional slices selected using model-derived scores reduced volume-measurement errors by up to 56% relative to largest-gap sampling. These findings establish a foundation for anatomical world modelling that connects what can be inferred about a patient with what should be observed next. Supplementary materials, an interactive demonstration and an introductory video are available on the project page: https://vesalius.pai-healthcare.com.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.04833",
+   "authors": [
+    "Ziqi Wen",
+    "Ting Xu",
+    "Aidi Lin",
+    "Kai Yu",
+    "Jiawei Liang",
+    "Jiayu Feng",
+    "Yuliang Wei",
+    "Zhi Da Soh",
+    "Lianyu Wang",
+    "Xian Lin",
+    "Min Dang",
+    "Yangqin Feng",
+    "Liangli Zhen",
+    "Bo Liu",
+    "Qingsheng Peng",
+    "Xiayin Zhang",
+    "Can Can Xue",
+    "Lei Li",
+    "Hongwei Bran Li",
+    "Cheng Chen",
+    "Zhe Xu",
+    "Weide Liu",
+    "Yuqian Chen",
+    "Yan Wang",
+    "Tian Lin",
+    "Yawen Guo",
+    "Shujun Wang",
+    "Yitian Zhao",
+    "Runqiu Huang",
+    "Yang Bai",
+    "Jun Cheng",
+    "Xinjian Chen",
+    "Victor Koh",
+    "Christopher Kai Shun Leung",
+    "Hong Wu",
+    "Qiang Wei",
+    "Fei Tang",
+    "Dahai Zhao",
+    "Yanyan Chen",
+    "Imran Razzak",
+    "Juan Helen Zhou",
+    "Calvin Woon Loong Chin",
+    "Yanda Meng",
+    "Christopher Chen",
+    "Yang Wang",
+    "Roger S-Y Foo",
+    "Huazhu Fu",
+    "Haoyu Chen",
+    "Ching-Yu Cheng",
+    "Meng Wang"
+   ],
+   "categories": [
+    "arXiv:eess.IV",
+    "arXiv:cs.AI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-03",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.04833"
+   ],
+   "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+   "topics": [],
+   "updated_date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.04833"
+  },
+  "score": 7.15,
+  "seen": 1,
+  "suggested": "model-based-reinforcement-learning",
+  "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+  "url": "https://arxiv.org/abs/2612.04833"
+ },
+ {
   "added": "2026-12-01",
   "arxiv": null,
   "candidates": [
@@ -8706,6 +8956,82 @@
   "suggested": "gravitational-waves",
   "title": "Impact of gaps on noise and signal parameter inference",
   "url": "https://doi.org/10.1103/bycd-9qhq"
+ },
+ {
+  "added": "2026-12-05",
+  "arxiv": "2612.04771",
+  "candidates": [
+   [
+    "integrated-photonics",
+    6.89
+   ],
+   [
+    "quantum-computing",
+    2.35
+   ],
+   [
+    "silicon",
+    0.26
+   ],
+   [
+    "nanophotonics",
+    0.26
+   ],
+   [
+    "metrology",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.04771",
+   "title:singlemodevacuumsqueezingwithanintegratedphotonicfabryperotbragggratingmicroresonator|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Photonic integrated circuits open new opportunities to use the Kerr nonlinearity for generating non-classical states of light in nanophotonic waveguides, addressing impactful applications in quantum computing and metrology. Previous work has exclusively used traveling-wave microring designs to generate and study vacuum and bright quadrature squeezing. Instead, we introduce an integrated linear Fabry-Perot microcavity architecture in 300 nm low-loss silicon nitride that has the benefits of bandgap and dispersion engineering with waveguide Bragg-grating mirrors. With such Fabry-Perot Bragg grating (FPBG) cavities we demonstrate single-mode quadrature squeezing of 0.61 $\\pm$ 0.10 dB, and further show 19 dB of variance in the anti-squeezed quadrature. The design flexibility of the FPBG offers new approaches to minimize nonlinear parasitic loss channels and engineer the cavity escape efficiency, thereby broadening the range of nonlinear integrated circuits for quantum photonic applications.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.04771",
+   "authors": [
+    "Ruijian Wang",
+    "Yang Zhang",
+    "Chengdao Yu",
+    "Masoud Heidari Khouzani",
+    "Shadrach Sarpong",
+    "Steven Bowers",
+    "Olivier Pfister",
+    "Xu Yi",
+    "Mario Dagenais",
+    "Scott A. Diddams"
+   ],
+   "categories": [
+    "arXiv:physics.optics",
+    "arXiv:quant-ph"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-03",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.04771"
+   ],
+   "title": "Single-mode vacuum squeezing with an integrated photonic Fabry-Perot Bragg-grating microresonator",
+   "topics": [],
+   "updated_date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.04771"
+  },
+  "score": 6.89,
+  "seen": 1,
+  "suggested": "integrated-photonics",
+  "title": "Single-mode vacuum squeezing with an integrated photonic Fabry-Perot Bragg-grating microresonator",
+  "url": "https://arxiv.org/abs/2612.04771"
  },
  {
   "added": "2026-11-22",
@@ -9649,81 +9975,6 @@
   "suggested": "quantum-neural-networks",
   "title": "Mitigating Barren Plateaus with Measurement Normalization",
   "url": "https://arxiv.org/abs/2612.02989"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": "2606.21439",
-  "candidates": [
-   [
-    "gravitational-waves",
-    4.7
-   ],
-   [
-    "astronomy-and-astrophysics",
-    3.7
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/r6ys-4mhk",
-  "keys": [
-   "arxiv:2606.21439",
-   "doi:10.1103/r6ys-4mhk",
-   "title:relativisticeffectsinextrememassratioinspiralswithinscalarcloudseccentricandinclinedorbits|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We study extreme-mass-ratio inspirals (EMRIs) evolving in a scalar cloud environment that may form through superradiant instabilities, using a fully relativistic perturbative framework that allows for eccentric and inclined orbits. EMRIs, consisting of a stellar-mass compact object inspiraling into a supermassive black hole, are key sources for space-based gravitational-wave detectors such as LISA. Previous relativistic studies of EMRIs in scalar clouds have been restricted to circular, equatorial motion. Here, instead, we focus on a Schwarzschild black hole background to incorporate eccentricity and orbital inclination. By computing the scalar energy and angular momentum scattered off to spatial infinity and absorbed at the event horizon, we show that orbital eccentricity can induce a dense spectrum of resonances near the last stable orbit, associated with strong relativistic apsidal precession. We further find that orbital inclination can significantly modify the orbital energy and angular momentum losses. In particular, we identify a critical inclination angle below which, at sufficiently small orbital radii, there is a net transfer of energy from the scalar cloud to the orbit. Moreover, for sufficiently large eccentricities, resonances associated with relativistic apsidal precession persist across the full range of inclinations, although their structure changes significantly between prograde and retrograde orbits. These results provide a foundation for future studies of EMRIs in scalar cloud environments on fully generic orbits around spinning black holes.",
-   "abstract_license": null,
-   "arxiv": "2606.21439",
-   "authors": [
-    "Qi-Xuan Xu",
-    "Richard Brito",
-    "Riccardo Della Monica",
-    "Rodrigo Vicente",
-    "Chen Yuan"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 7,
-   "doi": "10.1103/r6ys-4mhk",
-   "is_retracted": false,
-   "keywords": [
-    "extreme mass ratio inspirals",
-    "scalar clouds",
-    "superradiant instability",
-    "eccentric orbits",
-    "inclined orbits",
-    "Schwarzschild black hole",
-    "apsidal precession",
-    "orbital resonance",
-    "last stable orbit",
-    "prograde and retrograde orbits",
-    "scalar field scattering"
-   ],
-   "language": "en",
-   "oa_created": "2026-06-24",
-   "peer_reviewed": true,
-   "publication": "Physical review. D/Physical review. D.",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7165643042"
-   ],
-   "title": "Relativistic effects in extreme-mass-ratio inspirals within scalar clouds: Eccentric and inclined orbits",
-   "topics": [
-    "Pulsars and Gravitational Waves Research",
-    "Astronomy and Astrophysics"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.1103/r6ys-4mhk"
-  },
-  "score": 4.7,
-  "seen": 1,
-  "suggested": "gravitational-waves",
-  "title": "Relativistic effects in extreme-mass-ratio inspirals within scalar clouds: Eccentric and inclined orbits",
-  "url": "https://doi.org/10.1103/r6ys-4mhk"
  },
  {
   "added": "2026-11-14",
@@ -11429,192 +11680,5 @@
   "suggested": "physical-organic-chemistry",
   "title": "High-Speed Terpene Pathway Analysis via Double-Ended Transition State Search Method Combined with ML Potentials Uncovers the Intricate Rearrangement Reaction in Spiroalbatene Biosynthesis",
   "url": "https://doi.org/10.1248/cpb.c26-00434"
- },
- {
-  "added": "2026-11-08",
-  "arxiv": "2611.04096",
-  "candidates": [
-   [
-    "robot-control",
-    6.3
-   ],
-   [
-    "vision-language-action-models",
-    4.3
-   ],
-   [
-    "gpu-computing",
-    2.1
-   ],
-   [
-    "advanced-driver-assistance-systems",
-    0.45
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.04096",
-   "title:onlinehamiltonjacobireachabilityonboardtherobotcontrollooparealtimegpusolverforsafetycriticalautonomy|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Hamilton-Jacobi (HJ) reachability provides certified backward reachable tubes (BRTs) for safety-critical robotic systems, but the level-set computation scales exponentially in the state dimension and has historically been performed offline. As autonomy stacks (ADAS/AV, humanoid robotics, and vision-language-action models) increasingly rely on black-box, probabilistic policies, a deterministic safety layer with formal guarantees is an essential complement. We present a CUDA implementation of the canonical WENO5 + TVD-RK3 + Lax-Friedrichs level-set Hamilton-Jacobi-Isaacs solver for 2D, 3D, and 4D dynamics that is fast enough to run inside a robot's control loop. In 32-bit floating point (FP32) on a single workstation GPU (NVIDIA RTX 4000 Ada), it computes the 3D Air3D BRT at 112 Hz, a 4D pursuit-evasion BRT at 61 Hz, and a 2D wind-affected drifter BRT at 74-147 Hz, 5.9-17.5x faster than the JAX reference hj_reachability at matched precision and 1.7-16x faster than a torch.compile reimplementation of the same scheme. In 64-bit floating point (FP64) it agrees with hj_reachability on eight benchmark cases, reproduces Mitchell's Air3D BRT to within 0.04% of the reference cell count, and runs 2.0-4.6x faster. On an embedded NVIDIA Jetson AGX Thor it computes Air3D at 66 Hz (N=41) and the 2D drifter at 54 Hz, 3.8-8.9x faster than hj_reachability on the same device. As a multi-agent application, an in-kernel label-propagation extension recovers the K-agent capture-basin Voronoi tessellation from a single combined HJ solve, independent of fleet size; it runs at 4.0 ms per tick in a closed-loop wildfire-response simulation of six quadcopters under time-varying, non-uniform wind.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.04096",
-   "authors": [
-    "Kevin Weekly",
-    "Alexandre M. Bayen"
-   ],
-   "categories": [
-    "arXiv:cs.RO",
-    "arXiv:eess.SY"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-03",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.04096"
-   ],
-   "title": "Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy",
-   "topics": [],
-   "updated_date": "2026-11-03",
-   "url": "https://arxiv.org/abs/2611.04096"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "robot-control",
-  "title": "Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy",
-  "url": "https://arxiv.org/abs/2611.04096"
- },
- {
-  "added": "2026-11-10",
-  "arxiv": "2611.11027",
-  "candidates": [
-   [
-    "language-modeling",
-    6.3
-   ],
-   [
-    "large-language-models",
-    3.7
-   ],
-   [
-    "tokenization",
-    2.9
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11027",
-   "title:motomixtureoftokenizerstowardsfairmultilinguallanguagemodeling|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Large language models rely on a single tokenizer that is chosen at training time and fixed thereafter. Most tokenizers are trained on English-dominant corpora, making them under-serve morphologically rich and non-Latin-script languages, where they can produce fragmented representations, longer sequence lengths, and reduced information density during training. We propose Mixture of Tokenizers MoTo, a modular tokenization framework that trains dedicated per-language BPE tokenizers and composes them into a unified superset vocabulary, where tokens shared across languages are deduplicated into a common ID space. Each tokenizer maintains its own normalization policy, pre-tokenization rules, and vocabulary budget. Despite allocating significantly fewer entries to English, MoTo retains English performance while delivering consistent gains across 18 out of 21 typologically diverse languages spanning six scripts, with improvements most pronounced on morphologically complex and non-Latin-script languages that are systematically underserved by English-dominant tokenizer design. Our results suggest that modular subword tokenization is a practical and extensible alternative to monolithic tokenization for multilingual parity.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11027",
-   "authors": [
-    "Gül Sena Altıntaş",
-    "Colin Raffel"
-   ],
-   "categories": [
-    "arXiv:cs.CL",
-    "arXiv:cs.LG"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11027"
-   ],
-   "title": "MoTo: Mixture of Tokenizers Towards Fair Multilingual Language Modeling",
-   "topics": [],
-   "updated_date": "2026-11-08",
-   "url": "https://arxiv.org/abs/2611.11027"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "language-modeling",
-  "title": "MoTo: Mixture of Tokenizers Towards Fair Multilingual Language Modeling",
-  "url": "https://arxiv.org/abs/2611.11027"
- },
- {
-  "added": "2026-11-10",
-  "arxiv": "2611.11058",
-  "candidates": [
-   [
-    "vision-transformers",
-    6.3
-   ],
-   [
-    "tokenization",
-    4.47
-   ],
-   [
-    "power-transformers",
-    0.79
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11058",
-   "title:differentiablevirtualslotpartitioningforadaptivetokenizationinvisiontransformers|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Adaptive tokenization aims to reduce the compute spent on uninformative image regions while preserving accuracy. Existing work relies on (i) fixed or frozen scoring rules, which cannot be trained toward the task loss, or (ii) discrete masks trained with straight-through estimators, which yield noisy gradients, while fully differentiable alternatives instead leave the pre-trained regular grid. We revisit adaptive tokenization from a regular-grid perspective and ask: can a two-scale quadtree be learned end-to-end without deleting a single token during training? We show that one coarse token and its four fine children can be made the two endpoints of a single continuous interpolation. We introduce Differentiable Virtual-Slot Partitioning (\\dvsp{}), which keeps four \\emph{virtual slots} per $2{\\times}2$ region and blends their token features and attention mass with a single weight $α$, exactly reproducing the discrete grid at $α\\in \\{0,1\\}$. On COCO detection with EVA-02-B, \\dvsp{} retains $97.9\\%$ of dense Box AP while removing $64.2\\%$ of visual tokens, giving a $1.61\\times$ end-to-end speedup, and it outperforms entropy-based APT, DART, and uniform lower-resolution dense adaptation at matched budgets; these gains depend on the conserved attention mass, whose removal costs $1.59$ Box AP. On a frozen Segmenter it also improves Cityscapes mIoU, and on frozen DeiT backbones it exceeds entropy selection at identical per-image token counts.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11058",
-   "authors": [
-    "Gaoxiang He",
-    "Bin Zhu",
-    "Bo Xie",
-    "Xiaotong Yu",
-    "Yi Chen",
-    "Hongfei Yan"
-   ],
-   "categories": [
-    "arXiv:cs.CV"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11058"
-   ],
-   "title": "Differentiable Virtual-Slot Partitioning for Adaptive Tokenization in Vision Transformers",
-   "topics": [],
-   "updated_date": "2026-11-08",
-   "url": "https://arxiv.org/abs/2611.11058"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "vision-transformers",
-  "title": "Differentiable Virtual-Slot Partitioning for Adaptive Tokenization in Vision Transformers",
-  "url": "https://arxiv.org/abs/2611.11058"
  }
 ]

@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions](Ilac-Kesfi/Fragman-Tabanli-Ilac-Kesfi/Arastirmalar/2026-Espley-Hybrid-approaches-for-the.md) — Espley vd. (2026) · *Chemical Science* · hakemli · atıf: 1
+- [Advancing Structure-Based Drug Design with Bayesian Flow Networks and Stochastic Differential Equations](Ilac-Kesfi/Yapi-Tabanli-Ilac-Tasarimi/Arastirmalar/2026-Wang-Advancing-Structure-Based-Drug.md) — Wang vd. (2026) · *IEEE Journal of Biomedical and Health Informatics* · hakemli
 - [AI Driven Drug Discovery and Pharmaceutical Development: A Critical Review of Regulatory Validation, GMP Translation, and Industrial Pharmacy Readiness](Ilac-Kesfi/Yapay-Zeka-Destekli-Ilac-Kesfi/Arastirmalar/2026-Chauhan-Driven-Drug-Discovery-and.md) — Chauhan vd. (2026) · *Drug Development and Industrial Pharmacy* · hakemli
 - [Targeted Protein Degradation as a Novel Drug Discovery Platform for Antimicrobial Resistance: PROTACs, BacPROTACs, and Beyond](Ilac-Kesfi/Hedefli-Protein-Yikimi/Arastirmalar/2026-Eker-Targeted-Protein-Degradation-Novel.md) — Eker vd. (2026) · *Current Pharmaceutical Design* · hakemli
 - [High-Throughput Screening and Fragment-Based Approach for Flavivirus Antiviral Discovery](Ilac-Kesfi/Yuksek-Verimli-Tarama/Arastirmalar/2026-Casarin-High-Throughput-Screening-and.md) — Casarin vd. (2026) · *Microorganisms* · hakemli

@@ -26,6 +26,7 @@ collected_at: 2026-11-24
 last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: arxiv
+retraction_checked: 2026-12-05
 ---
 
 # Moiré Engineering of Square-Lattice Hubbard Models for Copper- and Iron-Based Superconductors

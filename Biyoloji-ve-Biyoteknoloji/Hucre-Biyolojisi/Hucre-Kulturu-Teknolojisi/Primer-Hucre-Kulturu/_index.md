@@ -75,7 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+
+- [Establishment of primary cell culture and karyotype description of the critically endangered Spider Tortoise Pyxis arachnoides arachnoides Bell, 1827 (Reptilia, Testudinidae)](Arastirmalar/2026-DiNizo-Establishment-primary-cell-culture.md) — Di‐Nizo vd. (2026) · *Comparative Cytogenetics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -83,7 +85,9 @@ Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [Establishment of primary cell culture and karyotype description of the critically endangered Spider Tortoise Pyxis arachnoides arachnoides Bell, 1827 (Reptilia, Testudinidae)](Arastirmalar/2026-DiNizo-Establishment-primary-cell-culture.md) — Di‐Nizo vd. (2026) · *Comparative Cytogenetics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

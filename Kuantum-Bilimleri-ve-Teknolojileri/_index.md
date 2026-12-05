@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **37**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **38**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Parallel analog quantum simulation in homogeneous quantum gases](Kuantum-Benzetim/Arastirmalar/2026-Hernandez-Rajkov-Parallel-analog-quantum-simulat.md) — Hernández-Rajkov vd. (2026) · *PRX Quantum* · hakemli · atıf: 1
 - [Fault-Tolerant Quantum Computation with Static Atomic Buses](Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Arastirmalar/2026-Bergonzoni-Fault-Tolerant-Quantum-Computation.md) — Bergonzoni vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 - [Gaussian boson sampling for asset clustering in statistical arbitrage portfolios](Kuantum-Hesaplama/Kubit-Teknolojileri/Fotonik-Kubitler/Bozon-Ornekleme/Arastirmalar/2026-Lopena-Gaussian-boson-sampling-for.md) — Lopena vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 1
 - [Adaptive Encoding Strategy for Quantum Annealing in Mixed‐Variable Engineering Optimization](Kuantum-Hesaplama/Kuantum-Hesaplama-Modelleri/Adyabatik-Kuantum-Hesaplama/Kuantum-Tavlama/Arastirmalar/2026-Key-Adaptive-Encoding-Strategy-for.md) — Key vd. (2026) · *International Journal for Numerical Methods in Engineering* · hakemli · atıf: 1
@@ -96,7 +97,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Single to mesoscopic ensemble of atoms in optical tweezer for quantum technology](Kuantum-Hesaplama/Kubit-Teknolojileri/Notr-Atom-Kubitleri/Arastirmalar/2026-Jindal-Single-mesoscopic-ensemble-atoms.md) — Jindal vd. (2026) · *Frontiers in Quantum Science and Technology* · hakemli
 - [Climbing the Clifford Hierarchy](Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Sihirli-Durum-Damitma/Arastirmalar/2026-Bastioni-Climbing-the-Clifford-Hierarchy.md) — Bastioni vd. (2026) · *Quantum* · hakemli · atıf: 3
 - [Influence of noninertial dynamics on static quantum resource theories](Kuantum-Bilgi-Teorisi/Kuantum-Kaynak-Teorileri/Arastirmalar/2026-Harikrishnan-Influence-noninertial-dynamics-stat.md) — Harikrishnan vd. (2026) · *Proceedings of the National Academy of Sciences* · hakemli · atıf: 1
-- [Physics-informed quantum algorithms for glueball-like excitations in a Z 2 lattice gauge theory](Kuantum-Hesaplama/Kuantum-Algoritmalari/Arastirmalar/2026-Zhang-Physics-informed-quantum-algorithms.md) — Zhang (2026) · *Physical review. D/Physical review. D.* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

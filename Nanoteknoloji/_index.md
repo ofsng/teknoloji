@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **31**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **32**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -94,6 +94,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Graphene nanoplatelets versus multi-walled carbon nanotubes in drum-wound carbon/epoxy prepreg laminates: Static strength and dynamic mechanical response at 0.5 wt% loading](Nanomalzemeler/Karbon-Nanomalzemeler/Karbon-Nanotupler/Cok-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Guldas-Graphene-nanoplatelets-versus-multi.md) — Güldaş vd. (2026) · *Engineering Science and Technology an International Journal* · hakemli
 - [Ultrafast valley-mediated charge transfer and relaxation in transition-metal-dichalcogenide van der Waals heterostructures](Nanomalzemeler/Iki-Boyutlu-Malzemeler/Arastirmalar/2026-Guan-Ultrafast-valley-mediated-charge.md) — Guan vd. (2026) · *Physical review. B./Physical review. B* · hakemli
 - [Seed-Free Gold Nucleation on DNA Origami Investigated by Synchrotron X-ray Techniques](Nanouretim/DNA-Nanoteknolojisi/DNA-Origami/Arastirmalar/2026-Kumar-Seed-Free-Gold-Nucleation.md) — Kumar vd. (2026) · *The Journal of Physical Chemistry C* · hakemli
 - [Biomimetic cell membrane coated lipid nanoparticles: Advances in design and application in drug delivery](Nanotip/Nanoparcacik-Ilac-Tasima/Lipit-Nanoparcaciklar/Arastirmalar/2026-Garshasbi-Biomimetic-cell-membrane-coated.md) — Garshasbi vd. (2026) · *Colloids and Interface Science Communications* · hakemli
@@ -101,7 +102,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Engineering and Probing Atomic Defects in Two-Dimensional Transition Metal Dichalcogenides](Nanomalzemeler/Iki-Boyutlu-Malzemeler/Gecis-Metali-Dikalkojenitleri/Arastirmalar/2026-Li-Engineering-and-Probing-Atomic.md) — Li vd. (2026) · *Micromachines* · hakemli
 - [Molecular Engineering of Graphene Nanoribbons for Controlled Electronic Structure and Charge Transport](Nanomalzemeler/Karbon-Nanomalzemeler/Grafen/Grafen-Nanoseritler/Arastirmalar/2026-Thanasekar-Molecular-Engineering-Graphene-Nanori.md) — Thanasekar vd. (2026) · *Small* · hakemli
 - [Ultra-narrow-gate single-electron transistors based on crossed graphene nanoribbons](Nanomalzemeler/Karbon-Nanomalzemeler/Grafen/Grafen-Nanoseritler/Arastirmalar/2026-Wu-Ultra-narrow-gate-single.md) — Wu vd. (2026) · *Quantum Frontiers* · hakemli
-- [Activation of high-lying dormant states by cascaded transition control in core@shell upconversion nanoparticles](Nanomalzemeler/Nanoparcaciklar/Yukari-Donusum-Nanoparcaciklari/Arastirmalar/2026-Zeng-Activation-high-lying-dormant.md) — Zeng vd. (2026) · *Nature Communications* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar
