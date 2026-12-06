@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **282**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **285**.
 
 - [Artificial Intelligence Changes Cognition Systems](Arastirmalar/2026-Vorozhikhin-Artificial-Intelligence-Changes-Cogn.md) — Vorozhikhin vd. (2026) · *Statistics and Economics* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -104,13 +104,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Adaptive Context–Morphology Gating and Grammatical Constraints for Neural Morphological Analysis of Uzbek](Dogal-Dil-Isleme/Hesaplamali-Dilbilim-Temelleri/Bicimbilimsel-Analiz/Arastirmalar/2026-Yusupov-Adaptive-ContextMorphology-Gating-and.md) — Yusupov vd. (2026) · *AI* · hakemli
+- [Synergizing foundation models and federated learning: efficiency, adaptability, and trustworthiness](Makine-Ogrenmesi/Arastirmalar/2026-Li-Synergizing-foundation-models-and.md) — Li vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 34
 - [Training Machine Learning Models at the Edge: A Survey](Makine-Ogrenmesi/Arastirmalar/2026-Khouas-Training-Machine-Learning-Models.md) — Khouas vd. (2026) · *ACM Transactions on Intelligent Systems and Technology* · hakemli · atıf: 62
 - [VF-CS: Validation-free calibrated stacking via a quantile-gap estimator for generalized zero-shot learning](Makine-Ogrenmesi/Aktarim-Ogrenmesi/Sifir-Ornekle-Ogrenme/Arastirmalar/2026-Tariq-Validation-free-calibrated-stacking.md) — Tariq vd. (2026) · *Neurocomputing* · hakemli
 - [Toward adaptable multi-agent reinforcement learning: an assumption-aware review](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Hu-Toward-adaptable-multi-agent.md) — Hu vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 5
 - [OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration](Bilgisayarli-Goru/Goruntu-Onarimi/Arastirmalar/2026-Cui-OmniIR-Bio-Inspired-Network.md) — Cui vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
 - [Uncertainty-Aware Classification Using Conformal Prediction for Reliable Data Mining Applications](Guvenilir-Yapay-Zeka/Derin-Ogrenmede-Belirsizlik/Arastirmalar/2026-Prabowo-Uncertainty-Aware-Classification-Using.md) — Prabowo vd. (2026) · *Journal of Data Sciences* · hakemli
-- [Expert system for motorcycle damage diagnosis using certainty factor and case-based reasoning methods](Uzman-Sistemler/Arastirmalar/2026-Anggrawan-Expert-system-for-motorcycle.md) — Anggrawan vd. (2026) · *International Journal of Informatics and Communication Technology (IJ-ICT)* · hakemli
-- [Mechanistic Interpretability of Small-Scale Language Models: Unveiling Decision-Making in Structured Games](Aciklanabilir-Yapay-Zeka/Mekanistik-Yorumlanabilirlik/Arastirmalar/2026-Bhimavarapu-Mechanistic-Interpretability-Small-S.md) — Bhimavarapu (2026) · *International Journal of Artificial Intelligence and Agent Systems* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

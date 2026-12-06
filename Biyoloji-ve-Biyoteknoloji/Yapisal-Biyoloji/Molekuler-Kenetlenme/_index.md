@@ -76,7 +76,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+
+- [Phytochemical Profiling and Biological Activities of Moroccan Juniperus phoenicea L. Leaf Extracts: UHPLC-MS Analysis, Molecular Docking, and ADMET Predictions](Arastirmalar/2026-Elfardi-Phytochemical-Profiling-and-Biological.md) — Elfardi vd. (2026) · *Molecules* · hakemli
+- [Molecular Docking and Spectroscopic Studies on the Interaction of Cellulose Nanofiber (CNF) and Carbon Dots (CDs) with Calf Thymus DNA (ct-DNA)](Arastirmalar/2026-Nawawi-Molecular-Docking-and-Spectroscopic.md) — Nawawi vd. (2026) · *Journal of the Turkish Chemical Society Section A Chemistry* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -84,7 +87,10 @@ Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [Molecular Docking and Spectroscopic Studies on the Interaction of Cellulose Nanofiber (CNF) and Carbon Dots (CDs) with Calf Thymus DNA (ct-DNA)](Arastirmalar/2026-Nawawi-Molecular-Docking-and-Spectroscopic.md) — Nawawi vd. (2026) · *Journal of the Turkish Chemical Society Section A Chemistry* · hakemli
+- [Phytochemical Profiling and Biological Activities of Moroccan Juniperus phoenicea L. Leaf Extracts: UHPLC-MS Analysis, Molecular Docking, and ADMET Predictions](Arastirmalar/2026-Elfardi-Phytochemical-Profiling-and-Biological.md) — Elfardi vd. (2026) · *Molecules* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

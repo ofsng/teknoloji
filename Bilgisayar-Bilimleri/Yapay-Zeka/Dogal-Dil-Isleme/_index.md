@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **19**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **20**.
 
 - [PENERAPAN NATURAL LANGUAGE PROCESSING (NLP) PADA APLIKASI MOBILE LAYANAN ROBOT AI ASISTEN BERBASIS IOT DI PROGRAM STUDI TEKNIK INFORMATIKA UNIVERSITAS ISLAM SUMATERA UTARA](Arastirmalar/2026-Ghifari-PENERAPAN-NATURAL-LANGUAGE-PROCESSING.md) — Ghifari vd. (2026) · *Jurnal Riset Multidisiplin Edukasi* · hakemli
 - [From Manual Search to Artificial Intelligence: A Methodological Framework for Developing Patient Journey Models from Electronic Health Records Using Natural Language Processing](Arastirmalar/2026-Zhang-From-Manual-Search-Artificial.md) — Zhang vd. (2026) · *Healthcare* · hakemli
@@ -99,6 +99,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Adaptive Context–Morphology Gating and Grammatical Constraints for Neural Morphological Analysis of Uzbek](Hesaplamali-Dilbilim-Temelleri/Bicimbilimsel-Analiz/Arastirmalar/2026-Yusupov-Adaptive-ContextMorphology-Gating-and.md) — Yusupov vd. (2026) · *AI* · hakemli
 - [PENERAPAN NATURAL LANGUAGE PROCESSING (NLP) PADA APLIKASI MOBILE LAYANAN ROBOT AI ASISTEN BERBASIS IOT DI PROGRAM STUDI TEKNIK INFORMATIKA UNIVERSITAS ISLAM SUMATERA UTARA](Arastirmalar/2026-Ghifari-PENERAPAN-NATURAL-LANGUAGE-PROCESSING.md) — Ghifari vd. (2026) · *Jurnal Riset Multidisiplin Edukasi* · hakemli
 - [A Hybrid Fuzzy Deep Learning Framework for Arabic Part-of-Speech Tagging Using BiLSTM and AraBERT](Hesaplamali-Dilbilim-Temelleri/Sozcuk-Turu-Etiketleme/Arastirmalar/2026-Yousif-Hybrid-Fuzzy-Deep-Learning.md) — Yousif (2026) · *Artificial Intelligence & Robotics Development Journal* · hakemli
 - [SpecEvaluator enables structured multi-expert quality assessment of speech dialogue systems with specialized large audio models](Diyalog-Sistemleri/Arastirmalar/2026-Wang-SpecEvaluator-enables-structured-multi.md) — Wang vd. (2026) · *Scientific Reports* · hakemli
@@ -106,7 +107,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [NatBDI: Combining BDI reasoning and natural language inference for autonomous agents](Dogal-Dil-Cikarimi/Arastirmalar/2026-Ichida-NatBDI-Combining-BDI-reasoning.md) — Ichida vd. (2026) · *Autonomous Agents and Multi-Agent Systems* · hakemli
 - [Syrian-English Neural Machine Translation Using Attention Mechanism and Ontology Enrichment](Makine-Cevirisi/Sinirsel-Makine-Cevirisi/Arastirmalar/2026-Al-Rakkad-Syrian-English-Neural-Machine.md) — Al-Rakkad vd. (2026) · *Journal of Computer-Assisted Linguistic Research* · hakemli
 - [Machine Translation: Evolution, Multilingual Models, Evaluation, and Challenges](Makine-Cevirisi/Arastirmalar/2026-Sivakumar-Machine-Translation-Evolution-Multilin.md) — Sivakumar vd. (2026) · *Indian Journal of Computer Science and Technology* · hakemli
-- [AI-Based Voice to Form Filling System: A Review of Speech Recognition, Information Extraction and Intelligent Form Automation](Bilgi-Cikarimi/Arastirmalar/2026-Sakhare-Based-Voice-Form-Filling.md) — Sakhare vd. (2026) · *International Journal of Creative and Open Research in Engineering and Management* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

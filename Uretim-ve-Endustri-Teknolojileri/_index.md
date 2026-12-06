@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **41**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **44**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -101,13 +101,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Lattice Structure Design for Additive Manufacturing: Challenges, Optimisation Strategies and Potential Applications](Eklemeli-Imalat/Eklemeli-Imalat-icin-Tasarim/Arastirmalar/2026-Azman-Lattice-Structure-Design-for.md) — Azman vd. (2026) · *Jurnal Kejuruteraan* · hakemli
+- [LEAN MANUFACTURING DAN CONTINUOUS IMPROVEMENT UNTUK EFISIENSI PRODUKSI TABLET FARMASI: TINJAUAN LITERATUR](Uretim-Sistemleri/Yalin-Uretim/Arastirmalar/2026-Sari-LEAN-MANUFACTURING-DAN-CONTINUOUS.md) — Sari vd. (2026) · *Jambura Industrial Review (JIREV)* · hakemli
+- [Smart Machine Tools Through Mutual Cooperation](Takim-Tezgahlari/Arastirmalar/2026-Kim-Smart-Machine-Tools-Through.md) — Kim (2026) · *International Journal of Research in Engineering and Science* · hakemli
 - [Mathematical Modeling of Resource Allocation to Minimize Makespan in a Flexible Manufacturing System](Uretim-Sistemleri/Esnek-Uretim-Sistemleri/Arastirmalar/2026-Yuningsih-Mathematical-Modeling-Resource-Allocat.md) — Yuningsih vd. (2026) · *International Journal of Global Operations Research* · hakemli
 - [Digital twin mapping model of CNC machining process based on sensor data stream sequence and graph neural network](Talasli-Imalat/CNC-Isleme/Arastirmalar/2026-Wang-Digital-twin-mapping-model.md) — Wang (2026) · *Frontiers in Mechanical Engineering* · hakemli
 - [Femtosecond Laser Welding of N-BK7 Glass: From In-Volume Modification to Large-Scale, High-Strength Joining](Birlestirme-Surecleri/Kaynak/Lazer-Kaynagi/Arastirmalar/2026-Lafargue-Femtosecond-Laser-Welding-BK7.md) — Lafargue vd. (2026) · *Micromachines* · hakemli
 - [Fundamentals of Sheet Lamination Additive Manufacturing](Eklemeli-Imalat/Tabaka-Laminasyonu/Arastirmalar/2026-Uyar-Fundamentals-Sheet-Lamination-Additive.md) — Uyar (2026) · *Journal of Engineering and Applied Sciences Technology* · hakemli
 - [Interrogating the Role of Lean-Six Sigma Confluence in Driving Manufacturing Excellence: A Moderated Analytical Framework](Kalite-Muhendisligi/Alti-Sigma/Arastirmalar/2026-Nazir-Interrogating-the-Role-Lean.md) — Nazir vd. (2026) · *Engineering Management Journal* · hakemli
-- [Comparative study of local dry underwater and dry gas metal arc welding of mild steel](Birlestirme-Surecleri/Kaynak/Ark-Kaynagi/Arastirmalar/2026-Yadav-Comparative-study-local-dry.md) — Yadav vd. (2026) · *International Journal of Intelligent Unmanned Systems* · hakemli
-- [Comparing the refreshing and single batch powder reuse methods for AlSi7Mg produced by laser powder bed fusion](Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Warner-Comparing-the-refreshing-and.md) — Warner vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

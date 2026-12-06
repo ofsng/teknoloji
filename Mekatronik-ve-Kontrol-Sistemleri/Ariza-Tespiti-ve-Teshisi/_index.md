@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Performance evaluation of fault detection and diagnosis methods in wind turbine systems: A review](Arastirmalar/2026-Djeghader-Performance-evaluation-fault-detection.md) — Djeghader vd. (2026) · *Wind Engineering* · hakemli
+- [ARTIFICIAL INTELLIGENCE-BASED FAULT DETECTION AND DIAGNOSIS FOR INDUSTRIAL MECHANICAL SYSTEMS: A DATA-DRIVEN APPROACH](Arastirmalar/2026-Liang-ARTIFICIAL-INTELLIGENCE-BASED-FAULT.md) — Liang vd. (2026) · *Global Journal of Engineering and Technology Advances* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [ARTIFICIAL INTELLIGENCE-BASED FAULT DETECTION AND DIAGNOSIS FOR INDUSTRIAL MECHANICAL SYSTEMS: A DATA-DRIVEN APPROACH](Arastirmalar/2026-Liang-ARTIFICIAL-INTELLIGENCE-BASED-FAULT.md) — Liang vd. (2026) · *Global Journal of Engineering and Technology Advances* · hakemli
 - [Performance evaluation of fault detection and diagnosis methods in wind turbine systems: A review](Arastirmalar/2026-Djeghader-Performance-evaluation-fault-detection.md) — Djeghader vd. (2026) · *Wind Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 

@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Reconstructing enzyme engineering: an AI-driven paradigm shift in discovery, optimization, and creation](Enzim-Muhendisligi/Arastirmalar/2026-Cheng-Reconstructing-enzyme-engineering-driven.md) — Cheng vd. (2026) · *Science China Life Sciences* · hakemli
 - [Metabolic Engineering of Yarrowia lipolytica to Enhance Erythritol Biosynthesis](Metabolik-Muhendislik/Arastirmalar/2026-Sun-Metabolic-Engineering-Yarrowia-lipolytica.md) — Sun vd. (2026) · *ACS Omega* · hakemli
 - [Continuous directed evolution using engineered human B cell lines](Enzim-Muhendisligi/Yonlendirilmis-Evrim/Arastirmalar/2026-Bram-Continuous-directed-evolution-using.md) — Bram vd. (2026) · *Nature Communications* · hakemli · atıf: 2
 <!-- AUTO:RECENT:END -->

@@ -26,6 +26,7 @@ collected_at: 2026-12-05
 last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-06
 ---
 
 # Graphene nanoplatelets versus multi-walled carbon nanotubes in drum-wound carbon/epoxy prepreg laminates: Static strength and dynamic mechanical response at 0.5 wt% loading

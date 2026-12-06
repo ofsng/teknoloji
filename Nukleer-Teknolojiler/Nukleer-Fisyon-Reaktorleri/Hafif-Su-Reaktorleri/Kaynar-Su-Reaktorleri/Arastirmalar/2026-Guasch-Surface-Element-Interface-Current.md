@@ -26,6 +26,7 @@ collected_at: 2026-12-05
 last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-06
 ---
 
 # A Surface Element Interface Current Method for Boiling Water Reactor Lattice Calculations in DRAGON5 in Support of Multiphysics Applications

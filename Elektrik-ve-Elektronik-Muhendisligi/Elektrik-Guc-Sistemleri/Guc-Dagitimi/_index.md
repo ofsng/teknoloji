@@ -75,7 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+
+- [A Novel Approach Based on Second-Order Cone Programming for Determining the Minimum Hosting Capacity in Power Distribution Networks](Arastirmalar/2026-Alfonso-Novel-Approach-Based-Second.md) — Alfonso vd. (2026) · *Simposio Internacional sobre la Calidad de la Energía Eléctrica - SICEL* · hakemli
+- [Analysis of Energy Losses in Electric Power Distribution Systems of Benin Electricity Distribution Company (BEDC), Asaba Business Unit, Nigeria](Arastirmalar/2026-Owuama-Analysis-Energy-Losses-Electric.md) — Owuama vd. (2026) · *IPS Journal of Engineering and Technology* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -83,7 +86,10 @@ Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [Analysis of Energy Losses in Electric Power Distribution Systems of Benin Electricity Distribution Company (BEDC), Asaba Business Unit, Nigeria](Arastirmalar/2026-Owuama-Analysis-Energy-Losses-Electric.md) — Owuama vd. (2026) · *IPS Journal of Engineering and Technology* · hakemli
+- [A Novel Approach Based on Second-Order Cone Programming for Determining the Minimum Hosting Capacity in Power Distribution Networks](Arastirmalar/2026-Alfonso-Novel-Approach-Based-Second.md) — Alfonso vd. (2026) · *Simposio Internacional sobre la Calidad de la Energía Eléctrica - SICEL* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

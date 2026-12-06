@@ -79,9 +79,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **3**.
 
 - [Fatigue Damage Mechanisms and Complementary Non-Destructive Testing of Thin-Walled Structures with Various Composite Material Lay-Ups](Arastirmalar/2026-Rozyo-Fatigue-Damage-Mechanisms-and.md) — Różyło vd. (2026) · *Materials* · hakemli
+- [Analysis of the results of non-destructive testing of austenitic welded joints of power unit 3 of the Chornobyl NPP](Arastirmalar/2026-Torop-Analysis-the-results-non.md) — Torop vd. (2026) · *The Paton Welding Journal* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +94,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Method for quantitative eddy current testing of rail cracks based on gated recurrent neural network](Girdap-Akimi-Muayenesi/Arastirmalar/2026-Xie-Method-for-quantitative-eddy.md) — Xie vd. (2026) · *Nondestructive Testing And Evaluation* · hakemli
 - [Fatigue Damage Mechanisms and Complementary Non-Destructive Testing of Thin-Walled Structures with Various Composite Material Lay-Ups](Arastirmalar/2026-Rozyo-Fatigue-Damage-Mechanisms-and.md) — Różyło vd. (2026) · *Materials* · hakemli
+- [Analysis of the results of non-destructive testing of austenitic welded joints of power unit 3 of the Chornobyl NPP](Arastirmalar/2026-Torop-Analysis-the-results-non.md) — Torop vd. (2026) · *The Paton Welding Journal* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

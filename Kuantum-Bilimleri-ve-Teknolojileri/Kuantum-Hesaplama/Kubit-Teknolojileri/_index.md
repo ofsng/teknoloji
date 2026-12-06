@@ -82,7 +82,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **6**.
+
+- [Superconducting qubits pass quantum computing milestone](Arastirmalar/2026-Cho-Superconducting-qubits-pass-quantum.md) — Cho (2026) · *Science* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +94,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Superconducting qubits pass quantum computing milestone](Arastirmalar/2026-Cho-Superconducting-qubits-pass-quantum.md) — Cho (2026) · *Science* · hakemli
 - [Gaussian boson sampling for asset clustering in statistical arbitrage portfolios](Fotonik-Kubitler/Bozon-Ornekleme/Arastirmalar/2026-Lopena-Gaussian-boson-sampling-for.md) — Lopena vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 1
 - [Single to mesoscopic ensemble of atoms in optical tweezer for quantum technology](Notr-Atom-Kubitleri/Arastirmalar/2026-Jindal-Single-mesoscopic-ensemble-atoms.md) — Jindal vd. (2026) · *Frontiers in Quantum Science and Technology* · hakemli
 - [Overcoming configuration bottleneck: Modular pathways to stable semiconductor spin-qubit arrays](Yari-Iletken-Spin-Kubitleri/Arastirmalar/2026-Zwolak-Overcoming-configuration-bottleneck-Modul.md) — Zwolak vd. (2026) · *Applied Physics Letters* · hakemli

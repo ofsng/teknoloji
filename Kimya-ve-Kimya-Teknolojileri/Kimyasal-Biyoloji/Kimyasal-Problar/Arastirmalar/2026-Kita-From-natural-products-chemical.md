@@ -1,0 +1,71 @@
+---
+research_id: doi:10.1093/jb/mvag076
+title: "From natural products to chemical probes: discovery, design and biological insight"
+authors: ["Masaki Kita"]
+year: 2026
+published_date: 2026-11-09
+updated_date: 2026-12-05
+doi: 10.1093/jb/mvag076
+arxiv:
+url: https://doi.org/10.1093/jb/mvag076
+publication: "The Journal of Biochemistry"
+publication_type: article
+peer_reviewed: true
+primary_technology: chemical-probes
+related_technologies: []
+classification_confidence: high
+classification_method: deterministic
+keywords: ["chemical probes", "marine natural products", "macrolides", "protein-protein interaction", "photoaffinity probes", "aplyronine A", "beta-tubulin", "microtubule assembly", "paclitaxel", "cathepsin A", "NEU1", "ligand binding site mapping"]
+source_ids: ["openalex:W7225702806"]
+cited_by_count: 0
+content_status: metadata_only
+abstract_license:
+retraction_status: none_reported
+related_versions: []
+collected_at: 2026-12-06
+last_checked_at: 2026-12-06
+content_verified: false
+identifier_verified: crossref
+---
+
+# From natural products to chemical probes: discovery, design and biological insight
+
+## 1. Araştırmanın özeti
+
+_Özet kaynakta mevcut; yeniden yayım lisansı doğrulanamadığından depoya kopyalanmadı. Özet için kaynağa bakın: https://doi.org/10.1093/jb/mvag076_
+
+## 2. Ele aldığı problem
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 3. Kullanılan yöntem
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 4. Temel bulgular
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 5. Teknik katkıları
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 6. Sınırlılıklar
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 7. İlişkili teknolojiler
+
+<!-- AUTO:TECH:BEGIN (otomatik; elle düzenlemeyin) -->
+- **Kanonik konum:** [Kimyasal Problar](../_index.md)
+<!-- AUTO:TECH:END -->
+
+## 8. İlişkili araştırmalar
+
+_Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
+
+## 9. Kaynaklar
+
+- DOI: https://doi.org/10.1093/jb/mvag076
+- OpenAlex: https://openalex.org/W7225702806
+- Metadata kaynakları: openalex:W7225702806 (toplama: 2026-12-06)

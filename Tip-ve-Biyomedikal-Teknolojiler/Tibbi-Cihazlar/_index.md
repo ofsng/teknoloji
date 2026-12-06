@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
 
 - [REPROCESSING OF REUSABLE MEDICAL DEVICES USED IN ROBOTIC SURGERY: SPECIFICITIES, CHALLENGES, RISK MANAGEMENT AND AREAS FOR IMPROVEMENT](Arastirmalar/2026-Soufiane1-REPROCESSING-REUSABLE-MEDICAL-DEVICES.md) — Soufiane1 (2026) · *European Journal Pharmaceutical and Medical Research* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -95,6 +95,8 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Software as a medical device in diagnostic and therapeutic care: trends, opportunities and concerns](Tibbi-Cihaz-Olarak-Yazilim/Arastirmalar/2026-Kumar-Software-medical-device-diagnostic.md) — Kumar vd. (2026) · *Frontiers in Medical Technology* · hakemli
 - [Radiomics in bladder cancer: current clinical applications, translational bottlenecks, and the roadmap to translation](Tibbi-Cihaz-Olarak-Yazilim/Arastirmalar/2026-Liu-Radiomics-bladder-cancer-current.md) — Liu vd. (2026) · *World Journal of Surgical Oncology* · hakemli
 - [REPROCESSING OF REUSABLE MEDICAL DEVICES USED IN ROBOTIC SURGERY: SPECIFICITIES, CHALLENGES, RISK MANAGEMENT AND AREAS FOR IMPROVEMENT](Arastirmalar/2026-Soufiane1-REPROCESSING-REUSABLE-MEDICAL-DEVICES.md) — Soufiane1 (2026) · *European Journal Pharmaceutical and Medical Research* · hakemli
+- [EFFECTIVENESS AND SAFETY OF CEFIDEROCOL IN THE TREATMENT OF ORTHOPEDIC IMPLANT INFECTIONS BY EXTENSIVELY DRUG-RESISTANT GRAM-NEGATIVE BACTERIA](Implante-Edilebilir-Tibbi-Cihazlar/Ortopedik-Implantlar/Arastirmalar/2026-Dimitriou-EFFECTIVENESS-AND-SAFETY-CEFIDEROCOL.md) — Dimitriou vd. (2026) · *Orthopaedic Proceedings* · hakemli
+- [More Habit than Hard Evidence? Rifampin in Orthopedic Implant Infections: A Practical Guide for Clinicians](Implante-Edilebilir-Tibbi-Cihazlar/Ortopedik-Implantlar/Arastirmalar/2026-Mobarakai-More-Habit-than-Hard.md) — Mobarakai vd. (2026) · *Antibiotics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

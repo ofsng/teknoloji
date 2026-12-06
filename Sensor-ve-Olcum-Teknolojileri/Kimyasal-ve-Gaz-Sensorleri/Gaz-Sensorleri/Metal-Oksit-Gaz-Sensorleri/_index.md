@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Influence of the Electronic Structure of Nanostructured Metal Oxides on the Performance of Gas Sensors](Arastirmalar/2026-Anatolevich-Influence-the-Electronic-Structure.md) — Anatolevich vd. (2026) · *International Journal of Molecular Sciences* · hakemli
+- [Cross‐Domain Coupling in Metal Oxide Gas Sensors: Bridging Material, Field, and Computation Toward Cognitive Chemosensation](Arastirmalar/2026-Cao-CrossDomain-Coupling-Metal-Oxide.md) — Cao vd. (2026) · *Advanced Science* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Cross‐Domain Coupling in Metal Oxide Gas Sensors: Bridging Material, Field, and Computation Toward Cognitive Chemosensation](Arastirmalar/2026-Cao-CrossDomain-Coupling-Metal-Oxide.md) — Cao vd. (2026) · *Advanced Science* · hakemli
 - [Influence of the Electronic Structure of Nanostructured Metal Oxides on the Performance of Gas Sensors](Arastirmalar/2026-Anatolevich-Influence-the-Electronic-Structure.md) — Anatolevich vd. (2026) · *International Journal of Molecular Sciences* · hakemli
 <!-- AUTO:RECENT:END -->
 

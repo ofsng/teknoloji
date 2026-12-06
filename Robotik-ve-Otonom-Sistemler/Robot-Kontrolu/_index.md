@@ -79,7 +79,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+
+- [A mini review of adaptive dynamic programming-based reinforcement learning for robot control](Arastirmalar/2026-Ji-mini-review-adaptive-dynamic.md) — Ji vd. (2026) · *Frontiers in Robotics and AI* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A mini review of adaptive dynamic programming-based reinforcement learning for robot control](Arastirmalar/2026-Ji-mini-review-adaptive-dynamic.md) — Ji vd. (2026) · *Frontiers in Robotics and AI* · hakemli
 - [A Unified Whole-Body Control Method for 3D Target Visual Tracking with a Mobile Manipulator](Tum-Govde-Kontrolu/Arastirmalar/2026-Guo-Unified-Whole-Body-Control.md) — Guo vd. (2026) · *Machines* · hakemli
 <!-- AUTO:RECENT:END -->
 

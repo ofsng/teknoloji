@@ -1,52 +1,4 @@
 {
- "2026-11-28": {
-  "archived": 40,
-  "backfill": 0,
-  "by_source": {
-   "openalex": 40
-  },
-  "llm_calls": 0,
-  "llm_usd": 0.0,
-  "per_tech": {
-   "airborne-wind-energy": 1,
-   "automated-machine-learning": 1,
-   "car-t-cell-therapy": 3,
-   "channel-estimation": 1,
-   "cmos-image-sensors": 1,
-   "computed-tomography": 1,
-   "data-deduplication": 1,
-   "distributed-control-systems": 1,
-   "distributed-feedback-lasers": 1,
-   "epigenetics": 1,
-   "fiber-optic-sensors": 1,
-   "food-drying-and-dehydration": 1,
-   "general-circulation-models": 1,
-   "graph-attention-networks": 1,
-   "graph-convolutional-networks": 1,
-   "heuristic-search": 1,
-   "hydrogen-production": 1,
-   "inertial-measurement-units": 1,
-   "light-sources": 1,
-   "magic-state-distillation": 1,
-   "modal-logic": 1,
-   "nonlinear-circuits": 1,
-   "nonlinear-model-predictive-control": 1,
-   "object-oriented-programming": 1,
-   "program-analysis": 1,
-   "reactor-physics": 1,
-   "representation-learning": 1,
-   "rf-energy-harvesting": 2,
-   "rotating-detonation-engines": 1,
-   "seismic-isolation": 1,
-   "semidefinite-programming": 1,
-   "short-time-fourier-transform": 1,
-   "solid-waste-management": 1,
-   "streaming-algorithms": 1,
-   "system-identification": 1,
-   "transcriptomics": 1,
-   "ultrafast-lasers": 1
-  }
- },
  "2026-11-29": {
   "archived": 40,
   "backfill": 0,
@@ -297,6 +249,50 @@
    "stochastic-optimization": 1,
    "structure-based-drug-design": 1,
    "zero-shot-learning": 1
+  }
+ },
+ "2026-12-06": {
+  "archived": 40,
+  "backfill": 0,
+  "by_source": {
+   "openalex": 40
+  },
+  "llm_calls": 0,
+  "llm_usd": 0.0,
+  "per_tech": {
+   "biomarker-discovery": 1,
+   "chemical-probes": 1,
+   "data-mining": 1,
+   "enzyme-engineering": 1,
+   "epigenome-editing": 1,
+   "fault-detection-and-diagnosis": 1,
+   "finite-automata": 1,
+   "fixed-wing-aircraft": 1,
+   "functional-genomics": 1,
+   "genome-wide-association-studies": 2,
+   "lean-manufacturing": 1,
+   "machine-learning": 1,
+   "machine-tools": 1,
+   "metal-oxide-gas-sensors": 1,
+   "metric-learning": 1,
+   "mineral-exploration": 1,
+   "mobile-ad-hoc-networks": 1,
+   "molecular-docking": 2,
+   "morphological-analysis": 1,
+   "multi-walled-carbon-nanotubes": 1,
+   "non-destructive-testing": 1,
+   "orthopedic-implants": 2,
+   "permanent-magnet-synchronous-machines": 1,
+   "population-genetics": 1,
+   "power-distribution": 2,
+   "qubit-technologies": 1,
+   "robot-control": 1,
+   "single-walled-carbon-nanotubes": 2,
+   "space-division-multiplexing": 1,
+   "stereotactic-radiosurgery": 2,
+   "synthetic-biology": 1,
+   "tactile-sensing": 1,
+   "vehicle-dynamics": 2
   }
  }
 }

@@ -26,6 +26,7 @@ collected_at: 2026-11-14
 last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: arxiv
+retraction_checked: 2026-12-06
 ---
 
 # Cooper quartets and fractional vortices in frustrated Josephson junction dice arrays

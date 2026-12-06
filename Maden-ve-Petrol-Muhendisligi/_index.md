@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Screening study of CO2-based hybrid chemical enhanced oil recovery methods for Iranian petroleum reservoirs](Petrol-Muhendisligi/Rezervuar-Muhendisligi/Gelistirilmis-Petrol-Kurtarimi/Arastirmalar/2026-Ghorbanpour-Screening-study-CO2-based.md) — Ghorbanpour vd. (2026) · *Journal of Petroleum Exploration and Production Technology* · hakemli
+- [Emerging downhole sensing technologies for mineral exploration](Maden-Arama/Arastirmalar/2026-Senjoba-Emerging-downhole-sensing-technologies.md) — Senjoba vd. (2026) · *Discover Minerals.* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

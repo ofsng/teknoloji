@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **17**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **22**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -98,12 +98,12 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [CRISPR-Cas Systems in Modern Biotechnology: Molecular Mechanisms, Genome Engineering Applications, and Clinical Perspectives in Personalized Medicine](Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Hadian-CRISPR-Cas-Systems-Modern.md) — Hadian (2026) · *High Yield Medical Reviews* · hakemli
 - [Multiplexed detection technology based on the CRISPR-Cas system: current status, strategies, and challenges](Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Wang-Multiplexed-detection-technology-based.md) — Wang vd. (2026) · *Analytical Methods* · hakemli
+- [Genome-wide association study of chronic kidney disease in stroke survivors with type 2 diabetes](Insan-Genetigi/Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Wu-Genome-wide-association-study.md) — Wu vd. (2026) · *Renal Failure* · hakemli
 - [Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder](Fonksiyonel-Genomik/Transkriptomik/Arastirmalar/2026-Kim-Generating-scRNA-seq-data.md) — Kim vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 2
 - [NanoHIV-DR: a Nextflow workflow for consensus and read level HIV-1 drug resistance profiling from Oxford Nanopore sequencing](DNA-Dizileme/Uzun-Okuma-Dizileme/Nanopor-Dizileme/Arastirmalar/2026-Bugembe-NanoHIV-Nextflow-workflow-for.md) — Bugembe vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
+- [Candidate gene discovery for rust resistance through multi-locus genome-wide association study in groundnut](Insan-Genetigi/Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Bhadragiri-Candidate-gene-discovery-for.md) — Bhadragiri vd. (2026) · *Theoretical and Applied Genetics* · hakemli
+- [Protocol for cell-type-specific manipulation of histone acetylation in developing mouse cortex using CRISPR-based epigenome editing](Genom-Muhendisligi/Gen-Duzenleme/Epigenom-Duzenleme/Arastirmalar/2026-Kakani-Protocol-for-cell-type.md) — Kakani vd. (2026) · *STAR Protocols* · hakemli
 - [Dominant resistance alleles accelerate population suppression by CRISPR-based gene drive](Genom-Muhendisligi/Gen-Suruculeri/Arastirmalar/2026-Chen-Dominant-resistance-alleles-accelerate.md) — Chen vd. (2026) · *iScience* · hakemli · atıf: 1
-- [GapCNV: A comprehensive framework for CNV detection in low-input DNA sequencing data](DNA-Dizileme/Tek-Hucre-Dizileme/Arastirmalar/2026-Yu-GapCNV-comprehensive-framework-for.md) — Yu vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 2
-- [Epigenetic Plasticity Linking Drug Resistance and Immune Evasion in Ovarian Cancer: Mechanisms and Therapeutic Opportunities](Epigenetik/Arastirmalar/2026-Kandi-Epigenetic-Plasticity-Linking-Drug.md) — Kandi vd. (2026) · *Cancers* · hakemli
-- [Protocol for CRISPR-Cas9 gene editing of murine neutrophils for in vitro and in vivo mechanistic studies](Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/CRISPR-Cas9/Arastirmalar/2026-Siwicki-Protocol-for-CRISPR-Cas9.md) — Siwicki vd. (2026) · *STAR Protocols* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

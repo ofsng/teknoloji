@@ -720,6 +720,88 @@
   "url": "https://doi.org/10.1103/x55b-1cfv"
  },
  {
+  "added": "2026-12-06",
+  "arxiv": "2510.07732",
+  "candidates": [
+   [
+    "variational-inference",
+    8.04
+   ],
+   [
+    "principal-component-analysis",
+    7.32
+   ],
+   [
+    "monte-carlo-methods",
+    3.7
+   ],
+   [
+    "markov-chains",
+    3.1
+   ],
+   [
+    "normalizing-flows",
+    3.0
+   ],
+   [
+    "analysis",
+    2.38
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1093/jrsssb/qkag150",
+  "keys": [
+   "arxiv:2510.07732",
+   "doi:10.1093/jrsssb/qkag150",
+   "title:rotatedmeanfieldvariationalinferenceanditerativegaussianization|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We propose an iterative Gaussianization method for sampling from unnormalized densities by repeatedly applying mean-field variational inference (MFVI) in rotated coordinate systems. At each iteration, the method selects a rotation, solves an MFVI subproblem in the rotated coordinates, and applies the inverse coordinatewise map to transform the current target closer to the standard Gaussian. The resulting algorithm provides a computationally efficient way to construct flow-like transport maps: it requires only MFVI subproblems, avoids large-scale optimization, and produces transformations that are easy to invert and evaluate. The effectiveness of the procedure depends on selecting informative rotations. We develop an efficient principal component analysis (PCA)-type method that chooses rotations from the leading eigenvectors of a cross-covariance matrix involving the target’s score function. Experiments on Bayesian posterior sampling tasks show that performing MFVI in the proposed PCA-rotated coordinate systems substantially improves over standard MFVI, and that the resulting iterative Gaussianization procedure provides accurate flow-like approximations at lower computational cost than conventional normalizing-flow variational approximations.",
+   "abstract_license": null,
+   "arxiv": "2510.07732",
+   "authors": [
+    "Yifan Chen",
+    "Sifan Liu"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 6,
+   "doi": "10.1093/jrsssb/qkag150",
+   "is_retracted": false,
+   "keywords": [
+    "principal component analysis",
+    "score function",
+    "Bayesian posterior sampling",
+    "normalizing flows",
+    "variational approximation"
+   ],
+   "language": "en",
+   "oa_created": "2025-10-11",
+   "peer_reviewed": true,
+   "publication": "Journal of the Royal Statistical Society Series B (Statistical Methodology)",
+   "publication_type": "article",
+   "published_date": "2026-12-03",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4416398513"
+   ],
+   "title": "Rotated mean-field variational inference and iterative Gaussianization",
+   "topics": [
+    "Markov Chains and Monte Carlo Methods",
+    "Statistics and Probability"
+   ],
+   "updated_date": "2026-12-05",
+   "url": "https://doi.org/10.1093/jrsssb/qkag150"
+  },
+  "score": 8.04,
+  "seen": 1,
+  "suggested": "variational-inference",
+  "title": "Rotated mean-field variational inference and iterative Gaussianization",
+  "url": "https://doi.org/10.1093/jrsssb/qkag150"
+ },
+ {
   "added": "2026-11-23",
   "arxiv": "2409.13642",
   "candidates": [
@@ -799,61 +881,79 @@
   "url": "https://doi.org/10.1145/3871043"
  },
  {
-  "added": "2026-11-05",
-  "arxiv": "2611.04574",
+  "added": "2026-12-06",
+  "arxiv": "2602.06951",
   "candidates": [
    [
-    "implicit-neural-representations",
-    9.55
+    "gravitational-waves",
+    7.1
    ],
    [
-    "quantum-memories",
-    8.3
+    "astronomy-and-astrophysics",
+    3.7
    ]
   ],
   "confidence": "medium",
-  "doi": null,
+  "doi": "10.1103/rzbt-glhr",
   "keys": [
-   "arxiv:2611.04574",
-   "title:spectralquantummemoryforimplicitneuralrepresentations|2026"
+   "arxiv:2602.06951",
+   "doi:10.1103/rzbt-glhr",
+   "title:gravitationalramanscatteringasystematictoolkitfortidaleffectsingeneralrelativity|2026"
   ],
   "reason": "orta güven: kesin konum için inceleme gerekli",
   "record": {
-   "abstract": "Implicit neural representations (INRs) model signals as continuous functions from coordinates to values, but their performance depends strongly on how spectral capacity is allocated. Yet most Quantum INR (QINR) architectures treat spectral components as independent outputs of separate quantum blocks. We introduce the Spectral Quantum Memory Model (SQMM), a memory coupled quantum INR in which sequential hybrid data reuploading layers (bands) communicate through a shared coherent quantum memory register. Each band reads the memory, computes on its own coordinate upload, and writes part of its state back, so later bands can build on the computation of earlier ones. When memory read and write layers are input independent, we prove that the memory state forms an operator valued Fourier series whose support is contained in the Minkowski sum of the initial memory spectrum and the local band spectra. Downstream bands then condition their Fourier coefficients on the spectral content stored by earlier bands, and the memory coupling creates no new primitive frequencies. This theory motivates a spectral memory alignment loss that encourages memory to encode the spectrum expressed by the deployed prefix of the model. Across audio and image reconstruction benchmarks, SQMM improves over compact QINR and INR baselines.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.04574",
+   "abstract": "We present a framework for systematic computations of scattering amplitudes for gravitational Raman scattering—the inelastic scattering of massless fields off compact relativistic objects. We focus on the small-frequency [post-Minkowskian (PM)] regime relevant for the study of tidal effects, which can be mapped onto gravitational wave observables during the inspiraling phase of a merger. We demonstrate that this setup is ideal for systematic studies of tidal effects, in a way that is free from coordinate, gauge, and field redefinition ambiguities. We use a combination of worldline effective field theory, the background field method, and advanced scattering amplitude techniques to derive phase shifts for scattering of spin-0,1,2 fields off generic compact objects at third PM order. We demonstrate that the inclusion of the recoil of the object is crucial for consistency of this calculation. Focusing on a particular case of black holes, we extract the leading static and dynamical Love numbers of the spin-0 field and the static Love number of the spin-1 field in four dimensions by matching our effective field theory amplitudes and calculations in general relativity. We show, fully on shell, that the leading static Love numbers vanish identically, while the dynamical Love numbers are not zero and run logarithmically. The latter resolves the ambiguities of previous off-shell matching calculations. We also extend our results to seven dimensions, where spin-2 Love numbers undergo a renormalization group running at 2PM, which we compute explicitly. In addition, we extract the leading static Love numbers of spin-0 and spin-1 fields in five dimensions, which also run.",
+   "abstract_license": "cc-by",
+   "arxiv": "2602.06951",
    "authors": [
-    "Daniel A. Moroz-Broitman",
-    "Eliya Nachmani"
+    "Mikhail M. Ivanov",
+    "Yue-Zhou Li",
+    "Julio Parra-Martinez",
+    "Zihan Zhou"
    ],
    "categories": [
-    "arXiv:quant-ph",
-    "arXiv:cs.AI",
-    "arXiv:cs.LG"
+    "OpenAlex-field:Physics and Astronomy"
    ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
+   "cited_by_count": 27,
+   "doi": "10.1103/rzbt-glhr",
+   "is_retracted": false,
+   "keywords": [
+    "tidal effects",
+    "post-Minkowskian expansion",
+    "scattering amplitudes",
+    "Love numbers",
+    "black holes",
+    "background field method",
+    "gravitational waves",
+    "spin-0 fields",
+    "spin-1 fields",
+    "spin-2 fields",
+    "renormalization group running",
+    "five-dimensional gravity"
+   ],
    "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-03",
+   "oa_created": "2026-09-25",
+   "peer_reviewed": true,
+   "publication": "Physical Review X",
+   "publication_type": "article",
+   "published_date": "2026-12-03",
    "related_versions": [],
    "source_ids": [
-    "arxiv:2611.04574"
+    "openalex:W7214208562"
    ],
-   "title": "Spectral Quantum Memory for Implicit Neural Representations",
-   "topics": [],
-   "updated_date": "2026-11-03",
-   "url": "https://arxiv.org/abs/2611.04574"
+   "title": "Gravitational Raman Scattering: A Systematic Toolkit for Tidal Effects in General Relativity",
+   "topics": [
+    "Pulsars and Gravitational Waves Research",
+    "Astronomy and Astrophysics"
+   ],
+   "updated_date": "2026-12-05",
+   "url": "https://doi.org/10.1103/rzbt-glhr"
   },
-  "score": 9.55,
-  "seen": 2,
-  "suggested": "implicit-neural-representations",
-  "title": "Spectral Quantum Memory for Implicit Neural Representations",
-  "url": "https://arxiv.org/abs/2611.04574"
+  "score": 7.1,
+  "seen": 1,
+  "suggested": "gravitational-waves",
+  "title": "Gravitational Raman Scattering: A Systematic Toolkit for Tidal Effects in General Relativity",
+  "url": "https://doi.org/10.1103/rzbt-glhr"
  },
  {
   "added": "2026-12-01",
@@ -2113,6 +2213,70 @@
   "suggested": "dark-energy",
   "title": "Testing General Relativity by Reconstructing Dark Energy and the Growth Index with Physics-Informed Neural Networks",
   "url": "https://arxiv.org/abs/2611.19117"
+ },
+ {
+  "added": "2026-12-06",
+  "arxiv": "2612.04385",
+  "candidates": [
+   [
+    "network-science",
+    8.7
+   ],
+   [
+    "reinforcement-learning",
+    7.9
+   ],
+   [
+    "representation-learning",
+    3.5
+   ],
+   [
+    "optimization",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.04385",
+   "title:reinforcementlearningfornetworkscienceacomprehensivesurvey|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Network science provides a fundamental framework for analyzing complex systems of interconnected entities. Many network science problems, including influence maximization, link prediction, resource allocation, and network robustness, involve sequential decision-making, where each action influences subsequent network states and decision-making opportunities. Traditional graph-theoretic and optimization approaches often face challenges related to computational complexity, reliance on strong modeling assumptions, and limited adaptability. Reinforcement Learning (RL) offers a promising alternative by enabling agents to learn adaptive decision-making policies through interactions with graph-structured environments. Recent advances in deep RL and network representation learning have further enhanced the scalability and generalizability of these approaches. This survey provides a comprehensive review of RL-based methods for network science, categorizing them by application and presenting a unified methodological taxonomy based on RL paradigms, network representation learning, and reward design. We further examine their decision-making mechanisms and limitations and discuss open challenges, emerging trends, and future research directions.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.04385",
+   "authors": [
+    "Harshith Kumar Yadav",
+    "Shashi Shekhar Jha",
+    "Akrati Saxena"
+   ],
+   "categories": [
+    "arXiv:cs.SI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-11-29",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.04385"
+   ],
+   "title": "Reinforcement Learning for Network Science: A Comprehensive Survey",
+   "topics": [],
+   "updated_date": "2026-11-29",
+   "url": "https://arxiv.org/abs/2612.04385"
+  },
+  "score": 8.7,
+  "seen": 1,
+  "suggested": "network-science",
+  "title": "Reinforcement Learning for Network Science: A Comprehensive Survey",
+  "url": "https://arxiv.org/abs/2612.04385"
  },
  {
   "added": "2026-11-23",
@@ -3721,76 +3885,89 @@
   "url": "https://doi.org/10.22331/q-2026-11-20-2279"
  },
  {
-  "added": "2026-11-05",
-  "arxiv": "2611.04269",
+  "added": "2026-12-06",
+  "arxiv": "2605.21336",
   "candidates": [
    [
-    "uncertainty-quantification",
-    7.9
+    "condensed-matter-physics",
+    5.9
    ],
    [
-    "machine-learning",
-    7.15
+    "spintronics",
+    4.64
    ],
    [
-    "digital-twins",
-    5.7
+    "magnetism",
+    4.31
    ],
    [
-    "optimization",
-    1.85
+    "representation-theory",
+    3.0
    ],
    [
-    "autonomous-systems",
+    "spintronic-devices",
     1.2
    ]
   ],
   "confidence": "medium",
-  "doi": null,
+  "doi": "10.1103/8ygn-42jm",
   "keys": [
-   "arxiv:2611.04269",
-   "title:integratingmachinelearninganduncertaintyquantificationforrealtimedecisionmakingindigitaltwinsasystemcentricreviewandperspective|2026"
+   "arxiv:2605.21336",
+   "doi:10.1103/8ygn-42jm",
+   "title:symmetryclassificationofhybridandunconstrainedparitymagnets|2026"
   ],
   "reason": "orta güven: kesin konum için inceleme gerekli",
   "record": {
-   "abstract": "Digital Twins are evolving from passive virtual representations into closed-loop systems that continuously synchronize with physical assets and drive real-time decisions. Yet predictive modeling, machine learning (ML), uncertainty quantification (UQ), and decision-making have been studied as separate capabilities, leaving limited understanding of their integration and maintenance during online operation. This narrative review, scoped by the functional requirements of real-time decision-making rather than by Digital Twin terminology alone, examines how such decisions are generated and sustained in engineering Digital Twins. We first examine foundational decision-making architectures and representative engineering applications, followed by methods that address their limitations across the decision loop. We identify optimization-based, policy-based, and knowledge-based approaches as the major pathways from virtual representation to action. Across them, ML plays three roles in decision-making: enabling efficient surrogate modeling, transforming heterogeneous physical feedback into decision-relevant information, and accelerating or directly generating decisions. UQ supports uncertainty-aware decisions and model adaptation, while continual validation, drift detection, and adaptation help maintain reliable operation as the physical system evolves. Together, these findings underscore the need for a shift from a model-centric to a system-centric perspective on Digital Twins, where its performance depends on the interactions with sensing, state estimation, computation, decision-making, and adaptation rather than on their standalone performance. Therefore, future research should shift from isolated algorithm development toward system-level co-design, scalable decision-making, and approaches to design, and data-efficient continual adaptation and validation for AI-enabled autonomous systems.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.04269",
+   "abstract": "Unconventional magnetism has emerged as a transformative frontier in condensed matter physics. Such phases are characterized by substantial non-relativistic spin splitting (NSS) in symmetry-compensated magnets. They have been classified by the parity of their spin textures under momentum inversion, leading to the paradigms of altermagnets (even-parity) and odd-parity magnets. However, the full symmetry landscape remains largely unexplored. In this Letter, we present a systematic classification framework for unconventional magnetism based on the representation theory of the spin textures and the associated parity properties. Within this framework, we predict two previously unidentified classes beyond the established pure-parity categories: hybrid-parity magnets (HPMs) and unconstrained-parity magnets (UPMs), where the spin textures exhibit contrasting parities among their Cartesian components and the parity of the spin textures is ill-defined, respectively. We derive universal symmetry criteria that categorize HPMs into three distinct types. Importantly, by combining the spin splitting characteristics of altermagnets and odd-parity magnets, HPMs can enable the coexistence of the spin current and Edelstein effects. Taking FePO 4 as an example, we perform first-principles calculations to demonstrate this coexistence. Finally, we discuss the potential applications of HPMs in spintronic devices. Our work provides a comprehensive symmetry classification of unconventional magnetism and establishes HPMs as a promising platform for multi-functional spintronics.",
+   "abstract_license": null,
+   "arxiv": "2605.21336",
    "authors": [
-    "Yi-Ping Chen",
-    "Ying-Kuan Tsai",
-    "Seul Lee",
-    "Vispi Karkaria",
-    "Dex Doksoo Lee",
-    "Wei Chen"
+    "Xun-Jiang Luo",
+    "Dan Li",
+    "Rui-Chun Xiao",
+    "Ding-Fu Shao",
+    "Lei Li",
+    "Mingliang Tian",
+    "Yugui Yao"
    ],
    "categories": [
-    "arXiv:stat.AP",
-    "arXiv:cs.LG"
+    "OpenAlex-field:Physics and Astronomy"
    ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
+   "cited_by_count": 14,
+   "doi": "10.1103/8ygn-42jm",
+   "is_retracted": false,
+   "keywords": [
+    "unconventional magnetism",
+    "altermagnets",
+    "representation theory",
+    "Edelstein effect",
+    "spin current",
+    "iron phosphate",
+    "spintronics"
+   ],
    "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-03",
+   "oa_created": "2026-05-22",
+   "peer_reviewed": true,
+   "publication": "Physical Review Letters",
+   "publication_type": "article",
+   "published_date": "2026-12-03",
    "related_versions": [],
    "source_ids": [
-    "arxiv:2611.04269"
+    "openalex:W7161975037"
    ],
-   "title": "Integrating Machine Learning and Uncertainty Quantification for Real-Time Decision-Making in Digital Twins: A System-Centric Review and Perspective",
-   "topics": [],
-   "updated_date": "2026-11-03",
-   "url": "https://arxiv.org/abs/2611.04269"
+   "title": "Symmetry classification of hybrid- and unconstrained-parity magnets",
+   "topics": [
+    "Magnetic properties of thin films",
+    "Condensed Matter Physics"
+   ],
+   "updated_date": "2026-12-05",
+   "url": "https://doi.org/10.1103/8ygn-42jm"
   },
-  "score": 7.9,
-  "seen": 2,
-  "suggested": "uncertainty-quantification",
-  "title": "Integrating Machine Learning and Uncertainty Quantification for Real-Time Decision-Making in Digital Twins: A System-Centric Review and Perspective",
-  "url": "https://arxiv.org/abs/2611.04269"
+  "score": 5.9,
+  "seen": 1,
+  "suggested": "condensed-matter-physics",
+  "title": "Symmetry classification of hybrid- and unconstrained-parity magnets",
+  "url": "https://doi.org/10.1103/8ygn-42jm"
  },
  {
   "added": "2026-11-07",
@@ -4151,6 +4328,83 @@
   "suggested": "mixture-of-experts",
   "title": "MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models",
   "url": "https://arxiv.org/abs/2611.25336"
+ },
+ {
+  "added": "2026-12-06",
+  "arxiv": "2506.00755",
+  "candidates": [
+   [
+    "quantum-simulation",
+    5.9
+   ],
+   [
+    "particle-physics",
+    3.48
+   ],
+   [
+    "quantum-chromodynamics",
+    3.28
+   ],
+   [
+    "analysis",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/n76k-49bv",
+  "keys": [
+   "arxiv:2506.00755",
+   "doi:10.1103/n76k-49bv",
+   "title:kogutsusskindhamiltonianfromtheorbifoldlatticeatfinitelatticespacing|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We demonstrate that the orbifold lattice Hamiltonian – an approach known for its efficiency in simulating SU( N ) Yang-Mills theory and QCD on digital quantum computers – can reproduce the Kogut-Susskind Hamiltonian in a controlled limit. We show that it emerges naturally as the infinite scalar mass limit of the orbifold lattice formulation, even at finite lattice spacing. Our analysis provides both a general analytical framework applicable to SU( N ) gauge theories in arbitrary dimensions and specific numerical evidence for ( 2 + 1 ) -dimensional SU( N ) Yang-Mills theories ( N = 2 , 3 ). Using Euclidean path integral methods, we quantify the approach to this limit by comparing the standard Wilson action with the orbifold lattice action, matching lattice parameters, and systematically extrapolating results as the bare scalar mass approaches infinity. Because the orbifold lattice and the Kogut-Susskind formulation share the same continuum limit, this limit does not have to be taken in practice: it is an option rather than a requirement. Should one wish to take it – for instance to reproduce Kogut-Susskind results at finite lattice spacing, including their lattice artifacts – we find that a bare scalar mass of order of the inverse lattice spacing already suffices, so that no energy scale beyond the cutoff is introduced. The orbifold lattice Hamiltonian admits quantum simulation protocols whose gate cost per Trotter step, and whose classical compilation cost, grow only polynomially with the number of qubits Q assigned to each bosonic degree of freedom – exponentially better in Q than protocols whose cost grows as a power of the truncation level Λ = 2 Q – for any gauge group and any spatial dimension. The equivalence established here allows this property to be inherited by the Kogut-Susskind Hamiltonian. We emphasize that the present work establishes the equivalence using classical Euclidean Monte Carlo; the speedup itself is a property of the quantum simulation of the orbifold Hamiltonian established in earlier work.",
+   "abstract_license": null,
+   "arxiv": "2506.00755",
+   "authors": [
+    "Georg Bergner",
+    "Masanori Hanada",
+    "Emanuele Mendicelli"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 10,
+   "doi": "10.1103/n76k-49bv",
+   "is_retracted": false,
+   "keywords": [
+    "Kogut-Susskind Hamiltonian",
+    "SU(N) Yang-Mills theory",
+    "quantum simulation of gauge theories",
+    "finite lattice spacing",
+    "Wilson action",
+    "Euclidean path integral",
+    "lattice artifacts"
+   ],
+   "language": "en",
+   "oa_created": "2025-10-10",
+   "peer_reviewed": true,
+   "publication": "Physical review. D/Physical review. D.",
+   "publication_type": "article",
+   "published_date": "2026-12-03",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4414892181"
+   ],
+   "title": "Kogut-Susskind Hamiltonian from the orbifold lattice at finite lattice spacing",
+   "topics": [
+    "Quantum Chromodynamics and Particle Interactions",
+    "Nuclear and High Energy Physics"
+   ],
+   "updated_date": "2026-12-05",
+   "url": "https://doi.org/10.1103/n76k-49bv"
+  },
+  "score": 5.9,
+  "seen": 1,
+  "suggested": "quantum-simulation",
+  "title": "Kogut-Susskind Hamiltonian from the orbifold lattice at finite lattice spacing",
+  "url": "https://doi.org/10.1103/n76k-49bv"
  },
  {
   "added": "2026-11-08",
@@ -4927,6 +5181,92 @@
   "suggested": "image-restoration",
   "title": "What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration",
   "url": "https://arxiv.org/abs/2611.33636"
+ },
+ {
+  "added": "2026-12-06",
+  "arxiv": "2509.01579",
+  "candidates": [
+   [
+    "transmon-qubits",
+    5.5
+   ],
+   [
+    "quantum-electrodynamics",
+    5.5
+   ],
+   [
+    "molecular-physics",
+    3.1
+   ],
+   [
+    "spectroscopy",
+    0.52
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1038/s41567-026-03481-3",
+  "keys": [
+   "arxiv:2509.01579",
+   "doi:10.1038/s41567-026-03481-3",
+   "title:superstrongdynamicsanddirectionalemissionofagiantatominastructuredbath|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Quantum emitters coupled to waveguides with nonlinear dispersion show rich quantum dynamics and offer a platform for implementing non-trivial and non-Markovian quantum models. Recent advances in engineered photonic environments enable discrete-site waveguides with tailored dispersion; however, most waveguide quantum electrodynamics implementations remain limited to single-point qubit–waveguide coupling. Here we realize a giant atom in a structured photonic environment by coupling a transmon qubit to a high-impedance coupled cavity array at multiple lattice sites. This multisite coupling produces interference between coupling points and redistributes qubit–mode coupling strengths across the array spectrum. Together with the large coupling scale provided by high-impedance resonators, this redistribution enables access to the superstrong-coupling crossover for a subset of modes. Spectroscopy and time-domain measurements reveal strongly hybridized eigenmodes with reduced qubit participation at maximum hybridization, and deviations from single-mode Jaynes–Cummings dynamics marked by mode–mode interactions, in agreement with theory. Moreover, breaking spatial inversion symmetry of the emitter–bath coupling yields dressed eigenmodes whose photonic component is preferentially confined to either side of the qubit. We exploit this asymmetry to implement and characterize a directional single-photon emission protocol. These results demonstrate the precise control of multimode light–matter interaction in a structured photonic environment.",
+   "abstract_license": "cc-by",
+   "arxiv": "2509.01579",
+   "authors": [
+    "Vincent Jouanny",
+    "Léo Peyruchat",
+    "Marco Scigliuzzo",
+    "Alberto Mercurio",
+    "Enrico Di Benedetto",
+    "Daniele De Bernardis",
+    "Davide Sbroggiò",
+    "Simone Frasca",
+    "Vincenzo Savona",
+    "Francesco Ciccarello",
+    "Pasquale Scarlino"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 15,
+   "doi": "10.1038/s41567-026-03481-3",
+   "is_retracted": false,
+   "keywords": [
+    "waveguide quantum electrodynamics",
+    "giant atoms",
+    "transmon qubits",
+    "coupled cavity arrays",
+    "nonlinear dispersion",
+    "non-Markovian dynamics",
+    "inversion symmetry breaking",
+    "Jaynes-Cummings model"
+   ],
+   "language": "en",
+   "oa_created": "2025-10-10",
+   "peer_reviewed": true,
+   "publication": "Nature Physics",
+   "publication_type": "article",
+   "published_date": "2026-12-03",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7079703453"
+   ],
+   "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+   "topics": [
+    "Strong Light-Matter Interactions",
+    "Atomic and Molecular Physics, and Optics"
+   ],
+   "updated_date": "2026-12-05",
+   "url": "https://doi.org/10.1038/s41567-026-03481-3"
+  },
+  "score": 5.5,
+  "seen": 1,
+  "suggested": "transmon-qubits",
+  "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+  "url": "https://doi.org/10.1038/s41567-026-03481-3"
  },
  {
   "added": "2026-11-14",
@@ -9034,6 +9374,74 @@
   "url": "https://arxiv.org/abs/2612.04771"
  },
  {
+  "added": "2026-12-06",
+  "arxiv": "2606.05287",
+  "candidates": [
+   [
+    "string-theory",
+    4.69
+   ],
+   [
+    "particle-physics",
+    3.48
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1007/jhep12(2026)028",
+  "keys": [
+   "arxiv:2606.05287",
+   "doi:10.1007/jhep12(2026)028",
+   "title:stringdualitiesandwedgesingularities|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We study strings propagating in backgrounds with a wedge singularity, namely those whose internal sector describes a wedge sum of closed manifolds. We focus on the wedge sum of two circles, which was recently argued to provide a quantum geometry for an M-theoretic description of type 0 strings, along with a much wider non-supersymmetric duality web stemming from quotients thereof. In the context of this proposal, we investigate whether the worldsheet features of type IIA strings, together with strong-coupling ingredients, can consistently reproduce the expectation of a weakly coupled type 0A frame. To this end, we combine worldsheet effects due to the wedge singularity with the emergence proposal applied to D0-branes probing it. We find that the resulting potential reproduces the correct tree-level mass of the tachyon in a specific scaling limit. We also discuss the possibility of kinematic obstructions to our worldsheet approach using the framework of topological modular forms, and comment on some puzzles and open questions.",
+   "abstract_license": "cc-by",
+   "arxiv": "2606.05287",
+   "authors": [
+    "Ivano Basile",
+    "Dieter Lüst"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 9,
+   "doi": "10.1007/jhep12(2026)028",
+   "is_retracted": false,
+   "keywords": [
+    "string duality",
+    "M-theory",
+    "type IIA string theory",
+    "D0-branes",
+    "emergent geometry",
+    "topological modular forms",
+    "strong coupling limit"
+   ],
+   "language": "en",
+   "oa_created": "2026-06-06",
+   "peer_reviewed": true,
+   "publication": "Journal of High Energy Physics",
+   "publication_type": "article",
+   "published_date": "2026-12-03",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7163710740"
+   ],
+   "title": "String dualities and wedge singularities",
+   "topics": [
+    "Black Holes and Theoretical Physics",
+    "Nuclear and High Energy Physics"
+   ],
+   "updated_date": "2026-12-05",
+   "url": "https://doi.org/10.1007/jhep12(2026)028"
+  },
+  "score": 4.69,
+  "seen": 1,
+  "suggested": "string-theory",
+  "title": "String dualities and wedge singularities",
+  "url": "https://doi.org/10.1007/jhep12(2026)028"
+ },
+ {
   "added": "2026-11-22",
   "arxiv": "2604.26541",
   "candidates": [
@@ -10113,6 +10521,87 @@
   "url": "https://arxiv.org/abs/2611.11768"
  },
  {
+  "added": "2026-12-06",
+  "arxiv": "2406.17486",
+  "candidates": [
+   [
+    "bootstrap",
+    4.65
+   ],
+   [
+    "stochastic-processes",
+    3.1
+   ],
+   [
+    "mathematical-physics",
+    3.1
+   ],
+   [
+    "analysis",
+    2.02
+   ],
+   [
+    "statistical-mechanics",
+    1.2
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1017/s0963548326100601",
+  "keys": [
+   "arxiv:2406.17486",
+   "doi:10.1017/s0963548326100601",
+   "title:universalbehaviourofmajoritybootstrappercolationonhighdimensionalgeometricgraphs|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Majority bootstrap percolation is a monotone cellular automaton that can be thought of as a model of infection spreading in networks. Starting with an initially infected set, new vertices become infected once at least half of their neighbours are infected. The average case behaviour of this process was studied on the n n $n$ -dimensional hypercube by Balogh, Bollobás, and Morris, who showed that there is a phase transition as the typical density of the initially infected set increases: For small enough densities, the spread of infection is typically local, whereas for large enough densities typically the whole graph eventually becomes infected. Perhaps surprisingly, they showed that the critical window in which this phase transition occurs does not contain p equals 1 divided by 2 p = 1 / 2 $p=1/2$, and they gave bounds on its width on a finer scale. In this paper, we consider the majority bootstrap percolation process on a class of high-dimensional geometric graphs, which includes many of the graph families on which percolation processes are typically considered, such as grids, tori, and Hamming graphs, as well as other well-studied families of graphs such as (bipartite) Kneser graphs, including the odd graph and the middle layer graph. We show similar quantitative behaviour in terms of the location and width of the critical window for the majority bootstrap percolation process on this class of graphs.",
+   "abstract_license": "cc-by",
+   "arxiv": "2406.17486",
+   "authors": [
+    "Maurício Collares",
+    "Anna Geisler",
+    "Joshua Erde",
+    "Mihyun Kang"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 7,
+   "doi": "10.1017/s0963548326100601",
+   "is_retracted": false,
+   "keywords": [
+    "critical window",
+    "phase transitions",
+    "Kneser graphs",
+    "odd graphs",
+    "Hamming graphs",
+    "average-case analysis"
+   ],
+   "language": "en",
+   "oa_created": "2024-06-27",
+   "peer_reviewed": true,
+   "publication": "Combinatorics Probability Computing",
+   "publication_type": "article",
+   "published_date": "2026-12-03",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4400065021"
+   ],
+   "title": "Universal behaviour of majority bootstrap percolation on high-dimensional geometric graphs",
+   "topics": [
+    "Stochastic processes and statistical mechanics",
+    "Mathematical Physics"
+   ],
+   "updated_date": "2026-12-05",
+   "url": "https://doi.org/10.1017/s0963548326100601"
+  },
+  "score": 4.65,
+  "seen": 1,
+  "suggested": "bootstrap",
+  "title": "Universal behaviour of majority bootstrap percolation on high-dimensional geometric graphs",
+  "url": "https://doi.org/10.1017/s0963548326100601"
+ },
+ {
   "added": "2026-11-22",
   "arxiv": "2605.14233",
   "candidates": [
@@ -10382,6 +10871,126 @@
   "suggested": "state-space-models",
   "title": "FM-Mamba: An Efficient Native 2D Selective State Space Model with Stability-Aware Discretization",
   "url": "https://arxiv.org/abs/2611.22061"
+ },
+ {
+  "added": "2026-12-06",
+  "arxiv": "2603.20362",
+  "candidates": [
+   [
+    "astronomy-and-astrophysics",
+    3.7
+   ],
+   [
+    "spectroscopy",
+    0.66
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1093/mnras/stag2336",
+  "keys": [
+   "arxiv:2603.20362",
+   "doi:10.1093/mnras/stag2336",
+   "title:thesearchforpopulationiiiconfirmationofaheiiemitterwithnometallinesatz106|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We report the confirmation of a HeIIλ1640 emitter located at 3 pkpc from the galaxy GN-z11, at z=10.6. The detection, based on JWST NIRSpec-IFU high-resolution spectroscopy, confirms a previous claim based on medium-resolution spectroscopy. The HeIIλ1640 identification is further supported by the independent detection of Hγ obtained by Übler et al. (2026) at the same location. The HeII emission is spectrally resolved in two components separated by 120 km/s. The equivalent width of the HeII emission is extremely high (>20Å). No metal lines are detected. We argue that Population III stars are the most plausible explanation for the observed He II emission, with no satisfactory alternative from other classes of sources or mechanisms.",
+   "abstract_license": "cc-by",
+   "arxiv": "2603.20362",
+   "authors": [
+    "R. Maiolino",
+    "Hannah Übler",
+    "Michele Perna",
+    "J. Witstok",
+    "Gareth C. Jones",
+    "Pablo G. Perez-Gonzalez",
+    "Kimihiko Nakajima",
+    "Elka Rusta",
+    "Stefania Salvadori",
+    "Sandro Tacchella",
+    "Piero Madau",
+    "James Trussler",
+    "Francesco D'Eugenio",
+    "Xihan Ji",
+    "Jan Scholtz",
+    "Stefano Carniani",
+    "Yuki Isobe",
+    "Harley Katz",
+    "Santiago Arribas",
+    "William M. Baker",
+    "Torsten Böker",
+    "Volker Bromm",
+    "Andrew J. Bunker",
+    "S. Charlot",
+    "Jacopo Chevallard",
+    "G. Cresci",
+    "Mirko Curti",
+    "Emma Curtis-Lake",
+    "Daniel Eisenstein",
+    "Eiichi Egami",
+    "Andrea Ferrara",
+    "Luca Graziani",
+    "Kevin Hainline",
+    "Jakob M. Helton",
+    "Lucy R. Ivey",
+    "Bridgette Johnson",
+    "Ignas Juodžbalis",
+    "M. Koller",
+    "Nimisha Kumari",
+    "Nicolas Laporte",
+    "Mingyu Li",
+    "Alessandro Marconi",
+    "Giovanni Mazzolari",
+    "Eleonora Parlanti",
+    "Robert G. Pascalau",
+    "L. Pentericci",
+    "Pierluigi Rinaldi",
+    "Brant E. Robertson",
+    "Bruno Rodráguez Del Pino",
+    "Raffaella Schneider",
+    "Alessandra Venditti",
+    "Giacomo Venturi",
+    "Christopher N. A. Willmer",
+    "Callum Witten",
+    "Sandra Zamora"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 40,
+   "doi": "10.1093/mnras/stag2336",
+   "is_retracted": false,
+   "keywords": [
+    "Population III stars",
+    "He II 1640 emission",
+    "GN-z11",
+    "high-redshift galaxies",
+    "equivalent widths",
+    "high-redshift intergalactic medium"
+   ],
+   "language": "en",
+   "oa_created": "2026-03-25",
+   "peer_reviewed": true,
+   "publication": "Monthly Notices of the Royal Astronomical Society",
+   "publication_type": "article",
+   "published_date": "2026-12-03",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7140178528"
+   ],
+   "title": "The search for Population III: Confirmation of a HeII emitter with no metal lines at z=10.6",
+   "topics": [
+    "Galaxies: Formation, Evolution, Phenomena",
+    "Astronomy and Astrophysics"
+   ],
+   "updated_date": "2026-12-05",
+   "url": "https://doi.org/10.1093/mnras/stag2336"
+  },
+  "score": 3.7,
+  "seen": 1,
+  "suggested": "astronomy-and-astrophysics",
+  "title": "The search for Population III: Confirmation of a HeII emitter with no metal lines at z=10.6",
+  "url": "https://doi.org/10.1093/mnras/stag2336"
  },
  {
   "added": "2026-11-14",
@@ -11085,600 +11694,5 @@
   "suggested": "dark-energy",
   "title": "Clustering redshift distribution calibration of weak lensing surveys using the DESI-DR1 spectroscopic dataset",
   "url": "https://doi.org/10.33232/001c.173639"
- },
- {
-  "added": "2026-11-30",
-  "arxiv": "2607.22692",
-  "candidates": [
-   [
-    "large-language-models",
-    4.61
-   ],
-   [
-    "generative-models",
-    3.72
-   ],
-   [
-    "health-informatics",
-    3.1
-   ],
-   [
-    "artificial-intelligence",
-    1.2
-   ],
-   [
-    "decoder-only-transformers",
-    0.93
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1038/s41746-026-03510-8",
-  "keys": [
-   "arxiv:2607.22692",
-   "doi:10.1038/s41746-026-03510-8",
-   "title:riskgovernanceforgenerativeaimentalhealthsupportamultiturnsafetyarchitecture|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Large language models (LLMs) are increasingly used for mental health support despite lacking mechanisms to safely govern evolving risk. Existing safety approaches primarily detect risk but rarely shape how models respond as conversational risk unfolds. We developed a portable, model-external safety governance architecture that combines contextual risk detection, reasoning-based verification, and protocol-guided response generation for multi-turn mental health interactions. Using synthetic conversations grounded in real-world mental health narratives, the architecture’s performance was assessed with GPT-5-chat and Qwen3.5-27B, increasing clinician-preferred escalation responses by 25.6–59.2 pp, while achieving high risk detection performance (specificity: 0.85 (95%CI: 0.78;0.91), sensitivity: 0.92 (95%CI: 0.89;0.95)). Performance remained stable across conversation length and across models (proprietary and open-source), with preliminary evidence showing that rapport and connection were preserved. These findings demonstrate that clinically-grounded governance can extend beyond risk detection to improve how LLMs manage evolving mental health risk, providing a framework for scalable safety governance.",
-   "abstract_license": "cc-by-nc-nd",
-   "arxiv": "2607.22692",
-   "authors": [
-    "Anabela C. Areias",
-    "Catarina Botelho",
-    "António Farinhas",
-    "Areti Vassilopoulos",
-    "Dora Janela",
-    "Xin Tong",
-    "Nuno M. Guerreiro",
-    "Maya D'Eon",
-    "Fabíola M.T.A. Costa",
-    "Ricardo Rei"
-   ],
-   "categories": [
-    "OpenAlex-field:Medicine"
-   ],
-   "cited_by_count": 4,
-   "doi": "10.1038/s41746-026-03510-8",
-   "is_retracted": false,
-   "keywords": [
-    "large language models",
-    "risk governance",
-    "multi-turn dialogue",
-    "risk detection",
-    "clinical escalation",
-    "clinician preferences"
-   ],
-   "language": "en",
-   "oa_created": "2026-07-18",
-   "peer_reviewed": true,
-   "publication": "npj Digital Medicine",
-   "publication_type": "article",
-   "published_date": "2026-11-27",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7169629031"
-   ],
-   "title": "Risk governance for generative AI mental health support: a multi-turn safety architecture",
-   "topics": [
-    "Artificial Intelligence in Healthcare and Education",
-    "Health Informatics"
-   ],
-   "updated_date": "2026-11-30",
-   "url": "https://doi.org/10.1038/s41746-026-03510-8"
-  },
-  "score": 4.61,
-  "seen": 1,
-  "suggested": "large-language-models",
-  "title": "Risk governance for generative AI mental health support: a multi-turn safety architecture",
-  "url": "https://doi.org/10.1038/s41746-026-03510-8"
- },
- {
-  "added": "2026-11-06",
-  "arxiv": "2611.06190",
-  "candidates": [
-   [
-    "machine-learning",
-    4.8
-   ],
-   [
-    "spectroscopy",
-    0.66
-   ],
-   [
-    "analysis",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.06190",
-   "doi:10.1051/0004-6361/202660860",
-   "title:evolutionarymapoftheuniverseemuselectionofactivegalacticnucleiandstarformationemissionwithmachinelearningtechniques|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Sources detected by recent large-area radio surveys require robust classification and characterisation. The Evolutionary Map of the Universe (EMU) is a prime example of machine-learning (ML) techniques efficiently enriching existing catalogues with classifications and derived physical properties that would be impractical to obtain from spectroscopy or colour selection alone. We aim to build a labelled sample of sources in the EMU pilot survey (EMU-PS, at qty 944 , with rms ∼ over qty 30 270 in the southern sky) classified as being dominated by active galactic nuclei (AGNs) or non-AGN processes including star-formation. We will then use this sample to examine radio properties and redshift-dependent trends. We applied a pre-trained multi-stage ML pipeline to optical-to-infrared photometry of EMU-PS sources to derive classifications and photometric redshifts, which we used to compute additional radio properties, including luminosities. We increase the known number of AGNs and non-AGNs in the EMU-PS by more than a factor of ) up to z ∼ , and by nearly a factor of ) for z łesssim , respectively. In extrapolating these numbers for the full EMU survey, we expect to recover more than ) spectral indices. (recall 96 5 (recall 94 1 million AGN candidates. A non-negligible low-redshift subsample of selected non-AGNs shows radio luminosities in excess of those expected from star formation alone, revealing detachment between photometric and radio classification. Radio-derived properties show expected trends for luminosities and a lack of evolution for in-band (qtyrange range-units=single, range-phrase= -- 800 1088 The ML-based pipeline provides a scalable way to produce large catalogues for the ongoing EMU survey and future Square Kilometre Array observations and reveals that multi-wavelength analysis can uncover radio populations and trends often missed by colour cuts or spectroscopy alone.",
-   "abstract_license": "cc-by",
-   "arxiv": "2611.06190",
-   "authors": [
-    "R. Carvajal",
-    "I. Matute",
-    "J. Afonso",
-    "H. Messias",
-    "M. J. I. Brown",
-    "Duncan Farrah",
-    "A. M. Hopkins",
-    "J. Th. van Loon",
-    "Kieran Luken",
-    "Clara M Pennock",
-    "J. Prathap",
-    "S. S. Shabala",
-    "DA Leahy",
-    "S. F. Rahman",
-    "K. A. Pimbblet",
-    "T. Zafar"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy",
-    "arXiv:astro-ph.GA"
-   ],
-   "cited_by_count": 0,
-   "doi": "10.1051/0004-6361/202660860",
-   "is_retracted": false,
-   "keywords": [
-    "active galactic nuclei",
-    "star formation",
-    "radio sources",
-    "source classification",
-    "photometric redshifts",
-    "radio luminosity",
-    "spectral index",
-    "multiwavelength photometry",
-    "radio surveys",
-    "AGN evolution"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-05",
-   "peer_reviewed": true,
-   "publication": "Astronomy and Astrophysics",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [
-    {
-     "arxiv": "2611.06190",
-     "relation": "preprint",
-     "source": "merge"
-    }
-   ],
-   "source_ids": [
-    "openalex:W7225267336",
-    "arxiv:2611.06190"
-   ],
-   "title": "Evolutionary Map of the Universe (EMU): Selection of active galactic nuclei and star-formation emission with machine-learning techniques",
-   "topics": [
-    "Galaxies: Formation, Evolution, Phenomena",
-    "Astronomy and Astrophysics"
-   ],
-   "updated_date": "2026-11-06",
-   "url": "https://doi.org/10.1051/0004-6361/202660860"
-  },
-  "score": 4.8,
-  "seen": 3,
-  "suggested": "machine-learning",
-  "title": "Evolutionary Map of the Universe (EMU): Selection of active galactic nuclei and star-formation emission with machine-learning techniques",
-  "url": "https://arxiv.org/abs/2611.06190"
- },
- {
-  "added": "2026-11-08",
-  "arxiv": null,
-  "candidates": [
-   [
-    "heat-transfer",
-    5.1
-   ],
-   [
-    "thermal-radiation",
-    3.84
-   ],
-   [
-    "convection",
-    2.83
-   ],
-   [
-    "finite-element-method",
-    1.79
-   ],
-   [
-    "optimization",
-    0.39
-   ],
-   [
-    "analysis",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.69644/ivk-2026-02-0227",
-  "keys": [
-   "doi:10.69644/ivk-2026-02-0227",
-   "title:enhancingeffectivethermalcharacteristicsofnanofluidflowinvestigatingtheimpactoverashrinkingsheetbyresponsesurfacemethodology|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "The objective of this study to propose a methodology to examine nanofluids flow enhanced thermal conductivity and heat transfer behaviour. The study aims to depict the optimised parameter values at which enhanced thermal conductivity of nanofluids results in more efficient cooling. To achieve this, mixed convection nanofluid (Cu-water) flow over a shrinking sheet under radiative effects is investigated numerically using finite element method (FEM). The analysis incorporates key parameters such as the suction, thermal conductivity, radiation and mixed convection which govern the flow and heat transfer characteristics. The numerical investigation depicts that suction is the most dominant factor which helps to reduce the boundary layer thickness and enhance heat transfer. Radiative effects lead to a thicker thermal boundary layer that consequently reduces the heat transfer rate. The mixed convection parameter also contributes to higher heat transfer rate, simultaneously increasing the skin friction. Corresponding diagrams are plotted to illustrate the outcomes. Results show that the nanofluid model developed in this work exhibits higher Nusselt number as compared to the base microfluid model, confirming improved heat transfer. Also, results obtained statistically by Response Surface Methodology (RSM) using MATLAB® are investigated for optimised value of parameters. The results from the RSM model show a strong positive correlation with our numerical FEM results. The RSM-ANOVA optimisation reveals a strong correlation, giving accuracy of 0.975, highlighting the roles of suction and radiative heat transfer in determining thermal behaviour. This study provides insights for effective thermal management in thin-film manufacturing processes.",
-   "abstract_license": "cc-by-nc-nd",
-   "arxiv": null,
-   "authors": [
-    "Gunjan Sharma",
-    "Madhu Gupta",
-    "Ajay Sharma",
-    "Diksha Gupta"
-   ],
-   "categories": [
-    "OpenAlex-field:Chemical Engineering"
-   ],
-   "cited_by_count": 0,
-   "doi": "10.69644/ivk-2026-02-0227",
-   "is_retracted": false,
-   "keywords": [
-    "nanofluid flow",
-    "shrinking sheet",
-    "copper-water nanofluid",
-    "thermal radiation",
-    "suction",
-    "mixed convection",
-    "heat transfer enhancement",
-    "thermal conductivity",
-    "Nusselt number",
-    "skin friction",
-    "boundary layer thickness",
-    "parameter optimization",
-    "response surface methodology",
-    "thin film fabrication"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-06",
-   "peer_reviewed": true,
-   "publication": "Integritet i vek konstrukcija",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225347593"
-   ],
-   "title": "Enhancing effective thermal characteristics of nanofluid flow: investigating the impact over a shrinking sheet by response surface methodology",
-   "topics": [
-    "Nanofluid Flow and Heat Transfer",
-    "Fluid Flow and Transfer Processes"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.69644/ivk-2026-02-0227"
-  },
-  "score": 5.1,
-  "seen": 2,
-  "suggested": "heat-transfer",
-  "title": "Enhancing effective thermal characteristics of nanofluid flow: investigating the impact over a shrinking sheet by response surface methodology",
-  "url": "https://doi.org/10.69644/ivk-2026-02-0227"
- },
- {
-  "added": "2026-11-13",
-  "arxiv": "2611.14880",
-  "candidates": [
-   [
-    "model-based-reinforcement-learning",
-    6.39
-   ],
-   [
-    "reinforcement-learning",
-    3.9
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.14880",
-   "title:foedreamerdeploymentefficientlearningofcyberdefensepoliciesinoperationalnetworks|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Autonomous cyber defense is widely studied with deep reinforcement learning, but most work trains policies inside simulators because learning requires many trial-and-error interactions. Simulator-based training carries a fidelity gap: trained policies face authentication delays, partial action failures, service dependencies, and user traffic patterns that the simulator did not represent, and degrade on transfer. Training directly in the network being defended removes the gap but makes every interaction slow and costly, so sample efficiency becomes the binding constraint. Model-based reinforcement learning has reduced sample requirements on games and physical robots by orders of magnitude by planning inside a learned world model, but it has not been applied to defenders trained in operational networks. We present FOE-Dreamer (Factored Opponent-Enhanced Dreamer), a model-based reinforcement learning framework that trains a defender online and directly in a network on cloud infrastructure, without a simulator stage. FOE-Dreamer separates three sources of variation in the latent state: a controllable component driven by defender actions, an exogenous component driven by benign user activity, and an opponent embedding inferred from defender-observable signals alone. Separating the components reduces the variance in policy gradients during planning in imagination. Against two scripted attacker profiles with user activity emulated by the GHOSTS framework on an 8-host OpenStack testbed, FOE-Dreamer trains within a 3-day budget on a single GPU and achieves about 2$\\times$ better episode loss than Rainbow and IQN baselines under matched compute. Both the factoring and the opponent model contribute to the gain, and the learned latents are consistent with the intended separation.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.14880",
-   "authors": [
-    "Yinuo Du",
-    "Christopher Kiekintveld"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:cs.CR"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-11",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.14880"
-   ],
-   "title": "FOE-Dreamer: Deployment-Efficient Learning of Cyber Defense Policies in Operational Networks",
-   "topics": [],
-   "updated_date": "2026-11-11",
-   "url": "https://arxiv.org/abs/2611.14880"
-  },
-  "score": 6.39,
-  "seen": 1,
-  "suggested": "model-based-reinforcement-learning",
-  "title": "FOE-Dreamer: Deployment-Efficient Learning of Cyber Defense Policies in Operational Networks",
-  "url": "https://arxiv.org/abs/2611.14880"
- },
- {
-  "added": "2026-11-22",
-  "arxiv": "2405.14018",
-  "candidates": [
-   [
-    "data-provenance",
-    3.9
-   ],
-   [
-    "computer-vision",
-    3.1
-   ],
-   [
-    "hypothesis-testing",
-    3.0
-   ],
-   [
-    "steganography",
-    2.2
-   ],
-   [
-    "analysis",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1080/01621459.2026.2750529",
-  "keys": [
-   "arxiv:2405.14018",
-   "doi:10.1080/01621459.2026.2750529",
-   "title:watermarkingcontinuoustabulardatageneration|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "In this paper, we introduce a simple yet effective continuous tabular data watermarking mechanism with statistical guarantees. We show theoretically that the proposed watermark can be effectively detected, while faithfully preserving the data fidelity. The general idea of the watermarking mechanism is to achieve the watermarking through a strategic embedding based on simple data binning. Specifically, it divides the feature’s value range into finely segmented intervals and embeds watermarks into selected “green list\" intervals. To detect the watermarks, we develop a principled statistical hypothesis-testing framework with minimal assumptions: it remains valid as long as the underlying data distribution has a continuous density function. Furthermore, we demonstrate robustness of the proposed watermarking mechanism against various attacks. The watermarking efficacy is demonstrated through rigorous theoretical analysis and empirical validation, highlighting its utility in enhancing the security of synthetic and real-world datasets with continuous tabular features.",
-   "abstract_license": null,
-   "arxiv": "2405.14018",
-   "authors": [
-    "Hengzhi He",
-    "Peiyu Yu",
-    "Junpeng Ren",
-    "Ying Nian Wu",
-    "Guang Cheng"
-   ],
-   "categories": [
-    "OpenAlex-field:Computer Science"
-   ],
-   "cited_by_count": 18,
-   "doi": "10.1080/01621459.2026.2750529",
-   "is_retracted": false,
-   "keywords": [
-    "binning",
-    "watermark detection",
-    "hypothesis testing",
-    "continuous data",
-    "additive noise robustness",
-    "data integrity",
-    "data provenance"
-   ],
-   "language": "en",
-   "oa_created": "2024-05-25",
-   "peer_reviewed": true,
-   "publication": "Journal of the American Statistical Association",
-   "publication_type": "article",
-   "published_date": "2026-11-19",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4398796381"
-   ],
-   "title": "Watermarking Continuous Tabular Data Generation",
-   "topics": [
-    "Advanced Steganography and Watermarking Techniques",
-    "Computer Vision and Pattern Recognition"
-   ],
-   "updated_date": "2026-11-21",
-   "url": "https://doi.org/10.1080/01621459.2026.2750529"
-  },
-  "score": 3.9,
-  "seen": 1,
-  "suggested": "data-provenance",
-  "title": "Watermarking Continuous Tabular Data Generation",
-  "url": "https://doi.org/10.1080/01621459.2026.2750529"
- },
- {
-  "added": "2026-11-20",
-  "arxiv": null,
-  "candidates": [
-   [
-    "single-cell-sequencing",
-    5.36
-   ],
-   [
-    "transcriptomics",
-    1.24
-   ],
-   [
-    "analysis",
-    1.05
-   ],
-   [
-    "geostationary-satellite-systems",
-    0.45
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.3791/72578",
-  "keys": [
-   "doi:10.3791/72578",
-   "title:autophagyactiveimmunecellclusterandcrucialgeneexpressioninnonunionviasinglecellsequencingandfunctionalenrichmentanalysis|2026"
-  ],
-  "reason": "backlog'dan: güven düştü (taksonomi değişmiş olabilir)",
-  "record": {
-   "abstract": "Fracture nonunion represents a great challenge for orthopedic clinicians. This study aimed to identify autophagy-active immune cell clusters and key genes associated with nonunion progression using single-cell profiles and RNA-seq data. scRNA-seq profiles related to femoral nonunion were derived from the GEO database, and cell cluster annotation was subsequently performed. The AUCell package was utilized to calculate active cells based on autophagy gene expression, and cell communication was analyzed using CellChat. Twenty-one distinct cell clusters were identified from the nonunion tissues, which were annotated into 14 major cell types, and macrophages exhibited the highest AUCell score. Intercellular communication analysis revealed that the total number and intensity of overall cell interactions in the nonunion were notably increased compared with normal tissue. Furthermore, three ligand-receptor pathways (SPP1, MIF, and FN1) were notably altered between M1 macrophages and multiple other cell types, including endothelial cells, fibroblasts, pericytes, and NK cells. By combining the scRNA-seq and transcriptomic analyses, 21 key genes were identified, of which 12 genes, including CCL8, CDO1, and CEBPD, showed potential discriminatory ability for nonunion (AUC > 0.9). Moreover, the PPI network, ceRNA network, and mRNA-TF network were established to predict co-expression molecules. The results highlight the pivotal role of autophagy-active macrophages in nonunion and identify altered ligand-receptor pathways and 21 key DEGs associated with disease progression.",
-   "abstract_license": null,
-   "arxiv": null,
-   "authors": [
-    "Guolong Zhao",
-    "Liang Sun",
-    "Dongchen Li",
-    "Qian Wang",
-    "Zhong Li",
-    "Kun Zhang",
-    "Ning Duan",
-    "Yao Lu"
-   ],
-   "categories": [
-    "OpenAlex-field:Medicine"
-   ],
-   "cited_by_count": 0,
-   "doi": "10.3791/72578",
-   "is_retracted": false,
-   "keywords": [
-    "nonunion",
-    "autophagy",
-    "immune cell clusters",
-    "macrophages",
-    "M1 macrophages",
-    "intercellular communication",
-    "osteopontin",
-    "macrophage migration inhibitory factor",
-    "FN1",
-    "CCL8",
-    "CDO1",
-    "CEBPD",
-    "differentially expressed genes",
-    "competing endogenous RNA network",
-    "protein-protein interaction network",
-    "transcriptional regulatory networks",
-    "femoral nonunion",
-    "biomarkers"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-04",
-   "peer_reviewed": true,
-   "publication": "Journal of Visualized Experiments",
-   "publication_type": "article",
-   "published_date": "2026-11-03",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225172384"
-   ],
-   "title": "Autophagy-Active Immune Cell Cluster and Crucial Gene Expression in Nonunion Via Single-Cell Sequencing and Functional Enrichment Analysis",
-   "topics": [
-    "Bone fractures and treatments",
-    "Orthopedics and Sports Medicine"
-   ],
-   "updated_date": "2026-11-08",
-   "url": "https://doi.org/10.3791/72578"
-  },
-  "score": 5.36,
-  "seen": 1,
-  "suggested": "single-cell-sequencing",
-  "title": "Autophagy-Active Immune Cell Cluster and Crucial Gene Expression in Nonunion Via Single-Cell Sequencing and Functional Enrichment Analysis",
-  "url": "https://doi.org/10.3791/72578"
- },
- {
-  "added": "2026-11-30",
-  "arxiv": null,
-  "candidates": [
-   [
-    "physical-organic-chemistry",
-    4.5
-   ],
-   [
-    "organic-chemistry",
-    3.5
-   ],
-   [
-    "machine-learning",
-    3.0
-   ],
-   [
-    "density-functional-theory",
-    1.79
-   ],
-   [
-    "masked-modeling",
-    1.65
-   ],
-   [
-    "quantum-mechanics",
-    1.2
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1248/cpb.c26-00434",
-  "keys": [
-   "doi:10.1248/cpb.c26-00434",
-   "title:highspeedterpenepathwayanalysisviadoubleendedtransitionstatesearchmethodcombinedwithmlpotentialsuncoverstheintricaterearrangementreactioninspiroalbatenebiosynthesis|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Terpene cyclization reactions frequently proceed through highly concerted rearrangement processes, constructing complex molecular architectures. Identifying transition states (TSs) in such multistep mechanisms has traditionally required substantial computational cost and expert knowledge. In this study, we present a high-speed, high-accuracy, and high-resolution approach for reaction mechanism analysis by combining the Direct MaxFlux (DMF) method with the Universal Model for Atoms (UMA) machine learning potential. The key findings of this work are as follows: (i) Ultrafast TS search: Our method enabled identification of TS structures for a complex, multistep terpene-forming reaction in an average of 4 min—much faster than conventional quantum mechanics scan-based approaches. (ii) Density functional theory (DFT)-level accuracy: The activation energies and TS geometries obtained by DMF/UMA were in excellent agreement with those from DFT calculations (MAE = 1.65 kcal/mol, average RMSD = 0.24 Å), demonstrating the method’s quantitative reliability. (iii) Mechanistic elucidation of spiroalbatene biosynthesis: Using this approach, we successfully analyzed the rearrangement reaction in spiroalbatene biosynthesis, which involves four concerted chemical events (one σ-bond cleavage and three σ-bond formations). Further DFT analysis revealed that a conformational change is required to reorient orbitals for efficient rearrangement. (iv) Absence of cyclopropylcarbinyl cation: Contrary to the previously proposed reaction mechanism, a cyclopropylcarbinyl cation was not found as a separate minimum along the computed pathway. Specifically, ring strain in the 10-membered intermediate prevents the orbital overlap necessary for cyclopropylcarbinyl cation formation. These results demonstrate that the DMF/UMA protocol enables efficient and accurate analysis of complex biosynthetic pathways that were previously difficult to access due to computational or technical barriers.",
-   "abstract_license": "cc-by-nc",
-   "arxiv": null,
-   "authors": [
-    "Moe Nakano",
-    "Masayuki Karasawa",
-    "Takuto Ohmura",
-    "Tohru Terada",
-    "Hajime Sato"
-   ],
-   "categories": [
-    "OpenAlex-field:Chemistry"
-   ],
-   "cited_by_count": 4,
-   "doi": "10.1248/cpb.c26-00434",
-   "is_retracted": false,
-   "keywords": [
-    "terpene cyclization",
-    "concerted rearrangement",
-    "transition state search",
-    "machine learning interatomic potentials",
-    "reaction mechanism elucidation",
-    "cyclopropylcarbinyl cations",
-    "ring strain",
-    "conformational change",
-    "terpene biosynthesis"
-   ],
-   "language": "en",
-   "oa_created": "2025-10-10",
-   "peer_reviewed": true,
-   "publication": "Chemical and Pharmaceutical Bulletin",
-   "publication_type": "article",
-   "published_date": "2026-11-27",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4411242887"
-   ],
-   "title": "High-Speed Terpene Pathway Analysis via Double-Ended Transition State Search Method Combined with ML Potentials Uncovers the Intricate Rearrangement Reaction in Spiroalbatene Biosynthesis",
-   "topics": [
-    "Physical Organic Chemistry and Reaction Kinetics",
-    "Organic Chemistry"
-   ],
-   "updated_date": "2026-11-30",
-   "url": "https://doi.org/10.1248/cpb.c26-00434"
-  },
-  "score": 4.5,
-  "seen": 1,
-  "suggested": "physical-organic-chemistry",
-  "title": "High-Speed Terpene Pathway Analysis via Double-Ended Transition State Search Method Combined with ML Potentials Uncovers the Intricate Rearrangement Reaction in Spiroalbatene Biosynthesis",
-  "url": "https://doi.org/10.1248/cpb.c26-00434"
  }
 ]

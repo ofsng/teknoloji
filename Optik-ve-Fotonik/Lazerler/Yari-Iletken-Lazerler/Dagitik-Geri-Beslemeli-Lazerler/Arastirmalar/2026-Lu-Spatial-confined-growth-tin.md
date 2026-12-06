@@ -26,6 +26,7 @@ collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-06
 ---
 
 # Spatial-confined growth of tin-halide perovskite single crystals for room-temperature distributed feedback lasers

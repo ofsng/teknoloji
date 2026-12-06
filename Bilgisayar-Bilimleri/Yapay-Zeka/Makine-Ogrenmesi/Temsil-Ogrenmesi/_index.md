@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
 
 - [When AUC Meets Generative Reconstruction: A Unified Principle for Balanced Visual Representation Learning](Arastirmalar/2026-Han-When-AUC-Meets-Generative.md) — Han vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Hierarchical Hybrid Deep Riemannian Network with Joint Metric Learning for Visual Classification](Metrik-Ogrenme/Arastirmalar/2026-Wu-Hierarchical-Hybrid-Deep-Riemannian.md) — Wu vd. (2026) · *ACM Transactions on Multimedia Computing Communications and Applications* · hakemli
 - [When AUC Meets Generative Reconstruction: A Unified Principle for Balanced Visual Representation Learning](Arastirmalar/2026-Han-When-AUC-Meets-Generative.md) — Han vd. (2026) · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · hakemli
 <!-- AUTO:RECENT:END -->
 

@@ -26,6 +26,7 @@ collected_at: 2026-12-05
 last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-06
 ---
 
 # Equation-free probabilistic forecasting of activated sludge process dynamics for N 2O-aware aeration decision support

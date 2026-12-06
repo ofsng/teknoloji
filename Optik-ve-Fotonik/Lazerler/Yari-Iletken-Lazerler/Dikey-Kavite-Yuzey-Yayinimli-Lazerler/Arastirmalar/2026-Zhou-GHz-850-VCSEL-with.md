@@ -26,6 +26,7 @@ collected_at: 2026-12-03
 last_checked_at: 2026-12-03
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-06
 ---
 
 # 34.68 GHz 850 nm VCSEL with optimized carrier transport and thermal escape for 100 Gbit/s PAM-4 transmission

@@ -76,7 +76,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+
+- [A valuable EMS mutant resource and a chromosome-scale reference genome assembly for functional genomics in common bean](Arastirmalar/2026-Lebron-valuable-EMS-mutant-resource.md) — Lebrón vd. (2026) · *Horticulture Research* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder](Transkriptomik/Arastirmalar/2026-Kim-Generating-scRNA-seq-data.md) — Kim vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 2
+- [A valuable EMS mutant resource and a chromosome-scale reference genome assembly for functional genomics in common bean](Arastirmalar/2026-Lebron-valuable-EMS-mutant-resource.md) — Lebrón vd. (2026) · *Horticulture Research* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

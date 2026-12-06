@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **97**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **102**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,6 +97,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Lipidomics for tuberculosis biomarker discovery: a scoping review of human, animal, ex vivo, and in vitro evidence](Hassas-Tip/Biyobelirtec-Kesfi/Arastirmalar/2026-gombe-Lipidomics-for-tuberculosis-biomarker.md) — gombe vd. (2026) · *Frontiers in Cellular and Infection Microbiology* · hakemli · atıf: 1
 - [Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions](Eczacilik-Bilimleri/Ilac-Kesfi/Fragman-Tabanli-Ilac-Kesfi/Arastirmalar/2026-Espley-Hybrid-approaches-for-the.md) — Espley vd. (2026) · *Chemical Science* · hakemli · atıf: 1
 - [Advancing Structure-Based Drug Design with Bayesian Flow Networks and Stochastic Differential Equations](Eczacilik-Bilimleri/Ilac-Kesfi/Yapi-Tabanli-Ilac-Tasarimi/Arastirmalar/2026-Wang-Advancing-Structure-Based-Drug.md) — Wang vd. (2026) · *IEEE Journal of Biomedical and Health Informatics* · hakemli
 - [Precise multiplex genome editing and master cell banking for the generation of allogeneic CAR T-cell therapies](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Hundal-Precise-multiplex-genome-editing.md) — Hundal vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
@@ -104,7 +105,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Toward automated detection of documentation inconsistencies in electronic health records](Dijital-Saglik/Saglik-Bilisimi/Elektronik-Saglik-Kayitlari/Arastirmalar/2026-Lu-Toward-automated-detection-documentation.md) — Lu vd. (2026) · *Journal of the American Medical Informatics Association* · hakemli · atıf: 2
 - [Advances in Minimally Invasive Approaches and Precision Medicine for the Management of Venous Thrombophlebitis: A Narrative Review](Hassas-Tip/Arastirmalar/2026-Nakum-Advances-Minimally-Invasive-Approaches.md) — Nakum vd. (2026) · *JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH* · hakemli
 - [Analysis of color Doppler ultrasound imaging features and influencing factors for deep myometrial invasion in endometrial cancer](Tibbi-Goruntuleme/Ultrason-Goruntuleme/Doppler-Ultrason/Arastirmalar/2026-Li-Analysis-color-Doppler-ultrasound.md) — Li vd. (2026) · *Journal of Radiation Research and Applied Sciences* · hakemli
-- [Software as a medical device in diagnostic and therapeutic care: trends, opportunities and concerns](Tibbi-Cihazlar/Tibbi-Cihaz-Olarak-Yazilim/Arastirmalar/2026-Kumar-Software-medical-device-diagnostic.md) — Kumar vd. (2026) · *Frontiers in Medical Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

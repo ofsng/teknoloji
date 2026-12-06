@@ -26,6 +26,7 @@ collected_at: 2026-12-05
 last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-06
 ---
 
 # Electroactive nerve conduits for intelligent peripheral nerve repair: bioelectrical reconstruction, wireless stimulation, and closed-loop neuromodulation

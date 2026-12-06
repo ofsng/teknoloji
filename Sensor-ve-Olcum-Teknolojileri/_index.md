@@ -88,7 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **14**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **15**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -98,6 +98,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Cross‐Domain Coupling in Metal Oxide Gas Sensors: Bridging Material, Field, and Computation Toward Cognitive Chemosensation](Kimyasal-ve-Gaz-Sensorleri/Gaz-Sensorleri/Metal-Oksit-Gaz-Sensorleri/Arastirmalar/2026-Cao-CrossDomain-Coupling-Metal-Oxide.md) — Cao vd. (2026) · *Advanced Science* · hakemli
 - [Influence of the Electronic Structure of Nanostructured Metal Oxides on the Performance of Gas Sensors](Kimyasal-ve-Gaz-Sensorleri/Gaz-Sensorleri/Metal-Oksit-Gaz-Sensorleri/Arastirmalar/2026-Anatolevich-Influence-the-Electronic-Structure.md) — Anatolevich vd. (2026) · *International Journal of Molecular Sciences* · hakemli
 - [Bioinspired Mechanoluminescent Tactile Sensor with a Hierarchical Architecture for Integrated Visual-Pressure Perception in Intelligent Robotics](Fiziksel-Sensorler/Dokunsal-Sensorler/Arastirmalar/2026-Gao-Bioinspired-Mechanoluminescent-Tactile-Senso.md) — Gao vd. (2026) · *ACS Applied Materials & Interfaces* · hakemli
 - [Radar Systems and Applications: Principles, Technologies, and Emerging Trends](Radar-Sistemleri/Arastirmalar/2026-K-Radar-Systems-and-Applications.md) — K. (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
@@ -105,7 +106,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A state-of-the-Art review on side-polished fiber optic sensors: fabrication, principles, sensing performance, and applications](Optik-Sensorler/Fiber-Optik-Sensorler/Arastirmalar/2026-Yadav-state-the-Art-review.md) — Yadav vd. (2026) · *Frontiers in Physics* · hakemli
 - [Wireless Passive LC Pressure Sensor for Implantable Hemodynamic Pressure Monitoring with Long Detection Distance](Fiziksel-Sensorler/Basinc-Sensorleri/Arastirmalar/2026-Wang-Wireless-Passive-Pressure-Sensor.md) — Wang vd. (2026) · *Micromachines* · hakemli
 - [Thin Water Layer Induced Signal Degradation in Autonomous FMCW Radar Systems](Radar-Sistemleri/FMCW-Radar/Arastirmalar/2026-Farah-Thin-Water-Layer-Induced.md) — Farah vd. (2026) · *Electronics* · hakemli
-- [A two-position rotation alignment scheme for rotational fiber optic inertial navigation system](Ataletsel-Sensorler/Ataletsel-Seyrusefer-Sistemleri/Arastirmalar/2026-Jia-two-position-rotation-alignment.md) — Jia vd. (2026) · *Measurement Science and Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

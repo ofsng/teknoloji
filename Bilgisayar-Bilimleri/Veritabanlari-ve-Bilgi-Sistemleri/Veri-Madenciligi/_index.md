@@ -81,7 +81,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
+
+- [Privacy-Preserving Data Mining Through Federated Clustering for Distributed Healthcare Data](Arastirmalar/2026-Abadi-Privacy-Preserving-Data-Mining.md) — Abadi vd. (2026) · *Journal of Data Sciences* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -91,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Privacy-Preserving Data Mining Through Federated Clustering for Distributed Healthcare Data](Arastirmalar/2026-Abadi-Privacy-Preserving-Data-Mining.md) — Abadi vd. (2026) · *Journal of Data Sciences* · hakemli
 - [Pyramidal inhibitory lightweight autoassociative reconstruction for cost-constrained visual anomaly detection](Anomali-Tespiti/Arastirmalar/2026-Fernandes-Pyramidal-inhibitory-lightweight-autoa.md) — Fernandes (2026) · *Discover Artificial Intelligence* · hakemli
 - [A Leakage-Controlled Prefix-Based Association Rule Mining and Ranking Framework for Predictive Process Monitoring](Birliktelik-Kurali-Madenciligi/Arastirmalar/2026-Algazairi-Leakage-Controlled-Prefix-Based.md) — Algazairi vd. (2026) · *Al-Farooq Journal of Sciences* · hakemli
 - [Interpretable Early Termination of Web Navigation Agents via Closed Sequential Pattern Mining](Sirali-Oruntu-Madenciligi/Arastirmalar/2026-Talavera-Interpretable-Early-Termination-Web.md) — Talavera vd. (2026) · *arXiv* · ön baskı / hakemsiz

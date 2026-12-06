@@ -26,6 +26,7 @@ collected_at: 2026-11-25
 last_checked_at: 2026-11-25
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-06
 ---
 
 # Enhanced Temperature Sensitivity by Nickel–Copper-Coated Optical Fiber in Distributed Sensing Based on Rayleigh Scattering

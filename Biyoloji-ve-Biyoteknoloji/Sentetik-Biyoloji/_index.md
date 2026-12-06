@@ -80,7 +80,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+
+- [Synthetic biology for sustainable abundance: biomining, electromicrobial production, and hyper-engineerable microbes](Arastirmalar/2026-Vengerova-Synthetic-biology-for-sustainable.md) — Vengerova vd. (2026) · *Chemical Communications* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Synthetic biology for sustainable abundance: biomining, electromicrobial production, and hyper-engineerable microbes](Arastirmalar/2026-Vengerova-Synthetic-biology-for-sustainable.md) — Vengerova vd. (2026) · *Chemical Communications* · hakemli
 - [Genetic circuit design across species and contexts: progress and future directions](Genetik-Devreler/Arastirmalar/2026-Adams-Genetic-circuit-design-across.md) — Adams vd. (2026) · *Frontiers in Bioengineering and Biotechnology* · hakemli
 - [Building without Cells: Integrating Biomolecules, Synthetic Materials, and Devices into Cell-Free Systems](Hucresiz-Sistemler/Arastirmalar/2026-Matsuura-Building-without-Cells-Integrating.md) — Matsuura vd. (2026) · *ACS Synthetic Biology* · hakemli
 <!-- AUTO:RECENT:END -->

@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **3**.
 
 - [Advances in Minimally Invasive Approaches and Precision Medicine for the Management of Venous Thrombophlebitis: A Narrative Review](Arastirmalar/2026-Nakum-Advances-Minimally-Invasive-Approaches.md) — Nakum vd. (2026) · *JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH* · hakemli
 - [PRECISION MEDICINE FOR RHEUMATOID ARTHRITIS: UTILIZING AIENHANCED MENDELIAN RANDOMIZATION IN BIOMARKER SELECTION](Arastirmalar/2026-Ririe-PRECISION-MEDICINE-FOR-RHEUMATOID.md) — Ririe vd. (2026) · *International Journal of Drug Delivery Technology* · hakemli
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Lipidomics for tuberculosis biomarker discovery: a scoping review of human, animal, ex vivo, and in vitro evidence](Biyobelirtec-Kesfi/Arastirmalar/2026-gombe-Lipidomics-for-tuberculosis-biomarker.md) — gombe vd. (2026) · *Frontiers in Cellular and Infection Microbiology* · hakemli · atıf: 1
 - [Advances in Minimally Invasive Approaches and Precision Medicine for the Management of Venous Thrombophlebitis: A Narrative Review](Arastirmalar/2026-Nakum-Advances-Minimally-Invasive-Approaches.md) — Nakum vd. (2026) · *JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH* · hakemli
 - [PRECISION MEDICINE FOR RHEUMATOID ARTHRITIS: UTILIZING AIENHANCED MENDELIAN RANDOMIZATION IN BIOMARKER SELECTION](Arastirmalar/2026-Ririe-PRECISION-MEDICINE-FOR-RHEUMATOID.md) — Ririe vd. (2026) · *International Journal of Drug Delivery Technology* · hakemli
 <!-- AUTO:RECENT:END -->

@@ -26,6 +26,7 @@ collected_at: 2026-12-05
 last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: not_found
+retraction_checked: 2026-12-06
 ---
 
 # DESIGNING A PARENT-CENTERED INFORMATION ARCHITECTURE FOR AN EARLY CHILDHOOD UNPLUGGED CODING REPOSITORY USING OPEN CARD SORTING

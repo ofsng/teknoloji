@@ -26,6 +26,7 @@ collected_at: 2026-12-05
 last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-06
 ---
 
 # Assessing the Level of Development (LoD) and Building Energy Efficiency Code (BEEC) 2022 Compliance in the Documentation of Building Envelope Systems in Modern Nigerian Architecture

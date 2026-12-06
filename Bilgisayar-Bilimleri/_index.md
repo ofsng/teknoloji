@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **496**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **502**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Routing Protocols for Mobile Ad-Hoc Networks (MANETs): A Comparison](Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Mohamed-Routing-Protocols-for-Mobile.md) — Mohamed vd. (2026) · *Silphium Journal of Science and Technology* · hakemli
+- [The State Cost of Classical Simulation of One-Way General Quantum Finite Automata](Hesaplama-Kurami/Bicimsel-Diller-ve-Otomatlar/Sonlu-Otomatlar/Arastirmalar/2026-Chen-The-State-Cost-Classical.md) — Chen vd. (2026) · *Quantum Information and Computation* · hakemli · atıf: 3
+- [Adaptive Context–Morphology Gating and Grammatical Constraints for Neural Morphological Analysis of Uzbek](Yapay-Zeka/Dogal-Dil-Isleme/Hesaplamali-Dilbilim-Temelleri/Bicimbilimsel-Analiz/Arastirmalar/2026-Yusupov-Adaptive-ContextMorphology-Gating-and.md) — Yusupov vd. (2026) · *AI* · hakemli
+- [Synergizing foundation models and federated learning: efficiency, adaptability, and trustworthiness](Yapay-Zeka/Makine-Ogrenmesi/Arastirmalar/2026-Li-Synergizing-foundation-models-and.md) — Li vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 34
 - [Evaluating Massively Parallel Algorithms for DFA Minimisation, Equivalence Checking and Inclusion Checking](Algoritmalar-ve-Veri-Yapilari/Paralel-Algoritmalar/Arastirmalar/2026-Heemstra-Evaluating-Massively-Parallel-Algorithm.md) — Heemstra vd. (2026) · *Logical Methods in Computer Science* · hakemli · atıf: 1
 - [PENGGUNAAN HASH TABLE DALAM DETEKSI DUPLIKASI DATA PENERIMA BANTUAN SOSIAL](Algoritmalar-ve-Veri-Yapilari/Veri-Yapilari/Karma-Tablolari/Arastirmalar/2026-Siregar-PENGGUNAAN-HASH-TABLE-DALAM.md) — Siregar vd. (2026) · *ACADEMIA Jurnal Inovasi Riset Akademik* · hakemli
 - [PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation](Kriptografi/Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Yuca-PriVELA-Privacy-Preserving-Vehicular.md) — Yuca vd. (2026) · *Cryptology and Network Security (CANS 2026), Proceedings, Part I, Lecture Notes in Computer Science, vol. 17133, pp. 383-411, Springer, Singapore (2027)* · hakemli
-- [Training Machine Learning Models at the Edge: A Survey](Yapay-Zeka/Makine-Ogrenmesi/Arastirmalar/2026-Khouas-Training-Machine-Learning-Models.md) — Khouas vd. (2026) · *ACM Transactions on Intelligent Systems and Technology* · hakemli · atıf: 62
-- [VF-CS: Validation-free calibrated stacking via a quantile-gap estimator for generalized zero-shot learning](Yapay-Zeka/Makine-Ogrenmesi/Aktarim-Ogrenmesi/Sifir-Ornekle-Ogrenme/Arastirmalar/2026-Tariq-Validation-free-calibrated-stacking.md) — Tariq vd. (2026) · *Neurocomputing* · hakemli
-- [Toward adaptable multi-agent reinforcement learning: an assumption-aware review](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Hu-Toward-adaptable-multi-agent.md) — Hu vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 5
-- [Evaluating value approximation and Q-routing for intelligent network on chip performance and efficiency](Bilgisayar-Mimarisi/Paralel-Mimariler/Yonga-Ustu-Ag/Arastirmalar/2026-Srivastava-Evaluating-value-approximation-and.md) — Srivastava vd. (2026) · *IAES International Journal of Artificial Intelligence* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar
