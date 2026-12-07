@@ -26,6 +26,7 @@ collected_at: 2026-12-06
 last_checked_at: 2026-12-06
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-07
 ---
 
 # Protocol for cell-type-specific manipulation of histone acetylation in developing mouse cortex using CRISPR-based epigenome editing

@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [ULB: An ultra-lightweight block cipher](Blok-Sifreler/Hafif-Blok-Sifreler/Arastirmalar/2026-Wang-ULB-ultra-lightweight-block.md) — Wang vd. (2026) · *PLoS ONE* · hakemli
+- [A Lightweight, Forward-Secure, and Cloning-Resistant Authenticated Encryption Scheme for Data Transmission in Heterogeneous IoT Networks](Calisma-Kipleri/Kimlik-Dogrulamali-Sifreleme/Arastirmalar/2026-Mezrag-Lightweight-Forward-Secure-and.md) — Mezrag vd. (2026) · *Journal of Sensor and Actuator Networks* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

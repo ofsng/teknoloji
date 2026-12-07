@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Research Progress of High-Speed 850nm1550 nm Vertical-Cavity Surface-Emitting Laser](Arastirmalar/2026-Hou-Research-Progress-High-Speed.md) — Hou vd. (2026) · *Current Science* · hakemli
 - [34.68 GHz 850 nm VCSEL with optimized carrier transport and thermal escape for 100 Gbit/s PAM-4 transmission](Arastirmalar/2026-Zhou-GHz-850-VCSEL-with.md) — Zhou vd. (2026) · *Optics Express* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Research Progress of High-Speed 850nm1550 nm Vertical-Cavity Surface-Emitting Laser](Arastirmalar/2026-Hou-Research-Progress-High-Speed.md) — Hou vd. (2026) · *Current Science* · hakemli
 - [34.68 GHz 850 nm VCSEL with optimized carrier transport and thermal escape for 100 Gbit/s PAM-4 transmission](Arastirmalar/2026-Zhou-GHz-850-VCSEL-with.md) — Zhou vd. (2026) · *Optics Express* · hakemli
 <!-- AUTO:RECENT:END -->
 

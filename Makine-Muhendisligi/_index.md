@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **13**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **14**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Fully Coupled Euler–Euler Framework for the Simulation of Condensing Flows in Low‐Pressure Steam Turbines](Muhendislik-Akiskanlar-Mekanigi/Turbomakineler/Buhar-Turbinleri/Arastirmalar/2026-Hanimann-Fully-Coupled-EulerEuler-Framework.md) — Hanimann vd. (2026) · *Journal of Engineering for Gas Turbines and Power* · hakemli
 - [A direct experimental link between three-phase contact line behavior and microscale heat transfer mechanisms beneath individual bubbles](Isil-Muhendislik/Isi-Transferi/Mikro-Olcekli-Isi-Transferi/Arastirmalar/2026-Roodbari-direct-experimental-link-between.md) — Roodbari vd. (2026) · *International Journal of Heat and Mass Transfer* · hakemli
 - [Sizing and Exergoeconomic Analysis of a Spark-Ignition Engine Fuelled by Syngas](Icten-Yanmali-Motorlar/Buji-Ateslemeli-Motorlar/Arastirmalar/2026-Dinca-Sizing-and-Exergoeconomic-Analysis.md) — Dinca vd. (2026) · *Electrotehnica Electronica Automatica* · hakemli
 - [High-Temperature Water-to-Water Heat Pumps for the Retrofit of a Residential Complex](Isil-Muhendislik/Iklimlendirme-Muhendisligi/Isi-Pompalari/Arastirmalar/2026-Hiris-High-Temperature-Water-Water.md) — Hiris vd. (2026) · *Buildings* · hakemli
@@ -100,7 +101,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [GAS TURBINE ENGINES OF NON-STANDARD DESIGN AS PART OF POWER PLANTS OF AVIATION AND OTHER EQUIPMENT](Muhendislik-Akiskanlar-Mekanigi/Turbomakineler/Gaz-Turbinleri/Arastirmalar/2026-Lyubchenko-GAS-TURBINE-ENGINES-NON.md) — Lyubchenko vd. (2026) · *Transport engineering* · hakemli
 - [Rank reduction autoencoders for mechanical design: Learning structured latent manifolds for topology optimization](Makine-Tasarimi/Topoloji-Optimizasyonu/Arastirmalar/2026-Ben-Yelun-Rank-reduction-autoencoders-for.md) — Ben-Yelun vd. (2026) · *Computers & Structures* · hakemli · atıf: 3
 - [Mathematical Modeling and Comparative Analysis of Stability in Internal Combustion Engine and Electric Vehicles](Icten-Yanmali-Motorlar/Arastirmalar/2026-Tanakawin-Mathematical-Modeling-and-Comparative.md) — Tanakawin (2026) · *Journal of Research and Applications in Mechanical Engineering* · hakemli
-- [MODELING OF TECHNOLOGICAL EQUIPMENT FOR THE PURPOSE OF PLATE HEAT EXCHANGERS INTEGRATION INTO THE HYDRAULIC SYSTEM USING THE EXAMPLE OF HEAVY-DUTY VEHICLES](Isil-Muhendislik/Isi-Degistiriciler/Arastirmalar/2026-Salnikov-MODELING-TECHNOLOGICAL-EQUIPMENT-FOR.md) — Salnikov vd. (2026) · *Integrated Technologies and Energy Saving* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

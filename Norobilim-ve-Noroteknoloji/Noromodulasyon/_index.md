@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **8**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,6 +95,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Axonal spike-count regimes link spinal cord stimulation periodicity to artificial sensory detection and discrimination in rodents](Omurilik-Stimulasyonu/Arastirmalar/2026-Tvrdy-Axonal-spike-count-regimes.md) — Tvrdy vd. (2026) · *Journal of Neural Engineering* · hakemli
 - [The influence of the 1/f component in non-invasive transcranial electrical stimulation waveforms on neural oscillations](Transkraniyal-Elektrik-Stimulasyonu/Arastirmalar/2026-Nakazono-The-influence-the-component.md) — Nakazono vd. (2026) · *Journal of NeuroEngineering and Rehabilitation* · hakemli
 - [Focused ultrasound neuromodulation of mediodorsal thalamus disrupts decision flexibility during reward learning](Odaklanmis-Ultrason-Noromodulasyonu/Arastirmalar/2026-Mackenzie-Focused-ultrasound-neuromodulation-med.md) — Mackenzie vd. (2026) · *Nature Communications* · hakemli · atıf: 2
+- [Repetitive transcranial magnetic stimulation to the right dorsomedial prefrontal cortex and dorsolateral prefrontal cortex for treatment of post-traumatic stress disorder: A sham lead-in randomized controlled trial: Stimulation magnétique transcrânienne répétitive (SMTr) ciblant le cortex préfrontal dorso-médian droit et le cortex préfrontal dorso-latéral droit pour le traitement du trouble de stress post-traumatique : Essai contrôlé à répartition aléatoire avec séances préparatoires simulées](Transkraniyal-Manyetik-Stimulasyon/Arastirmalar/2026-Campbell-Repetitive-transcranial-magnetic-stimul.md) — Campbell vd. (2026) · *The Canadian Journal of Psychiatry* · hakemli
 - [Vagus nerve stimulation in obesity: a systematic review and meta-analysis](Vagus-Siniri-Stimulasyonu/Arastirmalar/2026-Bradfield-Vagus-nerve-stimulation-obesity.md) — Bradfield vd. (2026) · *Frontiers in Neuroscience* · hakemli
 - [No Additional Benefit of 185 Hz Versus 130 Hz at Equivalent Energy in Deep Brain Stimulation for Tremor: A Randomized Prospective Clinical Trial](Derin-Beyin-Stimulasyonu/Arastirmalar/2026-Linden-Additional-Benefit-185-Versus.md) — Linden vd. (2026) · *Movement Disorders Clinical Practice* · hakemli
 - [Transcranial magnetic stimulation to the dorsolateral prefrontal cortex modulates single-neuron activity in humans](Transkraniyal-Manyetik-Stimulasyon/Arastirmalar/2026-Dickey-Transcranial-magnetic-stimulation-the.md) — Dickey vd. (2026) · *Proceedings of the National Academy of Sciences* · hakemli · atıf: 2

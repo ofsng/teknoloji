@@ -26,6 +26,7 @@ collected_at: 2026-12-06
 last_checked_at: 2026-12-06
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-07
 ---
 
 # A Novel Approach Based on Second-Order Cone Programming for Determining the Minimum Hosting Capacity in Power Distribution Networks

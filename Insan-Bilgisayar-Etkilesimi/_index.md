@@ -88,7 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **15**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **16**.
 
 - [Human-Computer Interaction Insights from Web Portals in Consumer Banking](Arastirmalar/2026-Shrivastav-Human-Computer-Interaction-Insights.md) — Shrivastav (2026) · *International Journal of Medical Research And Innovation in Applied Science (IJMRIAS)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -100,6 +100,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Dual Visual Load: Interaction Design Tradeoffs in Deaf-Accessible Multimodal Interfaces](Etkilesim-Tasarimi/Arastirmalar/2026-Traitruengsakul-Dual-Visual-Load-Interaction.md) — Traitruengsakul (2026) · *International Journal of Human-Computer Interaction* · hakemli
 - [DESIGNING A PARENT-CENTERED INFORMATION ARCHITECTURE FOR AN EARLY CHILDHOOD UNPLUGGED CODING REPOSITORY USING OPEN CARD SORTING](Etkilesim-Tasarimi/Bilgi-Mimarisi/Arastirmalar/2026-Sipahutar-DESIGNING-PARENT-CENTERED-INFORMATION.md) — Sipahutar vd. (2026) · *INTERNATIONAL SEMINAR* · hakemli
 - [AI-Driven Emotion Recognition and Decision-Making in Mental Health: Ethical and Psychological Implications for Early Detection and Human-Computer Interaction](Duygusal-Bilisim/Arastirmalar/2026-Sultana-Driven-Emotion-Recognition-and.md) — Sultana vd. (2026) · *AI Computer Science and Robotics Technology* · hakemli
 - [Personalized Learning in Mixed Reality: A Systematic Review of Adaptive Feedback, Coaching, and AI in Higher and Professional Education](Genisletilmis-Gerceklik/Karma-Gerceklik/Arastirmalar/2026-Marougkas-Personalized-Learning-Mixed-Reality.md) — Marougkas vd. (2026) · *Applied Sciences* · hakemli
@@ -107,7 +108,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Augmented Reality, Virtual Reality, and the Metaverse in Cybersecurity Education and Training: A Systematic Literature Review](Genisletilmis-Gerceklik/Arastirmalar/2026-Augmented-Reality-Virtual-Reality.md) — Λαμπρόπουλος vd. (2026) · *Information* · hakemli
 - [Bounded Adaptive Agency in Intelligent Products: Designing Scope, Control, and Non-Intrusion in Human-AI Interaction](Insan-Yapay-Zeka-Etkilesimi/Arastirmalar/2026-Wang-Bounded-Adaptive-Agency-Intelligent.md) — Wang vd. (2026) · *International Journal of Human-Computer Interaction* · hakemli
 - [User-Centered Design of Interactive Recommender Systems for Cancer Patients and Caregivers](Etkilesim-Tasarimi/Kullanici-Merkezli-Tasarim/Arastirmalar/2026-Brusilovsky-User-Centered-Design-Interactive.md) — Brusilovsky vd. (2026) · *ACM Transactions on Recommender Systems* · hakemli
-- [Design and Fabrication of mmWave Radar-Based Eye Tracking Smart Glasses](Etkilesim-Teknikleri/Goz-Izleme/Arastirmalar/2026-Ma-Design-and-Fabrication-mmWave.md) — Ma vd. (2026) · *GetMobile Mobile Computing and Communications* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

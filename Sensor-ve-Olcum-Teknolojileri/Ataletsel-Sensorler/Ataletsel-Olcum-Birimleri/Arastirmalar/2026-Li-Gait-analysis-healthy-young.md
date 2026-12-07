@@ -26,6 +26,7 @@ collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-07
 ---
 
 # Gait analysis of healthy young urban Chinese and European citizens using inertial measurement units: a cross-sectional comparative study

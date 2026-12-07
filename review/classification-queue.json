@@ -881,6 +881,94 @@
   "url": "https://doi.org/10.1145/3871043"
  },
  {
+  "added": "2026-12-07",
+  "arxiv": "2505.20003",
+  "candidates": [
+   [
+    "foundation-models",
+    6.78
+   ],
+   [
+    "deep-learning",
+    6.78
+   ],
+   [
+    "density-estimation",
+    4.38
+   ],
+   [
+    "machine-learning",
+    3.74
+   ],
+   [
+    "artificial-intelligence",
+    3.1
+   ],
+   [
+    "power-transformers",
+    0.66
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1080/01621459.2026.2763832",
+  "keys": [
+   "arxiv:2505.20003",
+   "doi:10.1080/01621459.2026.2763832",
+   "title:tabpfnonemodeltorulethemall|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Hollmann et al. (Nature 637 (2025) 319–326) recently introduced TabPFN, a transformer-based deep learning model for regression and classification on tabular data, which they claim “outperforms all previous methods on datasets with up to 10,000 samples by a wide margin, using substantially less training time.” Furthermore, they have called TabPFN a “foundation model” for tabular data, as it can support “data generation, density estimation, learning reusable embeddings and fine-tuning”. In this paper, we provide a tailored explanation of how TabPFN works for a statistics audience, by emphasizing its interpretation as approximate Bayesian inference. We then explore the significance of TabPFN to the field of statistics: We show that an out-of-the-box application of TabPFN can sometimes outperform specialized state-of-the-art methods for semi-supervised parameter estimation, prediction under covariate shift, and heterogeneous treatment effect estimation. As a partial explanation for the predictive effectiveness of TabPFN, we show that it can simultaneously adapt to both nonparametric structure and parametric structure, for instance, sometimes outperforming LASSO even when assumptions are correctly specified.",
+   "abstract_license": null,
+   "arxiv": "2505.20003",
+   "authors": [
+    "Qiong Zhang",
+    "Tan Yan",
+    "Qinglong Tian",
+    "Pengfei Li"
+   ],
+   "categories": [
+    "OpenAlex-field:Computer Science"
+   ],
+   "cited_by_count": 30,
+   "doi": "10.1080/01621459.2026.2763832",
+   "is_retracted": false,
+   "keywords": [
+    "TabPFN",
+    "tabular data",
+    "transformer models",
+    "approximate Bayesian inference",
+    "foundation models",
+    "covariate shift",
+    "heterogeneous treatment effect estimation",
+    "LASSO comparison",
+    "explainable deep learning"
+   ],
+   "language": "en",
+   "oa_created": "2025-10-10",
+   "peer_reviewed": true,
+   "publication": "Journal of the American Statistical Association",
+   "publication_type": "article",
+   "published_date": "2026-12-04",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4415035564"
+   ],
+   "title": "TabPFN: One Model to Rule Them All?",
+   "topics": [
+    "Machine Learning and Data Classification",
+    "Artificial Intelligence"
+   ],
+   "updated_date": "2026-12-06",
+   "url": "https://doi.org/10.1080/01621459.2026.2763832"
+  },
+  "score": 7.13,
+  "seen": 1,
+  "suggested": "machine-learning",
+  "title": "TabPFN: One Model to Rule Them All?",
+  "url": "https://doi.org/10.1080/01621459.2026.2763832"
+ },
+ {
   "added": "2026-12-06",
   "arxiv": "2602.06951",
   "candidates": [
@@ -1782,6 +1870,85 @@
   "url": "https://doi.org/10.1103/1nvh-twns"
  },
  {
+  "added": "2026-12-07",
+  "arxiv": "2507.17886",
+  "candidates": [
+   [
+    "neuromorphic-computing",
+    6.9
+   ],
+   [
+    "electrical-and-electronic-engineering",
+    4.3
+   ],
+   [
+    "energy-efficient-computing",
+    2.48
+   ],
+   [
+    "parallel-computing",
+    1.8
+   ],
+   [
+    "energy-efficiency",
+    1.8
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1126/sciadv.aej6790",
+  "keys": [
+   "arxiv:2507.17886",
+   "doi:10.1126/sciadv.aej6790",
+   "title:astructuretraceframeworkforidentifyingneuromorphiccomputingadvantages|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Neuromorphic computing is often proposed as a low-power alternative to conventional architectures, but its value proposition remains difficult to state precisely. We introduce a framework that distinguishes the instantiated structure of a neuromorphic algorithm from its realized execution trace and use this distinction to analyze time, footprint, and energy scaling. In the ideal parallel limit, neuromorphic time and footprint obey the same depth-size trade-offs that govern classical parallel computation, implying no generic asymptotic time or space advantage from \"being neuromorphic.\" The central difference is energy: Because neuromorphic execution is fully event-driven, energy scales with realized activity rather than scheduled work. This produces conditional advantages when computation is expressed with sparse, decaying, or heterogeneous traces relative to the circuit structure. The resulting picture is that neuromorphic computing is best understood as a trace-sensitive architecture: Its advantages arise not from neural implementation or spike-based representations alone but from computations whose realized activity is substantially smaller than their instantiated interaction structure.",
+   "abstract_license": "cc-by",
+   "arxiv": "2507.17886",
+   "authors": [
+    "James B. Aimone"
+   ],
+   "categories": [
+    "OpenAlex-field:Engineering"
+   ],
+   "cited_by_count": 7,
+   "doi": "10.1126/sciadv.aej6790",
+   "is_retracted": false,
+   "keywords": [
+    "neuromorphic computing",
+    "energy efficiency",
+    "execution traces",
+    "event-driven computing",
+    "energy-efficient computing",
+    "parallel computing",
+    "circuit structure"
+   ],
+   "language": "en",
+   "oa_created": "2025-10-16",
+   "peer_reviewed": true,
+   "publication": "Science Advances",
+   "publication_type": "article",
+   "published_date": "2026-12-04",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4415232091"
+   ],
+   "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+   "topics": [
+    "Advanced Memory and Neural Computing",
+    "Electrical and Electronic Engineering"
+   ],
+   "updated_date": "2026-12-07",
+   "url": "https://doi.org/10.1126/sciadv.aej6790"
+  },
+  "score": 6.9,
+  "seen": 1,
+  "suggested": "neuromorphic-computing",
+  "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+  "url": "https://doi.org/10.1126/sciadv.aej6790"
+ },
+ {
   "added": "2026-11-16",
   "arxiv": "2604.11897",
   "candidates": [
@@ -1847,6 +2014,93 @@
   "suggested": "particle-detectors",
   "title": "Particle detector in a position-superposed black hole spacetime",
   "url": "https://doi.org/10.1103/x6fp-ph3x"
+ },
+ {
+  "added": "2026-12-07",
+  "arxiv": "2602.10108",
+  "candidates": [
+   [
+    "altermagnetism",
+    6.58
+   ],
+   [
+    "condensed-matter-physics",
+    3.7
+   ],
+   [
+    "magnetism",
+    3.25
+   ],
+   [
+    "transport-phenomena",
+    1.2
+   ],
+   [
+    "magnetic-materials",
+    1.2
+   ],
+   [
+    "spectroscopy",
+    0.52
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/9vy6-cs4t",
+  "keys": [
+   "arxiv:2602.10108",
+   "doi:10.1103/9vy6-cs4t",
+   "title:topologicallyprotectedsurfacealtermagnetismonantiferromagnets|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Altermagnetism (AM) and its associated spin-transport phenomena are typically linked to spin-split electronic band structures in bulk materials. However, the crystal surface has a reduced symmetry with respect to the bulk, which can induce AM at the surface of conventional antiferromagnets (AFMs)—a local effect which cannot be detected using bulk properties. In this work we define the symmetry conditions necessary for surface AM and show how it can be topologically protected, rendering it a robust effect. We provide a minimal model for one trivial and two topological examples of surface AM. We show that the spin spectral density, accessible by spin- and angle-resolved photoemission spectroscopy, can exhibit a d -wave-like altermagnetic character at the surface, even when the full band structure is completely spin degenerate. Our topological model describes the Dirac semimetal CuMnAs, which provides an existing realization of our theory. Our results identify crystal surfaces as a platform to realize robust, topology- and symmetry-driven unconventional magnetism beyond the bulk classification of magnetic materials.",
+   "abstract_license": null,
+   "arxiv": "2602.10108",
+   "authors": [
+    "Valentin Leeb",
+    "Peru d’Ornellas",
+    "Fernando de Juan",
+    "Adolfo G. Grushin"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 10,
+   "doi": "10.1103/9vy6-cs4t",
+   "is_retracted": false,
+   "keywords": [
+    "altermagnetism",
+    "antiferromagnets",
+    "topological protection",
+    "spin transport",
+    "Dirac semimetal",
+    "CuMnAs",
+    "crystal symmetry",
+    "unconventional magnetism"
+   ],
+   "language": "en",
+   "oa_created": "2026-02-12",
+   "peer_reviewed": true,
+   "publication": "Physical Review Letters",
+   "publication_type": "article",
+   "published_date": "2026-12-04",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7128619190"
+   ],
+   "title": "Topologically Protected Surface Altermagnetism on Antiferromagnets",
+   "topics": [
+    "Topological Materials and Phenomena",
+    "Condensed Matter Physics"
+   ],
+   "updated_date": "2026-12-06",
+   "url": "https://doi.org/10.1103/9vy6-cs4t"
+  },
+  "score": 6.58,
+  "seen": 1,
+  "suggested": "altermagnetism",
+  "title": "Topologically Protected Surface Altermagnetism on Antiferromagnets",
+  "url": "https://doi.org/10.1103/9vy6-cs4t"
  },
  {
   "added": "2026-11-22",
@@ -2631,65 +2885,6 @@
   "suggested": "transmon-qubits",
   "title": "Parametrically Driven iSWAP Gate Using a Capacitively Shunted Double-Transmon Coupler at the Zero-Flux Sweet Spot",
   "url": "https://doi.org/10.1103/kryk-vyxw"
- },
- {
-  "added": "2026-11-06",
-  "arxiv": "2611.06195",
-  "candidates": [
-   [
-    "object-detection",
-    8.3
-   ],
-   [
-    "foundation-models",
-    7.9
-   ],
-   [
-    "clustering",
-    1.85
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.06195",
-   "title:annotatorfreeobjectdetectionviafoundationmodelcollaboration|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Object detection research remains constrained by high annotation costs and the closed-set assumptions of supervised models, limiting scalability to novel categories. We present a target-dataset annotation-free object detection framework that eliminates the need for human labeling on the target dataset by leveraging the complementary strengths of pretrained foundation models, including segmentation and vision-language systems, combined with a self-refining training loop. To further reduce reliance on expensive LVLM queries, we introduce a landmark-based clustering mechanism that amortizes labeling across image clusters, improving label consistency while lowering computational cost. Our method autonomously generates segmentation proposals, assigns semantic labels through multimodal reasoning, and iteratively improves both localization and classification using a lightweight open-set detector. This modular pipeline enables adaptation to completely unseen object classes and domains without any human-provided target-dataset annotations, while maintaining compatibility with existing detection architectures. Evaluations on COCO, LVIS, ODinW-35, and Roboflow-100 demonstrate substantial performance gains over state-of-the-art open-vocabulary and long-tail detection methods, achieving 60.8 AP on COCO and 47.4 AP on LVIS under zero-shot settings. Beyond strong benchmark results, our approach provides a scalable foundation for real-world detection systems in unknown environments, where annotation is infeasible.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.06195",
-   "authors": [
-    "Yasiru Ranasinghe",
-    "Vishal M. Patel"
-   ],
-   "categories": [
-    "arXiv:cs.CV"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.06195"
-   ],
-   "title": "Annotator-Free Object Detection via Foundation Model Collaboration",
-   "topics": [],
-   "updated_date": "2026-11-04",
-   "url": "https://arxiv.org/abs/2611.06195"
-  },
-  "score": 8.3,
-  "seen": 2,
-  "suggested": "object-detection",
-  "title": "Annotator-Free Object Detection via Foundation Model Collaboration",
-  "url": "https://arxiv.org/abs/2611.06195"
  },
  {
   "added": "2026-11-14",
@@ -7428,6 +7623,81 @@
   "url": "https://doi.org/10.1103/658l-x6gx"
  },
  {
+  "added": "2026-12-07",
+  "arxiv": "2407.08814",
+  "candidates": [
+   [
+    "maximum-likelihood-estimation",
+    4.94
+   ],
+   [
+    "statistics",
+    1.85
+   ],
+   [
+    "system-identification",
+    1.8
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1080/01621459.2026.2735065",
+  "keys": [
+   "arxiv:2407.08814",
+   "doi:10.1080/01621459.2026.2735065",
+   "title:entityrankingwithcovariatesandsparseintrinsicscores|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "This paper addresses the item ranking problem with associated covariates, focusing on scenarios where the preference scores can not be fully explained by covariates, and the remaining intrinsic scores are sparse. Specifically, we extend the pioneering Bradley-Terry-Luce (BTL) model by incorporating covariate information and considering sparse individual intrinsic scores. Our work introduces novel model identification conditions and examines the statistical rates of the regularized penalized Maximum Likelihood Estimator (MLE). We then construct a debiased estimator for the penalized MLE and analyze its distributional properties. Additionally, we apply our method to the goodness-of-fit test for models with no latent intrinsic scores, namely, the covariates fully explaining the preference scores of individual items. We also offer confidence intervals for ranks. Our numerical studies lend further support to our theoretical findings, demonstrating validation for our proposed method.",
+   "abstract_license": null,
+   "arxiv": "2407.08814",
+   "authors": [
+    "Jianqing Fan",
+    "Jikai Hou",
+    "Mengxin Yu"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 15,
+   "doi": "10.1080/01621459.2026.2735065",
+   "is_retracted": false,
+   "keywords": [
+    "entity ranking",
+    "item ranking",
+    "covariates",
+    "Bradley-Terry-Luce model",
+    "system identification",
+    "penalized maximum likelihood estimation",
+    "debiased estimator",
+    "goodness-of-fit tests",
+    "pairwise comparison"
+   ],
+   "language": "en",
+   "oa_created": "2026-09-23",
+   "peer_reviewed": true,
+   "publication": "Journal of the American Statistical Association",
+   "publication_type": "article",
+   "published_date": "2026-12-04",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7214040371"
+   ],
+   "title": "Entity Ranking with Covariates and Sparse Intrinsic Scores",
+   "topics": [
+    "Statistical Methods and Inference",
+    "Statistics and Probability"
+   ],
+   "updated_date": "2026-12-07",
+   "url": "https://doi.org/10.1080/01621459.2026.2735065"
+  },
+  "score": 4.94,
+  "seen": 1,
+  "suggested": "maximum-likelihood-estimation",
+  "title": "Entity Ranking with Covariates and Sparse Intrinsic Scores",
+  "url": "https://doi.org/10.1080/01621459.2026.2735065"
+ },
+ {
   "added": "2026-11-09",
   "arxiv": "2606.21439",
   "candidates": [
@@ -9374,6 +9644,93 @@
   "url": "https://arxiv.org/abs/2612.04771"
  },
  {
+  "added": "2026-12-07",
+  "arxiv": null,
+  "candidates": [
+   [
+    "cellular-and-molecular-neuroscience",
+    4.3
+   ],
+   [
+    "optogenetics",
+    1.85
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1126/sciadv.ady5506",
+  "keys": [
+   "doi:10.1126/sciadv.ady5506",
+   "title:medialprefrontalcortexserotonininputregulatescognitiveflexibilityinmice|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "The medial prefrontal cortex (mPFC) regulates cognitive flexibility and contains an abundance of serotonergic axons, yet the role of endogenous serotonin release in the mPFC is unknown. Using retrograde tracing, we show that serotonergic input to the prelimbic (PL) mPFC arises from the dorsal raphe (DR). Ex vivo, optogenetically evoked terminal serotonin release directly inhibits L5 output neurons of the mPFC via 5-HT1A receptors. In vivo, fiber photometry of DR-to-PL serotonergic neurons revealed structured activity during an attention set-shifting task, including a positive, prereward \"orientation\" signal and a sharp, negative signal at reward, both scaling with extradimensional rule shift (RS) demand. Direct measurement of extracellular serotonin in the PL confirmed a prereward rise, reward-aligned decline, and postreward low activity, defining a three-phase signaling architecture. Optogenetic activation of this pathway predecision selectively improved RS performance while inhibition impaired it, demonstrating necessity and sufficiency of serotonergic neuronal activity during the orientation phase. Neither manipulation affected locomotor or anxiety-like behavior. Collectively, our data reveal a powerful and specific modulatory role of endogenous serotonin release from DR-to-PL projecting neurons in cognitive flexibility.",
+   "abstract_license": "cc-by",
+   "arxiv": null,
+   "authors": [
+    "Ashlea A. Morgan",
+    "Nuno Dinis Alves",
+    "Saige K. Power",
+    "Emily Boltcreed",
+    "Gregory S. Stevens",
+    "Edgar Garcia",
+    "Stefano Cataldi",
+    "Eduardo Hernández-Ortiz",
+    "Jasper Filardo",
+    "Alessia Manganaro",
+    "Tamanna T. Yeasmin",
+    "Alexandra S. MacKay",
+    "Liz Rajesh",
+    "Derya Sargin",
+    "Carla Hanna",
+    "Arwa Adib",
+    "Annette Ziolkowski-Blake",
+    "Evelyn K. Lambe",
+    "Mark S. Ansorge"
+   ],
+   "categories": [
+    "OpenAlex-field:Neuroscience"
+   ],
+   "cited_by_count": 21,
+   "doi": "10.1126/sciadv.ady5506",
+   "is_retracted": false,
+   "keywords": [
+    "medial prefrontal cortex",
+    "serotonin",
+    "dorsal raphe nucleus",
+    "cognitive flexibility",
+    "set-shifting",
+    "5-HT1A receptor",
+    "extracellular serotonin",
+    "attention",
+    "reward",
+    "serotonergic neurons"
+   ],
+   "language": "en",
+   "oa_created": "2023-04-06",
+   "peer_reviewed": true,
+   "publication": "Science Advances",
+   "publication_type": "article",
+   "published_date": "2026-12-04",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4362581997"
+   ],
+   "title": "Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice",
+   "topics": [
+    "Neurotransmitter Receptor Influence on Behavior",
+    "Cellular and Molecular Neuroscience"
+   ],
+   "updated_date": "2026-12-07",
+   "url": "https://doi.org/10.1126/sciadv.ady5506"
+  },
+  "score": 4.3,
+  "seen": 1,
+  "suggested": "cellular-and-molecular-neuroscience",
+  "title": "Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice",
+  "url": "https://doi.org/10.1126/sciadv.ady5506"
+ },
+ {
   "added": "2026-12-06",
   "arxiv": "2606.05287",
   "candidates": [
@@ -9517,6 +9874,74 @@
   "suggested": "dark-matter",
   "title": "Spectral running, interacting dark radiation, and the Hubble tension in light of ACT DR6 data",
   "url": "https://doi.org/10.1103/c68x-58mj"
+ },
+ {
+  "added": "2026-12-07",
+  "arxiv": "2603.18075",
+  "candidates": [
+   [
+    "gravitational-waves",
+    4.7
+   ],
+   [
+    "astronomy-and-astrophysics",
+    3.7
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/5z4r-npxy",
+  "keys": [
+   "arxiv:2603.18075",
+   "doi:10.1103/5z4r-npxy",
+   "title:waveformsandfluxesofgenericextrememassratioinspiralswithaspinningsecondary|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Extreme mass-ratio inspirals (EMRIs), comprising a stellar-mass compact object (CO) orbiting a supermassive black hole (BH), are key targets for future space-based gravitational-wave (GW) observatories. Incorporating the spin of the secondary body into waveform models not only enhances measurement precision but also offers insight into the spin distribution of stellar-mass COs. In this work, we construct the flux and waveform for an EMRI with a spinning secondary in a Kerr background under the linear-spin approximation. Using the radiative prescription (half-retarded minus half-advanced field), we calculate orbit-averaged fluxes for the fundamental constants of motion, including the energy, angular momentum, and the Carter-like constant. This framework provides a tractable route to generating waveforms that incorporate the secondary spin.",
+   "abstract_license": null,
+   "arxiv": "2603.18075",
+   "authors": [
+    "Qiuxin Cui",
+    "Wen-Biao Han"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 8,
+   "doi": "10.1103/5z4r-npxy",
+   "is_retracted": false,
+   "keywords": [
+    "extreme mass ratio inspirals",
+    "supermassive black holes",
+    "stellar-mass compact objects",
+    "gravitational waveforms",
+    "Kerr metric",
+    "Carter constant",
+    "spin distribution"
+   ],
+   "language": "en",
+   "oa_created": "2026-03-21",
+   "peer_reviewed": true,
+   "publication": "Physical review. D/Physical review. D.",
+   "publication_type": "article",
+   "published_date": "2026-12-04",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7139924156"
+   ],
+   "title": "Waveforms and fluxes of generic extreme-mass-ratio inspirals with a spinning secondary",
+   "topics": [
+    "Pulsars and Gravitational Waves Research",
+    "Astronomy and Astrophysics"
+   ],
+   "updated_date": "2026-12-05",
+   "url": "https://doi.org/10.1103/5z4r-npxy"
+  },
+  "score": 4.7,
+  "seen": 1,
+  "suggested": "gravitational-waves",
+  "title": "Waveforms and fluxes of generic extreme-mass-ratio inspirals with a spinning secondary",
+  "url": "https://doi.org/10.1103/5z4r-npxy"
  },
  {
   "added": "2026-11-16",
@@ -11073,626 +11498,163 @@
   "url": "https://doi.org/10.1038/s41586-026-11282-0"
  },
  {
-  "added": "2026-11-16",
-  "arxiv": "2605.21574",
+  "added": "2026-12-07",
+  "arxiv": "2510.26860",
   "candidates": [
    [
-    "astronomy-and-astrophysics",
-    3.7
+    "quantum-algorithms",
+    4.06
    ],
    [
-    "calibration",
-    0.66
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.3847/1538-4357/aeac19",
-  "keys": [
-   "arxiv:2605.21574",
-   "doi:10.3847/1538-4357/aeac19",
-   "title:lrds2thelowredshiftlittlereddotssurveyiidesidr1sample|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Abstract JWST has revealed a substantial population of “Little Red Dots” (LRDs) at z > 4, challenging conventional active galactic muclei (AGN) frameworks. However, the low-redshift regime remains largely unexplored. In the second paper of the (LRDs) 2 series, we present a systematic selection from DESI DR1 and identify 27 LRDs at z = 0.2–0.9, yielding a number density lower limit of 7.5 × 10 −10 cMpc −3 . We conducted near-IR spectroscopic follow-up observations for 21 of them, revealing their full spectral energy distribution (SED) shapes and emission lines. These low- z LRDs share the hallmark properties of their high- z counterparts: compact morphology, V-shaped UV-optical continua, broad Balmer emission with extreme decrements (median H α /H β ∼ 15), frequent Balmer absorption (70%), and blackbody-like optical-to-near-IR continua. All have low metallicity, occupy the same regions in the BPT diagram as high- z LRDs, and have softer ionizing spectra than typical AGNs. The consistency between low- z and high- z LRD properties indicates the same physical processes at work. The correlation between broad-line Balmer luminosity and L 5100 deviates from that of local type-1 AGNs, limiting the direct application of local BH mass calibrations. Ionized [O iii ] outflows are ubiquitous (78%). One LRD at z = 0.196, J1717+3807, shows robust long-term variability in the i and Wide-field Infrared Survey Explorer (WISE) bands. The optical-to-near-IR continua of LRDs reveal a wide range of temperatures ∼2000–4700 K (peak 0.6–1.4 μ m), with a subset showing cooler and larger envelopes than those at high z . Low- z LRDs serve not only as proximate laboratories for probing the nature of LRDs, but also trace the cosmic evolution of this population from the cosmic dawn to the present day.",
-   "abstract_license": "cc-by",
-   "arxiv": "2605.21574",
-   "authors": [
-    "Xiaojing Lin",
-    "Xiaohui Fan",
-    "Zheng Cai",
-    "Yichen Liu",
-    "Fengwu Sun",
-    "Fuyan Bian",
-    "Mingyu Li",
-    "Junjie Mao",
-    "Jenny E. Greene",
-    "Hanpu Liu",
-    "Jiaxuan Li",
-    "Weizhe Liu",
-    "Yilun Ma",
-    "Zechang Sun",
-    "Zijian Zhang"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 36,
-   "doi": "10.3847/1538-4357/aeac19",
-   "is_retracted": false,
-   "keywords": [
-    "Little Red Dots",
-    "low-redshift AGN",
-    "active galactic nuclei",
-    "broad-line AGN",
-    "Balmer lines",
-    "Balmer decrement",
-    "BPT diagram",
-    "AGN variability",
-    "low metallicity",
-    "black hole mass calibration"
-   ],
-   "language": "en",
-   "oa_created": "2026-05-23",
-   "peer_reviewed": true,
-   "publication": "The Astrophysical Journal",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7162113399"
-   ],
-   "title": "(LRDs) 2 : The Low-ReDshift Little Red Dots Survey. II. DESI DR1 Sample",
-   "topics": [
-    "Galaxies: Formation, Evolution, Phenomena",
-    "Astronomy and Astrophysics"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.3847/1538-4357/aeac19"
-  },
-  "score": 3.7,
-  "seen": 1,
-  "suggested": "astronomy-and-astrophysics",
-  "title": "(LRDs) 2 : The Low-ReDshift Little Red Dots Survey. II. DESI DR1 Sample",
-  "url": "https://doi.org/10.3847/1538-4357/aeac19"
- },
- {
-  "added": "2026-11-08",
-  "arxiv": null,
-  "candidates": [
-   [
-    "smart-textiles",
-    5.5
-   ],
-   [
-    "life-cycle-assessment",
-    4.12
-   ],
-   [
-    "conducting-polymers",
+    "quantum-computing",
     3.9
    ],
    [
-    "nanofibers",
-    3.25
+    "condensed-matter-physics",
+    3.7
    ],
    [
-    "environmental-monitoring",
-    3.0
+    "quantum-networks",
+    3.1
    ],
    [
-    "energy-harvesting",
+    "transport-phenomena",
     1.2
    ]
   ],
   "confidence": "medium",
-  "doi": null,
+  "doi": "10.1038/s41565-026-02319-6",
   "keys": [
-   "title:advancedmaterialsandintelligenttechnologiesforsustainableengineeringapplications|2026"
+   "arxiv:2510.26860",
+   "doi:10.1038/s41565-026-02319-6",
+   "title:distributingentanglementbetweensemiconductorqubitregistersusingasharedcontrolshuttlinglink|2026"
   ],
   "reason": "orta güven: kesin konum için inceleme gerekli",
   "record": {
-   "abstract": "The integration of advanced materials and intelligent technologies is transforming sustainable engineering by enabling resource-efficient manufacturing, adaptive systems, real-time monitoring, and improved human–machine interaction. Conventional engineering approaches often rely on resource-intensive materials, energy-consuming processes, and limited monitoring capabilities, creating environmental and operational challenges throughout product life cycles. Advanced materials, including conductive polymers, nanofibers, stimuli-responsive polymers, shape-memory materials, photovoltaic fibers, and flexible electronic structures, offer opportunities to address these challenges through multifunctionality, lightweight design, and improved system adaptability. Concurrently, intelligent technologies, such as embedded sensors, digital monitoring systems, data-driven decision support, and connected wearable devices, support more efficient resource utilization and condition-based operation. Smart textiles provide a particularly relevant example because they combine material innovation with sensing, communication, energy harvesting, and user-oriented functionality. Applications in healthcare, industrial safety, energy management, environmental monitoring, and engineering education demonstrate the interdisciplinary potential of these technologies. However, their sustainable implementation requires careful consideration of material toxicity, manufacturing energy, durability, washability, electronic waste, recyclability, data privacy, and economic accessibility. This paper presents a literature-based technical review of advanced materials and intelligent technologies for sustainable engineering applications. It examines material characteristics, technological integration, application domains, environmental considerations, and implementation barriers. It also discusses life-cycle assessment, circular product design, sustainability-oriented engineering education, and challenge-based learning as complementary strategies for responsible innovation. The review indicates that technological performance alone is insufficient to establish sustainability; environmental integrity, human well-being, economic feasibility, and end-of-life management must be considered together. An integrated framework combining sustainable material selection, intelligent system design, lifecycle evaluation, and interdisciplinary education is proposed to guide future research and engineering practice.",
+   "abstract": "Semiconductor quantum processors have potential to scale to modular quantum computers, in which qubit registers are coupled by quantum links, enabling high connectivity and space for control circuitry. Individual spin qubit registers have progressed to two-dimensional systems and enabled the execution of small quantum algorithms. Separately, high-fidelity spin shuttling has been demonstrated in linear channels defined by individual gate electrodes. Here we realize a shared-control shuttling link integrated between qubit registers to demonstrate quantum entanglement in an on-chip quantum network based on holes in germanium in a Si/Ge heterostructure. We develop a protocol to compensate for spin-orbit-induced rotations during qubit transfer, allowing for shuttling between qubit registers separated by more than 1 μm in approximately 100 ns. We combine local qubit operation with coherent shuttling and generate Bell states formed by spins residing in separate registers. These states are characterized using quantum state tomography, and we demonstrate genuine entanglement between spin qubits located in different registers.",
    "abstract_license": "cc-by",
-   "arxiv": null,
+   "arxiv": "2510.26860",
    "authors": [
-    "Dr. Emily Carter Carter"
-   ],
-   "categories": [
-    "OpenAlex-field:Materials Science"
-   ],
-   "cited_by_count": 0,
-   "doi": null,
-   "is_retracted": false,
-   "keywords": [
-    "advanced materials",
-    "smart technologies",
-    "sustainable engineering",
-    "smart textiles",
-    "conducting polymers",
-    "nanofibers",
-    "stimuli-responsive polymers",
-    "shape memory materials",
-    "flexible electronics",
-    "embedded sensors",
-    "condition monitoring",
-    "wearable devices",
-    "medical applications",
-    "industrial safety",
-    "energy management",
-    "environmental monitoring",
-    "electronic waste",
-    "recyclability",
-    "life cycle assessment",
-    "circular product design",
-    "challenge-based learning",
-    "responsible innovation",
-    "material toxicity",
-    "end-of-life management"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-06",
-   "peer_reviewed": true,
-   "publication": "International Journal of Advance Scientific Research",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225370589"
-   ],
-   "title": "Advanced Materials and Intelligent Technologies for Sustainable Engineering Applications",
-   "topics": [
-    "Material Selection and Properties",
-    "General Materials Science"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://sciencebring.com/index.php/ijasr/article/view/1344"
-  },
-  "score": 5.5,
-  "seen": 1,
-  "suggested": "smart-textiles",
-  "title": "Advanced Materials and Intelligent Technologies for Sustainable Engineering Applications",
-  "url": "https://sciencebring.com/index.php/ijasr/article/view/1344"
- },
- {
-  "added": "2026-11-16",
-  "arxiv": null,
-  "candidates": [
-   [
-    "electrical-and-electronic-engineering",
-    4.3
-   ],
-   [
-    "amplifiers",
-    3.41
-   ],
-   [
-    "antennas",
-    3.14
-   ],
-   [
-    "wireless-communications",
-    3.1
-   ],
-   [
-    "bluetooth",
-    2.38
-   ],
-   [
-    "optimization",
-    0.79
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.56201/ijcsmt.v10.no2.2024.pg62.116",
-  "keys": [
-   "doi:10.56201/ijcsmt.v10.no2.2024.pg62.116",
-   "title:modelingtheimpactofimpedancemismatchonwirelesslinkperformanceaframeworkforprototypedevelopmentandsystemoptimization|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Impedance mismatch remains one of the most consequential yet systematically underestimated sources of performance degradation in wireless communication systems. When source and load impedances at any interface in a radio frequency chain fail to achieve conjugate matching, a portion of the signal power is reflected rather than transferred, producing quantifiable losses in transmit efficiency, receiver sensitivity, noise figure, gain linearity, and overall link margin. The challenge is compounded in modern wireless prototype development by the absence of a unified engineering workflow that translates component-level impedance measurements into actionable system-level performance predictions. Engineers routinely characterize individual components on a vector network analyzer (VNA) and construct link budgets using idealized datasheet specifications, but the gap between these two activities means that accumulated mismatch losses across the full signal chain frequently escape notice until receiver sensitivity or range tests reveal unexplained shortfalls during board bring-up. This paper addresses that gap by presenting a comprehensive modeling framework that quantifies impedance mismatch impact at each interface of a wireless RF front-end, including the power amplifier output, low-noise amplifier input, antenna feed point, RF switch transitions, and inter-stage transmission lines, and propagates these contributions through a modified Friis cascade chain into a unified link budget model. The framework draws on VNA S-parameter measurements, Smith chart analysis, Advanced Design System (ADS) simulation, load-pull characterization, and Y-factor noise figure measurement to construct per-interface mismatch profiles. The profiles are then processed through a four-stage pipeline: interface mismatch characterization, per-stage performance penalty computation, cascaded chain analysis, and link budget integration with sensitivity ranking. The framework is validated through application to a Bluetooth 5.0 short-range wireless prototype, where it accurately predicted a 3.2 dB receiver sensitivity shortfall attributable to antenna-to-LNA interface mismatch and guided a two-iteration matching network correction that restored the sensitivity to within 0.1 dB of the design target. The methodology is directly applicable to IoT platform bring-up, where compact antenna geometries and tight power budgets make impedance non-idealities particularly costly.",
-   "abstract_license": null,
-   "arxiv": null,
-   "authors": [
-    "Robert Quainoo"
-   ],
-   "categories": [
-    "OpenAlex-field:Engineering"
-   ],
-   "cited_by_count": 10,
-   "doi": "10.56201/ijcsmt.v10.no2.2024.pg62.116",
-   "is_retracted": false,
-   "keywords": [
-    "impedance mismatch",
-    "RF front-end",
-    "receiver sensitivity",
-    "noise figure",
-    "S-parameters",
-    "Smith chart",
-    "load-pull characterization",
-    "matching network design",
-    "Bluetooth 5.0"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-14",
-   "peer_reviewed": true,
-   "publication": "INTERNATIONAL JOURNAL OF COMPUTER SCIENCE AND MATHEMATICAL THEORY E-ISSN",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7226016276"
-   ],
-   "title": "Modeling the Impact of Impedance Mismatch on Wireless Link Performance: A Framework for Prototype Development and System Optimization",
-   "topics": [
-    "Advanced Power Amplifier Design",
-    "Electrical and Electronic Engineering"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.56201/ijcsmt.v10.no2.2024.pg62.116"
-  },
-  "score": 4.3,
-  "seen": 1,
-  "suggested": "electrical-and-electronic-engineering",
-  "title": "Modeling the Impact of Impedance Mismatch on Wireless Link Performance: A Framework for Prototype Development and System Optimization",
-  "url": "https://doi.org/10.56201/ijcsmt.v10.no2.2024.pg62.116"
- },
- {
-  "added": "2026-12-04",
-  "arxiv": "2612.02967",
-  "candidates": [
-   [
-    "generative-models",
-    6.46
-   ],
-   [
-    "artificial-intelligence",
-    3.1
-   ],
-   [
-    "decoder-only-transformers",
-    2.74
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.02967",
-   "title:amultimodaldatasetofacademicwritingundergenerativeaihumanteacherandrulebasedanalyticssupport|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Self-regulated learning (SRL) involves planning, monitoring, and adjusting learning activities, including decisions about seeking and using support. The growing use of generative artificial intelligence (GenAI) in education changes these decisions by allowing learners to delegate aspects of cognitive and metacognitive work to AI. Academic writing provides a setting for examining these changes because students repeatedly evaluate evidence, develop arguments, and revise drafts. Yet essay quality alone cannot reveal how students regulate writing with AI, and digital traces about student interaction alone cannot establish underlying SRL processes. We present a multimodal dataset from 117 university students who completed a common reading-and-writing task and revised essays with GPT-4, a human teacher, writing analytics, or no additional support. The dataset includes 3,820,220 platform trace events, 351 student-AI question-answer pairs, 989 student-teacher messages, initial and revised essays, questionnaires, self-, GPT- and human-assigned rubric scores, three interview waves for 117 participants (two brief reflective interviews after initial writing and revision, respectively, one longer online interview on task experiences after task completion), eye gaze records for 96 participants, and audiovisual recordings capturing participants' body posture and facial expressions during the tasks. These records support research on SRL, support use, and multimodal validation of trace-based indicators.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.02967",
-   "authors": [
-    "Xinyu Li",
-    "Luzhen Tang",
-    "Mengyu Xia",
-    "Zijian Li",
-    "Dragan Gašević",
-    "Yizhou Fan"
-   ],
-   "categories": [
-    "arXiv:cs.HC",
-    "arXiv:cs.AI"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-02",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.02967"
-   ],
-   "title": "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
-   "topics": [],
-   "updated_date": "2026-12-02",
-   "url": "https://arxiv.org/abs/2612.02967"
-  },
-  "score": 6.46,
-  "seen": 1,
-  "suggested": "generative-models",
-  "title": "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
-  "url": "https://arxiv.org/abs/2612.02967"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": "2001.03485",
-  "candidates": [
-   [
-    "algebraic-geometry",
-    3.98
-   ],
-   [
-    "geometry-and-topology",
-    3.7
-   ],
-   [
-    "number-theory",
-    3.1
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.4171/emss/125",
-  "keys": [
-   "arxiv:2001.03485",
-   "doi:10.4171/emss/125",
-   "title:gushelmukaivarieties|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Gushel–Mukai varieties are smooth complex dimensionally transverse intersections of a cone over the Grassmannian \\mathsf{Gr}(2,5) with a linear space and a quadratic hypersurface. The aim of this survey is to discuss the geometry, moduli, Hodge structures, and categorical aspects of these varieties. It is based on joint work with Alexander Kuznetsov and earlier work of Logachev, Iliev, Manivel, O’Grady, and others.",
-   "abstract_license": "cc-by",
-   "arxiv": "2001.03485",
-   "authors": [
-    "Olivier Debarre"
-   ],
-   "categories": [
-    "OpenAlex-field:Mathematics"
-   ],
-   "cited_by_count": 18,
-   "doi": "10.4171/emss/125",
-   "is_retracted": false,
-   "keywords": [
-    "quadratic hypersurfaces",
-    "Hodge structures",
-    "derived categories of coherent sheaves",
-    "Fano varieties of lines",
-    "Kuznetsov component",
-    "birational geometry"
-   ],
-   "language": "en",
-   "oa_created": "2020-01-23",
-   "peer_reviewed": true,
-   "publication": "EMS Surveys in Mathematical Sciences",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W3000641288"
-   ],
-   "title": "Gushel–Mukai varieties",
-   "topics": [
-    "Algebraic Geometry and Number Theory",
-    "Geometry and Topology"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.4171/emss/125"
-  },
-  "score": 3.98,
-  "seen": 1,
-  "suggested": "algebraic-geometry",
-  "title": "Gushel–Mukai varieties",
-  "url": "https://doi.org/10.4171/emss/125"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": null,
-  "candidates": [
-   [
-    "transcription",
-    4.33
-   ],
-   [
-    "molecular-biology",
-    3.1
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1126/sciadv.aee1766",
-  "keys": [
-   "doi:10.1126/sciadv.aee1766",
-   "title:comprehensivedegronmappinginhumantranscriptionfactors|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Gene expression is regulated by the targeted degradation of transcription factors through the ubiquitin-proteasome system. Transcription factors destined for degradation are recognized by E3 ubiquitin-protein ligases through motifs termed degrons, embedded within the sequence. In this study, we systematically map degrons in all 1626 human transcription factors. We find thousands of both known and previously unidentified degrons and characterize their sequence properties. Active degrons placed within exposed and intrinsically disordered regions contribute to modulating the abundance of the transcription factors, while the most common somatic mutations that are linked to skin cutaneous melanoma lead to unfolding and exposure of a latent degron buried in the zinc finger structure. We present examples of compartment-specific degrons and demonstrate that variant effects in transcription factors correlate with degron potency. Last, we show that while >60% of all predicted transcriptional activation domains overlap with strong degrons, acidic residues within the remaining transactivating regions counter the degron potency, showing how degrons can shape the transcription factor sequence landscape.",
-   "abstract_license": "cc-by-nc",
-   "arxiv": null,
-   "authors": [
-    "Fia B. Larsen",
-    "Vasileios Voutsinos",
-    "Nicolas Jonsson",
-    "Kristoffer E. Johansson",
-    "Freia D Ethelberg",
-    "Isa K Henrichs",
-    "Kresten Lindorff‐Larsen",
-    "Rasmus Hartmann‐Petersen"
-   ],
-   "categories": [
-    "OpenAlex-field:Biochemistry, Genetics and Molecular Biology"
-   ],
-   "cited_by_count": 8,
-   "doi": "10.1126/sciadv.aee1766",
-   "is_retracted": false,
-   "keywords": [
-    "degron",
-    "transcription factors",
-    "ubiquitin-proteasome system",
-    "E3 ubiquitin ligase",
-    "protein degradation",
-    "intrinsically disordered regions",
-    "zinc finger",
-    "transactivation domain"
-   ],
-   "language": "en",
-   "oa_created": "2025-05-18",
-   "peer_reviewed": true,
-   "publication": "Science Advances",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4410467915"
-   ],
-   "title": "Comprehensive degron mapping in human transcription factors",
-   "topics": [
-    "Ubiquitin and proteasome pathways",
-    "Molecular Biology"
-   ],
-   "updated_date": "2026-11-08",
-   "url": "https://doi.org/10.1126/sciadv.aee1766"
-  },
-  "score": 4.33,
-  "seen": 1,
-  "suggested": "transcription",
-  "title": "Comprehensive degron mapping in human transcription factors",
-  "url": "https://doi.org/10.1126/sciadv.aee1766"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": "2512.15963",
-  "candidates": [
-   [
-    "dark-energy",
-    4.52
-   ],
-   [
-    "astronomy-and-astrophysics",
-    3.7
-   ],
-   [
-    "cosmology",
-    2.73
-   ],
-   [
-    "clustering",
-    1.18
-   ],
-   [
-    "calibration",
-    1.05
-   ],
-   [
-    "feistel-ciphers",
-    0.45
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.33232/001c.173639",
-  "keys": [
-   "arxiv:2512.15963",
-   "doi:10.33232/001c.173639",
-   "title:clusteringredshiftdistributioncalibrationofweaklensingsurveysusingthedesidr1spectroscopicdataset|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We estimate the source redshift distribution of current weak lensing surveys by applying the clustering-based redshift calibration technique, using the galaxy redshift sample provided by the Dark Energy Spectroscopic Instrument Data Release 1 (DESI-DR1). We cross-correlate the Bright Galaxy Survey (BGS), Luminous Red Galaxies (LRGs) and Emission Line Galaxies (ELGs) from DESI, within the redshift range 0.1 < z < 1.6 , with overlapping tomographic source samples from the Dark Energy Survey (DES), Kilo-Degree Survey (KiDS), and Hyper Suprime-Cam (HSC) survey. Using realistic mock catalogues, we test the stability of the clustering redshift signal to fitting scale, reference-sample choice, and the evolution of source galaxy bias. We calibrate a source galaxy bias correction from simulations with conservative (factor-of-two inflated) priors to account for modelling uncertainties, and we explicitly model and marginalise over magnification contributions, which become non-negligible at z ≳ 1 due to the depth of the DESI ELG sample. We then compare the resulting bias-weighted redshift distributions to previously calibrated redshift distributions from the literature, based on self-organising map (SOM) techniques, finding agreement within uncertainties for all surveys and tomographic bins. Our results demonstrate that clustering redshifts enabled by DESI’s unprecedented spectroscopic sample provide a robust, complementary, and independent constraint capable of reducing one of the dominant systematic uncertainties in weak lensing cosmology.",
-   "abstract_license": "cc-by",
-   "arxiv": "2512.15963",
-   "authors": [
-    "Rossana Ruggeri",
-    "J. Aguilar",
-    "C. Blake",
-    "Steven P. Ahlen",
-    "D. Bianchi",
-    "D. Brooks",
-    "Francisco Javier Castander",
-    "T. Claybaugh",
-    "A. Cuceu",
-    "Kyle Dawson",
-    "Axel de la Macorra",
-    "B. Dey",
-    "P. Doel",
-    "Ann Elliott",
-    "N Emas",
-    "Simone Ferraro",
-    "Andreu Font-Ribera",
-    "J. E. Forero-Romero",
-    "C. García-Quintero",
-    "ENRIQUE GAZTAÑAGA",
-    "Satya Gontcho A Gontcho",
-    "G. Gutierrez",
-    "J. Guy",
-    "Boryana Hadzhiyska",
-    "H. K. Herrera-Alcantar",
-    "S. Heydenreich",
-    "K. Honscheid",
-    "Cullan Howlett",
-    "D. Huterer",
-    "Mustapha Ishak",
-    "Shahab Joudaki",
-    "R. Joyce",
-    "D. Kirkby",
-    "Alex Krolewski",
-    "O. Lahav",
-    "M. Landriau",
-    "J. U. Lange",
-    "C. Lamman",
-    "Alexie Leauthaud",
-    "M. E. Levi",
-    "Marc Manera",
-    "Aaron Meisner",
-    "R. Miquel",
-    "John Moustakas",
-    "S. Nadathur",
-    "Jeffrey A. Newman",
-    "Will J. Percival",
-    "Claire Poppett",
-    "A. Porredon",
-    "F. Prada",
-    "Ignasi Pérez-Ràfols",
-    "A. Robertson",
-    "G Rossi",
-    "Eusebio Sanchez",
-    "Christoph Saulder",
-    "David J. Schlegel",
-    "Michael S. Schubnell",
-    "Agne Semenaite",
-    "H. Seo",
-    "J. Silber",
-    "David Sprayberry",
-    "Gregory Tarlé",
-    "B. A. Weaver",
-    "Pauline Zarrouk",
-    "Rong Zhou",
-    "H. Zou"
+    "Zarije Ademi",
+    "Marion Bassi",
+    "Cécile Xinqing Yu",
+    "Stefan D. Oosterhout",
+    "Yuta Matsumoto",
+    "Sander L. de Snoo",
+    "Amir Sammak",
+    "Lieven M. K. Vandersypen",
+    "Giordano Scappucci",
+    "Corentin Déprez",
+    "Menno Veldhorst"
    ],
    "categories": [
     "OpenAlex-field:Physics and Astronomy"
    ],
-   "cited_by_count": 5,
-   "doi": "10.33232/001c.173639",
+   "cited_by_count": 18,
+   "doi": "10.1038/s41565-026-02319-6",
    "is_retracted": false,
    "keywords": [
-    "source redshift distribution",
-    "weak gravitational lensing",
-    "DESI DR1",
-    "tomographic weak lensing",
-    "magnification bias",
-    "emission-line galaxies",
-    "luminous red galaxies",
-    "mock catalogues"
+    "quantum entanglement",
+    "Ge/Si heterostructures",
+    "Bell states",
+    "modular quantum computing"
    ],
    "language": "en",
-   "oa_created": "2025-12-21",
+   "oa_created": "2025-11-05",
    "peer_reviewed": true,
-   "publication": "The Open Journal of Astrophysics",
+   "publication": "Nature Nanotechnology",
    "publication_type": "article",
-   "published_date": "2026-11-06",
+   "published_date": "2026-12-04",
    "related_versions": [],
    "source_ids": [
-    "openalex:W4417529493"
+    "openalex:W4415910216"
    ],
-   "title": "Clustering redshift distribution calibration of weak lensing surveys using the DESI-DR1 spectroscopic dataset",
+   "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
    "topics": [
-    "Galaxies: Formation, Evolution, Phenomena",
-    "Astronomy and Astrophysics"
+    "Quantum and electron transport phenomena",
+    "Condensed Matter Physics"
    ],
-   "updated_date": "2026-11-08",
-   "url": "https://doi.org/10.33232/001c.173639"
+   "updated_date": "2026-12-06",
+   "url": "https://doi.org/10.1038/s41565-026-02319-6"
   },
-  "score": 4.52,
+  "score": 4.06,
   "seen": 1,
-  "suggested": "dark-energy",
-  "title": "Clustering redshift distribution calibration of weak lensing surveys using the DESI-DR1 spectroscopic dataset",
-  "url": "https://doi.org/10.33232/001c.173639"
+  "suggested": "quantum-algorithms",
+  "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
+  "url": "https://doi.org/10.1038/s41565-026-02319-6"
+ },
+ {
+  "added": "2026-12-07",
+  "arxiv": "2606.20403",
+  "candidates": [
+   [
+    "superconductivity",
+    3.96
+   ],
+   [
+    "condensed-matter-physics",
+    3.7
+   ],
+   [
+    "translation",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/q6b9-b43v",
+  "keys": [
+   "arxiv:2606.20403",
+   "doi:10.1103/q6b9-b43v",
+   "title:superconductivityandnonfermiliquidmetalsinacharge13anyonfluid|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We revisit the charge-1/3 anyon fluid obtained by doping the ν = 2/3 Jain fractional Chern insulator (FCI). In the standard composite fermion description, the doped anyons fractionalize into three translation-related flavors of secondary composite fermions, whose gauge-mediated interactions drive a robust inter-flavor pairing instability. In our previous work, we analyzed a flavor-asymmetric paired state and obtained a charge-ordered Fermi liquid. Inspired by a recent paper, we consider an alternative flavor-symmetric paired state and show that it is an SC* state: a charge-2e condensate that coexists with residual Z2 topological order. The weak and strong pairing regimes share the same intrinsic topological order but differ in chiral central charge, giving c− = 7/2 and c− = 2. We further show how other proposed effective field theories fit within the same composite fermion description, and argue that across the doping driven FCI-to-superconductor transition, localized anyons evolve into Bogoliubov quasiparticles rather than vortices. At low doping, we identify an approximate SU(3)-symmetric regime in which the system instead realizes a non-Fermi liquid Z3 Orthogonal Metal with three charge-1/3 fermion pockets and no sharp electron quasiparticle. Finally, we comment on the energetics of various possible ground states and discuss implications for experiments in moire materials.",
+   "abstract_license": null,
+   "arxiv": "2606.20403",
+   "authors": [
+    "Zhengyan Darius Shi",
+    "T. Senthil"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 21,
+   "doi": "10.1103/q6b9-b43v",
+   "is_retracted": false,
+   "keywords": [
+    "fractional Chern insulators",
+    "composite fermions",
+    "superconductivity",
+    "non-Fermi liquid",
+    "Z2 topological order",
+    "Bogoliubov quasiparticles",
+    "chiral central charge",
+    "SU(3) symmetry",
+    "moiré materials"
+   ],
+   "language": "en",
+   "oa_created": "2026-06-20",
+   "peer_reviewed": true,
+   "publication": "Physical review. B./Physical review. B",
+   "publication_type": "article",
+   "published_date": "2026-12-04",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7165397106"
+   ],
+   "title": "Superconductivity and non-Fermi liquid metals in a charge-1/3 anyon fluid",
+   "topics": [
+    "Topological Materials and Phenomena",
+    "Condensed Matter Physics"
+   ],
+   "updated_date": "2026-12-06",
+   "url": "https://doi.org/10.1103/q6b9-b43v"
+  },
+  "score": 3.96,
+  "seen": 1,
+  "suggested": "superconductivity",
+  "title": "Superconductivity and non-Fermi liquid metals in a charge-1/3 anyon fluid",
+  "url": "https://doi.org/10.1103/q6b9-b43v"
  }
 ]

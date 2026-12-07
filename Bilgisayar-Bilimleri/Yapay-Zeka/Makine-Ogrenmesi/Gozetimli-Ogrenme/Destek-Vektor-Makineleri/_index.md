@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Comparative Performance of Naïve Bayes and Support Vector Machine Algorithms for Machine Learning-Based Spam Email Detection](Arastirmalar/2026-Apriyanti-Comparative-Performance-Naive-Bayes.md) — Apriyanti vd. (2026) · *TeIKa Jurnal Teknologi Informasi dan Komunikasi* · hakemli
+- [A Comparative Study of a Power-Type Generalized Pinball Loss in Support Vector Machine Models](Arastirmalar/2026-Namsiripongpun-Comparative-Study-Power-Type.md) — Namsiripongpun vd. (2026) · *Mathematics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Comparative Study of a Power-Type Generalized Pinball Loss in Support Vector Machine Models](Arastirmalar/2026-Namsiripongpun-Comparative-Study-Power-Type.md) — Namsiripongpun vd. (2026) · *Mathematics* · hakemli
 - [Comparative Performance of Naïve Bayes and Support Vector Machine Algorithms for Machine Learning-Based Spam Email Detection](Arastirmalar/2026-Apriyanti-Comparative-Performance-Naive-Bayes.md) — Apriyanti vd. (2026) · *TeIKa Jurnal Teknologi Informasi dan Komunikasi* · hakemli
 <!-- AUTO:RECENT:END -->
 

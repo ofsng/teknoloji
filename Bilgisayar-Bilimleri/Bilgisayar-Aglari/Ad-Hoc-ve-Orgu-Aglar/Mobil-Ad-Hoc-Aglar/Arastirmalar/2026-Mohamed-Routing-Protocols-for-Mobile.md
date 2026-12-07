@@ -26,6 +26,7 @@ collected_at: 2026-12-06
 last_checked_at: 2026-12-06
 content_verified: false
 identifier_verified: doi.org
+retraction_checked: 2026-12-07
 ---
 
 # Routing Protocols for Mobile Ad-Hoc Networks (MANETs): A Comparison

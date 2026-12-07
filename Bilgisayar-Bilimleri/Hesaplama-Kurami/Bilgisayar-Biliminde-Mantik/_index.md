@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [FINITE MODEL THEORY FOR PSEUDOVARIETIES AND UNIVERSAL ALGEBRA: PRESERVATION, DEFINABILITY AND COMPLEXITY](Sonlu-Model-Teorisi/Arastirmalar/2026-Ham-FINITE-MODEL-THEORY-FOR.md) — Ham vd. (2026) · *Journal of Symbolic Logic* · hakemli · atıf: 1
 - [FDE-based Modal Logics](Kipsel-Mantik/Arastirmalar/2026-Standefer-FDE-based-Modal-Logics.md) — Standefer vd. (2026) · *Studia Logica* · hakemli
 <!-- AUTO:RECENT:END -->
 

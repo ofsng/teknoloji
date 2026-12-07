@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
 
 - [Development of an Evaluation Framework for Claimed Quantum Advantage in Quantum Machine Learning Using Published Benchmark Results](Arastirmalar/2026-Al-Amin-Development-Evaluation-Framework-for.md) — Al-Amin (2026) · *International Journal of Innovative Research in Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -89,7 +89,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Mechanics Applications of Physics‐Informed Quantum Neural Networks](Kuantum-Sinir-Aglari/Arastirmalar/2026-Li-Mechanics-Applications-PhysicsInformed-Quantu.md) — Li vd. (2026) · *Applied Mechanics Reviews* · hakemli
 - [Development of an Evaluation Framework for Claimed Quantum Advantage in Quantum Machine Learning Using Published Benchmark Results](Arastirmalar/2026-Al-Amin-Development-Evaluation-Framework-for.md) — Al-Amin (2026) · *International Journal of Innovative Research in Engineering* · hakemli
+- [Augmenting Quantum Neural Networks with Contractive Layers](Kuantum-Sinir-Aglari/Arastirmalar/2026-Huang-Augmenting-Quantum-Neural-Networks.md) — Huang vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **27**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **31**.
 
 - [Full-stack analog Gaussian optical quantum computing platform with one hundred inputs](Arastirmalar/2026-Yokoyama-Full-stack-analog-Gaussian.md) — Yokoyama vd. (2026) · *Physical Review Applied* · hakemli · atıf: 14
 <!-- AUTO:RESEARCH:END -->
@@ -93,14 +93,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Mechanics Applications of Physics‐Informed Quantum Neural Networks](Kuantum-Algoritmalari/Kuantum-Makine-Ogrenmesi/Kuantum-Sinir-Aglari/Arastirmalar/2026-Li-Mechanics-Applications-PhysicsInformed-Quantu.md) — Li vd. (2026) · *Applied Mechanics Reviews* · hakemli
+- [Quantum Energetic Advantage before Computational Advantage in Boson Sampling](Kubit-Teknolojileri/Fotonik-Kubitler/Bozon-Ornekleme/Arastirmalar/2026-Soret-Quantum-Energetic-Advantage-before.md) — Soret vd. (2026) · *Physical Review Letters* · hakemli · atıf: 12
 - [Superconducting qubits pass quantum computing milestone](Kubit-Teknolojileri/Arastirmalar/2026-Cho-Superconducting-qubits-pass-quantum.md) — Cho (2026) · *Science* · hakemli
 - [Fault-Tolerant Quantum Computation with Static Atomic Buses](Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Arastirmalar/2026-Bergonzoni-Fault-Tolerant-Quantum-Computation.md) — Bergonzoni vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 - [Gaussian boson sampling for asset clustering in statistical arbitrage portfolios](Kubit-Teknolojileri/Fotonik-Kubitler/Bozon-Ornekleme/Arastirmalar/2026-Lopena-Gaussian-boson-sampling-for.md) — Lopena vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 1
 - [Adaptive Encoding Strategy for Quantum Annealing in Mixed‐Variable Engineering Optimization](Kuantum-Hesaplama-Modelleri/Adyabatik-Kuantum-Hesaplama/Kuantum-Tavlama/Arastirmalar/2026-Key-Adaptive-Encoding-Strategy-for.md) — Key vd. (2026) · *International Journal for Numerical Methods in Engineering* · hakemli · atıf: 1
 - [Single to mesoscopic ensemble of atoms in optical tweezer for quantum technology](Kubit-Teknolojileri/Notr-Atom-Kubitleri/Arastirmalar/2026-Jindal-Single-mesoscopic-ensemble-atoms.md) — Jindal vd. (2026) · *Frontiers in Quantum Science and Technology* · hakemli
 - [Climbing the Clifford Hierarchy](Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Sihirli-Durum-Damitma/Arastirmalar/2026-Bastioni-Climbing-the-Clifford-Hierarchy.md) — Bastioni vd. (2026) · *Quantum* · hakemli · atıf: 3
-- [Physics-informed quantum algorithms for glueball-like excitations in a Z 2 lattice gauge theory](Kuantum-Algoritmalari/Arastirmalar/2026-Zhang-Physics-informed-quantum-algorithms.md) — Zhang (2026) · *Physical review. D/Physical review. D.* · hakemli
-- [Development of an Evaluation Framework for Claimed Quantum Advantage in Quantum Machine Learning Using Published Benchmark Results](Kuantum-Algoritmalari/Kuantum-Makine-Ogrenmesi/Arastirmalar/2026-Al-Amin-Development-Evaluation-Framework-for.md) — Al-Amin (2026) · *International Journal of Innovative Research in Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

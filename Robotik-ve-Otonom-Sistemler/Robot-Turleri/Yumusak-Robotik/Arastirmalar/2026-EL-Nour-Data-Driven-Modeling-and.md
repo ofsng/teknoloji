@@ -26,6 +26,7 @@ collected_at: 2026-11-25
 last_checked_at: 2026-11-25
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-07
 ---
 
 # Data-Driven Modeling and Force Control of a Fin-Ray Soft Robotic Gripper Using Deep Neural Networks and Metaheuristic PID Optimization

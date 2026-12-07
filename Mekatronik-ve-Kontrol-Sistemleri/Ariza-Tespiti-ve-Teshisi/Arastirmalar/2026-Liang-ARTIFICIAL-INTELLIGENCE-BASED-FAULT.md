@@ -26,6 +26,7 @@ collected_at: 2026-12-06
 last_checked_at: 2026-12-06
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-07
 ---
 
 # ARTIFICIAL INTELLIGENCE-BASED FAULT DETECTION AND DIAGNOSIS FOR INDUSTRIAL MECHANICAL SYSTEMS: A DATA-DRIVEN APPROACH

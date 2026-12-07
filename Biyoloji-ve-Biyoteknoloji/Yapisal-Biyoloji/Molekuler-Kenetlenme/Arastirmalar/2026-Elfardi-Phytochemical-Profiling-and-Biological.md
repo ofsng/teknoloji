@@ -26,6 +26,7 @@ collected_at: 2026-12-06
 last_checked_at: 2026-12-06
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-07
 ---
 
 # Phytochemical Profiling and Biological Activities of Moroccan Juniperus phoenicea L. Leaf Extracts: UHPLC-MS Analysis, Molecular Docking, and ADMET Predictions

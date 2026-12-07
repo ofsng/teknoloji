@@ -26,6 +26,7 @@ collected_at: 2026-12-03
 last_checked_at: 2026-12-03
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-07
 ---
 
 # Fog-Based Multi-Robot Path Planning in Route-Oriented Environments: A Comprehensive Review

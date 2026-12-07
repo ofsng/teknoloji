@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **8**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **9**.
 
 - [Enabling quantum communication in ultra-large-scale networks](Arastirmalar/2026-Radicchi-Enabling-quantum-communication-ultra.md) — Radicchi (2026) · *Physical Review A* · hakemli · atıf: 1
 <!-- AUTO:RESEARCH:END -->
@@ -99,7 +99,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Scalable entanglement distribution framework for hybrid quantum networks](Kuantum-Aglari/Arastirmalar/2026-Zhao-Scalable-entanglement-distribution-framewor.md) — Zhao vd. (2026) · *Physical Review A* · hakemli
 - [Decoy-state quantum key distribution with a leaky Mach-Zehnder receiver](Kuantum-Anahtar-Dagitimi/Arastirmalar/2026-Mizusawa-Decoy-state-quantum-key.md) — Mizusawa vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Long-lived quantum memories with rare-earth ions doped in crystals](Kuantum-Tekrarlayicilar/Kuantum-Bellekler/Arastirmalar/2026-Sa-Long-lived-quantum-memories.md) — Sa vd. (2026) · *Quantum Frontiers* · hakemli
-- [Highly Nondegenerate Entangled Photon Source for Fiber-Based Quantum Key Distribution](Kuantum-Anahtar-Dagitimi/Arastirmalar/2025-Dosan-Highly-Nondegenerate-Entangled-Photon.md) — Dosan vd. (2025) · *arXiv* · ön baskı / hakemsiz
+- [Self-stabilized high-dimensional quantum key distribution on a metropolitan free-space link](Kuantum-Anahtar-Dagitimi/Arastirmalar/2026-Dziwulska-Self-stabilized-high-dimensional.md) — Dziwulska vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

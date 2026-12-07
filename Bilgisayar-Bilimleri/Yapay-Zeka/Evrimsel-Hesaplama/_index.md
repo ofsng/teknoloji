@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [A Multi-Orientation Texture-Based Clustering Algorithm for Image Datasets Using GLCM and Genetic Algorithms](Genetik-Algoritmalar/Arastirmalar/2026-Vovan-Multi-Orientation-Texture-Based.md) — Vovan vd. (2026) · *Model Assisted Statistics and Applications* · hakemli
 - [An Estimation of Distribution Algorithm Hybridized with Simulated Annealing for Makespan-Aware Task Scheduling in Fog Computing](Dagilim-Kestirimi-Algoritmalari/Arastirmalar/2026-Ali-Estimation-Distribution-Algorithm-Hybridized.md) — Ali (2026) · *Iraqi Journal of Information and Technology Systems* · hakemli
+- [Evolution Strategy-Assisted TD3 for Continuous Control: Policy-Update Analysis and Plant-State Boundedness](Evrim-Stratejileri/Arastirmalar/2026-Hafez-Evolution-Strategy-Assisted-TD3.md) — Hafez vd. (2026) · *Mathematics* · hakemli
 - [Linear Proposal Operators and Stochastic Search Geometry in SOMA and Differential Evolution](Diferansiyel-Evrim/Arastirmalar/2026-Novak-Linear-Proposal-Operators-and.md) — Novák vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 

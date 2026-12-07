@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **25**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **27**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -108,7 +108,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A Traceable and Revocable Ciphertext-Policy Attribute-Based Encryption Scheme Based on Dual Key-Encryption-Key Trees](Acik-Anahtarli-Kriptografi/Oznitelik-Tabanli-Sifreleme/Arastirmalar/2026-Gao-Traceable-and-Revocable-Ciphertext.md) — Gao vd. (2026) · *Frontiers in Computing and Intelligent Systems* · hakemli
 - [Feasibility of fully homomorphic encryption in mental health risk detection via text messages](Homomorfik-Sifreleme/Tam-Homomorfik-Sifreleme/Arastirmalar/2026-Wang-Feasibility-fully-homomorphic-encryption.md) — Wang vd. (2026) · *Frontiers in Digital Health* · hakemli
 - [A Machine Learning-Driven Computationally Efficient Encryption Framework for Secure Real-Time Data Processing with Homomorphic Encryption](Homomorfik-Sifreleme/Arastirmalar/2026-Sonam-Machine-Learning-Driven-Computationally.md) — Sonam vd. (2026) · *International journal of research and scientific innovation* · hakemli
-- [Penerapan Digital Signature Berbasis Algoritma RSA-2048 dan SHA-256 untuk Verifikasi Keaslian Dokumen Akademik Siswa pada Sistem Berbasis Web](Acik-Anahtarli-Kriptografi/Sayisal-Imzalar/Arastirmalar/2026-Fikri-Penerapan-Digital-Signature-Berbasis.md) — Fikri vd. (2026) · *Journal of Innovative and Creativity (Joecy)* · hakemli
+- [A Full-Lifecycle Privacy-Preserving Scheme for Client Selection via Fully Homomorphic Encryption](Homomorfik-Sifreleme/Tam-Homomorfik-Sifreleme/Arastirmalar/2026-Ji-Full-Lifecycle-Privacy-Preserving.md) — Ji vd. (2026) · *Cryptography* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

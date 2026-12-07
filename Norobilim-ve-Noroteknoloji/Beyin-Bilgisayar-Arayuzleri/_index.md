@@ -78,8 +78,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **4**, alt teknolojiler dahil: **4**.
 
+- [Self-paced silent speech brain-computer interface for device control](Arastirmalar/2026-Luo-Self-paced-silent-speech.md) — Luo vd. (2026) · *Communications Biology* · hakemli · atıf: 5
+- [Insular motor and error encoding supports self-correcting intracranial brain-computer interface](Arastirmalar/2026-Weger-Insular-motor-and-error.md) — Weger vd. (2026) · *Nature Communications* · hakemli · atıf: 1
 - [Neuroergonomic Comparison of User Experience and System Performance for SSVEP-Based Brain Computer Interfaces in Mixed Reality and Virtual Reality Environments](Arastirmalar/2026-Qi-Neuroergonomic-Comparison-User-Experience.md) — Qi vd. (2026) · *International Journal of Human-Computer Interaction* · hakemli
 - [Revolutionizing mobility: Brain computer interfaces and their applications in prosthetics](Arastirmalar/2026-Ryuzaki-Revolutionizing-mobility-Brain-computer.md) — Ryuzaki (2026) · *Proceedings of the Nova Scotian Institute of Science* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +93,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Self-paced silent speech brain-computer interface for device control](Arastirmalar/2026-Luo-Self-paced-silent-speech.md) — Luo vd. (2026) · *Communications Biology* · hakemli · atıf: 5
+- [Insular motor and error encoding supports self-correcting intracranial brain-computer interface](Arastirmalar/2026-Weger-Insular-motor-and-error.md) — Weger vd. (2026) · *Nature Communications* · hakemli · atıf: 1
 - [Revolutionizing mobility: Brain computer interfaces and their applications in prosthetics](Arastirmalar/2026-Ryuzaki-Revolutionizing-mobility-Brain-computer.md) — Ryuzaki (2026) · *Proceedings of the Nova Scotian Institute of Science* · hakemli
 - [Neuroergonomic Comparison of User Experience and System Performance for SSVEP-Based Brain Computer Interfaces in Mixed Reality and Virtual Reality Environments](Arastirmalar/2026-Qi-Neuroergonomic-Comparison-User-Experience.md) — Qi vd. (2026) · *International Journal of Human-Computer Interaction* · hakemli
 <!-- AUTO:RECENT:END -->

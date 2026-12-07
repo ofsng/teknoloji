@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **27**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **29**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -101,6 +101,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Thermal Spray Coating Techniques Applied in Steel Structures and Construction Industries-Review articlel](Yuzey-Muhendisligi-ve-Kaplamalar/Termal-Sprey-Kaplamalar/Arastirmalar/2026-ALAMARA-Thermal-Spray-Coating-Techniques.md) — ALAMARA (2026) · *Dijlah Journal of Engineering Sciences* · hakemli
 - [Al Effect on Liquid Metal Embrittlement in Spot Welded Advanced High Strength Steels](Metalik-Malzemeler/Celikler/Ileri-Yuksek-Mukavemetli-Celikler/Arastirmalar/2026-Society-Effect-Liquid-Metal-Embrittlement.md) — Society vd. (2026) · *Welding Journal* · hakemli
 - [Updates to thermal analysis of pharmaceuticals](Malzeme-Karakterizasyonu/Termal-Analiz/Arastirmalar/2026-Marques-Updates-thermal-analysis-pharmaceuticals.md) — Marques vd. (2026) · *Journal of Thermal Analysis and Calorimetry* · hakemli
 - [Physics-Driven Machine Learning for Predicting Elastic Moduli and Revealing Mechanistic Insights into Second Phases in Aluminum Alloys](Metalik-Malzemeler/Hafif-Alasimlar/Aluminyum-Alasimlari/Arastirmalar/2026-Zhang-Physics-Driven-Machine-Learning.md) — Zhang vd. (2026) · *Materials* · hakemli
@@ -108,7 +109,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Energy method for assessing the strength of textile materials taking into the scale account the scale factor](Tekstil-Malzemeleri/Arastirmalar/2026-Shustov-Energy-method-for-assessing.md) — Shustov vd. (2026) · *Technologies & Quality* · hakemli
 - [Atomistic Study of Alloying Effects in (Bi1– x Sb x )2Te3 Thermoelectric Materials Using Neuroevolution Potentials](Elektronik-ve-Optik-Malzemeler/Termoelektrik-Malzemeler/Arastirmalar/2026-Kushwaha-Atomistic-Study-Alloying-Effects.md) — Kushwaha vd. (2026) · *ACS Applied Energy Materials* · hakemli
 - [Recent advances in thermoelectric materials: Mechanism-driven design and systematic optimization](Elektronik-ve-Optik-Malzemeler/Termoelektrik-Malzemeler/Arastirmalar/2026-Zhang-Recent-advances-thermoelectric-materials.md) — Zhang vd. (2026) · *International Journal of Modern Physics B* · hakemli
-- [A Comprehensive Training Course from the Production of Membrane Bound Proteins to Single Particle Cryo-Electron Microscopy 3D Reconstruction](Malzeme-Karakterizasyonu/Elektron-Mikroskobisi/Kriyo-Elektron-Mikroskobisi/Arastirmalar/2026-Valimehr-Comprehensive-Training-Course-from.md) — Valimehr vd. (2026) · *Journal of Chemical Education* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

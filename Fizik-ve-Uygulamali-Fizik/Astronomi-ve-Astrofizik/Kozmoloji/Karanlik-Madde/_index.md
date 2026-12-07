@@ -79,8 +79,8 @@ Arşivdeki kayıtlar — bu düğüm: **8**, alt teknolojiler dahil: **8**.
 
 - [Strong constraints on Higgsino dark matter from solar capture](Arastirmalar/2026-Pospelov-Strong-constraints-Higgsino-dark.md) — Pospelov vd. (2026) · *Physical Review Letters* · hakemli · atıf: 108
 - [Anisotropic response in bilayer graphene for light dark matter detection](Arastirmalar/2026-Sherpa-Anisotropic-response-bilayer-graphene.md) — Sherpa vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 3
+- [Coherent collective response in many-qubit systems for dark matter detection](Arastirmalar/2026-Kitano-Coherent-collective-response-many.md) — Kitano vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 2
 - [Partial relief of the Hubble tension and a natural self-interacting dark matter candidate from staged symmetry breaking](Arastirmalar/2026-Hoelscher-Partial-relief-the-Hubble.md) — Hoelscher vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 1
-- [Coherent collective response in many-qubit systems for dark matter detection](Arastirmalar/2026-Kitano-Coherent-collective-response-many.md) — Kitano vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 1
 - [Search for dark matter particle interactions in an extended nuclear recoil energy window with the LUX-ZEPLIN (LZ) experiment](Arastirmalar/2026-Akerib-Search-for-dark-matter.md) — Akerib vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Higgsino Dark Matter Interpretation of the LUX-ZEPLIN 248 keV Nuclear-Recoil Event](Arastirmalar/2026-Freese-Higgsino-Dark-Matter-Interpretation.md) — Freese vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Migdal ionization as a probe of light dark matter from nuclear transition](Arastirmalar/2026-Lou-Migdal-ionization-probe-light.md) — Lou vd. (2026) · *Journal of High Energy Physics* · hakemli
@@ -97,7 +97,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Strong constraints on Higgsino dark matter from solar capture](Arastirmalar/2026-Pospelov-Strong-constraints-Higgsino-dark.md) — Pospelov vd. (2026) · *Physical Review Letters* · hakemli · atıf: 108
 - [Anisotropic response in bilayer graphene for light dark matter detection](Arastirmalar/2026-Sherpa-Anisotropic-response-bilayer-graphene.md) — Sherpa vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 3
 - [Partial relief of the Hubble tension and a natural self-interacting dark matter candidate from staged symmetry breaking](Arastirmalar/2026-Hoelscher-Partial-relief-the-Hubble.md) — Hoelscher vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 1
-- [Coherent collective response in many-qubit systems for dark matter detection](Arastirmalar/2026-Kitano-Coherent-collective-response-many.md) — Kitano vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 1
+- [Coherent collective response in many-qubit systems for dark matter detection](Arastirmalar/2026-Kitano-Coherent-collective-response-many.md) — Kitano vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 2
 - [Migdal ionization as a probe of light dark matter from nuclear transition](Arastirmalar/2026-Lou-Migdal-ionization-probe-light.md) — Lou vd. (2026) · *Journal of High Energy Physics* · hakemli
 - [The Role of Dark Matter in Driving Disk Perturbations: Application to LMC–SMC-like Galaxy Interactions](Arastirmalar/2026-Rathore-The-Role-Dark-Matter.md) — Rathore vd. (2026) · *The Astrophysical Journal* · hakemli
 - [Search for dark matter particle interactions in an extended nuclear recoil energy window with the LUX-ZEPLIN (LZ) experiment](Arastirmalar/2026-Akerib-Search-for-dark-matter.md) — Akerib vd. (2026) · *arXiv* · ön baskı / hakemsiz

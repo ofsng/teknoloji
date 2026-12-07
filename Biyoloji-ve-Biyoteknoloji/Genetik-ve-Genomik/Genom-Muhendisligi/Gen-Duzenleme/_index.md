@@ -79,7 +79,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **7**.
+
+- [Virus-like particles enable highly efficient gene editing across porcine and avian in vitro, ex vivo, and in ovo models](Arastirmalar/2026-Pauli-Virus-like-particles-enable.md) — Pauli vd. (2026) · *PLoS Biology* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -94,6 +96,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Protocol for cell-type-specific manipulation of histone acetylation in developing mouse cortex using CRISPR-based epigenome editing](Epigenom-Duzenleme/Arastirmalar/2026-Kakani-Protocol-for-cell-type.md) — Kakani vd. (2026) · *STAR Protocols* · hakemli
 - [Protocol for CRISPR-Cas9 gene editing of murine neutrophils for in vitro and in vivo mechanistic studies](CRISPR-Cas-Sistemleri/CRISPR-Cas9/Arastirmalar/2026-Siwicki-Protocol-for-CRISPR-Cas9.md) — Siwicki vd. (2026) · *STAR Protocols* · hakemli
 - [Base editing-mediated precision genome engineering in Toxoplasma gondii](CRISPR-Cas-Sistemleri/Baz-Duzenleme/Arastirmalar/2026-Liu-Base-editing-mediated-precision.md) — Liu vd. (2026) · *PLoS neglected tropical diseases* · hakemli
+- [Virus-like particles enable highly efficient gene editing across porcine and avian in vitro, ex vivo, and in ovo models](Arastirmalar/2026-Pauli-Virus-like-particles-enable.md) — Pauli vd. (2026) · *PLoS Biology* · hakemli
 - [Precision recreation and multiplex stacking of disease-resistance alleles in tomato using optimized prime editing](CRISPR-Cas-Sistemleri/Prime-Duzenleme/Arastirmalar/2026-Khadka-Precision-recreation-and-multiplex.md) — Khadka vd. (2026) · *The Plant Cell* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 

@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
 - [Fully homomorphic encryption on LlaMA 3 model for partial privacy preserving LLM inference](Arastirmalar/2026-Abdennebi-Fully-homomorphic-encryption-LlaMA.md) — Abdennebi vd. (2026) · *Journal of Systems Architecture* · hakemli · atıf: 1
+- [A Full-Lifecycle Privacy-Preserving Scheme for Client Selection via Fully Homomorphic Encryption](Arastirmalar/2026-Ji-Full-Lifecycle-Privacy-Preserving.md) — Ji vd. (2026) · *Cryptography* · hakemli
 - [Feasibility of fully homomorphic encryption in mental health risk detection via text messages](Arastirmalar/2026-Wang-Feasibility-fully-homomorphic-encryption.md) — Wang vd. (2026) · *Frontiers in Digital Health* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Feasibility of fully homomorphic encryption in mental health risk detection via text messages](Arastirmalar/2026-Wang-Feasibility-fully-homomorphic-encryption.md) — Wang vd. (2026) · *Frontiers in Digital Health* · hakemli
+- [A Full-Lifecycle Privacy-Preserving Scheme for Client Selection via Fully Homomorphic Encryption](Arastirmalar/2026-Ji-Full-Lifecycle-Privacy-Preserving.md) — Ji vd. (2026) · *Cryptography* · hakemli
 - [Fully homomorphic encryption on LlaMA 3 model for partial privacy preserving LLM inference](Arastirmalar/2026-Abdennebi-Fully-homomorphic-encryption-LlaMA.md) — Abdennebi vd. (2026) · *Journal of Systems Architecture* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 

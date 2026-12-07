@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -91,6 +91,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Permanent Magnet and Hybrid-Excited Wound Rotor Synchronous Machines for a Traction Application with a Wide Constant Power Speed Range: A Comparative Evaluation](Senkron-Makineler/Arastirmalar/2026-Dmitrievskii-Permanent-Magnet-and-Hybrid.md) — Dmitrievskii vd. (2026) · *World Electric Vehicle Journal* · hakemli
+- [Review and challenge of superconducting machine technology for aviation electric propulsion](Superiletken-Makineler/Arastirmalar/2026-Yan-Review-and-challenge-superconducting.md) — Yan vd. (2026) · *Propulsion and Energy* · hakemli
 - [DEADBEAT PREDICTIVE CURRENT CONTROLLED PERMANENT MAGNET SYNCHRONOUS MACHINE DRIVE WITH OPTIMIZED PERFORMANCE IN FLUX WEAKENING REGION](Senkron-Makineler/Kalici-Miknatisli-Senkron-Makineler/Arastirmalar/2026-Ozciflikci-DEADBEAT-PREDICTIVE-CURRENT-CONTROLLE.md) — Özçiflikçi (2026) · *Konya Journal of Engineering Sciences* · hakemli
 <!-- AUTO:RECENT:END -->
 

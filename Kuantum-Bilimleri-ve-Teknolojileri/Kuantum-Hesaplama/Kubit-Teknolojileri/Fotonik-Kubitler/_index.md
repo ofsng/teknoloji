@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Quantum Energetic Advantage before Computational Advantage in Boson Sampling](Bozon-Ornekleme/Arastirmalar/2026-Soret-Quantum-Energetic-Advantage-before.md) — Soret vd. (2026) · *Physical Review Letters* · hakemli · atıf: 12
 - [Gaussian boson sampling for asset clustering in statistical arbitrage portfolios](Bozon-Ornekleme/Arastirmalar/2026-Lopena-Gaussian-boson-sampling-for.md) — Lopena vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 

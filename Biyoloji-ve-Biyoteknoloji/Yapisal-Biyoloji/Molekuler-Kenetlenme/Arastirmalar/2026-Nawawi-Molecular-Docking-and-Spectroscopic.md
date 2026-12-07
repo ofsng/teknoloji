@@ -26,6 +26,7 @@ collected_at: 2026-12-06
 last_checked_at: 2026-12-06
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-07
 ---
 
 # Molecular Docking and Spectroscopic Studies on the Interaction of Cellulose Nanofiber (CNF) and Carbon Dots (CDs) with Calf Thymus DNA (ct-DNA)

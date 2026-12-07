@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [No Fear of Representation Bias: Graph Contrastive Learning with Calibration and Fusion](Arastirmalar/2026-Li-Fear-Representation-Bias-Graph.md) — Li vd. (2026) · *Transactions on Graph Intelligence and Network Applications* · hakemli · atıf: 17
 - [Mitigating Spurious Invariance in Contrastive Learning: A Probabilistic Self-Supervised Learning Framework for Medical Image Analysis](Arastirmalar/2026-Wei-Mitigating-Spurious-Invariance-Contrastive.md) — Wei vd. (2026) · *IEEE Transactions on Medical Imaging, vol. 45, no. 7, pp. 3862-3877, 2026* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [No Fear of Representation Bias: Graph Contrastive Learning with Calibration and Fusion](Arastirmalar/2026-Li-Fear-Representation-Bias-Graph.md) — Li vd. (2026) · *Transactions on Graph Intelligence and Network Applications* · hakemli · atıf: 17
 - [Mitigating Spurious Invariance in Contrastive Learning: A Probabilistic Self-Supervised Learning Framework for Medical Image Analysis](Arastirmalar/2026-Wei-Mitigating-Spurious-Invariance-Contrastive.md) — Wei vd. (2026) · *IEEE Transactions on Medical Imaging, vol. 45, no. 7, pp. 3862-3877, 2026* · hakemli
 <!-- AUTO:RECENT:END -->
 

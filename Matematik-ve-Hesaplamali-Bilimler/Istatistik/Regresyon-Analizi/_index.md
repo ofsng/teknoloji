@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Semiparametric Nonlinear Mixed Effects Model with Penalized Splines Using Automatic Differentiation](Karma-Etkiler-Modelleri/Arastirmalar/2026-D-Alessandro-Semiparametric-Nonlinear-Mixed-Effe.md) — D'Alessandro vd. (2026) · *Journal of Computational and Graphical Statistics* · hakemli
 - [Inference on the significance of modalities in multimodal generalized linear models](Genellestirilmis-Dogrusal-Modeller/Arastirmalar/2026-Jin-Inference-the-significance-modalities.md) — Jin vd. (2026) · *Statistical Theory and Related Fields* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 

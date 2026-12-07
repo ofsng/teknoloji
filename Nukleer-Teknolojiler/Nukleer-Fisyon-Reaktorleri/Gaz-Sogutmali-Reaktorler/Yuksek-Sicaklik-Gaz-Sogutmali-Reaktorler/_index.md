@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Physics-Based Reduced-Order Cross-Time-Scale Modeling of a High-Temperature Gas-Cooled Reactor Unit](Arastirmalar/2026-Xiong-Physics-Based-Reduced-Order.md) — Xiong vd. (2026) · *Electronics* · hakemli
 - [Transient heat transfer characteristics and multi-objective optimization of HTGR thermal insulation cavity based on an iterative thermal network](Arastirmalar/2026-Xu-Transient-heat-transfer-characteristics.md) — Xu vd. (2026) · *Case Studies in Thermal Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Physics-Based Reduced-Order Cross-Time-Scale Modeling of a High-Temperature Gas-Cooled Reactor Unit](Arastirmalar/2026-Xiong-Physics-Based-Reduced-Order.md) — Xiong vd. (2026) · *Electronics* · hakemli
 - [Transient heat transfer characteristics and multi-objective optimization of HTGR thermal insulation cavity based on an iterative thermal network](Arastirmalar/2026-Xu-Transient-heat-transfer-characteristics.md) — Xu vd. (2026) · *Case Studies in Thermal Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 

@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Eliminating density shifts in a dynamically localized optical lattice clock](Atom-Saatleri/Optik-Kafes-Saatleri/Arastirmalar/2026-Zhou-Eliminating-density-shifts-dynamically.md) — Zhou vd. (2026) · *Physical Review A* · hakemli
 - [Clinical Translation of Optically Pumped Magnetometer-Based Magnetoencephalography: Current Evidence, Implementation Challenges, and Future Pathways](Kuantum-Manyetometri/Optik-Pompali-Manyetometreler/Arastirmalar/2026-Peng-Clinical-Translation-Optically-Pumped.md) — Peng vd. (2026) · *Brain Sciences* · hakemli
 <!-- AUTO:RECENT:END -->
 

@@ -77,7 +77,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+
+- [Dual Visual Load: Interaction Design Tradeoffs in Deaf-Accessible Multimodal Interfaces](Arastirmalar/2026-Traitruengsakul-Dual-Visual-Load-Interaction.md) — Traitruengsakul (2026) · *International Journal of Human-Computer Interaction* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Dual Visual Load: Interaction Design Tradeoffs in Deaf-Accessible Multimodal Interfaces](Arastirmalar/2026-Traitruengsakul-Dual-Visual-Load-Interaction.md) — Traitruengsakul (2026) · *International Journal of Human-Computer Interaction* · hakemli
 - [DESIGNING A PARENT-CENTERED INFORMATION ARCHITECTURE FOR AN EARLY CHILDHOOD UNPLUGGED CODING REPOSITORY USING OPEN CARD SORTING](Bilgi-Mimarisi/Arastirmalar/2026-Sipahutar-DESIGNING-PARENT-CENTERED-INFORMATION.md) — Sipahutar vd. (2026) · *INTERNATIONAL SEMINAR* · hakemli
 - [User-Centered Design of Interactive Recommender Systems for Cancer Patients and Caregivers](Kullanici-Merkezli-Tasarim/Arastirmalar/2026-Brusilovsky-User-Centered-Design-Interactive.md) — Brusilovsky vd. (2026) · *ACM Transactions on Recommender Systems* · hakemli
 <!-- AUTO:RECENT:END -->

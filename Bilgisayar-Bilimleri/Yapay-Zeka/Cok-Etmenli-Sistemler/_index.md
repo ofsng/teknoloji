@@ -78,10 +78,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **5**.
 
 - [Multi-Agent Systems for Financial and Social Simulations](Arastirmalar/2026-Ojha-Multi-Agent-Systems-for.md) — Ojha (2026) · *International Journal For Multidisciplinary Research* · hakemli
 - [Developing LLM-based multi-agent systems in software engineering: a mixed-method experience report](Arastirmalar/2026-Oliveira-Developing-LLM-based-multi.md) — Oliveira vd. (2026) · *Empirical Software Engineering* · hakemli
+- [Application of LLM-Based Multi-agent Systems in Business Process Automation](Arastirmalar/2026-Zhang-Application-LLM-Based-Multi.md) — Zhang (2026) · *Applied and Computational Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +94,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Multi-Agent Systems for Financial and Social Simulations](Arastirmalar/2026-Ojha-Multi-Agent-Systems-for.md) — Ojha (2026) · *International Journal For Multidisciplinary Research* · hakemli
 - [Securing Agentic AI Enterprise Workflows Against Prompt Injection Tool Poisoning Memory Manipulation and Excessive Agency Threats](LLM-Tabanli-Etmenler/Arastirmalar/2026-Nwakamma-Securing-Agentic-Enterprise-Workflows.md) — Nwakamma (2026) · *WORLD JOURNAL OF INNOVATION AND MODERN TECHNOLOGY* · hakemli · atıf: 18
+- [Application of LLM-Based Multi-agent Systems in Business Process Automation](Arastirmalar/2026-Zhang-Application-LLM-Based-Multi.md) — Zhang (2026) · *Applied and Computational Engineering* · hakemli
 - [Scope, Challenges, and Future of Agentic AI in Geotechnical and Earthquake Engineering: A Critical Review](LLM-Tabanli-Etmenler/Arastirmalar/2026-Thapa-Scope-Challenges-and-Future.md) — Thapa vd. (2026) · *Bulletin of Computational Intelligence* · hakemli
 - [Developing LLM-based multi-agent systems in software engineering: a mixed-method experience report](Arastirmalar/2026-Oliveira-Developing-LLM-based-multi.md) — Oliveira vd. (2026) · *Empirical Software Engineering* · hakemli
 <!-- AUTO:RECENT:END -->

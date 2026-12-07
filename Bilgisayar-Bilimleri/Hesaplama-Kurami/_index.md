@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **7**.
 
 - [From “Understanding” to “Learning Independently”: Cultivating Autonomous Learning Skills in Theory of Computation Course](Arastirmalar/2026-Wu-From-Understanding-Learning-Independently.md) — Wu vd. (2026) · *International Journal of Education and Humanities* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [FINITE MODEL THEORY FOR PSEUDOVARIETIES AND UNIVERSAL ALGEBRA: PRESERVATION, DEFINABILITY AND COMPLEXITY](Bilgisayar-Biliminde-Mantik/Sonlu-Model-Teorisi/Arastirmalar/2026-Ham-FINITE-MODEL-THEORY-FOR.md) — Ham vd. (2026) · *Journal of Symbolic Logic* · hakemli · atıf: 1
 - [The State Cost of Classical Simulation of One-Way General Quantum Finite Automata](Bicimsel-Diller-ve-Otomatlar/Sonlu-Otomatlar/Arastirmalar/2026-Chen-The-State-Cost-Classical.md) — Chen vd. (2026) · *Quantum Information and Computation* · hakemli · atıf: 3
 - [Combinatorial Approach to Circuit Complexity: From Approximate Quantum Codes to Lieb-Schultz-Mattis Constraints](Hesaplamali-Karmasiklik-Teorisi/Devre-Karmasikligi/Arastirmalar/2026-Yi-Combinatorial-Approach-Circuit-Complexity.md) — Yi vd. (2026) · *Physical Review Letters* · hakemli · atıf: 7
 - [From “Understanding” to “Learning Independently”: Cultivating Autonomous Learning Skills in Theory of Computation Course](Arastirmalar/2026-Wu-From-Understanding-Learning-Independently.md) — Wu vd. (2026) · *International Journal of Education and Humanities* · hakemli

@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Fully Coupled Euler–Euler Framework for the Simulation of Condensing Flows in Low‐Pressure Steam Turbines](Turbomakineler/Buhar-Turbinleri/Arastirmalar/2026-Hanimann-Fully-Coupled-EulerEuler-Framework.md) — Hanimann vd. (2026) · *Journal of Engineering for Gas Turbines and Power* · hakemli
 - [GAS TURBINE ENGINES OF NON-STANDARD DESIGN AS PART OF POWER PLANTS OF AVIATION AND OTHER EQUIPMENT](Turbomakineler/Gaz-Turbinleri/Arastirmalar/2026-Lyubchenko-GAS-TURBINE-ENGINES-NON.md) — Lyubchenko vd. (2026) · *Transport engineering* · hakemli
 - [Exergoeconomic Analysis of a Gas Turbine Integrated with Supercritical CO2 Energy Storage and Cascade Heat Utilization Considering Different Operating Periods](Turbomakineler/Gaz-Turbinleri/Arastirmalar/2026-Tan-Exergoeconomic-Analysis-Gas-Turbine.md) — Tan vd. (2026) · *Applied Sciences* · hakemli
 <!-- AUTO:RECENT:END -->

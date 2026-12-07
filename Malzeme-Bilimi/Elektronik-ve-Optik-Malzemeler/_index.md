@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -94,6 +94,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Atomistic Study of Alloying Effects in (Bi1– x Sb x )2Te3 Thermoelectric Materials Using Neuroevolution Potentials](Termoelektrik-Malzemeler/Arastirmalar/2026-Kushwaha-Atomistic-Study-Alloying-Effects.md) — Kushwaha vd. (2026) · *ACS Applied Energy Materials* · hakemli
 - [Recent advances in thermoelectric materials: Mechanism-driven design and systematic optimization](Termoelektrik-Malzemeler/Arastirmalar/2026-Zhang-Recent-advances-thermoelectric-materials.md) — Zhang vd. (2026) · *International Journal of Modern Physics B* · hakemli
+- [Taming crystallization to achieve superior soft magnetic performance via fine nanocrystallines](Manyetik-Malzemeler/Yumusak-Manyetik-Malzemeler/Arastirmalar/2026-Sun-Taming-crystallization-achieve-superior.md) — Sun vd. (2026) · *Nature Communications* · hakemli · atıf: 2
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar
