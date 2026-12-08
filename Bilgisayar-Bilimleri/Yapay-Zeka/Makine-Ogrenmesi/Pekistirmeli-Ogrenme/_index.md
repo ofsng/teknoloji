@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **22**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **23**.
 
 - [Reinforcement Learning Control of Nonlinear Dynamical Systems: A Dynamics-Oriented Scoping Review](Arastirmalar/2026-Gu-Reinforcement-Learning-Control-Nonlinear.md) — Gu vd. (2026) · *AI* · hakemli
 - [Cluster-Weighted Imitation Learning for Multimodality in Offline Reinforcement Learning](Arastirmalar/2026-Hou-Cluster-Weighted-Imitation-Learning.md) — Hou vd. (2026) · *IEEE Transactions on Neural Networks and Learning Systems* · hakemli
@@ -105,7 +105,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [DQLearnCapable: A Comprehensive Intrusion Detection and Prevention System for Network Traffic Analysis using Deep Q-Learning](Deger-Tabanli-Yontemler/Zamansal-Fark-Ogrenmesi/Arastirmalar/2026-Ghani-DQLearnCapable-Comprehensive-Intrusion-Det.md) — Ghani vd. (2026) · *Journal of Computational and Cognitive Engineering* · hakemli
 - [Dance choreography assistance system by hierarchical reinforcement learning and its real-time interaction optimization method](Hiyerarsik-Pekistirmeli-Ogrenme/Arastirmalar/2026-Hua-Dance-choreography-assistance-system.md) — Hua (2026) · *Discover Artificial Intelligence* · hakemli
 - [HeteroGrad-DT: Gradient Flow Transformer for heterogeneous multi-task offline reinforcement learning](Cevrimdisi-Pekistirmeli-Ogrenme/Arastirmalar/2026-Wang-HeteroGrad-Gradient-Flow-Transformer.md) — Wang vd. (2026) · *PLoS ONE* · hakemli
-- [Multi-Armed Bandit-Based Model Selection for Incremental Phishing Detection: An Empirical Study of Accuracy, Cost, and Concept Drift](Cok-Kollu-Haydutlar/Arastirmalar/2026-Al-Tarawneh-Multi-Armed-Bandit-Based.md) — Al-Tarawneh vd. (2026) · *Information* · hakemli
+- [EduAgent-RL: A Human-Centered Multi-Agent Reinforcement Learning Framework for Personalized Learning, Adaptive Feedback, and Student Performance Prediction](Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Patel-EduAgent-Human-Centered-Multi.md) — Patel (2026) · *International Journal of Computer Applications Technology and Research* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

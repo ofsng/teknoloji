@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **20**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **23**.
 
 - [Metal Additive Manufacturing of Engineering Alloys: Process–Material Interactions, Defect Formation, Property Optimization and a Decision-Making Framework](Arastirmalar/2026-Rocha-Metal-Additive-Manufacturing-Engineering.md) — Rocha vd. (2026) · *Journal of Mechanical Engineering and Manufacturing* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -99,12 +99,12 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Linde-Microstructure-engineering-6Al-laser.md) — Linde vd. (2026) · *Progress in Additive Manufacturing* · hakemli · atıf: 1
 - [Lattice Structure Design for Additive Manufacturing: Challenges, Optimisation Strategies and Potential Applications](Eklemeli-Imalat-icin-Tasarim/Arastirmalar/2026-Azman-Lattice-Structure-Design-for.md) — Azman vd. (2026) · *Jurnal Kejuruteraan* · hakemli
+- [Spatiotemporal variations and control strategies for buckling deformation during laser powder bed fusion of thin-walled structures](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Yin-Spatiotemporal-variations-and-control.md) — Yin vd. (2026) · *International Journal of Extreme Manufacturing* · hakemli
 - [Fundamentals of Sheet Lamination Additive Manufacturing](Tabaka-Laminasyonu/Arastirmalar/2026-Uyar-Fundamentals-Sheet-Lamination-Additive.md) — Uyar (2026) · *Journal of Engineering and Applied Sciences Technology* · hakemli
 - [Comparing the refreshing and single batch powder reuse methods for AlSi7Mg produced by laser powder bed fusion](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Warner-Comparing-the-refreshing-and.md) — Warner vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
 - [Processing of CuAg7Zr and CuCr1Zr via laser powder bed fusion and the effects of oxidation on reflectance](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Novak-Processing-CuAg7Zr-and-CuCr1Zr.md) — Novak vd. (2026) · *European Journal of Materials* · hakemli
 - [A volumetric additive manufacturing machine learning and video-correction method for engineering gelatin methacryloyl and poly(ethylene glycol) diacrylate hydrogel spheres and assembloids](Hazne-Fotopolimerizasyonu/Hacimsel-Eklemeli-Imalat/Arastirmalar/2026-Wheeler-volumetric-additive-manufacturing-machin.md) — Wheeler vd. (2026) · *Biofabrication* · hakemli
-- [Justification of 4D printing over 3D printing for IoT and mechatronics applications using fuzzy analytical hierarchy process](4B-Baski/Arastirmalar/2026-Kumari-Justification-printing-over-printing.md) — Kumari vd. (2026) · *Journal of Intelligent & Fuzzy Systems* · hakemli
-- [Analysis of interfacial force interaction in the internal polymer flow in the hot end of material extrusion additive manufacturing](Malzeme-Ekstruzyonu/Arastirmalar/2026-Nzebuka-Analysis-interfacial-force-interaction.md) — Nzebuka vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
+- [Beyond Volumetric Energy Density: Process-Window Mapping and Density Metrology for Laser Powder Bed Fusion of High-Strength A20X Aluminium and 304L Stainless Steel](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Walzl-Beyond-Volumetric-Energy-Density.md) — Walzl vd. (2026) · *Journal of Manufacturing and Materials Processing* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

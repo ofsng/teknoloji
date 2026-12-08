@@ -76,7 +76,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+
+- [Federated machine learning and differential privacy in big data processing: a curriculum module for pre-service informatics teacher education](Arastirmalar/2026-Federated-machine-learning-and.md) — Нурбекова vd. (2026) · *Frontiers in Education* · hakemli · atıf: 1
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Federated machine learning and differential privacy in big data processing: a curriculum module for pre-service informatics teacher education](Arastirmalar/2026-Federated-machine-learning-and.md) — Нурбекова vd. (2026) · *Frontiers in Education* · hakemli · atıf: 1
 - [Privacy-Utility Tradeoffs with Quantum Local Differential Privacy](Yerel-Diferansiyel-Gizlilik/Arastirmalar/2026-Nuradha-Privacy-Utility-Tradeoffs-with.md) — Nuradha vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 3
 <!-- AUTO:RECENT:END -->
 

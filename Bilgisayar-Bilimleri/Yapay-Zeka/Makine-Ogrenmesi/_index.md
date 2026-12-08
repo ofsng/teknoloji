@@ -96,7 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **217**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **218**.
 
 - [Training Machine Learning Models at the Edge: A Survey](Arastirmalar/2026-Khouas-Training-Machine-Learning-Models.md) — Khouas vd. (2026) · *ACM Transactions on Intelligent Systems and Technology* · hakemli · atıf: 62
 - [Synergizing foundation models and federated learning: efficiency, adaptability, and trustworthiness](Arastirmalar/2026-Li-Synergizing-foundation-models-and.md) — Li vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 34

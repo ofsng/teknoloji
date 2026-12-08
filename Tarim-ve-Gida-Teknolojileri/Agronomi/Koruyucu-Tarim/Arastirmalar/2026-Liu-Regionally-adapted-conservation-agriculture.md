@@ -26,6 +26,7 @@ collected_at: 2026-12-04
 last_checked_at: 2026-12-04
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-08
 ---
 
 # Regionally adapted conservation agriculture enhances global soil fertility and crop productivity

@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **83**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **86**.
 
 - [Research Group Introduction: Electric System Design Laboratory, Department of Electrical and Electronic Engineering, Faculty of Science and Engineering, Hosei University](Arastirmalar/2026-Sasaki-Research-Group-Introduction-Electric.md) — Sasaki (2026) · *IEEJ Transactions on Industry Applications* · hakemli
 <!-- AUTO:RESEARCH:END -->

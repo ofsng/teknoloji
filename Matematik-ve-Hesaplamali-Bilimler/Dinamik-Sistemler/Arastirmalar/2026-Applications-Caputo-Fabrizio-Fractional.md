@@ -26,6 +26,7 @@ collected_at: 2026-12-07
 last_checked_at: 2026-12-07
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-08
 ---
 
 # Applications of Caputo-Fabrizio Fractional Differential Equations to Dynamical Systems

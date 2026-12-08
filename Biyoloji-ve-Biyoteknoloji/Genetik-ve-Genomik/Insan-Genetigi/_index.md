@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Genome-wide association study of chronic kidney disease in stroke survivors with type 2 diabetes](Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Wu-Genome-wide-association-study.md) — Wu vd. (2026) · *Renal Failure* · hakemli
 - [Candidate gene discovery for rust resistance through multi-locus genome-wide association study in groundnut](Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Bhadragiri-Candidate-gene-discovery-for.md) — Bhadragiri vd. (2026) · *Theoretical and Applied Genetics* · hakemli
+- [Deep phenotyping in medical genetics and genomics: a comprehensive overview](Tibbi-Genetik/Arastirmalar/2026-Li-Deep-phenotyping-medical-genetics.md) — Li vd. (2026) · *Orphanet Journal of Rare Diseases* · hakemli
 - [Adjusting for medication status in genome-wide association studies](Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Chong-Adjusting-for-medication-status.md) — Chong vd. (2026) · *PLoS Genetics* · hakemli · atıf: 2
 <!-- AUTO:RECENT:END -->
 

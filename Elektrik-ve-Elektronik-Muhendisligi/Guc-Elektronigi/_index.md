@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **17**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **20**.
 
 - [Direct immersion cooling for thermal management of power electronics](Arastirmalar/2026-Jadhav-Direct-immersion-cooling-for.md) — Jadhav vd. (2026) · *International Journal of Heat and Mass Transfer* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -98,9 +98,9 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Comprehensive design, modeling and performance benchmarking of front-end power factor correction converter architectures for level-2 electric vehicle charger](Dogrultucular/Guc-Faktoru-Duzeltme/Arastirmalar/2026-Tiruneh-Comprehensive-design-modeling-and.md) — Tiruneh vd. (2026) · *Scientific Reports* · hakemli
 - [ANALYSIS OF A NON-ISOLATED FORM OF DC-DC CONVERTER WITH ENHANCED QUADRATIC VOLTAGE GAIN](DA-DA-Donusturuculer/Arastirmalar/2026-Duraisamy-ANALYSIS-NON-ISOLATED-FORM.md) — Duraisamy vd. (2026) · *REVUE ROUMAINE DES SCIENCES TECHNIQUES — SÉRIE ÉLECTROTECHNIQUE ET ÉNERGÉTIQUE* · hakemli
 - [Design and implementation of a High-Gain Push-Pull DC-DC Converter with two internal medium-frequency transformers for photovoltaic systems](DA-DA-Donusturuculer/Arastirmalar/2026-Franco-Design-and-implementation-High.md) — Franco vd. (2026) · *Engineering Research Express* · hakemli
+- [Experimental research on characteristics of magnetic coupling resonance wireless power transfer system based on non-uniform low-frequency electromagnetic metamaterials](Kablosuz-Guc-Aktarimi/Arastirmalar/2026-Hu-Experimental-research-characteristics-magneti.md) — Hu vd. (2026) · *Physica Scripta* · hakemli
 - [Direct immersion cooling for thermal management of power electronics](Arastirmalar/2026-Jadhav-Direct-immersion-cooling-for.md) — Jadhav vd. (2026) · *International Journal of Heat and Mass Transfer* · hakemli
 - [Efficiency Optimization of LLC Resonant Converters via Combined Analytical Modeling and Data-Assisted Visualization](DA-DA-Donusturuculer/Rezonansli-Donusturuculer/Arastirmalar/2026-Athar-Efficiency-Optimization-LLC-Resonant.md) — Athar vd. (2026) · *Electronics* · hakemli
-- [Large-signal stability analysis of reduced-order droop-controlled grid-forming inverters in islanded microgrids](Eviriciler/Sebeke-Kuran-Eviriciler/Arastirmalar/2026-Verma-Large-signal-stability-analysis.md) — Verma vd. (2026) · *International Journal of Emerging Electric Power Systems* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **21**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **22**.
 
 - [PENERAPAN NATURAL LANGUAGE PROCESSING (NLP) PADA APLIKASI MOBILE LAYANAN ROBOT AI ASISTEN BERBASIS IOT DI PROGRAM STUDI TEKNIK INFORMATIKA UNIVERSITAS ISLAM SUMATERA UTARA](Arastirmalar/2026-Ghifari-PENERAPAN-NATURAL-LANGUAGE-PROCESSING.md) — Ghifari vd. (2026) · *Jurnal Riset Multidisiplin Edukasi* · hakemli
 - [From Manual Search to Artificial Intelligence: A Methodological Framework for Developing Patient Journey Models from Electronic Health Records Using Natural Language Processing](Arastirmalar/2026-Zhang-From-Manual-Search-Artificial.md) — Zhang vd. (2026) · *Healthcare* · hakemli

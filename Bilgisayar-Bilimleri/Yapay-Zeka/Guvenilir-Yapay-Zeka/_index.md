@@ -79,7 +79,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **7**.
+
+- [Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems](Arastirmalar/2026-Shewale-Human-Centered-Artificial-Intelligence.md) — Shewale vd. (2026) · *International Journal of Innovative Research in Technology* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,9 +91,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems](Arastirmalar/2026-Shewale-Human-Centered-Artificial-Intelligence.md) — Shewale vd. (2026) · *International Journal of Innovative Research in Technology* · hakemli
 - [Uncertainty-Aware Classification Using Conformal Prediction for Reliable Data Mining Applications](Derin-Ogrenmede-Belirsizlik/Arastirmalar/2026-Prabowo-Uncertainty-Aware-Classification-Using.md) — Prabowo vd. (2026) · *Journal of Data Sciences* · hakemli
 - [Evaluating transformer based language model robustness under low rate training data poisoning](Cekismeli-Makine-Ogrenmesi/Veri-Zehirleme/Arastirmalar/2026-Rana-Evaluating-transformer-based-language.md) — Rana vd. (2026) · *Discover Artificial Intelligence* · hakemli
 - [Mechanism or Implementation? Provable Fidelity Auditing, Defect Signatures and Attribution-Corrected Benchmarking for Privacy-Preserving Machine Learning](Gizlilik-Korumali-Makine-Ogrenmesi/Arastirmalar/2026-Saha-Mechanism-Implementation-Provable-Fidelity.md) — Saha (2026) · *Electronics* · hakemli
+- [AI Safety: Replace Cavalier Oversight with Professional Standards](Yapay-Zeka-Guvenligi/Arastirmalar/2026-Cooper-Safety-Replace-Cavalier-Oversight.md) — Cooper (2026) · *ITNOW* · hakemli
 - [Confidential Computing for Privacy-Preserving Machine Learning Across Distributed Enterprise Cloud Environments](Gizlilik-Korumali-Makine-Ogrenmesi/Arastirmalar/2026-Kulkarni-Confidential-Computing-for-Privacy.md) — Kulkarni (2026) · *Journal of Integrated Science Technology and Management* · hakemli
 - [Adversarial example detection for image captioning models via SPC-verify](Cekismeli-Makine-Ogrenmesi/Cekismeli-Ornekler/Arastirmalar/2026-Zhang-Adversarial-example-detection-for.md) — Zhang vd. (2026) · *Frontiers in Computer Science* · hakemli
 <!-- AUTO:RECENT:END -->

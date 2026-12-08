@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Predictive Agent-Based Framework for Adaptive Lossless Compression and Tiered Storage of Neonatal EEG Data](Kayipsiz-Sikistirma/Arastirmalar/2026-Sghir-Predictive-Agent-Based-Framework.md) — Sghir vd. (2026) · *Eng—Advances in Engineering* · hakemli
 - [Rate–Distortion-Optimized Arithmetic Coding for Parallel JPEG](Kayipsiz-Sikistirma/Entropi-Kodlama/Arastirmalar/2026-Stankowski-RateDistortion-Optimized-Arithmetic-C.md) — Stankowski vd. (2026) · *Applied Sciences* · hakemli
 - [Effectiveness Analysis of Run-Length Encoding and Huffman Coding Combination in Digital Image Compression](Kayipli-Sikistirma/Goruntu-Sikistirma/Arastirmalar/2026-Mudafri-Effectiveness-Analysis-Run-Length.md) — Mudafri vd. (2026) · *Ambidextrous* · hakemli
 <!-- AUTO:RECENT:END -->

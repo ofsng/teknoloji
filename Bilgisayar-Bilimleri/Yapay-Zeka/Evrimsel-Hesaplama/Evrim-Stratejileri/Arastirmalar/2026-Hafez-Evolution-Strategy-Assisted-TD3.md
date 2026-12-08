@@ -26,6 +26,7 @@ collected_at: 2026-12-07
 last_checked_at: 2026-12-07
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-08
 ---
 
 # Evolution Strategy-Assisted TD3 for Continuous Control: Policy-Update Analysis and Plant-State Boundedness

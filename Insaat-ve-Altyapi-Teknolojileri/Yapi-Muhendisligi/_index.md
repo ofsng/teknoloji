@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,7 +95,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Evaluation Of Progressive Collapse Due to Fire in High-Rise Steel Structures with Eccentrically Bracing](Celik-Yapilar/Arastirmalar/2026-Sabti-Evaluation-Progressive-Collapse-Due.md) — Sabti (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
 - [Comparative Analysis of RCC, Steel and Steel-Concrete Composite Structures for G+10 Multi-Storey Building: A Seismic and Wind Load Performance Study](Kompozit-Yapilar/Arastirmalar/2026-Tushar-Comparative-Analysis-RCC-Steel.md) — Tushar (2026) · *Dandao Xuebao/Journal of Ballistics* · hakemli
+- [Structural Integrity in Tall Buildings: A Review](Yuksek-Binalar/Arastirmalar/2026-Agwu-Structural-Integrity-Tall-Buildings.md) — Agwu (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
 - [Reliability of Prestressed Concrete Sleepers](Ongerilmeli-Beton/Arastirmalar/2026-Chudyba-Reliability-Prestressed-Concrete-Sleeper.md) — Chudyba vd. (2026) · *Applied Sciences* · hakemli
 - [Seismic Isolation Retrofit Following Early Design Standards: A Case Study](Deprem-Muhendisligi/Sismik-Izolasyon/Arastirmalar/2026-Bustamante-Seismic-Isolation-Retrofit-Following.md) — Bustamante vd. (2026) · *Earthquake Spectra* · hakemli
 - [Low-Damping and Lightweight Advantages of Suspending Inerter-Enabled Tuned Mass Dampers](Deprem-Muhendisligi/Yapisal-Kontrol/Arastirmalar/2026-Zhao-Low-Damping-and-Lightweight.md) — Zhao vd. (2026) · *Journal of Structural Engineering* · hakemli

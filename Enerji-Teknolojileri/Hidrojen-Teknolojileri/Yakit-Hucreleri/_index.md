@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
 
 - [Cost-Effective Microwave-Assisted Synthesis of Nanomaterials for Direct Alcohol Fuel Cell Applications](Arastirmalar/2026-GonzalezQuijano-Cost-Effective-Microwave-Assiste.md) — González‐Quijano vd. (2026) · *International Journal of Electrical and Electronics Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Spatiotemporal dynamics of transport irreversibilities during flooding–dry-out transitions in proton exchange membrane fuel cells](Proton-Degisim-Membranli-Yakit-Hucreleri/Arastirmalar/2026-Alrwashdeh-Spatiotemporal-dynamics-transport-irr.md) — Alrwashdeh vd. (2026) · *Frontiers in Energy Research* · hakemli
 - [Cost-Effective Microwave-Assisted Synthesis of Nanomaterials for Direct Alcohol Fuel Cell Applications](Arastirmalar/2026-GonzalezQuijano-Cost-Effective-Microwave-Assiste.md) — González‐Quijano vd. (2026) · *International Journal of Electrical and Electronics Engineering* · hakemli
 - [Quantitative analysis of cathode polarization in a direct methanol fuel cell employing a methanol-tolerant Fe-N-C-type catalyst](Dogrudan-Metanol-Yakit-Hucreleri/Arastirmalar/2026-Nakagawa-Quantitative-analysis-cathode-polarizat.md) — Nakagawa vd. (2026) · *Journal of Power Sources* · hakemli
 - [Comparative Exergoeconomic Analysis of Hybrid Systems Integrating Chemical Looping Combustion and Solid Oxide Fuel Cell for Low-Carbon Methanol and Power Cogeneration](Kati-Oksit-Yakit-Hucreleri/Arastirmalar/2026-Hao-Comparative-Exergoeconomic-Analysis-Hybrid.md) — Hao vd. (2026) · *ACS Sustainable Chemistry & Engineering* · hakemli

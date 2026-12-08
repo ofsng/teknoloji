@@ -26,6 +26,7 @@ collected_at: 2026-12-07
 last_checked_at: 2026-12-07
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-08
 ---
 
 # Repetitive transcranial magnetic stimulation to the right dorsomedial prefrontal cortex and dorsolateral prefrontal cortex for treatment of post-traumatic stress disorder: A sham lead-in randomized controlled trial: Stimulation magnétique transcrânienne répétitive (SMTr) ciblant le cortex préfrontal dorso-médian droit et le cortex préfrontal dorso-latéral droit pour le traitement du trouble de stress post-traumatique : Essai contrôlé à répartition aléatoire avec séances préparatoires simulées

@@ -26,6 +26,7 @@ collected_at: 2026-12-07
 last_checked_at: 2026-12-07
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-08
 ---
 
 # SOFTWARE ARCHITECTURE OF AN INTELLIGENT SYSTEM FOR LOAD ANALYSIS AND SUPPORT OF ADAPTIVE DESIGN OF DISTRIBUTED DATABASES

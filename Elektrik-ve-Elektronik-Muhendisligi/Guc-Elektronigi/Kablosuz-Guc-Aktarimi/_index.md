@@ -77,9 +77,12 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **5**, alt teknolojiler dahil: **6**.
 
 - [Three-Phase-Input Inductive Wireless Power Transfer System for Rectifier-Output Voltage Ripple Reduction](Arastirmalar/2026-Deng-Three-Phase-Input-Inductive.md) — Deng vd. (2026) · *Electronics* · hakemli
+- [Optimised Design and Characterisation of an Implantable Flexible Wireless Power-Transfer System Based on an LCC-S Topology](Arastirmalar/2026-Geng-Optimised-Design-and-Characterisation.md) — Geng vd. (2026) · *Sensors* · hakemli
+- [Experimental research on characteristics of magnetic coupling resonance wireless power transfer system based on non-uniform low-frequency electromagnetic metamaterials](Arastirmalar/2026-Hu-Experimental-research-characteristics-magneti.md) — Hu vd. (2026) · *Physica Scripta* · hakemli
+- [Low-Control-Complexity Peak-to-Peak Current Extremum-Based Synchronous Rectification for Wireless Power Transfer Systems](Arastirmalar/2026-Mei-Low-Control-Complexity-Peak.md) — Mei vd. (2026) · *Sensors* · hakemli
 - [Quasi-three-phase phasor shielding via receiver–shield tuning in LCC-S wireless power transfer](Arastirmalar/2026-Woo-Quasi-three-phase-phasor.md) — Woo vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -91,6 +94,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Quasi-three-phase phasor shielding via receiver–shield tuning in LCC-S wireless power transfer](Arastirmalar/2026-Woo-Quasi-three-phase-phasor.md) — Woo vd. (2026) · *Scientific Reports* · hakemli
+- [Experimental research on characteristics of magnetic coupling resonance wireless power transfer system based on non-uniform low-frequency electromagnetic metamaterials](Arastirmalar/2026-Hu-Experimental-research-characteristics-magneti.md) — Hu vd. (2026) · *Physica Scripta* · hakemli
+- [Optimised Design and Characterisation of an Implantable Flexible Wireless Power-Transfer System Based on an LCC-S Topology](Arastirmalar/2026-Geng-Optimised-Design-and-Characterisation.md) — Geng vd. (2026) · *Sensors* · hakemli
+- [Low-Control-Complexity Peak-to-Peak Current Extremum-Based Synchronous Rectification for Wireless Power Transfer Systems](Arastirmalar/2026-Mei-Low-Control-Complexity-Peak.md) — Mei vd. (2026) · *Sensors* · hakemli
 - [Three-Phase-Input Inductive Wireless Power Transfer System for Rectifier-Output Voltage Ripple Reduction](Arastirmalar/2026-Deng-Three-Phase-Input-Inductive.md) — Deng vd. (2026) · *Electronics* · hakemli
 - [Non‐Conductive Inductive Power Transfer Charging Gun of Electric Vehicle](Enduktif-Guc-Aktarimi/Arastirmalar/2026-Saurav-NonConductive-Inductive-Power-Transfer.md) — Saurav vd. (2026) · *International Journal of Circuit Theory and Applications* · hakemli
 <!-- AUTO:RECENT:END -->

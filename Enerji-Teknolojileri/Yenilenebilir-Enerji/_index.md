@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **34**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **35**.
 
 - [RENEWABLE ENERGY INTEGRATION AND ENERGY SECURITY IN SOUTHEASTERN NIGERIA: CHALLENGES, OPPORTUNITIES, AND STRATEGIC PATHWAYS](Arastirmalar/2026-Ifeachor-RENEWABLE-ENERGY-INTEGRATION-AND.md) — Ifeachor (2026) · *British Journal of Advanced Research* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -95,12 +95,12 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Fabrication and machine learning-predicted configuration for efficient CdTe solar cell](Gunes-Enerjisi/Fotovoltaik/Ince-Film-Gunes-Hucreleri/CdTe-Gunes-Hucreleri/Arastirmalar/2026-Abir-Fabrication-and-machine-learning.md) — Abir vd. (2026) · *Next Energy* · hakemli · atıf: 1
 - [The Role of Solar Thermal Collectors and Heat Storage in a Hybrid Geothermal Heat Pump System with Auxiliary Electric Heater](Gunes-Enerjisi/Gunes-Termal-Kolektorleri/Arastirmalar/2026-Dragusha-The-Role-Solar-Thermal.md) — Dragusha vd. (2026) · *International Journal of Thermodynamics* · hakemli
+- [Systemic model of photocatalytic CO 2 reduction: from photo-induced carriers to solar fuels](Gunes-Enerjisi/Gunes-Yakitlari/Arastirmalar/2026-Chen-Systemic-model-photocatalytic-reduction.md) — Chen vd. (2026) · *Physical Chemistry Chemical Physics* · hakemli
 - [Assessment of small horizontal axis wind turbine blades using the free vortex wake method](Ruzgar-Enerjisi/Yatay-Eksenli-Ruzgar-Turbinleri/Arastirmalar/2026-Okita-Assessment-small-horizontal-axis.md) — Okita vd. (2026) · *Journal of the Brazilian Society of Mechanical Sciences and Engineering* · hakemli
 - [LQR Robustness to Kite-Boundary and Fractional-Order Uncertainty in Linearized Airborne Wind Energy Tether Models](Ruzgar-Enerjisi/Havadan-Ruzgar-Enerjisi/Arastirmalar/2026-Omar-LQR-Robustness-Kite-Boundary.md) — Omar vd. (2026) · *Fractal and Fractional* · hakemli
 - [Environmental Screening for Shore-Based Ocean Thermal Energy Conversion Site Selection: FVCOM Modeling of Copper Dispersion in the Xisha Sea](Okyanus-Enerjisi/Okyanus-Termal-Enerji-Donusumu/Arastirmalar/2026-Tian-Environmental-Screening-for-Shore.md) — Tian vd. (2026) · *Journal of Marine Science and Engineering* · hakemli
 - [Static-Torque Enhancement of Darrieus Vertical-Axis Wind Turbines with Dual-Airfoil Blades](Ruzgar-Enerjisi/Dikey-Eksenli-Ruzgar-Turbinleri/Arastirmalar/2026-Arana-Static-Torque-Enhancement-Darrieus.md) — Arana vd. (2026) · *Wind* · hakemli
 - [Spatial prioritization of official offshore wind zones in the Colombian Caribbean: A comparative assessment of fixed-bottom and floating areas](Ruzgar-Enerjisi/Deniz-Ustu-Ruzgar/Arastirmalar/2026-Robles-Algarin-Spatial-prioritization-official-o.md) — Robles-Algarín vd. (2026) · *Energy Exploration & Exploitation* · hakemli
-- [A surrogate-assisted reinforcement learning framework for layout optimization and economic assessment of dense urban vertical-axis wind turbine arrays](Ruzgar-Enerjisi/Dikey-Eksenli-Ruzgar-Turbinleri/Arastirmalar/2026-Zaidi-surrogate-assisted-reinforcement-learning.md) — Zaidi (2026) · *Wind Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

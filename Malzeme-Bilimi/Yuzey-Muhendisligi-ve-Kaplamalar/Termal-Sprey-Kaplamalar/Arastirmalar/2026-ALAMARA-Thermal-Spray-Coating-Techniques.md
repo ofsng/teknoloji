@@ -26,6 +26,7 @@ collected_at: 2026-12-07
 last_checked_at: 2026-12-07
 content_verified: false
 identifier_verified: not_found
+retraction_checked: 2026-12-08
 ---
 
 # Thermal Spray Coating Techniques Applied in Steel Structures and Construction Industries-Review articlel

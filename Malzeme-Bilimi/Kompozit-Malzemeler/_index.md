@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Influence of design sensitivity and environmental exposure on the tensile behaviour of glass fiber reinforced polymer laminates using experimental investigation and Artificial Neural Network modeling](Polimer-Matrisli-Kompozitler/Cam-Fiber-Takviyeli-Polimerler/Arastirmalar/2026-A-Influence-design-sensitivity-and.md) — A vd. (2026) · *Discover Applied Sciences* · hakemli
 - [Thermal Barrier Coatings (TBC) For Carbon Fiber-Reinforced Polymer (CFRP) Composites: A Review](Polimer-Matrisli-Kompozitler/Karbon-Fiber-Takviyeli-Polimerler/Arastirmalar/2026-Mahardika-Thermal-Barrier-Coatings-TBC.md) — Mahardika vd. (2026) · *International Journal of Health Sciences* · hakemli
 - [Effect of deformation and subsequent annealing on the microstructure and mechanical properties of a metal-matrix composite based on the Ti18Nb8Zr alloy reinforced with borides](Metal-Matrisli-Kompozitler/Arastirmalar/2026-Ozerov-Effect-deformation-and-subsequent.md) — Ozerov vd. (2026) · *Powder Metallurgy аnd Functional Coatings* · hakemli
 - [Distribution-Aware Estimation of A-/B-Basis Characteristic Values for Natural-Fiber Composite Laminates from Single-Source Tensile Data](Dogal-Lif-Kompozitleri/Arastirmalar/2026-Tiwari-Distribution-Aware-Estimation-Basis.md) — Tiwari vd. (2026) · *Polymers* · hakemli

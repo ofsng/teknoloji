@@ -26,6 +26,7 @@ collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-08
 ---
 
 # A state-of-the-Art review on side-polished fiber optic sensors: fabrication, principles, sensing performance, and applications

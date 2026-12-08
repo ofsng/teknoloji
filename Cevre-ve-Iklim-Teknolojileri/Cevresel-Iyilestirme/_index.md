@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **3**.
 
 - [Advances in Nanomaterials and Green Chemistry for Sustainable Chemical Engineering: Applications in Environmental Remediation and Energy Storage](Arastirmalar/2026-Swati-Advances-Nanomaterials-and-Green.md) — Swati vd. (2026) · *Journal of Global Social Transformation* · hakemli
 - [Recent Advances in Nanomaterials: Classification, Synthesis and Environmental Remediation](Arastirmalar/2026-Yunusov-Recent-Advances-Nanomaterials-Classifica.md) — Yunusov vd. (2026) · *Journal of Materials Science Research and Reviews* · hakemli
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Leap from Lab to Field: A Tutorial for Scaling up In Situ Groundwater Remediation Technologies](Yeralti-Suyu-Iyilestirme/Arastirmalar/2026-Hou-Leap-from-Lab-Field.md) — Hou (2026) · *ACS Environmental Au* · hakemli
 - [Advances in Nanomaterials and Green Chemistry for Sustainable Chemical Engineering: Applications in Environmental Remediation and Energy Storage](Arastirmalar/2026-Swati-Advances-Nanomaterials-and-Green.md) — Swati vd. (2026) · *Journal of Global Social Transformation* · hakemli
 - [Recent Advances in Nanomaterials: Classification, Synthesis and Environmental Remediation](Arastirmalar/2026-Yunusov-Recent-Advances-Nanomaterials-Classifica.md) — Yunusov vd. (2026) · *Journal of Materials Science Research and Reviews* · hakemli
 <!-- AUTO:RECENT:END -->

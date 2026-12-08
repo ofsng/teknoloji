@@ -319,68 +319,6 @@
   "url": "https://arxiv.org/abs/2611.16151"
  },
  {
-  "added": "2026-11-07",
-  "arxiv": "2611.07277",
-  "candidates": [
-   [
-    "graph-neural-networks",
-    10.48
-   ],
-   [
-    "integrated-sensing-and-communication",
-    8.54
-   ],
-   [
-    "optimization",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.07277",
-   "title:graphneuralnetworksforresourceallocationinintegratedsensingandcommunication|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "In vehicular integrated sensing and communication (ISAC) networks, each service-provider vehicle uses a limited power budget to serve multiple sensing targets and communication receivers. Maximizing the communication sum-rate subject to sensing signal-to-interference-plus-noise ratio (SINR) constraints is nonconvex, and iterative optimization is costly to rerun for every network layout. This paper proposes a graph neural network (GNN)-based power allocation algorithm, termed GNN-ISAC. Concretely, GNN-ISAC addresses the aforementioned problem by considering two distinct edge types in the graph representation, one capturing the inter-provider interference, the other representing the intra-provider power-budget sharing. GNN-ISAC is trained without labels using a sensing-penalized sum-rate loss. We also adapt the weighted mean-square error minimization (WMMSE) algorithm to this problem by introducing a sensing-power reservation step. Simulation results show that GNN-ISAC achieves communication sum-rates close to WMMSE with low sensing-link violation rates and much less computation. It also outperforms an existing heterogeneous GNN and a channel-blind baseline, and generalizes to larger networks without retraining.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.07277",
-   "authors": [
-    "Junyu Liao",
-    "Lili Chen",
-    "Tian Han",
-    "Jamie Evans"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:cs.IT"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-05",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.07277"
-   ],
-   "title": "Graph Neural Networks for Resource Allocation in Integrated Sensing and Communication",
-   "topics": [],
-   "updated_date": "2026-11-05",
-   "url": "https://arxiv.org/abs/2611.07277"
-  },
-  "score": 10.48,
-  "seen": 2,
-  "suggested": "graph-neural-networks",
-  "title": "Graph Neural Networks for Resource Allocation in Integrated Sensing and Communication",
-  "url": "https://arxiv.org/abs/2611.07277"
- },
- {
   "added": "2026-11-21",
   "arxiv": null,
   "candidates": [
@@ -4163,62 +4101,6 @@
   "suggested": "condensed-matter-physics",
   "title": "Symmetry classification of hybrid- and unconstrained-parity magnets",
   "url": "https://doi.org/10.1103/8ygn-42jm"
- },
- {
-  "added": "2026-11-07",
-  "arxiv": "2611.07509",
-  "candidates": [
-   [
-    "dark-matter",
-    7.9
-   ],
-   [
-    "gravitational-waves",
-    7.9
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.07509",
-   "title:scaleinvariantthreecomponentdarkmatterandgravitationalwavesignals|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We study a classically scale-invariant extension of the Standard Model (SM) with four new fields in a hidden sector: a complex scalar $S$, two Dirac fermions $ψ^{1,2}$ and the gauge boson $V_μ$ of a new $U(1)_D$ symmetry. The scalar $S$ couples to the SM through the Higgs portal. We identify regions of parameter space in which $V_μ$, $ψ^1$ and $ψ^2$ are all stable, giving a three-component dark matter (DM) scenario. The model is classically scale invariant, and the electroweak symmetry breaks because of the loop effects. We impose the observed relic density and current direct detection bounds, and then study the finite temperature effective potential. For a benchmark point, we find a first-order phase transition and compute the resulting gravitational wave (GW) spectrum, which we compare with the projected sensitivities of space-based interferometers. Although the viable parameter space is small, it can be probed by future experiments.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.07509",
-   "authors": [
-    "Mojtaba Hosseini",
-    "Rouzbeh Rouzbehi"
-   ],
-   "categories": [
-    "arXiv:hep-ph",
-    "arXiv:astro-ph.CO"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-05",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.07509"
-   ],
-   "title": "Scale-Invariant Three-Component Dark Matter and Gravitational Wave Signals",
-   "topics": [],
-   "updated_date": "2026-11-05",
-   "url": "https://arxiv.org/abs/2611.07509"
-  },
-  "score": 7.9,
-  "seen": 2,
-  "suggested": "dark-matter",
-  "title": "Scale-Invariant Three-Component Dark Matter and Gravitational Wave Signals",
-  "url": "https://arxiv.org/abs/2611.07509"
  },
  {
   "added": "2026-11-28",
@@ -8381,6 +8263,76 @@
   "url": "https://arxiv.org/abs/2611.33612"
  },
  {
+  "added": "2026-12-08",
+  "arxiv": "2612.09349",
+  "candidates": [
+   [
+    "affective-computing",
+    7.26
+   ],
+   [
+    "representation-learning",
+    3.1
+   ],
+   [
+    "electroencephalography",
+    1.96
+   ],
+   [
+    "optimization",
+    0.33
+   ],
+   [
+    "calibration",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.09349",
+   "title:learningtransferablechannelsforexactbudgetdomaingeneralizationincrosssubjecteegemotionrecognition|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Cross-subject electroencephalography (EEG) emotion recognition aims to generalize models trained on source subjects to unseen target subjects without target-domain calibration. Existing domain generalization methods address inter-subject shifts through representation learning while retaining full-channel inputs, which may preserve redundant or subject-specific signals and increase acquisition costs. To address these limitations, we propose TACL-DG, a transferability-aware channel learning framework that learns a fixed subset of $K$ channels from source data to achieve exact-budget domain generalization. Specifically, TACL-DG constructs source-to-source meta-transfer tasks in which the predictor is adapted on one source subject and evaluated on the remaining subjects, thereby learning channel utility based on cross-subject transferability. To enforce an exact channel budget, a straight-through estimator enables end-to-end optimization of a discrete hard Top-$K$ mask, allowing channel transferability to be evaluated under the resulting $K$-channel input structure. Furthermore, we introduce a Pareto gradient aggregation strategy to coordinate the transfer optimization directions induced by diverse source subjects. Once trained, the learned channel subset is used to prune the input space and corresponding model parameters, yielding a sparse predictor without target subject adaptation. Experiments on three benchmark EEG datasets demonstrate that TACL-DG achieves competitive performance using only 12 fixed channels, substantially reducing EEG acquisition requirements while lowering FLOPs by approximately 56\\% on 62-channel datasets.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.09349",
+   "authors": [
+    "Qiang Wang",
+    "Liying Yang",
+    "Jiayun Song"
+   ],
+   "categories": [
+    "arXiv:cs.HC",
+    "arXiv:cs.AI",
+    "arXiv:cs.LG"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-06",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.09349"
+   ],
+   "title": "Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition",
+   "topics": [],
+   "updated_date": "2026-12-06",
+   "url": "https://arxiv.org/abs/2612.09349"
+  },
+  "score": 7.26,
+  "seen": 1,
+  "suggested": "affective-computing",
+  "title": "Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition",
+  "url": "https://arxiv.org/abs/2612.09349"
+ },
+ {
   "added": "2026-11-13",
   "arxiv": "2611.14926",
   "candidates": [
@@ -9015,6 +8967,78 @@
   "suggested": "model-based-reinforcement-learning",
   "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
   "url": "https://arxiv.org/abs/2612.04833"
+ },
+ {
+  "added": "2026-12-08",
+  "arxiv": "2612.09259",
+  "candidates": [
+   [
+    "image-classification",
+    7.15
+   ],
+   [
+    "convolutional-neural-networks",
+    3.13
+   ],
+   [
+    "oscillators",
+    2.99
+   ],
+   [
+    "electrocardiography",
+    0.52
+   ],
+   [
+    "electroencephalography",
+    0.52
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.09259",
+   "title:dosecondorderneuraldynamicshelpmedicalimageclassificationacontrolledablationoftherestoringforceinthreeoscillatorarchitectures|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Most medical image classifiers process images in a feed-forward manner, commonly using convolutional neural networks (CNNs). Harmonic oscillator recurrent networks instead model activations as driven, damped oscillators with momentum and a restoring force. Although such networks reportedly learn faster and need fewer parameters than other recurrent models, it remains unclear whether these advantages extend to medical image classification and which of their components are responsible. We separate these components in a mechanistic ablation sequence that introduces a leak, a second state variable, and finally the restoring force. We evaluate it in three image architectures on eight MedMNIST v2 datasets at identical parameter and operation counts. Inside conventional CNNs, neither the second state variable nor the restoring force consistently improved the classification performance, while the sequential recurrent block increased inference latency about sixfold over the same CNN without the block. Only in a patch-sequence architecture did the restoring force improve performance, and there it primarily recovered a degradation introduced by the second state variable. Positive controls on synthetic frequency classification, electroencephalography and electrocardiography show that these dynamics can be useful when sequences carry label-relevant temporal structure, yet parameter-matched conventional networks achieved similar mean performance. In the tested settings, second-order dynamics offered no consistent advantage over parameter-matched CNNs, even where the restoring force substantially improved performance over the inertia control.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.09259",
+   "authors": [
+    "Michael Simo",
+    "Mathias Öttl",
+    "Jonathan Ganz",
+    "Frauke Wilm",
+    "Leonid Mill",
+    "Andreas Maier"
+   ],
+   "categories": [
+    "arXiv:eess.IV",
+    "arXiv:cs.CV"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-06",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.09259"
+   ],
+   "title": "Do Second-order Neural Dynamics Help Medical Image Classification? A Controlled Ablation of the Restoring Force in Three Oscillator Architectures",
+   "topics": [],
+   "updated_date": "2026-12-06",
+   "url": "https://arxiv.org/abs/2612.09259"
+  },
+  "score": 7.15,
+  "seen": 1,
+  "suggested": "image-classification",
+  "title": "Do Second-order Neural Dynamics Help Medical Image Classification? A Controlled Ablation of the Restoring Force in Three Oscillator Architectures",
+  "url": "https://arxiv.org/abs/2612.09259"
  },
  {
   "added": "2026-12-01",

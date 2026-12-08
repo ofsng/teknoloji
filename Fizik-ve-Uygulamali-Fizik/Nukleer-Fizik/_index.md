@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
 
 - [Quantum Tunnelling: Quantum Mechanics Principles and its Applications in Nuclear Physics](Arastirmalar/2026-Xia-Quantum-Tunnelling-Quantum-Mechanics.md) — Xia (2026) · *Transactions on Computer Science and Intelligent Systems Research* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Quantum Tunnelling: Quantum Mechanics Principles and its Applications in Nuclear Physics](Arastirmalar/2026-Xia-Quantum-Tunnelling-Quantum-Mechanics.md) — Xia (2026) · *Transactions on Computer Science and Intelligent Systems Research* · hakemli
+- [Beyond-point-Coulomb electromagnetic corrections in ab initio nuclear-structure calculations](Cekirdek-Yapisi/Arastirmalar/2026-Wu-Beyond-point-Coulomb-electromagnetic.md) — Wu vd. (2026) · *Physical Review C* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

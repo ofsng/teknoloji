@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **41**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **42**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,6 +103,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [APPLICATIONS OF MEASURES OF CENTRAL TENDENCY IN GRAPH THEORY](Ayrik-Matematik/Cizge-Teorisi/Arastirmalar/2026-Kaur-APPLICATIONS-MEASURES-CENTRAL-TENDENCY.md) — Kaur vd. (2026) · *International Journal of Computer Science and Artificial Intelligence* · hakemli
 - [Applications of Caputo-Fabrizio Fractional Differential Equations to Dynamical Systems](Dinamik-Sistemler/Arastirmalar/2026-Applications-Caputo-Fabrizio-Fractional.md) — ? (2026) · *Advanced mathematical models & applications.* · hakemli
 - [A Semiparametric Nonlinear Mixed Effects Model with Penalized Splines Using Automatic Differentiation](Istatistik/Regresyon-Analizi/Karma-Etkiler-Modelleri/Arastirmalar/2026-D-Alessandro-Semiparametric-Nonlinear-Mixed-Effe.md) — D'Alessandro vd. (2026) · *Journal of Computational and Graphical Statistics* · hakemli
 - [Uncertainty quantification of engineering structures by polynomial chaos expansion and multivariate active learning](Sayisal-Analiz/Belirsizlik-Nicelemesi/Polinom-Kaos-Acilimi/Arastirmalar/2026-Lu-Uncertainty-quantification-engineering-struct.md) — Lu vd. (2026) · *Computers & Structures* · hakemli
@@ -110,7 +111,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Random matrix theory signatures in free field theory](Olasilik-Teorisi/Rastgele-Matris-Teorisi/Arastirmalar/2026-Ageev-Random-matrix-theory-signatures.md) — Ageev vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 5
 - [Are the Machine Learning-Based Multiple Imputation Methods Superior to the Parametric Imputation Methods for Confirmatory Factor Analysis With Missing Data?](Istatistik/Cok-Degiskenli-Istatistik/Faktor-Analizi/Arastirmalar/2026-Yanarates-Are-the-Machine-Learning.md) — Yanarateş (2026) · *Applied Psychological Measurement* · hakemli
 - [Asymptotic error distribution of accelerated exponential Euler method for parabolic SPDEs](Analiz/Arastirmalar/2026-Hong-Asymptotic-error-distribution-accelerated.md) — Hong vd. (2026) · *The Annals of Applied Probability* · hakemli · atıf: 9
-- [Quantitative bounds for high-dimensional nonlinear functionals of Gaussian processes](Istatistik/Istatistiksel-Cikarim/Bayesci-Istatistik/Bayesci-Parametrik-Olmayan-Yontemler/Gauss-Surecleri/Arastirmalar/2026-Basse-OConnor-Quantitative-bounds-for-high.md) — Basse-O’Connor vd. (2026) · *The Annals of Applied Probability* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

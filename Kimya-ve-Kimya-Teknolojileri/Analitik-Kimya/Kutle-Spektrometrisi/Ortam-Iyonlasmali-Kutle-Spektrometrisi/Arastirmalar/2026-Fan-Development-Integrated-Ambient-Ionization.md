@@ -26,6 +26,7 @@ collected_at: 2026-12-07
 last_checked_at: 2026-12-07
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-08
 ---
 
 # Development of an Integrated Ambient Ionization Mass Spectrometry Platform with Magnetic Funnel Arrays and Liquid Microjunction Surface Sampling Probe for Biological Sample Analysis

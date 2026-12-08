@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Design and implementation of an IoT based water quality monitoring system for water treatment applications](Arastirmalar/2026-Mulyatna-Design-and-implementation-IoT.md) — Mulyatna vd. (2026) · *Engineering Research Express* · hakemli
 - [Artificial intelligence for water quality monitoring: a PRISMA-based systematic literature review, taxonomy, comparative analysis, and future research directions](Arastirmalar/2026-Rani-Artificial-intelligence-for-water.md) — Rani vd. (2026) · *Artificial Intelligence Review* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -88,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Artificial intelligence for water quality monitoring: a PRISMA-based systematic literature review, taxonomy, comparative analysis, and future research directions](Arastirmalar/2026-Rani-Artificial-intelligence-for-water.md) — Rani vd. (2026) · *Artificial Intelligence Review* · hakemli
+- [Design and implementation of an IoT based water quality monitoring system for water treatment applications](Arastirmalar/2026-Mulyatna-Design-and-implementation-IoT.md) — Mulyatna vd. (2026) · *Engineering Research Express* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar
