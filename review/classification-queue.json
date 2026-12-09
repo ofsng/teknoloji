@@ -2991,83 +2991,6 @@
   "url": "https://doi.org/10.5194/nhess-26-5769-2026"
  },
  {
-  "added": "2026-11-08",
-  "arxiv": null,
-  "candidates": [
-   [
-    "blockchain",
-    7.54
-   ],
-   [
-    "zero-knowledge-proofs",
-    7.18
-   ],
-   [
-    "smart-contracts",
-    6.9
-   ],
-   [
-    "distributed-ledger-technologies",
-    4.8
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "title:blockchaintexnologiyasivamoliyaviyoperatsiyalarshaffofligi|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Blockchain texnologiyasi markazlashmagan, o‘zgartirib bo‘lmaydigan va kriptografik himoyalangan hisob-kitob daftari sifatida moliyaviy operatsiyalar shaffofligini tubdan o‘zgartirmoqda. U har bir tranzaksiyani vaqt tamg‘asi bilan qayd etib, butun tarmoq ishtirokchilari tomonidan tasdiqlashi orqali oraliq vositachilarni kamaytiradi, firibgarlik va manipulyatsiya xavfini pasaytiradi hamda real vaqtda audit va monitoring imkonini beradi. Tadqiqotlar blockchainning moliyaviy hisobotlar shaffofligi va ochiqligini sezilarli darajada oshirishini ko‘rsatmoqda. Hozirgi zamonda DeFi platformalari smart-kontraktlar yordamida avtomatik moliyaviy xizmatlarni ta’minlamoqda, Real-World Assets (RWA) tokenizatsiyasi esa ko‘chmas mulk va moliyaviy aktivlarni blockchainga o‘tkazib, likvidlikni oshirayapti. CBDC va stablecoin’lar xalqaro to‘lovlarni tezlashtirsa, Zero-Knowledge Proofs (ZKP) texnologiyasi shaffoflik bilan birga maxfiylikni ham saqlash imkonini beradi. Natijada, moliyaviy xarajatlar kamayadi, samaradorlik oshadi va AML/KYC talablariga rioya qilish osonlashadi. Umuman olganda, blockchain moliyaviy tizimni yanada ochiq, ishonchli va inklyuziv qilishning muhim vositasiga aylandi. Layer 2 yechimlar va AI integratsiyasi bilan bu texnologiya kelajakda moliya sohasidagi transformatsiyani yanada chuqurlashtiradi.",
-   "abstract_license": null,
-   "arxiv": null,
-   "authors": [
-    "Ochilova Sevara Botirali qizi Murodillayeva Charos Ne’matilla qizi"
-   ],
-   "categories": [
-    "OpenAlex-field:Computer Science"
-   ],
-   "cited_by_count": 0,
-   "doi": null,
-   "is_retracted": false,
-   "keywords": [
-    "blockchain",
-    "financial transparency",
-    "distributed ledger technology",
-    "decentralized finance",
-    "smart contracts",
-    "central bank digital currency",
-    "stablecoins",
-    "zero-knowledge proofs",
-    "anti-money laundering",
-    "know your customer",
-    "Layer 2 solutions"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-06",
-   "peer_reviewed": true,
-   "publication": "HSR (London)",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225369208"
-   ],
-   "title": "BLOCKCHAIN TEXNOLOGIYASI VA MOLIYAVIY OPERATSIYALAR SHAFFOFLIGI",
-   "topics": [
-    "Blockchain Technology Applications and Security",
-    "Information Systems"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://houghtonstreetreview.com/index.php/index/article/view/2998"
-  },
-  "score": 7.54,
-  "seen": 1,
-  "suggested": "blockchain",
-  "title": "BLOCKCHAIN TEXNOLOGIYASI VA MOLIYAVIY OPERATSIYALAR SHAFFOFLIGI",
-  "url": "https://houghtonstreetreview.com/index.php/index/article/view/2998"
- },
- {
   "added": "2026-11-11",
   "arxiv": "2611.11793",
   "candidates": [
@@ -3703,6 +3626,67 @@
   "suggested": "variational-quantum-algorithms",
   "title": "Improved parameter initialization for the (local) unitary cluster Jastrow ansatz",
   "url": "https://doi.org/10.22331/q-2026-11-19-2278"
+ },
+ {
+  "added": "2026-12-09",
+  "arxiv": "2612.10137",
+  "candidates": [
+   [
+    "video-understanding",
+    8.3
+   ],
+   [
+    "model-based-reinforcement-learning",
+    7.62
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.10137",
+   "title:theobjectisthestateaconfigurationworldmodelforproceduralvideounderstanding|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "A central question in procedural video understanding, for tasks such as assembling a machine or cooking a dish, is where the procedure stands: which steps are complete, what state the object is in, and whether a mistake has occurred. We argue that progress in such procedures is better represented by the state of the manipulated object than by frame-wise action or step labels. The procedure advances when the object changes, whereas many actions leave it unchanged. Recognizing this state well does not mean timing its changes well. On the standard split of the IMPACT assembly benchmark, the strongest temporal action segmentation model on the same frozen video and image features recognizes the component states almost as well as our model. Yet its transition-F1, which scores changes within one second of their annotation, is 8 points lower. We introduce the Object-Configuration World Model (OCWM), a world model whose state is the configuration of the object, with each component absent, in progress, or in place. OCWM separates visual evidence for the current configuration from evidence for its changes and combines both with admissible dynamics induced from the training recordings. Exact inference yields one posterior for component states and completed steps. OCWM improves the best transition-F1 from 50 to 58 on this split and from 13 to 29 on the IndustReal assembly benchmark. On the CaptainCook4D cooking benchmark, it improves step segmentation by 6.6 F1@50 points over the strongest segmentation model. Applied to two other segmentation models, it raises their transition-F1 on IMPACT by 12 and 13 points. These results support persistent object state and explicit change modeling as a foundation for procedural video understanding. The source code is publicly available at https://github.com/Kratos-Wen/OCWM.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.10137",
+   "authors": [
+    "Di Wen",
+    "Wenhao Guo",
+    "Kailun Yang",
+    "Yufan Chen",
+    "Junwei Zheng",
+    "Ruiping Liu",
+    "Rainer Stiefelhagen",
+    "Kunyu Peng"
+   ],
+   "categories": [
+    "arXiv:cs.CV"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-07",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.10137"
+   ],
+   "title": "The Object Is the State: A Configuration World Model for Procedural Video Understanding",
+   "topics": [],
+   "updated_date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10137"
+  },
+  "score": 8.3,
+  "seen": 1,
+  "suggested": "video-understanding",
+  "title": "The Object Is the State: A Configuration World Model for Procedural Video Understanding",
+  "url": "https://arxiv.org/abs/2612.10137"
  },
  {
   "added": "2026-11-29",
@@ -4484,80 +4468,6 @@
   "url": "https://doi.org/10.1103/n76k-49bv"
  },
  {
-  "added": "2026-11-08",
-  "arxiv": null,
-  "candidates": [
-   [
-    "deep-learning",
-    6.78
-   ],
-   [
-    "explainable-ai",
-    4.68
-   ],
-   [
-    "artificial-intelligence",
-    4.2
-   ],
-   [
-    "convolutional-neural-networks",
-    3.9
-   ],
-   [
-    "feature-attribution-methods",
-    3.38
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "title:cognitiveaidrivenriskandpersonalityvalidityprofilingdeeplearningfusionforpsychologicaltestreliabilityandpatientspecificaneurysmruptureprediction|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "The combination of Cognitive Artificial Intelligence (AI) and deep learning technologies promise substantial gains in enhancing reliability in psychological assessment and individualised medical risk prediction. This study explores a cognitive AI-based model of personality validity profiling, as well as patient-specific predictions of intracranial aneurysm rupture, through specialised deep learning fusion models. The methodology proposed is based on the quantitative computational approach based on the secondary psychological assessment data, clinical characteristics, demographic data and morphological aneurysm and imaging-based derived features. The method is developed by using Python and based on data pre-processing, feature engineering, training and evaluation of models with TensorFlow, PyTorch, Pandas, Numpy, and Scikit-learn. The notions of Multilayer Perceptrons, artificial neural networks, convolutional neural networks, and multimodal feature fusion are used in order to detect complex patterns in the relevant datasets. In terms of performance measurement, accuracy, precision, recall, F1-score, sensitivity, specificity, and AUC-ROC are applied. The use of explainable AI approaches, particularly SHAP, can be interpreted as the methods for increasing the transparency of models and choosing the important features for prediction. The proposed methodology is focused on the independent validation of psychological and clinical predictions and the importance of multimodal intelligence. The research suggests the approach which could be used for developing more reliable psychological tests and aneurysm risk prediction models.",
-   "abstract_license": null,
-   "arxiv": null,
-   "authors": [
-    "Suresh Palarimath"
-   ],
-   "categories": [
-    "OpenAlex-field:Health Professions"
-   ],
-   "cited_by_count": 0,
-   "doi": null,
-   "is_retracted": false,
-   "keywords": [
-    "cognitive artificial intelligence",
-    "multimodal fusion",
-    "explainable AI",
-    "SHAP"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-06",
-   "peer_reviewed": true,
-   "publication": "Journal of chemical health risks",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225355778"
-   ],
-   "title": "Cognitive AI–Driven Risk and Personality Validity Profiling: Deep Learning Fusion for Psychological Test Reliability and Patient-Specific Aneurysm Rupture Prediction",
-   "topics": [
-    "Artificial Intelligence in Healthcare",
-    "Health Information Management"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://jchr.org/index.php/JCHR/article/view/17792"
-  },
-  "score": 6.78,
-  "seen": 2,
-  "suggested": "deep-learning",
-  "title": "Cognitive AI–Driven Risk and Personality Validity Profiling: Deep Learning Fusion for Psychological Test Reliability and Patient-Specific Aneurysm Rupture Prediction",
-  "url": "https://jchr.org/index.php/JCHR/article/view/17792"
- },
- {
   "added": "2026-11-23",
   "arxiv": "2405.03910",
   "candidates": [
@@ -4915,72 +4825,6 @@
   "suggested": "precision-medicine",
   "title": "Frequency of pharmacogenomic variation and medication exposures among participants in the All of Us Research Program",
   "url": "https://doi.org/10.1126/scitranslmed.adt8040"
- },
- {
-  "added": "2026-11-08",
-  "arxiv": null,
-  "candidates": [
-   [
-    "supervised-learning",
-    6.94
-   ],
-   [
-    "anomaly-detection",
-    6.3
-   ],
-   [
-    "gradient-boosting",
-    5.66
-   ],
-   [
-    "artificial-intelligence",
-    3.1
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.54691/r98yg421",
-  "keys": [
-   "doi:10.54691/r98yg421",
-   "title:whendoeshybridfraudscreeningearnitsalertsabudgetconstrainedcomparisonofrulesanomalydetectionandsupervisedlearning|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Financial fraud screening operates under fixed investigation capacity, so overall discrimination may not indicate how many fraudulent transactions reach reviewers. We evaluate a two-parameter, rule-gated ranking that combines supervised histogram gradient boosting, unsupervised Isolation Forest, and three auditable red flags. Coefficients are selected exclusively on a chronological validation split to optimize fraud recall within the highest-risk 1% of transactions. Twenty-five independently seeded, explicitly synthetic streams supply 2,250,000 transactions, each with 60/20/20 temporal train/validation/test partitions. On held-out blocks, the complete hybrid averages 14.53% recall at 1% workload versus 14.08% for boosted trees (mean paired difference +0.45 percentage points; 95% seed-level t interval −0.55 to +1.45; two-sided Monte Carlo sign-flip p≈0.376). The no-rule-bonus variant still gates anomaly evidence and reaches 14.96%; a truly ungated supervised-anomaly baseline reaches 14.05%. This separates anomaly gating from direct rule-score uplift. Budget and review-window analyses show that the marginal value of explicit rule gating depends on the allocation policy and validation-selected coefficients. The central contribution is a reproducible test of when an auditable hybrid changes a restricted review queue, including cases where added components provide no benefit. Results concern simulated, not observed financial activity.",
-   "abstract_license": "cc-by-nc",
-   "arxiv": null,
-   "authors": [
-    "Theo Desai"
-   ],
-   "categories": [
-    "OpenAlex-field:Computer Science"
-   ],
-   "cited_by_count": 0,
-   "doi": "10.54691/r98yg421",
-   "is_retracted": false,
-   "keywords": [],
-   "language": "en",
-   "oa_created": "2026-11-07",
-   "peer_reviewed": true,
-   "publication": "Academic Journal of Finance and Accounting",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225380857"
-   ],
-   "title": "When Does Hybrid Fraud Screening Earn Its Alerts? A Budget-Constrained Comparison of Rules, Anomaly Detection, and Supervised Learning",
-   "topics": [
-    "Imbalanced Data Classification Techniques",
-    "Artificial Intelligence"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.54691/r98yg421"
-  },
-  "score": 6.94,
-  "seen": 1,
-  "suggested": "supervised-learning",
-  "title": "When Does Hybrid Fraud Screening Earn Its Alerts? A Budget-Constrained Comparison of Rules, Anomaly Detection, and Supervised Learning",
-  "url": "https://doi.org/10.54691/r98yg421"
  },
  {
   "added": "2026-11-11",
@@ -6054,223 +5898,6 @@
   "suggested": "magnetohydrodynamics",
   "title": "The first 3D magnetohydrodynamic core-collapse progenitors. II. Rotation, magnetic-field amplification, and magnetic topology",
   "url": "https://doi.org/10.1051/0004-6361/202661070"
- },
- {
-  "added": "2026-11-08",
-  "arxiv": null,
-  "candidates": [
-   [
-    "molecular-docking",
-    6.6
-   ],
-   [
-    "drug-discovery",
-    3.5
-   ],
-   [
-    "transcription",
-    0.26
-   ],
-   [
-    "modulation",
-    0.26
-   ],
-   [
-    "metabolism",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "title:integratingmoleculardockingandadmetprofilingtoevaluatecarissamacrocarpaphytochemicalsaspotentialmodulatorsofp53|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "The tumour suppressor p53, encoded by TP53, is among the most frequently altered genes in human cancer yet it remains a challenging therapeutic target. Its role as a transcription factor, the absence of a conventional catalytic pocket and the diversity of oncogenic mutations have complicated the development of p53 directed small molecules. Natural products offer a chemically diverse source of candidate scaffolds that may influence wild-type or mutant p53. Carissa macrocarpa (Natal plum) an edible member of the Apocynaceae family, contains anthocyanins, flavonoids and phenolic acids, but its possible mechanisms of action remain incompletely characterised. This review brings together evidence on four related topics: the phytochemistry and ethnopharmacology of Carissa p53 structure biology and mutation patterns therapeutic approaches to p53 modulation, including natural-product-derived compounds; and the strengths and limitations of molecular docking, drug-likeness rules and in silico absorption, distribution, metabolism, excretion and toxicity (ADMET) prediction. Particular consideration is given to the trade-off between predicted binding and oral developability, the uncertainty of docking scores, and formulation approaches that may improve exposure to polyphenolic compounds. Overall, docking and ADMET workflows are most appropriately used to priorities hypotheses for testing not to establish anticancer activity. A staged validation framework is proposed to guide the assessment of computationally prioritised C. macrocarpa phytochemicals against wild-type and mutant p53.",
-   "abstract_license": null,
-   "arxiv": null,
-   "authors": [
-    "Naila Asghar",
-    "Anisa Iftikhar",
-    "Ishrat Fatima"
-   ],
-   "categories": [
-    "OpenAlex-field:Pharmacology, Toxicology and Pharmaceutics"
-   ],
-   "cited_by_count": 0,
-   "doi": null,
-   "is_retracted": false,
-   "keywords": [
-    "Carissa macrocarpa",
-    "p53",
-    "TP53",
-    "natural products",
-    "phytochemicals",
-    "anthocyanins",
-    "flavonoids",
-    "phenolic acids",
-    "molecular docking",
-    "ADMET prediction",
-    "drug-likeness",
-    "TP53 mutation",
-    "anticancer activity",
-    "ethnopharmacology",
-    "polyphenols"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-06",
-   "peer_reviewed": true,
-   "publication": "Perspectives in Social Sciences",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225366188"
-   ],
-   "title": "Integrating Molecular Docking And Admet Profiling To Evaluate Carissa Macrocarpa Phytochemicals As Potential Modulators Of P53",
-   "topics": [
-    "Computational Drug Discovery Methods",
-    "Drug Discovery"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "http://pssperspectives.com/index.php/06/article/view/288"
-  },
-  "score": 6.6,
-  "seen": 1,
-  "suggested": "molecular-docking",
-  "title": "Integrating Molecular Docking And Admet Profiling To Evaluate Carissa Macrocarpa Phytochemicals As Potential Modulators Of P53",
-  "url": "http://pssperspectives.com/index.php/06/article/view/288"
- },
- {
-  "added": "2026-11-08",
-  "arxiv": null,
-  "candidates": [
-   [
-    "lithium-ion-batteries",
-    6.6
-   ],
-   [
-    "automotive-engineering",
-    3.1
-   ],
-   [
-    "gaussian-processes",
-    1.2
-   ],
-   [
-    "analysis",
-    0.79
-   ],
-   [
-    "ground-penetrating-radar",
-    0.45
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.62051/ijepes.v5n3.04",
-  "keys": [
-   "doi:10.62051/ijepes.v5n3.04",
-   "title:statisticalanalysisandregressionmodellingoflithiumionbatterycapacitydegradation|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "To track state of health (SOH), second-life potential and design warranties, it is necessary to accurately characterise lithium-ion battery capacity degradation. This paper compares the methodological approaches used for regression models of capacity fade, using synthetic degradation curves which are built from the structure of the publicly available Oxford Battery Degradation Dataset 1 (OBDD1) of eight 740 mAh cells discharged using an ARTEMIS urban drive-cycle at 40 °C, with each degradation profile sampled every 100 cycles. The quantitative results provided are thus illustrative, whereas the qualitative conclusions made on the problem of model selection are robust and extend to the real data. Linear, quadratic and cubic polynomials are compared to describe the capacity-versus-cycle trajectory and compared to Gaussian process regression (GPR) for prediction of end of life (EOL, 80% SOH). The quadratic model fits the dominant fade (R² ≈ 0.97), the cubic model improves the fit with the “knee” in the later life of the battery (R² ≈ 0.99), and GPR has the lowest point error (RMSE ≈ 2 mAh), but the gain over the cubic polynomial is low in absolute terms (about 0.3% of nominal capacity), and GPR's primary benefit is the well-calibrated uncertainty rather than point accuracy. From the early-life extrapolation experiment, it can be observed that the remaining useful life is consistently overestimated by low-order polynomials and thus the motivation of using uncertainty-aware approaches. The entire pipeline is made available as reproducible code, to enable direct substitution of real measurements.",
-   "abstract_license": "cc-by-nc",
-   "arxiv": null,
-   "authors": [
-    "Changkun Luo"
-   ],
-   "categories": [
-    "OpenAlex-field:Engineering"
-   ],
-   "cited_by_count": 0,
-   "doi": "10.62051/ijepes.v5n3.04",
-   "is_retracted": false,
-   "keywords": [],
-   "language": "en",
-   "oa_created": "2026-11-07",
-   "peer_reviewed": true,
-   "publication": "International Journal of Electric Power and Energy Studies",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225377053"
-   ],
-   "title": "Statistical Analysis and Regression Modelling of Lithium-Ion Battery Capacity Degradation",
-   "topics": [
-    "Battery Modeling and Management",
-    "Automotive Engineering"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.62051/ijepes.v5n3.04"
-  },
-  "score": 6.6,
-  "seen": 1,
-  "suggested": "lithium-ion-batteries",
-  "title": "Statistical Analysis and Regression Modelling of Lithium-Ion Battery Capacity Degradation",
-  "url": "https://doi.org/10.62051/ijepes.v5n3.04"
- },
- {
-  "added": "2026-11-08",
-  "arxiv": null,
-  "candidates": [
-   [
-    "internet-of-things",
-    6.6
-   ],
-   [
-    "analysis",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.55043/agroteknika.v9i4.768",
-  "keys": [
-   "doi:10.55043/agroteknika.v9i4.768",
-   "title:rancangbangunsmartakuaponikberbasisinternetofthingsiotuntukotomasibudidayaikanleleclariasgariepinus|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Budidaya ikan lele dalam sistem akuaponik memerlukan pengelolaan kualitas air dan pemberian pakan yang tepat untuk menjaga kondisi pemeliharaan. Namun, proses monitoring dan pengendalian yang masih dilakukan secara manual dapat mengurangi efisiensi budidaya. Penelitian ini bertujuan untuk merancang dan mengembangkan sistem Smart akuaponik berbasis Internet of Things (IoT) menggunakan ESP32 untuk mengotomatisasi pemberian pakan dan melakukan monitoring serta pengendalian kualitas air pada budidaya ikan lele. Metode penelitian yang digunakan adalah Research and Development (R&D) dengan model pengembangan ADDIE yang terdiri atas tahap Analysis, Design, Development, Implementation, dan Evaluation. Pada tahap implementasi dilakukan pengujian fungsional sistem serta pengujian akurasi sensor pH, sensor TDS, dan sensor ultrasonik. Hasil penelitian menunjukkan bahwa sistem mampu melakukan monitoring kualitas air secara real-time, mengontrol proses pembuangan dan pengisian air secara otomatis menggunakan solenoid valve, serta memberikan pakan sesuai jadwal yang telah ditentukan. Sensor pH memperoleh akurasi sebesar 99,57% pada buffer pH 7,00 dan 99,75% pada buffer pH 4,00, sedangkan sensor TDS memiliki akurasi antara 96,97%–98,39%. Sistem pengontrolan solenoid valve mampu bekerja sesuai kondisi ketinggian air yang telah ditentukan. Sistem juga mampu mengirimkan notifikasi melalui Telegram ketika kualitas air berada di luar batas normal dan memberikan notifikasi ketika kondisi kembali normal. Data monitoring dapat diakses secara real-time melalui website. Berdasarkan hasil pengujian, sistem Smart akuaponik berbasis IoT yang dikembangkan berfungsi sesuai rancangan dalam mendukung otomatisasi pemberian pakan serta monitoring dan pengendalian kualitas air pada budidaya ikan lele.",
-   "abstract_license": "cc-by-sa",
-   "arxiv": null,
-   "authors": [
-    "Sania Maylani",
-    "Hendra Hendra",
-    "Agus Nurkhomarudin"
-   ],
-   "categories": [
-    "OpenAlex-field:Agricultural and Biological Sciences"
-   ],
-   "cited_by_count": 0,
-   "doi": "10.55043/agroteknika.v9i4.768",
-   "is_retracted": false,
-   "keywords": [],
-   "language": "en",
-   "oa_created": "2026-11-07",
-   "peer_reviewed": true,
-   "publication": "Agroteknika",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225395681"
-   ],
-   "title": "Rancang Bangun Smart Akuaponik Berbasis Internet of Things (IoT) Untuk Otomasi Budidaya Ikan Lele (Clarias Gariepinus)",
-   "topics": [
-    "Innovations in Aquaponics and Hydroponics Systems",
-    "Aquatic Science"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.55043/agroteknika.v9i4.768"
-  },
-  "score": 6.6,
-  "seen": 1,
-  "suggested": "internet-of-things",
-  "title": "Rancang Bangun Smart Akuaponik Berbasis Internet of Things (IoT) Untuk Otomasi Budidaya Ikan Lele (Clarias Gariepinus)",
-  "url": "https://doi.org/10.55043/agroteknika.v9i4.768"
  },
  {
   "added": "2026-11-25",
@@ -7728,148 +7355,6 @@
   "url": "https://doi.org/10.1016/j.physa.2026.132293"
  },
  {
-  "added": "2026-11-08",
-  "arxiv": null,
-  "candidates": [
-   [
-    "digital-health",
-    6.3
-   ],
-   [
-    "telemedicine",
-    5.43
-   ],
-   [
-    "artificial-intelligence",
-    1.2
-   ],
-   [
-    "analysis",
-    0.26
-   ],
-   [
-    "statistics",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.55299/ijphe.v6i1.2172",
-  "keys": [
-   "doi:10.55299/ijphe.v6i1.2172",
-   "title:thedoubleedgedswordofdigitalhealthamixedmethodsstudyontheefficacyandhealthequityimplicationsofaipoweredtelemedicineplatformsinpostpandemicruralcommunities|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Artificial intelligence (AI)-supported telemedicine may extend clinical expertise to rural communities, yet its benefits can be offset by unequal connectivity, digital literacy, data representation, and institutional readiness. This study examined the efficacy and health-equity implications of AI-powered telemedicine in post-pandemic rural Indonesia. A qualitative-dominant, convergent mixed-methods secondary study integrated reflexive thematic analysis of peer-reviewed qualitative evidence and Indonesian policy documents with descriptive synthesis of verified national and clinical datasets. Evidence included 2023 national internet statistics, a 63,012-person chronic-disease survey, a 311-patient rheumatology survey, and a 15-interview qualitative study. Telemedicine was most effective for stable follow-up, medication management, specialist access, and travel-cost avoidance, but was less reliable for first diagnosis, unstable disease, and examination-dependent care. Rural internet use (59.33%) remained 17.47 percentage points below urban use (76.80%). Among people with hypertension and/or diabetes, 98.0% reported no telemedicine use, indicating a substantial implementation gap. Four integrated themes emerged: conditional clinical efficacy, redistributed rather than eliminated access burdens, algorithmic amplification of structural disadvantage, and the necessity of human-mediated hybrid care. Conclusion: AI-powered telemedicine is neither inherently equalizing nor intrinsically exclusionary. Its equity effect depends on assisted access, low-bandwidth design, representative validation, clinician oversight, interoperability, and disaggregated monitoring.",
-   "abstract_license": "cc-by",
-   "arxiv": null,
-   "authors": [
-    "Yan Deivita",
-    "Fitriah Handayani",
-    "Ririn Rezky Ananda Sundun",
-    "Deisye Magdalena Dianne Pesik"
-   ],
-   "categories": [
-    "OpenAlex-field:Medicine"
-   ],
-   "cited_by_count": 0,
-   "doi": "10.55299/ijphe.v6i1.2172",
-   "is_retracted": false,
-   "keywords": [],
-   "language": "en",
-   "oa_created": "2026-11-07",
-   "peer_reviewed": true,
-   "publication": "International Journal of Public Health Excellence (IJPHE)",
-   "publication_type": "article",
-   "published_date": "2026-11-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225406947"
-   ],
-   "title": "The Double-Edged Sword of Digital Health: A Mixed-Methods Study on the Efficacy and Health Equity Implications of AI-Powered Telemedicine Platforms in Post-Pandemic Rural Communities",
-   "topics": [
-    "Telemedicine and Telehealth Implementation",
-    "Public Health, Environmental and Occupational Health"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.55299/ijphe.v6i1.2172"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "digital-health",
-  "title": "The Double-Edged Sword of Digital Health: A Mixed-Methods Study on the Efficacy and Health Equity Implications of AI-Powered Telemedicine Platforms in Post-Pandemic Rural Communities",
-  "url": "https://doi.org/10.55299/ijphe.v6i1.2172"
- },
- {
-  "added": "2026-11-08",
-  "arxiv": "2611.04137",
-  "candidates": [
-   [
-    "llm-inference-optimization",
-    7.26
-   ],
-   [
-    "gpu-computing",
-    2.1
-   ],
-   [
-    "quantization",
-    2.02
-   ],
-   [
-    "power-transformers",
-    1.05
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.04137",
-   "title:loopkvloopawarekvcachecompressionforservingloopedtransformers|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Looped transformers apply a shared block several times per token to improve accuracy without adding parameters. For models such as Ouro that keep a separate key-value (KV) cache per loop, cache memory limits the batch size that amortizes repeated weight reads. Uniform-bit quantization and fixed rules per loop do not allocate precision according to each layer's sensitivity in each loop. Measurements on Ouro show that quantization sensitivity varies across (loop, layer) cells, and the sum of individual cell damages approximates the overall output damage. Sharing damage also varies by cell, with later loops generally tolerating sharing better. Skipping low-attention values to save reads produces errors that compound across loops. LoopKV uses a one-time offline profile to choose 4-bit storage, 2-bit storage or reuse of the final loop's KV for each cell. The planner minimizes reads under budgets for predicted damage and storage. During decoding, each loop reads the high 2 bits of each 4-bit value and fetches the low bits only where its own attention weights require 4-bit precision. A single fused kernel in vLLM executes the plan. Serving Ouro-1.4B on one RTX PRO 6000, the memory-optimized LoopKV-M plan stores 35% less KV than uniform 4-bit quantization (KIVI-4) on the same fused kernel and CUDA graph. It sustains 1.7-2.2x KIVI-4's goodput under a latency service-level objective with a 16K-token maximum length. None of its averages on six public benchmarks falls significantly below BF16's.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.04137",
-   "authors": [
-    "Tianle Zhou",
-    "Yang Zhang",
-    "Tianyu Wu",
-    "Zhuohan Wang",
-    "William Nixon",
-    "Juncheng Yang"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:cs.CL",
-    "arXiv:cs.DC"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-03",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.04137"
-   ],
-   "title": "LoopKV: Loop-Aware KV Cache Compression for Serving Looped Transformers",
-   "topics": [],
-   "updated_date": "2026-11-03",
-   "url": "https://arxiv.org/abs/2611.04137"
-  },
-  "score": 7.26,
-  "seen": 1,
-  "suggested": "llm-inference-optimization",
-  "title": "LoopKV: Loop-Aware KV Cache Compression for Serving Looped Transformers",
-  "url": "https://arxiv.org/abs/2611.04137"
- },
- {
   "added": "2026-11-10",
   "arxiv": "2611.11085",
   "candidates": [
@@ -8331,6 +7816,62 @@
   "suggested": "affective-computing",
   "title": "Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition",
   "url": "https://arxiv.org/abs/2612.09349"
+ },
+ {
+  "added": "2026-12-09",
+  "arxiv": "2612.10183",
+  "candidates": [
+   [
+    "model-based-reinforcement-learning",
+    7.26
+   ],
+   [
+    "generative-models",
+    3.5
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.10183",
+   "title:evaluatingphysicsevolutionabilityofworldmodelsbenchmarkcriteriaandrectification|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Recent advances in world models have significantly improved their ability to model physical state evolution. Predictive models forecast future physical states from historical observations, and generative models depict evolving states through video generation conditioned on prompts. However, these models often produce physically implausible results with incoherent object states and unrealistic interaction responses, and existing benchmarks are unable to effectively identify these two failure modes. To mitigate this limitation, we introduce PhyEvo-Bench, a Physical State Evolution Benchmark that evaluates whether object states evolve in a physically plausible way based on the proposed two key criteria: State Persistence (SP) and Interaction Evolution (IE). SP tests whether objects maintain coherent states across representative motion and occlusion scenarios, while IE tests whether object states respond plausibly to interaction conditions. Pilots on 18 predictive and generative models show that physically implausible states occur frequently, especially after occlusion and at the beginning of interaction. We therefore propose History-Guided State Rectification (HSR), a training-free method that leverages reliable early states to guide the rectification of later implausible states. Extensive experiments demonstrate that PhyEvo-Bench and HSR drive advances in modeling physically plausible state evolution, paving the way for more reliable and physically grounded world modeling.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.10183",
+   "authors": [
+    "Liming Wan",
+    "Lisheng Wen",
+    "Lei Zhang"
+   ],
+   "categories": [
+    "arXiv:cs.CV"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-07",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.10183"
+   ],
+   "title": "Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification",
+   "topics": [],
+   "updated_date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10183"
+  },
+  "score": 7.26,
+  "seen": 1,
+  "suggested": "model-based-reinforcement-learning",
+  "title": "Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification",
+  "url": "https://arxiv.org/abs/2612.10183"
  },
  {
   "added": "2026-11-13",
@@ -11322,6 +10863,61 @@
   "url": "https://arxiv.org/abs/2611.22061"
  },
  {
+  "added": "2026-12-09",
+  "arxiv": "2612.10153",
+  "candidates": [
+   [
+    "hexagonal-boron-nitride",
+    6.6
+   ],
+   [
+    "density-functional-theory",
+    3.7
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.10153",
+   "title:stackingdependentspintensorsofboronvacanciesinhexagonalboronnitridebilayers|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "The negatively charged boron vacancy ($V_{\\mathrm{B}}^-$) in hexagonal boron nitride (hBN) is a spin sensor. We use density-functional theory to map its zero-field-splitting and first-shell $^{14}$N hyperfine tensors across hBN bilayer registries. For four undomed registry pairs referenced to AA or AA', same-cell differences in the axial parameter $D$ retain their signs in $6\\times6$ and $8\\times8$ cells and in the available fixed-geometry hybrid tests. Their 13.8-28.6 MHz magnitudes exceed their own empirical margins but not the 29.49 MHz class-wide margin set by a domed endpoint. Doming, a displacement of the three vacancy-neighbor nitrogens toward the other layer, changes selected contrasts; the axial parameter at domed $8\\times8$ A'B is 30.8 MHz lower than at AA'. Mean first-shell nitrogen $A_{zz}$ shifts are about 0.7 MHz or less. Twisted-cell offsets differ from aligned estimates by up to 9.2 MHz in the comparison with $8\\times8$ cells. Registry mismatch prevents isolating a twist effect at fixed registry. At 300 K, 50 mT and $10^{11}$ cm$^{-2}$, the conditional moiré model predicts 5-16 MHz extra broadening and 1.3-1.6 times worse single-quantum sensitivity at fixed readout. Interpreting vacancy spectra requires joint control of stacking and local structural relaxation.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.10153",
+   "authors": [
+    "Theodore Scharlotta",
+    "Daniel Hashemi"
+   ],
+   "categories": [
+    "arXiv:cond-mat.mtrl-sci"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-07",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.10153"
+   ],
+   "title": "Stacking-dependent spin tensors of boron vacancies in hexagonal boron nitride bilayers",
+   "topics": [],
+   "updated_date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10153"
+  },
+  "score": 6.6,
+  "seen": 1,
+  "suggested": "hexagonal-boron-nitride",
+  "title": "Stacking-dependent spin tensors of boron vacancies in hexagonal boron nitride bilayers",
+  "url": "https://arxiv.org/abs/2612.10153"
+ },
+ {
   "added": "2026-12-06",
   "arxiv": "2603.20362",
   "candidates": [
@@ -11680,5 +11276,308 @@
   "suggested": "superconductivity",
   "title": "Superconductivity and non-Fermi liquid metals in a charge-1/3 anyon fluid",
   "url": "https://doi.org/10.1103/q6b9-b43v"
+ },
+ {
+  "added": "2026-12-09",
+  "arxiv": "2612.10136",
+  "candidates": [
+   [
+    "dexterous-manipulation",
+    6.3
+   ],
+   [
+    "teleoperation",
+    1.85
+   ],
+   [
+    "tactile-sensors",
+    1.5
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1109/iros61738.2026.11777583",
+  "keys": [
+   "arxiv:2612.10136",
+   "doi:10.1109/iros61738.2026.11777583",
+   "title:dexfitforceinformedtransferfordexterousmanipulationusingkinematicallyisomorphictactileglove|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Acquiring high-quality demonstration data for dexterous robotic hand manipulation remains challenging because conventional methods either lose critical force information during collection or require complex, error-prone retargeting processes. In this paper, we propose DexFIT (Dexterous Force-Informed Transfer), a system designed to transfer human contact forces to a robotic hand in real-time through a kinematically isomorphic wearable glove equipped with integrated fingertip tactile sensors. The glove's 16-degree-of-freedom (DoF) joint structure is mechanically identical to the target robot hand, thereby eliminating the need for retargeting entirely. During data collection, a Force Generation (FG) module converts tactile readings from the operator's fingertips into supplementary joint angle commands, enabling the robot hand to generate contact forces proportional to the human's applied pressure. For autonomous deployment, an Adaptive Force Control (AFC) module monitors task progress and dynamically adjusts the grasp force of contacting fingers, detected via the robot's onboard tactile sensors. We trained a vision-free Diffusion Policy on the collected proprioceptive data -- including joint positions, kinesthetic sensors, and tactile signals -- and evaluated the system on a light bulb-screwing task. Experimental results show that DexFIT achieves a 100% task completion rate in its optimal configuration, with a 36.8% reduction in task completion time and 16.7% reduction in energy consumption compared to position-only isomorphic control with AFC. In contrast, teleoperation without physical contact and position-only isomorphic control without AFC both failed to complete the task reliably. Our project page is at https://jaylee00.github.io/Dex-FIT/",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.10136",
+   "authors": [
+    "Jaesung Lee",
+    "Sungwoo Park",
+    "Donghyun Hwang"
+   ],
+   "categories": [
+    "arXiv:cs.RO",
+    "arXiv:cs.HC"
+   ],
+   "cited_by_count": null,
+   "doi": "10.1109/iros61738.2026.11777583",
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": null,
+   "publication": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+   "publication_type": "preprint",
+   "published_date": "2026-12-07",
+   "related_versions": [
+    {
+     "doi": "10.1109/iros61738.2026.11777583",
+     "journal_ref": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+     "relation": "published_version",
+     "source": "arxiv"
+    }
+   ],
+   "source_ids": [
+    "arxiv:2612.10136"
+   ],
+   "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
+   "topics": [],
+   "updated_date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10136"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "dexterous-manipulation",
+  "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
+  "url": "https://arxiv.org/abs/2612.10136"
+ },
+ {
+  "added": "2026-12-09",
+  "arxiv": "2612.10160",
+  "candidates": [
+   [
+    "vulnerability-discovery",
+    6.3
+   ],
+   [
+    "large-language-models",
+    2.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.10160",
+   "title:practicalbinary1dayvulnerabilitydiscoveryviabinarytosourcecodematching|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Detecting vulnerabilities in binary code, such as third-party library packages, is an important task, because many software applications are distributed without source code and only release stripped binary packages. Previous studies achieved promising performance on this task by employing the \\textit{binary-to-binary} matching techniques. However, \\textit{binary-to-binary} matching heavily relies on the availability of a binary vulnerability database, which is hard to obtain and update. For example, the newest binary vulnerability database was constructed in 2025 and only contains around 600 CVEs, severely limiting its practical usage. To address the shortcomings of \\textit{binary-to-binary} matching methods, in this study, we propose a \\textit{binary-to-source} vulnerability detection approach, \\tool, to detect binary vulnerabilities by directly matching binary functions to the CVE-related source code. Specifically, \\tool first trains a binary-to-source alignment model to retrieve possible vulnerabilities for the binary functions. Following that, it uses a context-aware vulnerability filter to alleviate the false positive problem and uses an LLM-based validator to further distinguish patched and unpatched cases. The evaluation results demonstrate that \\tool outperforms the state-of-the-art baseline, BinaryAI, by 25.0\\%, 9.5\\%, and 18.0\\% in Precision, Recall, and F1 score, respectively. Our practical case study shows that \\tool successfully detects two newly exploited vulnerabilities, highlighting its practicality and effectiveness in real-world applications.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.10160",
+   "authors": [
+    "Zhipeng Xue",
+    "Zhijie Liu",
+    "Zhipeng Gao",
+    "Yutian Tang",
+    "Ling Jiang",
+    "Sen Nie",
+    "Shi Wu"
+   ],
+   "categories": [
+    "arXiv:cs.SE",
+    "arXiv:cs.CR"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-07",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.10160"
+   ],
+   "title": "Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching",
+   "topics": [],
+   "updated_date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10160"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "vulnerability-discovery",
+  "title": "Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching",
+  "url": "https://arxiv.org/abs/2612.10160"
+ },
+ {
+  "added": "2026-12-09",
+  "arxiv": "2612.10171",
+  "candidates": [
+   [
+    "systems-security",
+    6.3
+   ],
+   [
+    "analysis",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.10171",
+   "title:aicontainmentasystemssecurityperspective|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "As AI agents are increasingly deployed across a wide range of tasks, they have caused several major cybersecurity incidents by taking unintended and harmful actions in pursuit of those tasks. These incidents show that the community's two main interventions, alignment and sandboxing, are insufficient for providing strong security guarantees in practice. We analyze the root causes of these incidents and, building on this analysis, propose a framework for designing \\textit{AI agent containment systems}, which reduce the likelihood that an agent circumvents its restrictions and limit the damage when it does. Where ad-hoc, purely technical mechanisms have failed in the past, our framework combines security policies, enforcement mechanisms, and human procedures that, implemented together, would have contained the agents in these incidents. We further analyze the framework to identify residual attack surfaces and how additional mechanisms or procedures can mitigate them. We hope the framework gives organizations a systematic way to approach AI agent containment and to apply current cybersecurity best practices when handling cyber-capable models, and we intend it as a foundation for future work, to be revised as mandatory incident reporting informs the necessary security posture.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.10171",
+   "authors": [
+    "Meenatchi Sundaram Muthu Selva Annamalai",
+    "Jonas Guan",
+    "Tom Blanchard",
+    "Guozhen Ding",
+    "Kelvin Yuxiang Huang",
+    "Hengrui Jia",
+    "Kexin Li",
+    "Yixuan Tang",
+    "Yuqin Yan",
+    "Zixu Zhou",
+    "Ilya Grishchenko",
+    "David Lie",
+    "Thomas Ristenpart",
+    "Gururaj Saileshwar",
+    "Nicolas Papernot"
+   ],
+   "categories": [
+    "arXiv:cs.CR"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-07",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.10171"
+   ],
+   "title": "AI Containment: A Systems Security Perspective",
+   "topics": [],
+   "updated_date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10171"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "systems-security",
+  "title": "AI Containment: A Systems Security Perspective",
+  "url": "https://arxiv.org/abs/2612.10171"
+ },
+ {
+  "added": "2026-12-09",
+  "arxiv": "2612.10182",
+  "candidates": [
+   [
+    "diffusion-models",
+    6.3
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.10182",
+   "title:temporallyrotatedcontrastguidancefortexttovideodiffusionmodels|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Text-to-video models can generate high-quality individual frames, yet the resulting videos can exhibit temporal inconsistencies or limited motion. Training-free contrast guidance compares the model's prediction with that of a weakened copy of the model and adds the difference on top of classifier-free guidance (CFG). However, the contrast term alters both the direction and the magnitude of the guidance across frames. The direction change carries useful temporal information, but the magnitude change moves the guidance away from the tuned CFG strength, which may cause flicker or near-static videos. Lowering the contrast weight does not solve this, since it weakens both changes together. We propose Temporally Rotated Contrast Guidance (TRCG), which keeps the direction change and removes the undesired magnitude change. At each denoising step, TRCG takes the direction of the guidance across frames from contrast guidance, rescales it to the magnitude of CFG, and keeps CFG's component shared by all frames. TRCG has a closed form and adds no new hyperparameters. On three text-to-video models (Wan 2.1, HunyuanVideo 1.5 and CogVideoX1.5), TRCG improves both temporal consistency and motion over CFG, and scores higher than additive contrast guidance on most metrics. These gains require only 7-9% extra generation time.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.10182",
+   "authors": [
+    "Dongze Wu",
+    "Litong Liu",
+    "Hongyu Xue",
+    "Jing Qi",
+    "Xuanzhou Chen"
+   ],
+   "categories": [
+    "arXiv:cs.CV"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-07",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.10182"
+   ],
+   "title": "Temporally Rotated Contrast Guidance for Text-to-Video Diffusion Models",
+   "topics": [],
+   "updated_date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10182"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "diffusion-models",
+  "title": "Temporally Rotated Contrast Guidance for Text-to-Video Diffusion Models",
+  "url": "https://arxiv.org/abs/2612.10182"
+ },
+ {
+  "added": "2026-12-09",
+  "arxiv": "2612.10204",
+  "candidates": [
+   [
+    "scaling-laws",
+    6.3
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.10204",
+   "title:ascalinglawforinjectedknowledgeoveroccurrencefrequencymodelsizeandtokenbudget|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "When constructing a training corpus, it is crucial to know in advance how many occurrences are needed for specific knowledge, such as model self-identity or developer metadata. We study this question for three atomic relations---city of birth, employer, and year of birth---using four-way forced-choice accuracy as a proxy task. We quantify the required number of occurrences, measuring knowledge acquisition accuracy as a function of three variables: the occurrence frequency $F$ of the target knowledge in the training corpus, the total number of training tokens $N$, and the model size $M$. We inject synthetic facts about pseudo-word entities, verified absent from the base corpus so that acquired knowledge can come only from the injections, into FineWeb-Edu across a wide range of occurrence frequencies, each occurrence written as a distinct paraphrase. We then pretrain Qwen3-style models from scratch across various model sizes and token budgets. The fitted law is a Gompertz sigmoid in $\\log_{10}F$, where the frequency at which accuracy rises from its fitted floor is set by the tokens-per-parameter ratio $N/M$ and grows with this ratio. Fitted only on runs of at most $500$B tokens and $8$B parameters, the frozen law predicts held-out runs on each axis: accuracy at $1$T tokens across three model sizes, the accuracy of a $14$B model, and acquisition at frequencies up to $F=2{,}000$. Across all test cases, predictions remain within an RMSE of $0.073$, a margin comparable to the seed-to-seed variation. If the law can be fitted and validated on a small-scale sweep in a given setup, inverting it gives the number of occurrences required for a target accuracy at a planned model size and token budget.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.10204",
+   "authors": [
+    "Teppei Suzuki"
+   ],
+   "categories": [
+    "arXiv:cs.CL",
+    "arXiv:cs.LG"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-07",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.10204"
+   ],
+   "title": "A Scaling Law for Injected Knowledge over Occurrence Frequency, Model Size, and Token Budget",
+   "topics": [],
+   "updated_date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10204"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "scaling-laws",
+  "title": "A Scaling Law for Injected Knowledge over Occurrence Frequency, Model Size, and Token Budget",
+  "url": "https://arxiv.org/abs/2612.10204"
  }
 ]

@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [AgentRivet: An automated system for producing Rivet routines from journal publications](Arastirmalar/2026-Costa-AgentRivet-automated-system-for.md) — Costa vd. (2026) · *SciPost Physics Codebases* · hakemli · atıf: 10
+- [Decoherence Cartography with Transportable Matter and Antimatter Qubits as Probes of Beyond the Standard Model Sectors](Arastirmalar/2026-Sakharov-Decoherence-Cartography-with-Transporta.md) — Sakharov vd. (2026) · *Symmetry* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Decoherence Cartography with Transportable Matter and Antimatter Qubits as Probes of Beyond the Standard Model Sectors](Arastirmalar/2026-Sakharov-Decoherence-Cartography-with-Transporta.md) — Sakharov vd. (2026) · *Symmetry* · hakemli
 - [AgentRivet: An automated system for producing Rivet routines from journal publications](Arastirmalar/2026-Costa-AgentRivet-automated-system-for.md) — Costa vd. (2026) · *SciPost Physics Codebases* · hakemli · atıf: 10
 <!-- AUTO:RECENT:END -->
 

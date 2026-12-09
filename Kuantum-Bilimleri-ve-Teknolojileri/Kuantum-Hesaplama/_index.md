@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **31**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **32**.
 
 - [Full-stack analog Gaussian optical quantum computing platform with one hundred inputs](Arastirmalar/2026-Yokoyama-Full-stack-analog-Gaussian.md) — Yokoyama vd. (2026) · *Physical Review Applied* · hakemli · atıf: 14
 <!-- AUTO:RESEARCH:END -->

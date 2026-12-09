@@ -86,7 +86,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **24**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **25**.
+
+- [The Role of Molecular Genetics and Genomics to Fight Blast of Finger Millet](Arastirmalar/2026-Wambua-The-Role-Molecular-Genetics.md) — Wambua vd. (2026) · *Crops* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -96,6 +98,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [The Role of Molecular Genetics and Genomics to Fight Blast of Finger Millet](Arastirmalar/2026-Wambua-The-Role-Molecular-Genetics.md) — Wambua vd. (2026) · *Crops* · hakemli
 - [CRISPR-Cas Systems in Modern Biotechnology: Molecular Mechanisms, Genome Engineering Applications, and Clinical Perspectives in Personalized Medicine](Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Hadian-CRISPR-Cas-Systems-Modern.md) — Hadian (2026) · *High Yield Medical Reviews* · hakemli
 - [Multiplexed detection technology based on the CRISPR-Cas system: current status, strategies, and challenges](Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Wang-Multiplexed-detection-technology-based.md) — Wang vd. (2026) · *Analytical Methods* · hakemli
 - [Genome-wide association study of chronic kidney disease in stroke survivors with type 2 diabetes](Insan-Genetigi/Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Wu-Genome-wide-association-study.md) — Wu vd. (2026) · *Renal Failure* · hakemli
@@ -103,7 +106,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [NanoHIV-DR: a Nextflow workflow for consensus and read level HIV-1 drug resistance profiling from Oxford Nanopore sequencing](DNA-Dizileme/Uzun-Okuma-Dizileme/Nanopor-Dizileme/Arastirmalar/2026-Bugembe-NanoHIV-Nextflow-workflow-for.md) — Bugembe vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
 - [Candidate gene discovery for rust resistance through multi-locus genome-wide association study in groundnut](Insan-Genetigi/Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Bhadragiri-Candidate-gene-discovery-for.md) — Bhadragiri vd. (2026) · *Theoretical and Applied Genetics* · hakemli
 - [Protocol for cell-type-specific manipulation of histone acetylation in developing mouse cortex using CRISPR-based epigenome editing](Genom-Muhendisligi/Gen-Duzenleme/Epigenom-Duzenleme/Arastirmalar/2026-Kakani-Protocol-for-cell-type.md) — Kakani vd. (2026) · *STAR Protocols* · hakemli
-- [Dominant resistance alleles accelerate population suppression by CRISPR-based gene drive](Genom-Muhendisligi/Gen-Suruculeri/Arastirmalar/2026-Chen-Dominant-resistance-alleles-accelerate.md) — Chen vd. (2026) · *iScience* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **86**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **87**.
 
 - [Research Group Introduction: Electric System Design Laboratory, Department of Electrical and Electronic Engineering, Faculty of Science and Engineering, Hosei University](Arastirmalar/2026-Sasaki-Research-Group-Introduction-Electric.md) — Sasaki (2026) · *IEEJ Transactions on Industry Applications* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -99,6 +99,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Research on the Anisotropy in Wet Etching Rates of Sapphire Through Exposed Atomic Arrangements of Lattice Planes](Yari-Iletken-Uretimi/Asindirma/Islak-Asindirma/Arastirmalar/2026-Feng-Research-the-Anisotropy-Wet.md) — Feng vd. (2026) · *Materials* · hakemli
 - [Permanent Magnet and Hybrid-Excited Wound Rotor Synchronous Machines for a Traction Application with a Wide Constant Power Speed Range: A Comparative Evaluation](Elektrik-Makineleri/Senkron-Makineler/Arastirmalar/2026-Dmitrievskii-Permanent-Magnet-and-Hybrid.md) — Dmitrievskii vd. (2026) · *World Electric Vehicle Journal* · hakemli
 - [Review and challenge of superconducting machine technology for aviation electric propulsion](Elektrik-Makineleri/Superiletken-Makineler/Arastirmalar/2026-Yan-Review-and-challenge-superconducting.md) — Yan vd. (2026) · *Propulsion and Energy* · hakemli
 - [Analysis of Energy Losses in Electric Power Distribution Systems of Benin Electricity Distribution Company (BEDC), Asaba Business Unit, Nigeria](Elektrik-Guc-Sistemleri/Guc-Dagitimi/Arastirmalar/2026-Owuama-Analysis-Energy-Losses-Electric.md) — Owuama vd. (2026) · *IPS Journal of Engineering and Technology* · hakemli
@@ -106,7 +107,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Effect of Placing High Voltage Direct Current on The Stability of Power System Generator Oscillation Damping Ratio](Elektrik-Guc-Sistemleri/Guc-Iletimi/Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ajenikoko-Effect-Placing-High-Voltage.md) — Ajenikoko (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
 - [Power System Protection and Relay Coordination in NTA 33/11KV Injection Substation](Elektrik-Guc-Sistemleri/Guc-Sistemi-Koruma/Arastirmalar/2026-Believe-Power-System-Protection-and.md) — Believe (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
 - [Secure Embedded AI for Reconfigurable Intelligent Surfaces (RIS) in 6G networks.](Elektromanyetik/Antenler/Yeniden-Yapilandirilabilir-Akilli-Yuzeyler/Arastirmalar/2026-Ekpah-Secure-Embedded-for-Reconfigurable.md) — Ekpah vd. (2026) · *International Journal of Research and Innovation in Applied Science* · hakemli
-- [Signal processing foundations of reconfigurable antennas in the tri-hybrid MIMO architecture](Sinyal-Isleme/Arastirmalar/2026-Deshpande-Signal-processing-foundations-reconfig.md) — Deshpande vd. (2026) · *npj Wireless Technology* · hakemli · atıf: 6
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

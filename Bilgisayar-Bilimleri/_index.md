@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **525**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **536**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Density estimation for compositional data using nonparametric mixtures](Yapay-Zeka/Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Yogunluk-Kestirimi/Arastirmalar/2026-Xie-Density-estimation-for-compositional.md) — Xie vd. (2026) · *Statistics and Computing* · hakemli · atıf: 1
+- [Zero-trust federated temporal fusion transformer for intrusion detection in industrial internet of things networks](Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Agrawal-Zero-trust-federated-temporal.md) — Agrawal vd. (2026) · *Scientific Reports* · hakemli
 - [Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems](Yapay-Zeka/Guvenilir-Yapay-Zeka/Arastirmalar/2026-Shewale-Human-Centered-Artificial-Intelligence.md) — Shewale vd. (2026) · *International Journal of Innovative Research in Technology* · hakemli
 - [Comparative Analysis Of Software Process Model Using Neuro Fuzzy Classifier](Yazilim-Muhendisligi/Yazilim-Surec-Modelleri/Arastirmalar/2026-Polishwala-Comparative-Analysis-Software-Process.md) — Polishwala vd. (2026) · *International Journal of Innovative Research in Technology* · hakemli
 - [Routing in Mobile Ad Hoc Networks from Hand-Designed to Learned Protocols: A Review with an Assessment of the Evidence](Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Mahmood-Routing-Mobile-Hoc-Networks.md) — Mahmood vd. (2026) · *International Journal of Computers and Informatics* · hakemli
 - [FINITE MODEL THEORY FOR PSEUDOVARIETIES AND UNIVERSAL ALGEBRA: PRESERVATION, DEFINABILITY AND COMPLEXITY](Hesaplama-Kurami/Bilgisayar-Biliminde-Mantik/Sonlu-Model-Teorisi/Arastirmalar/2026-Ham-FINITE-MODEL-THEORY-FOR.md) — Ham vd. (2026) · *Journal of Symbolic Logic* · hakemli · atıf: 1
 - [SOFTWARE ARCHITECTURE OF AN INTELLIGENT SYSTEM FOR LOAD ANALYSIS AND SUPPORT OF ADAPTIVE DESIGN OF DISTRIBUTED DATABASES](Veritabanlari-ve-Bilgi-Sistemleri/Veritabani-Mimarileri/Dagitik-Veritabanlari/Arastirmalar/2026-Pugach-SOFTWARE-ARCHITECTURE-INTELLIGENT-SYSTEM.md) — Pugach vd. (2026) · *Bulletin of the National Technical University «KhPI» Series New solutions in modern technologies* · hakemli
-- [Domain-Adaptive Relation Extraction Model for the Identification of Railway Safety Risk](Yapay-Zeka/Dogal-Dil-Isleme/Bilgi-Cikarimi/Iliski-Cikarimi/Arastirmalar/2026-Wu-Domain-Adaptive-Relation-Extraction.md) — Wu vd. (2026) · *Technologies* · hakemli
-- [No Fear of Representation Bias: Graph Contrastive Learning with Calibration and Fusion](Yapay-Zeka/Makine-Ogrenmesi/Oz-Gozetimli-Ogrenme/Karsitlikli-Ogrenme/Arastirmalar/2026-Li-Fear-Representation-Bias-Graph.md) — Li vd. (2026) · *Transactions on Graph Intelligence and Network Applications* · hakemli · atıf: 17
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

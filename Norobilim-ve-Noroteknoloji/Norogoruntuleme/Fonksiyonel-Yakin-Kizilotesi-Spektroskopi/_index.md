@@ -75,8 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
+- [Functional Near-Infrared Spectroscopy in Subjective Tinnitus: A Scoping Review of Resting-State, Stimulus-Evoked, and Treatment-Related Hemodynamic Findings](Arastirmalar/2026-Fan-Functional-Near-Infrared-Spectroscopy.md) — Fan vd. (2026) · *Brain Sciences* · hakemli
+- [DFC-3DCT: a novel 3DCNN-Transformer model guided by dynamic functional connectivity for functional near-infrared spectroscopy isometric grip force classification](Arastirmalar/2026-Kuang-DFC-3DCT-novel-3DCNN.md) — Kuang vd. (2026) · *Journal of Neural Engineering* · hakemli
 - [Altered prefrontal hemodynamic response during a working memory task in individuals with psychotic spectrum disorders and a history of aggression measured by functional near-infrared spectroscopy](Arastirmalar/2026-Ljungberg-Altered-prefrontal-hemodynamic-respons.md) — Ljungberg vd. (2026) · *Frontiers in Psychiatry* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +89,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Functional Near-Infrared Spectroscopy in Subjective Tinnitus: A Scoping Review of Resting-State, Stimulus-Evoked, and Treatment-Related Hemodynamic Findings](Arastirmalar/2026-Fan-Functional-Near-Infrared-Spectroscopy.md) — Fan vd. (2026) · *Brain Sciences* · hakemli
+- [DFC-3DCT: a novel 3DCNN-Transformer model guided by dynamic functional connectivity for functional near-infrared spectroscopy isometric grip force classification](Arastirmalar/2026-Kuang-DFC-3DCT-novel-3DCNN.md) — Kuang vd. (2026) · *Journal of Neural Engineering* · hakemli
 - [Altered prefrontal hemodynamic response during a working memory task in individuals with psychotic spectrum disorders and a history of aggression measured by functional near-infrared spectroscopy](Arastirmalar/2026-Ljungberg-Altered-prefrontal-hemodynamic-respons.md) — Ljungberg vd. (2026) · *Frontiers in Psychiatry* · hakemli
 <!-- AUTO:RECENT:END -->
 

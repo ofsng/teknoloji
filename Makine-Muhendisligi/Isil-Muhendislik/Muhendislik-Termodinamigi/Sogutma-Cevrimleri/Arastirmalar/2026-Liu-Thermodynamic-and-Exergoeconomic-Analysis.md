@@ -26,6 +26,7 @@ collected_at: 2026-12-08
 last_checked_at: 2026-12-08
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-09
 ---
 
 # Thermodynamic and Exergoeconomic Analysis of a Novel Solar-Driven CCHP System Integrating a Cascaded Transcritical CO2 Power Cycle and an Ejector Refrigeration Cycle

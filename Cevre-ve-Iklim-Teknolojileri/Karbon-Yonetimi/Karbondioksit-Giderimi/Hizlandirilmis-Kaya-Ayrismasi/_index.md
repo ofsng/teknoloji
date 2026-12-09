@@ -75,8 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
+- [Swapping Carbonate for Silicate in Agricultural Enhanced Rock Weathering](Arastirmalar/2026-Kukla-Swapping-Carbonate-for-Silicate.md) — Kukla vd. (2026) · *Earth s Future* · hakemli · atıf: 1
+- [Trace-metal responses to enhanced rock weathering with basalt in agricultural and riparian soils](Arastirmalar/2026-Zacharias-Trace-metal-responses-enhanced.md) — Zacharias vd. (2026) · *Nutrient Cycling in Agroecosystems* · hakemli · atıf: 1
 - [Enhanced Rock Weathering for Carbon Dioxide Removal: An Integrated Review of Potential, Challenges, and Pathways to Scalable and Sustainable Implementation](Arastirmalar/2026-Moges-Enhanced-Rock-Weathering-for.md) — Moges vd. (2026) · *Energy & Fuels* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +89,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Swapping Carbonate for Silicate in Agricultural Enhanced Rock Weathering](Arastirmalar/2026-Kukla-Swapping-Carbonate-for-Silicate.md) — Kukla vd. (2026) · *Earth s Future* · hakemli · atıf: 1
+- [Trace-metal responses to enhanced rock weathering with basalt in agricultural and riparian soils](Arastirmalar/2026-Zacharias-Trace-metal-responses-enhanced.md) — Zacharias vd. (2026) · *Nutrient Cycling in Agroecosystems* · hakemli · atıf: 1
 - [Enhanced Rock Weathering for Carbon Dioxide Removal: An Integrated Review of Potential, Challenges, and Pathways to Scalable and Sustainable Implementation](Arastirmalar/2026-Moges-Enhanced-Rock-Weathering-for.md) — Moges vd. (2026) · *Energy & Fuels* · hakemli
 <!-- AUTO:RECENT:END -->
 

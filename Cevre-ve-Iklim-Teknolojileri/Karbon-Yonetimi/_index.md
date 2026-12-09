@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,8 +89,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Swapping Carbonate for Silicate in Agricultural Enhanced Rock Weathering](Karbondioksit-Giderimi/Hizlandirilmis-Kaya-Ayrismasi/Arastirmalar/2026-Kukla-Swapping-Carbonate-for-Silicate.md) — Kukla vd. (2026) · *Earth s Future* · hakemli · atıf: 1
 - [Enhancing DACCS flexibility: Evaluating hardware modifications for cost-effective carbon dioxide removal](Karbondioksit-Giderimi/Arastirmalar/2026-Postweiler-Enhancing-DACCS-flexibility-Evaluatin.md) — Postweiler vd. (2026) · *International journal of greenhouse gas control* · hakemli · atıf: 3
 - [From waste management to carbon removal: Assessing municipal solid waste-based BECCS options in the UAE](Karbondioksit-Giderimi/BECCS/Arastirmalar/2026-Shbeeb-From-waste-management-carbon.md) — Shbeeb vd. (2026) · *Sustainable Energy Technologies and Assessments* · hakemli
+- [Trace-metal responses to enhanced rock weathering with basalt in agricultural and riparian soils](Karbondioksit-Giderimi/Hizlandirilmis-Kaya-Ayrismasi/Arastirmalar/2026-Zacharias-Trace-metal-responses-enhanced.md) — Zacharias vd. (2026) · *Nutrient Cycling in Agroecosystems* · hakemli · atıf: 1
 - [Biomass as a transportable biogenic carbon carrier for e-methanol production: Techno-economic comparison with CO2 transport and direct air capture](Karbon-Yakalama/Dogrudan-Hava-Yakalama/Arastirmalar/2026-Naghani-Biomass-transportable-biogenic-carbon.md) — Naghani vd. (2026) · *Biomass and Bioenergy* · hakemli
 - [Regional seawater-chemistry controls on ocean alkalinity enhancement efficiency: Carbonate precipitation risk under pH-equilibrated OAE](Karbondioksit-Giderimi/Okyanus-Alkalinite-Artirimi/Arastirmalar/2026-Alamooti-Regional-seawater-chemistry-controls.md) — Alamooti vd. (2026) · *Marine Pollution Bulletin* · hakemli
 - [Enhanced Rock Weathering for Carbon Dioxide Removal: An Integrated Review of Potential, Challenges, and Pathways to Scalable and Sustainable Implementation](Karbondioksit-Giderimi/Hizlandirilmis-Kaya-Ayrismasi/Arastirmalar/2026-Moges-Enhanced-Rock-Weathering-for.md) — Moges vd. (2026) · *Energy & Fuels* · hakemli

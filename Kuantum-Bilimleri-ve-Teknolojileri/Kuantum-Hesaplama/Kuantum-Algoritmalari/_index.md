@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **9**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **10**.
 
 - [Physics-informed quantum algorithms for glueball-like excitations in a Z 2 lattice gauge theory](Arastirmalar/2026-Zhang-Physics-informed-quantum-algorithms.md) — Zhang (2026) · *Physical review. D/Physical review. D.* · hakemli
 <!-- AUTO:RESEARCH:END -->

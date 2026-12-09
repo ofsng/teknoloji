@@ -1,12 +1,4 @@
 {
- "2026-12-01": {
-  "archived": 0,
-  "backfill": 0,
-  "by_source": {},
-  "llm_calls": 0,
-  "llm_usd": 0.0,
-  "per_tech": {}
- },
  "2026-12-03": {
   "archived": 40,
   "backfill": 0,
@@ -293,6 +285,47 @@
    "visual-servoing": 1,
    "water-quality-monitoring": 1,
    "wireless-power-transfer": 3
+  }
+ },
+ "2026-12-09": {
+  "archived": 40,
+  "backfill": 0,
+  "by_source": {
+   "openalex": 40
+  },
+  "llm_calls": 0,
+  "llm_usd": 0.0,
+  "per_tech": {
+   "beyond-the-standard-model": 1,
+   "car-t-cell-therapy": 3,
+   "dark-energy": 1,
+   "data-assimilation": 1,
+   "deep-learning": 1,
+   "density-estimation": 1,
+   "enhanced-rock-weathering": 2,
+   "foundation-models": 1,
+   "functional-near-infrared-spectroscopy": 2,
+   "gene-regulatory-networks": 1,
+   "genetics-and-genomics": 1,
+   "industrial-internet-of-things": 3,
+   "integrated-pest-management": 1,
+   "laser-powder-bed-fusion": 3,
+   "lead-acid-batteries": 1,
+   "multi-agent-reinforcement-learning": 3,
+   "n-gram-language-models": 1,
+   "optical-neural-networks": 1,
+   "organic-solar-cells": 1,
+   "proton-exchange-membrane-fuel-cells": 1,
+   "quantum-approximate-optimization-algorithm": 1,
+   "single-walled-carbon-nanotubes": 1,
+   "smart-environments": 1,
+   "solid-state-lasers": 1,
+   "survival-analysis": 1,
+   "vaccine-adjuvants": 1,
+   "vagus-nerve-stimulation": 1,
+   "variant-calling": 1,
+   "web-security": 1,
+   "wet-etching": 1
   }
  }
 }

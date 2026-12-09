@@ -75,7 +75,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **36**, alt teknolojiler dahil: **36**.
+Arşivdeki kayıtlar — bu düğüm: **39**, alt teknolojiler dahil: **39**.
 
 - [Update on Phase 2 of KYSA-6, an Open-label, Single-arm, Multicenter Phase 2/3 Study of Miv-cel (Mivocabtagene Autoleucel; KYV-101), a Fully Human CD19 Chimeric Antigen Receptor (CAR) T-cell Therapy in Generalized Myasthenia Gravis (gMG)](Arastirmalar/2026-Dalakas-Update-Phase-KYSA-Open.md) — Dalakas vd. (2026) · *Neurology* · hakemli · atıf: 1
 - [NKTR-255, a polymer-conjugated IL-15, enhances CAR T cell therapy by engaging endogenous antitumor immunity](Arastirmalar/2026-Nutt-NKTR-255-polymer-conjugated.md) — Nutt vd. (2026) · *Cancer Immunology Research* · hakemli · atıf: 1
@@ -85,7 +85,7 @@ Arşivdeki kayıtlar — bu düğüm: **36**, alt teknolojiler dahil: **36**.
 - [Before the CAR arrives: how neuro-oncological treatment history shapes CAR-T cell therapy in brain tumors](Arastirmalar/2026-Baldo-Before-the-CAR-arrives.md) — Baldo vd. (2026) · *Frontiers in Immunology* · hakemli
 - [Bridging to CD19 CAR T-cell therapy for large B-cell lymphoma: An analysis of 1,134 patients by the EBMT Lymphoma Working Party and the GoCART Coalition](Arastirmalar/2026-Berning-Bridging-CD19-CAR-cell.md) — Berning vd. (2026) · *Bone Marrow Transplantation* · hakemli
 - [Engineering CAR-T cell therapies for glioblastoma: overcoming tumor heterogeneity and the blood-brain barrier](Arastirmalar/2026-Devi-Engineering-CAR-cell-therapies.md) — Devi vd. (2026) · *Frontiers in Immunology* · hakemli
-- … ve 28 kayıt daha: [Arastirmalar/](Arastirmalar/)
+- … ve 31 kayıt daha: [Arastirmalar/](Arastirmalar/)
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler

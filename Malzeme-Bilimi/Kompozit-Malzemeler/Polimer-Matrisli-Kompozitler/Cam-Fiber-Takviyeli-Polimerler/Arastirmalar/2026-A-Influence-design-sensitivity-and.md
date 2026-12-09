@@ -26,6 +26,7 @@ collected_at: 2026-12-08
 last_checked_at: 2026-12-08
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-09
 ---
 
 # Influence of design sensitivity and environmental exposure on the tensile behaviour of glass fiber reinforced polymer laminates using experimental investigation and Artificial Neural Network modeling

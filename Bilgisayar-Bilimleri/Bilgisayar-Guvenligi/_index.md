@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **20**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **21**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -101,8 +101,8 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Privacy-Utility Tradeoffs with Quantum Local Differential Privacy](Gizliligi-Artiran-Teknolojiler/Diferansiyel-Gizlilik/Yerel-Diferansiyel-Gizlilik/Arastirmalar/2026-Nuradha-Privacy-Utility-Tradeoffs-with.md) — Nuradha vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 3
 - [Cyber Threat Detection Dashboard a Centralized Platform for Network Security Monitoring and Threat Analysis](Ag-Guvenligi/Arastirmalar/2026-Bembade-Cyber-Threat-Detection-Dashboard.md) — Bembade vd. (2026) · *International Journal of Scientific Research in Computer Science Engineering and Information Technology* · hakemli
 - [A Zero-Trust Architecture for Multinational Military Logistics Data Exchange: A Breach-Propagation Model of Coalition Cyber Resilience](Ag-Guvenligi/Sifir-Guven-Mimarisi/Arastirmalar/2026-Chlebicki-Zero-Trust-Architecture-for.md) — Chlebicki (2026) · *Systemy Logistyczne Wojsk* · hakemli
+- [PENGEMBANGAN SISTEM INFORMASI AKADEMIK BERBASIS WEBSITE DI SD ISLAM DARUL HIKMAH MAKASSAR DENGAN IMPLEMENTASI KEAMANAN TERHADAP SERANGAN XSS DAN SQL INJECTION](Web-Guvenligi/Arastirmalar/2026-Sumarnie-PENGEMBANGAN-SISTEM-INFORMASI-AKADEMIK.md) — Sumarnie vd. (2026) · *Didaktik Jurnal Ilmiah PGSD STKIP Subang* · hakemli
 - [A National-level Real-time DDoS Mitigation Architecture Coordinated by DNSC at Romanian Internet Exchange Points](Ag-Guvenligi/DDoS-Azaltma/Arastirmalar/2026-TRANDAFIRESCU-National-level-Real-time.md) — TRANDAFIRESCU vd. (2026) · *Romanian Cyber Security Journal* · hakemli
-- [A Weak Physically Unclonable Function Security Model for Encapsulated Escherichia coli Colony-Pattern Tokens: Longitudinal Stability, Cross-Device Robustness and Registration-Gated Authentication](Sistem-Guvenligi/Donanim-Guvenligi/Fiziksel-Klonlanamaz-Fonksiyonlar/Arastirmalar/2026-Hu-Weak-Physically-Unclonable-Function.md) — Hu vd. (2026) · *Cryptography* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

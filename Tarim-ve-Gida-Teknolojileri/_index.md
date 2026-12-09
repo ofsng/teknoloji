@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **21**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **22**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,8 +99,8 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Alternative Protein Sources in Aquaculture Feeds: Adoption, Perception, and Constraints Among Fish Farmers in Osun State, Nigeria](Gida-Bilimi-ve-Teknolojisi/Alternatif-Proteinler/Arastirmalar/2026-Ajayi-Alternative-Protein-Sources-Aquaculture.md) — Ajayi vd. (2026) · *Cureus Journal of Agriculture and Food Science* · hakemli
 - [Development of Machine Learning Models Using Python for Future Forecasting in Precision Agriculture Technology Adoption](Hassas-Tarim/Arastirmalar/2026-Kumawat-Development-Machine-Learning-Models.md) — Kumawat vd. (2026) · *International Journal of Advance Engineering and Research Development* · hakemli
 - [Navigating the analytical limits of genome-edited crops: a four-class target-information guideline for regulatory governance](Bitki-Islahi/Genom-Duzenlenmis-Bitkiler/Arastirmalar/2026-Song-Navigating-the-analytical-limits.md) — Song vd. (2026) · *GM crops & food* · hakemli
+- [Development of integrated pest management technology for sesame (Sesamum indicum) and its evaluation in farmer participatory mode](Agronomi/Bitki-Koruma/Entegre-Zararli-Yonetimi/Arastirmalar/2026-Ahuja-Development-integrated-pest-management.md) — Ahuja vd. (2026) · *The Indian Journal of Agricultural Sciences* · hakemli · atıf: 7
 - [High-pressure processing (HPP) mitigation of physicochemical changes and biochemical degradation in vacuum-packed sardine fillets](Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/Isil-Olmayan-Gida-Isleme/Yuksek-Basinc-Isleme/Arastirmalar/2026-Oliveira-High-pressure-processing-HPP.md) — Oliveira vd. (2026) · *Food Science and Technology International* · hakemli
-- [From Crop Residue to Groundwater: Quantifying the Transport Potential of Genetically Modified Crop-Derived Antibiotic Resistance Genes and RNA Interference Constructs in Soil](Bitki-Islahi/Genetigi-Degistirilmis-Bitkiler/Arastirmalar/2026-Contreras-From-Crop-Residue-Groundwater.md) — Contreras vd. (2026) · *ACS Agricultural Science & Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

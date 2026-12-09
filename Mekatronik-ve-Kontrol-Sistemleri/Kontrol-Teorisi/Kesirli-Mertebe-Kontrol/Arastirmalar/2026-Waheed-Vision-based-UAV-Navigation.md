@@ -26,6 +26,7 @@ collected_at: 2026-12-08
 last_checked_at: 2026-12-08
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-09
 ---
 
 # Vision-based UAV Navigation via QR-encoded Setpoints with Fractional-order Control Strategies in GPS-denied Environments

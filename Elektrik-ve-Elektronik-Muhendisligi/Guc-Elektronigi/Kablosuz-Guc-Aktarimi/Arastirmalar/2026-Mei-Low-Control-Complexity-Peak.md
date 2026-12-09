@@ -26,6 +26,7 @@ collected_at: 2026-12-08
 last_checked_at: 2026-12-08
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-09
 ---
 
 # Low-Control-Complexity Peak-to-Peak Current Extremum-Based Synchronous Rectification for Wireless Power Transfer Systems

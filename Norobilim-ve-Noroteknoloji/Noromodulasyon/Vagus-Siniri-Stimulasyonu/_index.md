@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Vagus nerve stimulation in obesity: a systematic review and meta-analysis](Arastirmalar/2026-Bradfield-Vagus-nerve-stimulation-obesity.md) — Bradfield vd. (2026) · *Frontiers in Neuroscience* · hakemli
+- [Current Concept of Therapeutic Vagus Nerve Stimulation for Post-Stroke Impairments](Arastirmalar/2026-Sekine-Current-Concept-Therapeutic-Vagus.md) — Sekine vd. (2026) · *Neurology International* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Current Concept of Therapeutic Vagus Nerve Stimulation for Post-Stroke Impairments](Arastirmalar/2026-Sekine-Current-Concept-Therapeutic-Vagus.md) — Sekine vd. (2026) · *Neurology International* · hakemli
 - [Vagus nerve stimulation in obesity: a systematic review and meta-analysis](Arastirmalar/2026-Bradfield-Vagus-nerve-stimulation-obesity.md) — Bradfield vd. (2026) · *Frontiers in Neuroscience* · hakemli
 <!-- AUTO:RECENT:END -->
 

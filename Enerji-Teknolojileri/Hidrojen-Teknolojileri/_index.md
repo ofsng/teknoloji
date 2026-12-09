@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **11**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **12**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Chlorine-Induced Built-In Spatial Electrostatic Field in Single-Atom Fe–N–C Catalysts for Proton Exchange Membrane Fuel Cells](Yakit-Hucreleri/Proton-Degisim-Membranli-Yakit-Hucreleri/Arastirmalar/2026-Zhang-Chlorine-Induced-Built-Spatial.md) — Zhang vd. (2026) · *ACS Nano* · hakemli
 - [Spatiotemporal dynamics of transport irreversibilities during flooding–dry-out transitions in proton exchange membrane fuel cells](Yakit-Hucreleri/Proton-Degisim-Membranli-Yakit-Hucreleri/Arastirmalar/2026-Alrwashdeh-Spatiotemporal-dynamics-transport-irr.md) — Alrwashdeh vd. (2026) · *Frontiers in Energy Research* · hakemli
 - [Integration of Fog-Intelligent and Federated Learning for Decentralized Green Hydrogen Storage Systems: A Review](Hidrojen-Depolama/Arastirmalar/2026-Monye-Integration-Fog-Intelligent-and.md) — Monye vd. (2026) · *International Journal of Energy Research Science and Engineering* · hakemli
 - [Green Hydrogen Production through Photoelectrochemical Water Splitting](Hidrojen-Uretimi/Fotoelektrokimyasal-Su-Ayristirma/Arastirmalar/2026-Venkanna-Green-Hydrogen-Production-through.md) — Venkanna vd. (2026) · *International Journal of Scientific Research in Science and Technology* · hakemli
@@ -95,7 +96,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Synergistic Cu–Co Sites Enabled Reversible H 2 Storage and Release in Liquid Organic Hydrogen Carriers](Hidrojen-Depolama/Sivi-Organik-Hidrojen-Tasiyicilari/Arastirmalar/2026-Wang-Synergistic-CuCo-Sites-Enabled.md) — Wang vd. (2026) · *Angewandte Chemie* · hakemli
 - [Quantitative analysis of cathode polarization in a direct methanol fuel cell employing a methanol-tolerant Fe-N-C-type catalyst](Yakit-Hucreleri/Dogrudan-Metanol-Yakit-Hucreleri/Arastirmalar/2026-Nakagawa-Quantitative-analysis-cathode-polarizat.md) — Nakagawa vd. (2026) · *Journal of Power Sources* · hakemli
 - [Self-foaming Fe–Sn powder beds for durable hydrogen storage and release](Hidrojen-Depolama/Arastirmalar/2026-Zhang-Self-foaming-FeSn-powder.md) — Zhang vd. (2026) · *Materials Today* · hakemli
-- [Hydroxyl-Mediated Electrochemical Dehydrogenative Coupling of 5-Aminotetrazole for Energetic Azotetrazolate Synthesis and Energy-Saving Hydrogen Production](Hidrojen-Uretimi/Arastirmalar/2026-Ma-Hydroxyl-Mediated-Electrochemical-Dehydrogena.md) — Ma vd. (2026) · *ACS Sustainable Chemistry & Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

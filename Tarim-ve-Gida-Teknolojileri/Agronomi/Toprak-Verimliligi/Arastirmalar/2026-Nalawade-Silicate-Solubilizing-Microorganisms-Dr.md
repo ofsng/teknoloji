@@ -26,6 +26,7 @@ collected_at: 2026-11-24
 last_checked_at: 2026-11-24
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-09
 ---
 
 # Silicate Solubilizing Microorganisms as Drivers of Soil Fertility and Plant Nutrition: Mechanisms, Plant Benefits and Critical Research Gaps

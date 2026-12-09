@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **30**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **31**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,9 +97,9 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Joule Heating Meets Single-Walled Carbon Nanotubes: An Emerging Paradigm for Ultrafast 1D Nanomanufacturing](Karbon-Nanomalzemeler/Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Zhu-Joule-Heating-Meets-Single.md) — Zhu (2026) · *ACS Nano* · hakemli
 - [Paint-Selectable Polarity of Photothermoelectric Output in Half-Coated Single-Walled Carbon Nanotube Films](Karbon-Nanomalzemeler/Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Nakayama-Paint-Selectable-Polarity-Photothermoel.md) — Nakayama vd. (2026) · *Nanomaterials* · hakemli
 - [Ultrafast valley-mediated charge transfer and relaxation in transition-metal-dichalcogenide van der Waals heterostructures](Iki-Boyutlu-Malzemeler/Arastirmalar/2026-Guan-Ultrafast-valley-mediated-charge.md) — Guan vd. (2026) · *Physical review. B./Physical review. B* · hakemli
+- [Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes](Karbon-Nanomalzemeler/Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Liu-Floating-catalyst-CVD-synthesis.md) — Liu vd. (2026) · *Fullerenes Nanotubes and Carbon Nanostructures* · hakemli
 - [Engineering and Probing Atomic Defects in Two-Dimensional Transition Metal Dichalcogenides](Iki-Boyutlu-Malzemeler/Gecis-Metali-Dikalkojenitleri/Arastirmalar/2026-Li-Engineering-and-Probing-Atomic.md) — Li vd. (2026) · *Micromachines* · hakemli
 - [Molecular Engineering of Graphene Nanoribbons for Controlled Electronic Structure and Charge Transport](Karbon-Nanomalzemeler/Grafen/Grafen-Nanoseritler/Arastirmalar/2026-Thanasekar-Molecular-Engineering-Graphene-Nanori.md) — Thanasekar vd. (2026) · *Small* · hakemli
-- [Ultra-narrow-gate single-electron transistors based on crossed graphene nanoribbons](Karbon-Nanomalzemeler/Grafen/Grafen-Nanoseritler/Arastirmalar/2026-Wu-Ultra-narrow-gate-single.md) — Wu vd. (2026) · *Quantum Frontiers* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

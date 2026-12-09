@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
+- [Comparison of interventional causal structure learning algorithms for gene regulatory network inference](Arastirmalar/2026-Sprengel-Comparison-interventional-causal-struct.md) — Sprengel vd. (2026) · *BMC Bioinformatics* · hakemli · atıf: 2
 - [Gene Regulatory Networks that Support Multi-fate Cellular Decisions](Arastirmalar/2026-BV-Gene-Regulatory-Networks-that.md) — BV vd. (2026) · *Bulletin of Mathematical Biology* · hakemli
 - [BoolFunc-EA: A Boolean–evolutionary approach for accurate inference of gene regulatory networks from time-series gene expression data](Arastirmalar/2026-Barman-BoolFunc-Booleanevolutionary-approach-for.md) — Barman vd. (2026) · *PLoS ONE* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [BoolFunc-EA: A Boolean–evolutionary approach for accurate inference of gene regulatory networks from time-series gene expression data](Arastirmalar/2026-Barman-BoolFunc-Booleanevolutionary-approach-for.md) — Barman vd. (2026) · *PLoS ONE* · hakemli
+- [Comparison of interventional causal structure learning algorithms for gene regulatory network inference](Arastirmalar/2026-Sprengel-Comparison-interventional-causal-struct.md) — Sprengel vd. (2026) · *BMC Bioinformatics* · hakemli · atıf: 2
 - [Gene Regulatory Networks that Support Multi-fate Cellular Decisions](Arastirmalar/2026-BV-Gene-Regulatory-Networks-that.md) — BV vd. (2026) · *Bulletin of Mathematical Biology* · hakemli
 <!-- AUTO:RECENT:END -->
 

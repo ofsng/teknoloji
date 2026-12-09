@@ -26,6 +26,7 @@ collected_at: 2026-12-08
 last_checked_at: 2026-12-08
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-09
 ---
 
 # Design and performance analysis of optimized and unrolled Grain-80/128 stream ciphers on FPGA and ASIC platforms

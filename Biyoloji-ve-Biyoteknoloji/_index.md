@@ -94,7 +94,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **59**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **62**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -104,14 +104,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Benchmarking open source and commercial germline SNV variant calling pipelines across multiple computational infrastructures](Biyoenformatik-ve-Hesaplamali-Biyoloji/Dizi-Analizi/Varyant-Belirleme/Arastirmalar/2026-Baudet-Benchmarking-open-source-and.md) — Baudet vd. (2026) · *BMC Genomics* · hakemli
+- [The Role of Molecular Genetics and Genomics to Fight Blast of Finger Millet](Genetik-ve-Genomik/Arastirmalar/2026-Wambua-The-Role-Molecular-Genetics.md) — Wambua vd. (2026) · *Crops* · hakemli
 - [Establishment of primary cell culture and karyotype description of the critically endangered Spider Tortoise Pyxis arachnoides arachnoides Bell, 1827 (Reptilia, Testudinidae)](Hucre-Biyolojisi/Hucre-Kulturu-Teknolojisi/Primer-Hucre-Kulturu/Arastirmalar/2026-DiNizo-Establishment-primary-cell-culture.md) — Di‐Nizo vd. (2026) · *Comparative Cytogenetics* · hakemli
 - [CRISPR-Cas Systems in Modern Biotechnology: Molecular Mechanisms, Genome Engineering Applications, and Clinical Perspectives in Personalized Medicine](Genetik-ve-Genomik/Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Hadian-CRISPR-Cas-Systems-Modern.md) — Hadian (2026) · *High Yield Medical Reviews* · hakemli
 - [Multiplexed detection technology based on the CRISPR-Cas system: current status, strategies, and challenges](Genetik-ve-Genomik/Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Wang-Multiplexed-detection-technology-based.md) — Wang vd. (2026) · *Analytical Methods* · hakemli
 - [Genome-wide association study of chronic kidney disease in stroke survivors with type 2 diabetes](Genetik-ve-Genomik/Insan-Genetigi/Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Wu-Genome-wide-association-study.md) — Wu vd. (2026) · *Renal Failure* · hakemli
 - [Real-world supportive-care and treatment-delivery burdens during bispecific antibody therapy for hematologic malignancies: a single-center retrospective cohort study](Immunoloji/Antikor-Muhendisligi/Bispesifik-Antikorlar/Arastirmalar/2026-Nishimura-Real-world-supportive-care.md) — Nishimura vd. (2026) · *BMC Cancer* · hakemli
 - [A Practical Guide to Thermodynamically Grounded Primer Design for Multiplex and Ultra-Multiplex Polymerase Chain Reaction](Molekuler-Biyoloji/Polimeraz-Zincir-Reaksiyonu/Arastirmalar/2026-Kalendar-Practical-Guide-Thermodynamically-Groun.md) — Kalendar vd. (2026) · *ACS Measurement Science Au* · hakemli
-- [Synthetic biology for sustainable abundance: biomining, electromicrobial production, and hyper-engineerable microbes](Sentetik-Biyoloji/Arastirmalar/2026-Vengerova-Synthetic-biology-for-sustainable.md) — Vengerova vd. (2026) · *Chemical Communications* · hakemli
-- [Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder](Genetik-ve-Genomik/Fonksiyonel-Genomik/Transkriptomik/Arastirmalar/2026-Kim-Generating-scRNA-seq-data.md) — Kim vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 2
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

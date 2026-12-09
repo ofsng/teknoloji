@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **13**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **14**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -98,9 +98,9 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Effects of different doses of high-power laser therapy combined with conventional physiotherapy in patients with nonspecific neck pain: A randomized controlled trial](Yuksek-Guclu-Lazerler/Arastirmalar/2026-Araby-Effects-different-doses-high.md) — Araby vd. (2026) · *Lasers in Medical Science* · hakemli
 - [Spatial-confined growth of tin-halide perovskite single crystals for room-temperature distributed feedback lasers](Yari-Iletken-Lazerler/Dagitik-Geri-Beslemeli-Lazerler/Arastirmalar/2026-Lu-Spatial-confined-growth-tin.md) — Lu vd. (2026) · *Optica* · hakemli
 - [Passively Q-switched Tm:YAP solid-state laser based on a NiPS 3 saturable absorber](Kati-Hal-Lazerleri/Arastirmalar/2026-Zhao-Passively-switched-YAP-solid.md) — Zhao vd. (2026) · *Applied Optics* · hakemli
+- [Optimized design of a dual-end-pumped twin-pulse bidirectional solid-state laser amplifier](Kati-Hal-Lazerleri/Arastirmalar/2026-Pang-Optimized-design-dual-end.md) — Pang vd. (2026) · *Applied Optics* · hakemli
 - [High-brightness 500 W-class fiber-combined blue semiconductor laser](Yari-Iletken-Lazerler/Arastirmalar/2026-Du-High-brightness-500-class.md) — Du vd. (2026) · *Applied Optics* · hakemli
 - [Spatial shaping of ultrafast laser beams for advanced material processing](Ultrahizli-Lazerler/Arastirmalar/2026-Mauclair-Spatial-shaping-ultrafast-laser.md) — Mauclair (2026) · *Photoniques* · hakemli
-- [Ultra-low-intensity noise broadband femtosecond pulse generation in an Er-doped all-fiber laser](Fiber-Lazerler/Arastirmalar/2026-Yan-Ultra-low-intensity-noise.md) — Yan vd. (2026) · *Advanced Photonics Nexus* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

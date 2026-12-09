@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
+- [Optimized design of a dual-end-pumped twin-pulse bidirectional solid-state laser amplifier](Arastirmalar/2026-Pang-Optimized-design-dual-end.md) — Pang vd. (2026) · *Applied Optics* · hakemli
 - [Pulse symmetry modulation in BBO/Cr 4+ :YAG doubly Q-switched Nd:YAG laser](Arastirmalar/2026-Shan-Pulse-symmetry-modulation-BBO.md) — Shan vd. (2026) · *Journal of Optics* · hakemli
 - [Passively Q-switched Tm:YAP solid-state laser based on a NiPS 3 saturable absorber](Arastirmalar/2026-Zhao-Passively-switched-YAP-solid.md) — Zhao vd. (2026) · *Applied Optics* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Passively Q-switched Tm:YAP solid-state laser based on a NiPS 3 saturable absorber](Arastirmalar/2026-Zhao-Passively-switched-YAP-solid.md) — Zhao vd. (2026) · *Applied Optics* · hakemli
+- [Optimized design of a dual-end-pumped twin-pulse bidirectional solid-state laser amplifier](Arastirmalar/2026-Pang-Optimized-design-dual-end.md) — Pang vd. (2026) · *Applied Optics* · hakemli
 - [Pulse symmetry modulation in BBO/Cr 4+ :YAG doubly Q-switched Nd:YAG laser](Arastirmalar/2026-Shan-Pulse-symmetry-modulation-BBO.md) — Shan vd. (2026) · *Journal of Optics* · hakemli
 <!-- AUTO:RECENT:END -->
 

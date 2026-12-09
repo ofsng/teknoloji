@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **296**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **303**.
 
 - [Artificial Intelligence Changes Cognition Systems](Arastirmalar/2026-Vorozhikhin-Artificial-Intelligence-Changes-Cogn.md) — Vorozhikhin vd. (2026) · *Statistics and Economics* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -104,13 +104,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Density estimation for compositional data using nonparametric mixtures](Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Yogunluk-Kestirimi/Arastirmalar/2026-Xie-Density-estimation-for-compositional.md) — Xie vd. (2026) · *Statistics and Computing* · hakemli · atıf: 1
 - [Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems](Guvenilir-Yapay-Zeka/Arastirmalar/2026-Shewale-Human-Centered-Artificial-Intelligence.md) — Shewale vd. (2026) · *International Journal of Innovative Research in Technology* · hakemli
 - [Domain-Adaptive Relation Extraction Model for the Identification of Railway Safety Risk](Dogal-Dil-Isleme/Bilgi-Cikarimi/Iliski-Cikarimi/Arastirmalar/2026-Wu-Domain-Adaptive-Relation-Extraction.md) — Wu vd. (2026) · *Technologies* · hakemli
 - [No Fear of Representation Bias: Graph Contrastive Learning with Calibration and Fusion](Makine-Ogrenmesi/Oz-Gozetimli-Ogrenme/Karsitlikli-Ogrenme/Arastirmalar/2026-Li-Fear-Representation-Bias-Graph.md) — Li vd. (2026) · *Transactions on Graph Intelligence and Network Applications* · hakemli · atıf: 17
 - [Cluster-Weighted Imitation Learning for Multimodality in Offline Reinforcement Learning](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Arastirmalar/2026-Hou-Cluster-Weighted-Imitation-Learning.md) — Hou vd. (2026) · *IEEE Transactions on Neural Networks and Learning Systems* · hakemli
 - [Adaptive Context–Morphology Gating and Grammatical Constraints for Neural Morphological Analysis of Uzbek](Dogal-Dil-Isleme/Hesaplamali-Dilbilim-Temelleri/Bicimbilimsel-Analiz/Arastirmalar/2026-Yusupov-Adaptive-ContextMorphology-Gating-and.md) — Yusupov vd. (2026) · *AI* · hakemli
 - [Synergizing foundation models and federated learning: efficiency, adaptability, and trustworthiness](Makine-Ogrenmesi/Arastirmalar/2026-Li-Synergizing-foundation-models-and.md) — Li vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 34
-- [Training Machine Learning Models at the Edge: A Survey](Makine-Ogrenmesi/Arastirmalar/2026-Khouas-Training-Machine-Learning-Models.md) — Khouas vd. (2026) · *ACM Transactions on Intelligent Systems and Technology* · hakemli · atıf: 62
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

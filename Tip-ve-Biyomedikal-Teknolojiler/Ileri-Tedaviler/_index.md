@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **44**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **47**.
 
 - [Time to Flip the Script: Advanced Therapy Is Appropriate for Most Patients with Recently Diagnosed IBD](Arastirmalar/2026-Mecsas-Faxon-Time-Flip-the-Script.md) — Mecsas-Faxon vd. (2026) · *The American Journal of Gastroenterology* · hakemli
 <!-- AUTO:RESEARCH:END -->

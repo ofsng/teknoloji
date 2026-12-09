@@ -26,6 +26,7 @@ collected_at: 2026-12-08
 last_checked_at: 2026-12-08
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-09
 ---
 
 # Optimised Design and Characterisation of an Implantable Flexible Wireless Power-Transfer System Based on an LCC-S Topology

@@ -1,0 +1,71 @@
+---
+research_id: doi:10.1038/s41598-026-83266-z
+title: "Zero-trust federated temporal fusion transformer for intrusion detection in industrial internet of things networks"
+authors: ["Navin Kumar Agrawal", "Preeti Rani", "Ashutosh Shankhdhar", "Pooja", "Ankur Goyal", "Rijwan Khan"]
+year: 2026
+published_date: 2026-12-05
+updated_date: 2026-12-08
+doi: 10.1038/s41598-026-83266-z
+arxiv:
+url: https://doi.org/10.1038/s41598-026-83266-z
+publication: "Scientific Reports"
+publication_type: article
+peer_reviewed: true
+primary_technology: industrial-internet-of-things
+related_technologies: []
+classification_confidence: high
+classification_method: deterministic
+keywords: ["zero-trust architecture", "federated learning", "Temporal Fusion Transformer", "intrusion detection", "anomaly detection", "Industrial Internet of Things", "deep reinforcement learning", "trust evaluation", "IIoT security", "privacy-preserving machine learning"]
+source_ids: ["openalex:W7243364935"]
+cited_by_count: 0
+content_status: metadata_only
+abstract_license: cc-by-nc-nd
+retraction_status: none_reported
+related_versions: []
+collected_at: 2026-12-09
+last_checked_at: 2026-12-09
+content_verified: false
+identifier_verified: crossref
+---
+
+# Zero-trust federated temporal fusion transformer for intrusion detection in industrial internet of things networks
+
+## 1. Araştırmanın özeti
+
+_Özet kaynakta mevcut; yeniden yayım lisansı doğrulanamadığından depoya kopyalanmadı. Özet için kaynağa bakın: https://doi.org/10.1038/s41598-026-83266-z_
+
+## 2. Ele aldığı problem
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 3. Kullanılan yöntem
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 4. Temel bulgular
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 5. Teknik katkıları
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 6. Sınırlılıklar
+
+_Tam metin incelenmedi; bu bölüm yalnızca doğrulanabilir kaynakla doldurulabilir._
+
+## 7. İlişkili teknolojiler
+
+<!-- AUTO:TECH:BEGIN (otomatik; elle düzenlemeyin) -->
+- **Kanonik konum:** [Endüstriyel Nesnelerin İnterneti](../_index.md)
+<!-- AUTO:TECH:END -->
+
+## 8. İlişkili araştırmalar
+
+_Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
+
+## 9. Kaynaklar
+
+- DOI: https://doi.org/10.1038/s41598-026-83266-z
+- OpenAlex: https://openalex.org/W7243364935
+- Metadata kaynakları: openalex:W7243364935 (toplama: 2026-12-09)

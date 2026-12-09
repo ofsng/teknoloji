@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
 
 - [Cold Sintering for Pathosystem-Adapted Biological Delivery in Crop Protection: A Perspective](Arastirmalar/2026-Alikarami-Cold-Sintering-for-Pathosystem.md) — Alikarami vd. (2026) · *Agricultural Environment and Sustainability* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Cold Sintering for Pathosystem-Adapted Biological Delivery in Crop Protection: A Perspective](Arastirmalar/2026-Alikarami-Cold-Sintering-for-Pathosystem.md) — Alikarami vd. (2026) · *Agricultural Environment and Sustainability* · hakemli
+- [Development of integrated pest management technology for sesame (Sesamum indicum) and its evaluation in farmer participatory mode](Entegre-Zararli-Yonetimi/Arastirmalar/2026-Ahuja-Development-integrated-pest-management.md) — Ahuja vd. (2026) · *The Indian Journal of Agricultural Sciences* · hakemli · atıf: 7
 - [Host range evaluation of Verticillium nonalfalfae isolate Vert56 used for biological control of Ailanthus altissima : grapevine cultivars exhibit resistance](Biyolojik-Mucadele/Arastirmalar/2026-Dauth-Host-range-evaluation-Verticillium.md) — Dauth vd. (2026) · *Biocontrol Science and Technology* · hakemli
 - [Predatory Heteropteran Bugs as Potential Tools in Integrated Pest Management: A Review](Entegre-Zararli-Yonetimi/Arastirmalar/2026-Joshi-Predatory-Heteropteran-Bugs-Potential.md) — Joshi vd. (2026) · *Annual Research & Review in Biology* · hakemli
 <!-- AUTO:RECENT:END -->

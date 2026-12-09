@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **47**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **50**.
 
 - [A Method for Identifying Insiders in Corporate Computer Networks](Arastirmalar/2026-Ushakov-Method-for-Identifying-Insiders.md) — Ushakov (2026) · *Proceedings of Telecommunication Universities* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -97,14 +97,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Zero-trust federated temporal fusion transformer for intrusion detection in industrial internet of things networks](Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Agrawal-Zero-trust-federated-temporal.md) — Agrawal vd. (2026) · *Scientific Reports* · hakemli
 - [Routing in Mobile Ad Hoc Networks from Hand-Designed to Learned Protocols: A Review with an Assessment of the Evidence](Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Mahmood-Routing-Mobile-Hoc-Networks.md) — Mahmood vd. (2026) · *International Journal of Computers and Informatics* · hakemli
 - [Routing Protocols for Mobile Ad-Hoc Networks (MANETs): A Comparison](Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Mohamed-Routing-Protocols-for-Mobile.md) — Mohamed vd. (2026) · *Silphium Journal of Science and Technology* · hakemli
 - [A Delay-Tolerant Networking Approach to Distributed Wildfire Simulation](Ag-Mimarisi/Gecikmeye-Toleransli-Aglar/Arastirmalar/2026-Karakonstantis-Delay-Tolerant-Networking-Approac.md) — Karakonstantis vd. (2026) · *Network* · hakemli
 - [Domain-Aware Mediated Encryption for Lightweight Access Control in Fog-Assisted Industrial Internet of Things Systems](Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Benmalek-Domain-Aware-Mediated-Encryption.md) — Benmalek vd. (2026) · *Journal of Engineering Management and Systems Engineering* · hakemli
 - [Uncertainty-aware Bayesian attack trajectory inference in industrial Internet of Things networks](Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Osei-Wusu-Uncertainty-aware-Bayesian-attack.md) — Osei-Wusu vd. (2026) · *SIMULATION* · hakemli
+- [ARTIFICIAL INTELLIGENCE AND EDGE COMPUTING IN INDUSTRIAL INTERNET OF THINGS: ARCHITECTURES, APPLICATIONS, AND IMPLEMENTATION CHALLENGES](Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Trivedi-ARTIFICIAL-INTELLIGENCE-AND-EDGE.md) — Trivedi (2026) · *EPH - International Journal of Science And Engineering* · hakemli
 - [Integration of Migration Policy for Enhanced Quality of Service Differential Evolution-Based Approach for Transfer of Tasks From Mobile Edge Computing Devices in the Mobile Edge Cloud Environment](Hizmet-Kalitesi/Arastirmalar/2026-Dam-Integration-Migration-Policy-for.md) — Dam vd. (2026) · *Cureus Journal of Computer Science.* · hakemli
-- [Optimizing energy efficiency in IoT enabled wireless sensor networks via Gegenbauer graph neural network](Ad-Hoc-ve-Orgu-Aglar/Kablosuz-Algilayici-Aglari/Arastirmalar/2026-S-Optimizing-energy-efficiency-IoT.md) — S. vd. (2026) · *Scientific Reports* · hakemli
-- [A composable weather-aware NS-3 module for compound environmental modelling in mobile ad hoc network search-and-rescue simulation](Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Ghanem-composable-weather-aware-module.md) — Ghanem vd. (2026) · *SIMULATION* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

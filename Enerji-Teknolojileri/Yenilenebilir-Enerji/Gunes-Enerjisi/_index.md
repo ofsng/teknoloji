@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **15**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **16**.
 
 - [Solar Energy Transition in a Pilgrimage City: A Document-Based Assessment of Renewable Energy Planning and Tourism Growth in Ayodhya, India](Arastirmalar/2026-Kumar-Solar-Energy-Transition-Pilgrimage.md) — Kumar vd. (2026) · *Physical Science International Journal* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -94,10 +94,10 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [The Role of Solar Thermal Collectors and Heat Storage in a Hybrid Geothermal Heat Pump System with Auxiliary Electric Heater](Gunes-Termal-Kolektorleri/Arastirmalar/2026-Dragusha-The-Role-Solar-Thermal.md) — Dragusha vd. (2026) · *International Journal of Thermodynamics* · hakemli
 - [Systemic model of photocatalytic CO 2 reduction: from photo-induced carriers to solar fuels](Gunes-Yakitlari/Arastirmalar/2026-Chen-Systemic-model-photocatalytic-reduction.md) — Chen vd. (2026) · *Physical Chemistry Chemical Physics* · hakemli
 - [2D-TMDC Hole Transport Layers for Back-Surface Passivation in Thin-Film Solar Cells](Fotovoltaik/Ince-Film-Gunes-Hucreleri/Arastirmalar/2026-Haridas-TMDC-Hole-Transport-Layers.md) — Haridas vd. (2026) · *Nanomaterials* · hakemli
+- [Comparison of Symmetric and Asymmetric Non-Fullerene Acceptors Based on a Benzotriazole Heterocycle DA′D Core for High-Efficiency Organic Solar Cells](Fotovoltaik/Organik-Gunes-Hucreleri/Arastirmalar/2026-Keshtov-Comparison-Symmetric-and-Asymmetric.md) — Keshtov vd. (2026) · *ACS Applied Energy Materials* · hakemli
 - [Optimizing the Performance of Perovskite Solar Cells through Triple-Diode Model: Achieving Maximum Power Conversion Efficiency and Minimizing Statistical Errors](Fotovoltaik/Perovskit-Gunes-Hucreleri/Arastirmalar/2026-Subash-Optimizing-the-Performance-Perovskite.md) — Subash vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
 - [Modelling annual wave-induced loss for floating photovoltaics under realistic weather conditions](Fotovoltaik/Yuzer-Fotovoltaik/Arastirmalar/2026-Nysted-Modelling-annual-wave-induced.md) — Nysted vd. (2026) · *Solar Energy* · hakemli
 - [Breaking the 35% Efficiency Milestone: Material Innovations and Interface Mechanisms in Monolithic Perovskite/Silicon Tandem Solar Cells](Fotovoltaik/Tandem-Gunes-Hucreleri/Arastirmalar/2026-Xue-Breaking-the-Efficiency-Milestone.md) — Xue vd. (2026) · *Advanced Functional Materials* · hakemli
-- [Physics-informed neural modeling of TiO2 photoanode thickness-dependent electron transport and photovoltaic performance in dye-sensitized solar cells](Fotovoltaik/Boya-Duyarli-Gunes-Hucreleri/Arastirmalar/2026-Naidu-Physics-informed-neural-modeling.md) — Naidu vd. (2026) · *Journal of Computational Electronics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

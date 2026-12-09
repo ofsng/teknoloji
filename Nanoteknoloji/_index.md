@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **35**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **36**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,9 +99,9 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Joule Heating Meets Single-Walled Carbon Nanotubes: An Emerging Paradigm for Ultrafast 1D Nanomanufacturing](Nanomalzemeler/Karbon-Nanomalzemeler/Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Zhu-Joule-Heating-Meets-Single.md) — Zhu (2026) · *ACS Nano* · hakemli
 - [Paint-Selectable Polarity of Photothermoelectric Output in Half-Coated Single-Walled Carbon Nanotube Films](Nanomalzemeler/Karbon-Nanomalzemeler/Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Nakayama-Paint-Selectable-Polarity-Photothermoel.md) — Nakayama vd. (2026) · *Nanomaterials* · hakemli
 - [Ultrafast valley-mediated charge transfer and relaxation in transition-metal-dichalcogenide van der Waals heterostructures](Nanomalzemeler/Iki-Boyutlu-Malzemeler/Arastirmalar/2026-Guan-Ultrafast-valley-mediated-charge.md) — Guan vd. (2026) · *Physical review. B./Physical review. B* · hakemli
+- [Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes](Nanomalzemeler/Karbon-Nanomalzemeler/Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Liu-Floating-catalyst-CVD-synthesis.md) — Liu vd. (2026) · *Fullerenes Nanotubes and Carbon Nanostructures* · hakemli
 - [Seed-Free Gold Nucleation on DNA Origami Investigated by Synchrotron X-ray Techniques](Nanouretim/DNA-Nanoteknolojisi/DNA-Origami/Arastirmalar/2026-Kumar-Seed-Free-Gold-Nucleation.md) — Kumar vd. (2026) · *The Journal of Physical Chemistry C* · hakemli
 - [Biomimetic cell membrane coated lipid nanoparticles: Advances in design and application in drug delivery](Nanotip/Nanoparcacik-Ilac-Tasima/Lipit-Nanoparcaciklar/Arastirmalar/2026-Garshasbi-Biomimetic-cell-membrane-coated.md) — Garshasbi vd. (2026) · *Colloids and Interface Science Communications* · hakemli
-- [Surface-enhanced Raman spectroscopy on the membranes for antimicrobial resistance testing](Nanofotonik/Plazmonik/Yuzey-Guclendirmeli-Raman-Spektroskopisi/Arastirmalar/2026-Mushenkov-Surface-enhanced-Raman-spectroscopy.md) — Mushenkov vd. (2026) · *Frontiers in Microbiology* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Numerical variability of functional MRI graph measures](Fonksiyonel-MRG/Arastirmalar/2026-Alizadeh-Numerical-variability-functional-MRI.md) — Alizadeh vd. (2026) · *PLoS ONE* · hakemli · atıf: 1
+- [Functional Near-Infrared Spectroscopy in Subjective Tinnitus: A Scoping Review of Resting-State, Stimulus-Evoked, and Treatment-Related Hemodynamic Findings](Fonksiyonel-Yakin-Kizilotesi-Spektroskopi/Arastirmalar/2026-Fan-Functional-Near-Infrared-Spectroscopy.md) — Fan vd. (2026) · *Brain Sciences* · hakemli
+- [DFC-3DCT: a novel 3DCNN-Transformer model guided by dynamic functional connectivity for functional near-infrared spectroscopy isometric grip force classification](Fonksiyonel-Yakin-Kizilotesi-Spektroskopi/Arastirmalar/2026-Kuang-DFC-3DCT-novel-3DCNN.md) — Kuang vd. (2026) · *Journal of Neural Engineering* · hakemli
 - [Altered prefrontal hemodynamic response during a working memory task in individuals with psychotic spectrum disorders and a history of aggression measured by functional near-infrared spectroscopy](Fonksiyonel-Yakin-Kizilotesi-Spektroskopi/Arastirmalar/2026-Ljungberg-Altered-prefrontal-hemodynamic-respons.md) — Ljungberg vd. (2026) · *Frontiers in Psychiatry* · hakemli
 <!-- AUTO:RECENT:END -->
 

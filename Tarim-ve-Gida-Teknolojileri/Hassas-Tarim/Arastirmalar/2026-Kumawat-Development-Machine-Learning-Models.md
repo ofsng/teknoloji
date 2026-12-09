@@ -26,6 +26,7 @@ collected_at: 2026-12-03
 last_checked_at: 2026-12-03
 content_verified: false
 identifier_verified: doi.org
+retraction_checked: 2026-12-09
 ---
 
 # Development of Machine Learning Models Using Python for Future Forecasting in Precision Agriculture Technology Adoption
