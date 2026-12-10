@@ -26,6 +26,7 @@ collected_at: 2026-11-24
 last_checked_at: 2026-11-24
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # PathoGuide: A Hybrid AI Clinical Decision Support System for Evidence-Based Antimicrobial Prescribing in Resource-Constrained Settings

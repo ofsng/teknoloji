@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **13**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **14**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -102,12 +102,12 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [A theoretical foundation for cubic wing loading based on Froude similarity in fixed-wing aircraft](Ucak-Tasarimi/Sabit-Kanatli-Hava-Araclari/Arastirmalar/2026-DURMUS-theoretical-foundation-for-cubic.md) — DURMUŞ (2026) · *Aircraft Engineering and Aerospace Technology* · hakemli
 - [A trajectory-based route charge modulation framework for CO2 emissions reduction in European air traffic management](Hava-Trafik-Yonetimi/Arastirmalar/2026-Gasparin-trajectory-based-route-charge.md) — Gasparin vd. (2026) · *Transportation Research Part A Policy and Practice* · hakemli
+- [Monitoring precipitable water vapor and temporary vertical responses during the 2025 regional extreme rainfall in Sumatra using global navigation satellite system precise point positioning and satellite precipitation product](Uydu-Teknolojisi/Kuresel-Uydu-Seyrusefer-Sistemleri/Hassas-Nokta-Konumlama/Arastirmalar/2026-Bawasir-Monitoring-precipitable-water-vapor.md) — Bawasir vd. (2026) · *Ecological Engineering & Environmental Technology* · hakemli
 - [Mode locking and resonance selection in rotating detonation engines under inlet-pressure forcing](Hava-Araci-Itkisi/Doner-Detonasyon-Motorlari/Arastirmalar/2026-Chai-Mode-locking-and-resonance.md) — Chai vd. (2026) · *Journal of Fluid Mechanics* · hakemli
 - [Design-Metric Bias Assessment of Atmospheric Representations for Mars Entry, Descent, and Landing](Uzay-Kesif-Teknolojileri/Giris-Inis-ve-Konma/Arastirmalar/2026-Park-Design-Metric-Bias-Assessment.md) — Park (2026) · *Journal of Spacecraft and Rockets* · hakemli
 - [Toward practical deep-reinforcement-learning flow control in wings: Sensor placement effects on turbulent separation suppression](Aerodinamik/Akis-Kontrolu/Arastirmalar/2026-Montala-Toward-practical-deep-reinforcement.md) — Montalà vd. (2026) · *International Journal of Heat and Fluid Flow* · hakemli
 - [Non-Fragile Formation Under Sojourn-Probability-Based Stochastic Communication for UAV Swarms](Insansiz-Hava-Araclari/IHA-Suruleri/Arastirmalar/2026-Gao-Non-Fragile-Formation-Under.md) — Gao vd. (2026) · *Sensors* · hakemli
 - [Assessment of directed water vapor radiometer-based tropospheric corrections in GNSS precise point positioning](Uydu-Teknolojisi/Kuresel-Uydu-Seyrusefer-Sistemleri/Hassas-Nokta-Konumlama/Arastirmalar/2026-Vollmair-Assessment-directed-water-vapor.md) — Vollmair vd. (2026) · *GPS Solutions* · hakemli
-- [A Comprehensive Review on Next Generation Unmanned Aerial Vehicles: Hydrogen Fuel Cell Technology](Insansiz-Hava-Araclari/Arastirmalar/2026-Sahin-Comprehensive-Review-Next-Generation.md) — Şahin vd. (2026) · *Drones* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

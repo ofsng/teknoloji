@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # A Hybrid Rule-Based–Neural Framework with Multi-Criteria Model Selection for Automatic Conversion of Old Uzbek Perso-Arabic Texts into Modern Latin-Script Uzbek

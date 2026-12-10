@@ -75,10 +75,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
 - [Transcranial magnetic stimulation to the dorsolateral prefrontal cortex modulates single-neuron activity in humans](Arastirmalar/2026-Dickey-Transcranial-magnetic-stimulation-the.md) — Dickey vd. (2026) · *Proceedings of the National Academy of Sciences* · hakemli · atıf: 2
 - [Repetitive transcranial magnetic stimulation to the right dorsomedial prefrontal cortex and dorsolateral prefrontal cortex for treatment of post-traumatic stress disorder: A sham lead-in randomized controlled trial: Stimulation magnétique transcrânienne répétitive (SMTr) ciblant le cortex préfrontal dorso-médian droit et le cortex préfrontal dorso-latéral droit pour le traitement du trouble de stress post-traumatique : Essai contrôlé à répartition aléatoire avec séances préparatoires simulées](Arastirmalar/2026-Campbell-Repetitive-transcranial-magnetic-stimul.md) — Campbell vd. (2026) · *The Canadian Journal of Psychiatry* · hakemli
+- [Effect of Repetitive Transcranial Magnetic Stimulation (rTMS) on Serum Neurofilament Light Chain (sNfL) and its Correlation to Cognitive Function in Multiple Sclerosis](Arastirmalar/2026-Shehata-Effect-Repetitive-Transcranial-Magnetic.md) — Shehata vd. (2026) · *Neurorehabilitation* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Repetitive transcranial magnetic stimulation to the right dorsomedial prefrontal cortex and dorsolateral prefrontal cortex for treatment of post-traumatic stress disorder: A sham lead-in randomized controlled trial: Stimulation magnétique transcrânienne répétitive (SMTr) ciblant le cortex préfrontal dorso-médian droit et le cortex préfrontal dorso-latéral droit pour le traitement du trouble de stress post-traumatique : Essai contrôlé à répartition aléatoire avec séances préparatoires simulées](Arastirmalar/2026-Campbell-Repetitive-transcranial-magnetic-stimul.md) — Campbell vd. (2026) · *The Canadian Journal of Psychiatry* · hakemli
+- [Effect of Repetitive Transcranial Magnetic Stimulation (rTMS) on Serum Neurofilament Light Chain (sNfL) and its Correlation to Cognitive Function in Multiple Sclerosis](Arastirmalar/2026-Shehata-Effect-Repetitive-Transcranial-Magnetic.md) — Shehata vd. (2026) · *Neurorehabilitation* · hakemli
 - [Transcranial magnetic stimulation to the dorsolateral prefrontal cortex modulates single-neuron activity in humans](Arastirmalar/2026-Dickey-Transcranial-magnetic-stimulation-the.md) — Dickey vd. (2026) · *Proceedings of the National Academy of Sciences* · hakemli · atıf: 2
 <!-- AUTO:RECENT:END -->
 

@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **8**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [INTEGRATED PEST MANAGEMENT TRAINING AND CROP PROTECTION PRACTICES AMONG AGRICULTURAL TEACHER TRAINEES IN NORTH-WEST NIGERIA](Bitki-Koruma/Entegre-Zararli-Yonetimi/Arastirmalar/2026-Babalola-INTEGRATED-PEST-MANAGEMENT-TRAINING.md) — Babalola (2026) · *Nigerian Journal of Agriculture and Agricultural Technology* · hakemli
 - [Cold Sintering for Pathosystem-Adapted Biological Delivery in Crop Protection: A Perspective](Bitki-Koruma/Arastirmalar/2026-Alikarami-Cold-Sintering-for-Pathosystem.md) — Alikarami vd. (2026) · *Agricultural Environment and Sustainability* · hakemli
 - [Regionally adapted conservation agriculture enhances global soil fertility and crop productivity](Koruyucu-Tarim/Arastirmalar/2026-Liu-Regionally-adapted-conservation-agriculture.md) — Liu vd. (2026) · *The Innovation* · hakemli
 - [Development of integrated pest management technology for sesame (Sesamum indicum) and its evaluation in farmer participatory mode](Bitki-Koruma/Entegre-Zararli-Yonetimi/Arastirmalar/2026-Ahuja-Development-integrated-pest-management.md) — Ahuja vd. (2026) · *The Indian Journal of Agricultural Sciences* · hakemli · atıf: 7

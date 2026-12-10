@@ -327,5 +327,49 @@
    "web-security": 1,
    "wet-etching": 1
   }
+ },
+ "2026-12-10": {
+  "archived": 40,
+  "backfill": 0,
+  "by_source": {
+   "arxiv": 1,
+   "openalex": 39
+  },
+  "llm_calls": 0,
+  "llm_usd": 0.0,
+  "per_tech": {
+   "autonomous-mobile-robots": 1,
+   "battery-electric-vehicles": 1,
+   "blind-signatures": 1,
+   "car-t-cell-therapy": 3,
+   "chromatin-structure": 1,
+   "clinical-decision-support-systems": 1,
+   "compliant-mechanisms": 1,
+   "convolutional-neural-networks": 1,
+   "deformable-object-manipulation": 1,
+   "directed-energy-deposition": 1,
+   "dynamic-spectrum-access": 1,
+   "ensemble-methods": 1,
+   "feedforward-neural-networks": 1,
+   "floating-offshore-wind": 1,
+   "human-genetics": 1,
+   "hybrid-electric-vehicles": 3,
+   "integrated-pest-management": 1,
+   "laser-powder-bed-fusion": 3,
+   "lattice-boltzmann-methods": 1,
+   "maximum-likelihood-estimation": 1,
+   "mems-gyroscopes": 1,
+   "multi-agent-reinforcement-learning": 3,
+   "particle-swarm-optimization": 1,
+   "physics-informed-neural-networks": 1,
+   "precise-point-positioning": 1,
+   "retrieval-models": 1,
+   "stem-cell-therapy": 1,
+   "superconducting-nanowire-single-photon-detectors": 1,
+   "surface-enhanced-raman-spectroscopy": 1,
+   "transcranial-magnetic-stimulation": 1,
+   "vehicle-to-grid": 1,
+   "vision-language-action-models": 1
+  }
  }
 }

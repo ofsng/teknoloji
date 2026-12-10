@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **108**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **110**.
 
 - [An Interpretable Deep Learning Model for Early Disease Diagnosis Leveraging SHAP Explanations](Arastirmalar/2026-Jain-Interpretable-Deep-Learning-Model.md) — Jain (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
 - [Video Processing with Deep Learning: Techniques, Architectures, Applications and Challenges](Arastirmalar/2026-Rajyalaxmi-Video-Processing-with-Deep.md) — Rajyalaxmi vd. (2026) · *International Journal on Advanced Computer Theory and Engineering* · hakemli
@@ -104,6 +104,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Optimasi Feedforward Neural Network untuk Deteksi Dini Preeklampsia Berdasarkan Faktor Risiko Kehamilan](Ileri-Beslemeli-Sinir-Aglari/Arastirmalar/2026-Anwar-Optimasi-Feedforward-Neural-Network.md) — Anwar (2026) · *MAHESA Malahayati Health Student Journal* · hakemli
 - [WSGNN: Weak-Strong Ties-Aware Graph Neural Network for Link Prediction](Cizge-Sinir-Aglari/Arastirmalar/2026-Han-WSGNN-Weak-Strong-Ties.md) — Han vd. (2026) · *International Journal of Interactive Multimedia and Artificial Intelligence* · hakemli
 - [Video Processing with Deep Learning: Techniques, Architectures, Applications and Challenges](Arastirmalar/2026-Rajyalaxmi-Video-Processing-with-Deep.md) — Rajyalaxmi vd. (2026) · *International Journal on Advanced Computer Theory and Engineering* · hakemli
 - [An Improved Systolic Array for Efficient Depthwise Separable Convolution](Evrisimli-Sinir-Aglari/Derinlik-Ayrilabilir-Evrisimler/Arastirmalar/2026-Jo-Improved-Systolic-Array-for.md) — Jo vd. (2026) · *한국통신학회논문지* · hakemli
@@ -111,7 +112,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Lightweight Spatio-Temporal Attention Graph Neural Networks for Construction Investment Valuation: Higher Fidelity than GAT on Large-Scale Data](Cizge-Sinir-Aglari/Arastirmalar/2026-Mostofi-Lightweight-Spatio-Temporal-Attention.md) — Mostofi vd. (2026) · *Journal of Computing in Civil Engineering* · hakemli
 - [A graph attention network-driven multi-omics framework for predicting infection severity and therapeutic outcomes in diabetes](Cizge-Sinir-Aglari/Cizge-Dikkat-Aglari/Arastirmalar/2026-Yuan-graph-attention-network-driven.md) — Yuan vd. (2026) · *Frontiers in Immunology* · hakemli
 - [A lightweight graph neural network with decoupled static and dynamic representations for temporal link prediction in social networks](Cizge-Sinir-Aglari/Arastirmalar/2026-Han-lightweight-graph-neural-network.md) — Han vd. (2026) · *Scientific Reports* · hakemli
-- [AttentioScope: a multi-indicator quantification framework with attention mechanism based on thyroid fine-needle aspiration smear images](Dikkat-Mekanizmalari/Arastirmalar/2026-Lv-AttentioScope-multi-indicator-quantification.md) — Lv vd. (2026) · *Frontiers in Endocrinology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

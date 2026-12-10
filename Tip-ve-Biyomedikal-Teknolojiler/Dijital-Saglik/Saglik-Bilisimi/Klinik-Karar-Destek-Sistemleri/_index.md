@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **5**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **6**, alt teknolojiler dahil: **6**.
 
+- [AI clinical decision support system (CDSS) for multilingual teleconsultations in eSanjeevani, India telemedicine service: an implementation study](Arastirmalar/2026-Panda-clinical-decision-support-system.md) — Panda vd. (2026) · *BMJ Innovations* · hakemli · atıf: 5
 - [Implementing a Clinical Decision Support System for Pressure Injury Risk Management in Intensive Care Nursing: A Mixed‐Methods Evaluation](Arastirmalar/2026-Adibelli-Implementing-Clinical-Decision-Support.md) — Adıbelli vd. (2026) · *Journal of Advanced Nursing* · hakemli
 - [PathoGuide: A Hybrid AI Clinical Decision Support System for Evidence-Based Antimicrobial Prescribing in Resource-Constrained Settings](Arastirmalar/2026-Gray-PathoGuide-Hybrid-Clinical-Decision.md) — Gray (2026) · *Algorithmica International Journal of Computational Sciences* · hakemli
 - [Multi-Modal AI-Based Healthcare Diagnostic and Clinical Decision Support System](Arastirmalar/2026-Mishra-Multi-Modal-Based-Healthcare.md) — Mishra vd. (2026) · *International Journal of Scientific Research in Computer Science Engineering and Information Technology* · hakemli
@@ -91,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [AI clinical decision support system (CDSS) for multilingual teleconsultations in eSanjeevani, India telemedicine service: an implementation study](Arastirmalar/2026-Panda-clinical-decision-support-system.md) — Panda vd. (2026) · *BMJ Innovations* · hakemli · atıf: 5
 - [Implementing a Clinical Decision Support System for Pressure Injury Risk Management in Intensive Care Nursing: A Mixed‐Methods Evaluation](Arastirmalar/2026-Adibelli-Implementing-Clinical-Decision-Support.md) — Adıbelli vd. (2026) · *Journal of Advanced Nursing* · hakemli
 - [Multi-Modal AI-Based Healthcare Diagnostic and Clinical Decision Support System](Arastirmalar/2026-Mishra-Multi-Modal-Based-Healthcare.md) — Mishra vd. (2026) · *International Journal of Scientific Research in Computer Science Engineering and Information Technology* · hakemli
 - [Expert Perspectives on Transparency and Trust in AI-Based Clinical Decision Support Systems for Chest X-Ray Diagnosis: Qualitative Study](Arastirmalar/2026-Sriviboon-Expert-Perspectives-Transparency-and.md) — Sriviboon vd. (2026) · *JMIR Medical Informatics* · hakemli

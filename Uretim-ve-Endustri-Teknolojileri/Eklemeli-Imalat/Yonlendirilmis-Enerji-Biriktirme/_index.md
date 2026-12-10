@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Machine learning, digital twins and their integration in directed energy deposition: a systematic literature review](Arastirmalar/2026-Shafin-Machine-learning-digital-twins.md) — Shafin vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
 - [Thermal behavior and microstructure control of Ti6Al4V alloy in laser directed energy deposition using synchronous gas cooling strategy](Arastirmalar/2026-Zhang-Thermal-behavior-and-microstructure.md) — Zhang vd. (2026) · *Thermal Science and Engineering Progress* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Machine learning, digital twins and their integration in directed energy deposition: a systematic literature review](Arastirmalar/2026-Shafin-Machine-learning-digital-twins.md) — Shafin vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
 - [Thermal behavior and microstructure control of Ti6Al4V alloy in laser directed energy deposition using synchronous gas cooling strategy](Arastirmalar/2026-Zhang-Thermal-behavior-and-microstructure.md) — Zhang vd. (2026) · *Thermal Science and Engineering Progress* · hakemli
 <!-- AUTO:RECENT:END -->
 

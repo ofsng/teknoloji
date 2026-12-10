@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **15**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **16**.
 
 - [Characterizing Human and LLM Responses in Low-Resource Swahili Agricultural Information Retrieval](Arastirmalar/2026-Maginga-Characterizing-Human-and-LLM.md) — Maginga (2026) · *Information* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Benchmarking Information Retrieval Models on Complex Retrieval Tasks](Erisim-Modelleri/Arastirmalar/2026-Killingback-Benchmarking-Information-Retrieval-M.md) — Killingback vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 17
 - [SJG: A Skyline Joint Graph for Multi-Component Approximate Nearest Neighbor Search](Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Ma-SJG-Skyline-Joint-Graph.md) — Ma vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Faster and Memory-Efficient Training of Sequential Recommendation Models for Large Catalogs](Oneri-Sistemleri/Sirali-Oneri/Arastirmalar/2026-Zhelnin-Faster-and-Memory-Efficient.md) — Zhelnin vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 2
 - [A novel similarity metric to increase the number of rating predictions in recommender systems using hashing and node-embedding](Oneri-Sistemleri/Arastirmalar/2026-Muppana-novel-similarity-metric-increase.md) — Muppana vd. (2026) · *Web Intelligence* · hakemli
@@ -100,7 +101,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Rancang Bangun Sistem E-Commerce Koperasi Desa Merah Putih Silian Satu Berbasis Website dengan Fitur Rekomendasi Produk Menggunakan Algoritma Content-Based Filtering](Oneri-Sistemleri/Icerik-Tabanli-Filtreleme/Arastirmalar/2026-Meteng-Rancang-Bangun-Sistem-Commerce.md) — Meteng vd. (2026) · *Jurnal JTIK (Jurnal Teknologi Informasi dan Komunikasi)* · hakemli
 - [Target User Attack on Federated Recommender Systems with Proxy Items and Its Countermeasure](Oneri-Sistemleri/Arastirmalar/2026-Zheng-Target-User-Attack-Federated.md) — Zheng vd. (2026) · *ACM Transactions on Information Systems* · hakemli
 - [Cross-Layer BLE Device-Type Identification via Locality-Sensitive Hashing for IoT Security](Yaklasik-En-Yakin-Komsu-Arama/Yerellige-Duyarli-Karma/Arastirmalar/2026-Saadouni-Cross-Layer-BLE-Device.md) — Saadouni vd. (2026) · *Sensors* · hakemli
-- [Robust learning under natural rating noise for collaborative filtering](Oneri-Sistemleri/Isbirlikci-Filtreleme/Arastirmalar/2026-Braida-Robust-learning-under-natural.md) — Braida vd. (2026) · *International Journal of Data Science and Analytics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

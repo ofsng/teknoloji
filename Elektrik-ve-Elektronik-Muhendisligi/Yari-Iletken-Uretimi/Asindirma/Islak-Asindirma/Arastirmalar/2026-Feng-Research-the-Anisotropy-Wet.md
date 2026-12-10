@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # Research on the Anisotropy in Wet Etching Rates of Sapphire Through Exposed Atomic Arrangements of Lattice Planes

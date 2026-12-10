@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **17**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **21**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,13 +97,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Tuning Vehicle Dynamics & Control Functions For Coach](Otomotiv-Muhendisligi/Arac-Dinamigi/Arastirmalar/2026-Bayar-Tuning-Vehicle-Dynamics-Control.md) — Bayar vd. (2026) · *University of Pitesti Scientific Bulletin - Automotive Series* · hakemli
+- [A Driving-Mode-Aware ANP-REDQ-SAC Energy Management Strategy for Hybrid Electric Vehicles](Elektrikli-Araclar/Hibrit-Elektrikli-Araclar/Arastirmalar/2026-Zhu-Driving-Mode-Aware-ANP.md) — Zhu vd. (2026) · *Applied Sciences* · hakemli
 - [AI-Enhanced Energy Management Strategies for Hydrogen Fuel Cell Electric Vehicles](Elektrikli-Araclar/Yakit-Hucreli-Elektrikli-Araclar/Arastirmalar/2026-Elabbassi-Enhanced-Energy-Management-Strategies.md) — Elabbassi vd. (2026) · *Journal of Energy and Power Technology* · hakemli
+- [A Review of Intelligent Hybrid Vehicle Control Unit and a Proposed ESP32-Based ECU Framework for an Educational Hybrid Electric Vehicle Trainer](Elektrikli-Araclar/Hibrit-Elektrikli-Araclar/Arastirmalar/2026-Mandhare-Review-Intelligent-Hybrid-Vehicle.md) — Mandhare vd. (2026) · *International Journal for Research in Applied Science and Engineering Technology* · hakemli
 - [Recurrent neural network-driven power management for bidirectional wireless EV charging in DC microgrids](Elektrikli-Araclar/EA-Sarj-Teknolojileri/Kablosuz-EA-Sarji/Arastirmalar/2026-Kumar-Recurrent-neural-network-driven.md) — Kumar vd. (2026) · *Scientific Reports* · hakemli
+- [Antecedent Factors of Purchase Intention Towards Battery Electric Vehicles in Indonesia](Elektrikli-Araclar/Bataryali-Elektrikli-Araclar/Arastirmalar/2026-Nugroho-Antecedent-Factors-Purchase-Intention.md) — Nugroho vd. (2026) · *Jurnal Ilmiah Manajemen Kesatuan* · hakemli
 - [Safety-constrained Bayesian-optimized fuzzy regenerative braking control for a front-wheel-drive battery electric vehicle](Elektrikli-Araclar/Bataryali-Elektrikli-Araclar/Arastirmalar/2026-Xi-Safety-constrained-Bayesian-optimized.md) — Xi vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering* · hakemli
 - [Sustainable Fresh-Food Electric Vehicle Routing with Load-Dependent Energy Consumption and Battery Swapping: A PSO-Guided Adaptive Multi-Operator Genetic Algorithm](Elektrikli-Araclar/EA-Sarj-Teknolojileri/Batarya-Degisimi/Arastirmalar/2026-Li-Sustainable-Fresh-Food-Electric.md) — Li vd. (2026) · *Sustainability* · hakemli
-- [Federated Reinforcement Learning for Traffic Signal Control: Aggregation Strategies under Intersection-Level Heterogeneity](Akilli-Ulasim-Sistemleri/Trafik-Sinyal-Kontrolu/Arastirmalar/2026-Tang-Federated-Reinforcement-Learning-for.md) — Tang (2026) · *Applied and Computational Engineering* · hakemli
-- [A Type-2 Fuzzy Traffic Signal Control Method based on Short-Term Traffic Flow Prediction Using LSTM](Akilli-Ulasim-Sistemleri/Trafik-Sinyal-Kontrolu/Arastirmalar/2026-Yunrui-Type-Fuzzy-Traffic-Signal.md) — Yunrui vd. (2026) · *Journal of Imaging Science and Technology* · hakemli
-- [A Power-speed Performance Analysis Approach for the Optimization of Hull Geometry in Autonomous Underwater Vehicles](Gemi-ve-Deniz-Muhendisligi/Sualti-Araclari/Arastirmalar/2026-Power-speed-Performance-Analysis.md) — Курдюк vd. (2026) · *Periodica Polytechnica Transportation Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

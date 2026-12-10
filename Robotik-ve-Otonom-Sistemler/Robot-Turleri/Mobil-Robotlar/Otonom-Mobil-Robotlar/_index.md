@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [A human-centric large language model interface for monitoring and control of autonomous mobile robots via digital twins in industry 5.0](Arastirmalar/2026-Pitel-human-centric-large-language.md) — Piteľ vd. (2026) · *Production & Manufacturing Research* · hakemli
+- [Combining automated guided vehicles and autonomous mobile robots for flexible intralogistics](Arastirmalar/2026-Siegl-Combining-automated-guided-vehicles.md) — Siegl vd. (2026) · *Discover Robotics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Combining automated guided vehicles and autonomous mobile robots for flexible intralogistics](Arastirmalar/2026-Siegl-Combining-automated-guided-vehicles.md) — Siegl vd. (2026) · *Discover Robotics* · hakemli
 - [A human-centric large language model interface for monitoring and control of autonomous mobile robots via digital twins in industry 5.0](Arastirmalar/2026-Pitel-human-centric-large-language.md) — Piteľ vd. (2026) · *Production & Manufacturing Research* · hakemli
 <!-- AUTO:RECENT:END -->
 

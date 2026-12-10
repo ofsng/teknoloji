@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
 
 - [MATLAB PROGRAMMING FOR COMPUTATIONAL FLUID DYNAMICS (CFD)](Arastirmalar/2026-Mavai-MATLAB-PROGRAMMING-FOR-COMPUTATIONAL.md) — Mavai (2026) · *Technium Books* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Comparative Study of Lattice Boltzmann Methods for Elastodynamics](Kafes-Boltzmann-Yontemleri/Arastirmalar/2026-Kaiser-Comparative-Study-Lattice-Boltzmann.md) — Kaiser vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [MATLAB PROGRAMMING FOR COMPUTATIONAL FLUID DYNAMICS (CFD)](Arastirmalar/2026-Mavai-MATLAB-PROGRAMMING-FOR-COMPUTATIONAL.md) — Mavai (2026) · *Technium Books* · hakemli
 <!-- AUTO:RECENT:END -->
 

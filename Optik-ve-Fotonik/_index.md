@@ -96,7 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **42**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **43**.
 
 - [Beyond the lossless idealization: disturbance, losses, and real-air detection limits of a topological photonic crystal gas sensor](Arastirmalar/2026-Elsayed-Beyond-the-lossless-idealization.md) — Elsayed vd. (2026) · *Modern Physics Letters B* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -108,6 +108,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Non-line-of-sight imaging using a multimode-fiber-coupled fractal superconducting nanowire single-photon detector](Fotodedektorler/Superiletken-Nanotel-Tek-Foton-Dedektorleri/Arastirmalar/2026-Li-Non-line-sight-imaging.md) — Li vd. (2026) · *Optics Express* · hakemli
 - [High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing](Fotonik-Hesaplama/Optik-Sinir-Aglari/Arastirmalar/2026-Yang-High-accuracy-Braille-interaction.md) — Yang vd. (2026) · *Nature Communications* · hakemli
 - [Modular Designs of Iridium(III) Carbene Phosphors for Blue Organic Light Emitting Diodes](Isik-Kaynaklari/Organik-Isik-Yayan-Diyotlar/Arastirmalar/2026-Sang-Modular-Designs-Iridium-III.md) — Sang vd. (2026) · *Advanced Optical Materials* · hakemli
 - [Research Progress of High-Speed 850nm1550 nm Vertical-Cavity Surface-Emitting Laser](Lazerler/Yari-Iletken-Lazerler/Dikey-Kavite-Yuzey-Yayinimli-Lazerler/Arastirmalar/2026-Hou-Research-Progress-High-Speed.md) — Hou vd. (2026) · *Current Science* · hakemli
@@ -115,7 +116,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Monolithically Integrated Gate‐Driven Macro‐ and Micro‐Diodes for On‐Chip and Free Space Optical Interconnects](Fotonik-Hesaplama/Optik-Ara-Baglantilar/Arastirmalar/2026-Memon-Monolithically-Integrated-GateDriven-Macro.md) — Memon vd. (2026) · *Advanced Materials* · hakemli
 - [Small-molecule RGB emitters for organic light-emitting diodes: a focus on device operational lifetime](Isik-Kaynaklari/Organik-Isik-Yayan-Diyotlar/Arastirmalar/2026-Zhao-Small-molecule-RGB-emitters.md) — Zhao vd. (2026) · *Chemical Society Reviews* · hakemli
 - [34.68 GHz 850 nm VCSEL with optimized carrier transport and thermal escape for 100 Gbit/s PAM-4 transmission](Lazerler/Yari-Iletken-Lazerler/Dikey-Kavite-Yuzey-Yayinimli-Lazerler/Arastirmalar/2026-Zhou-GHz-850-VCSEL-with.md) — Zhou vd. (2026) · *Optics Express* · hakemli
-- [Microbial cell-adaptive segmentation in quantitative phase imaging](Optik-Mikroskopi/Nicel-Faz-Goruntuleme/Arastirmalar/2026-Tuson-Microbial-cell-adaptive-segmentation.md) — Tuson vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

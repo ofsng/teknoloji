@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **13**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **14**.
 
 - [Dynamic multi-user optical wireless communication across a wide field-of-view enabled by a metasurface beam router](Arastirmalar/2026-Chen-Dynamic-multi-user-optical.md) — Chen vd. (2026) · *Optics Letters* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -100,13 +100,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [mmWave Massive MIMO Hybrid Beamforming: Architectures, Design Methods, and Deployment Constraints](MIMO-Sistemleri/Arastirmalar/2026-Yin-mmWave-Massive-MIMO-Hybrid.md) — Yin vd. (2026) · *Mathematics* · hakemli
+- [Adaptive Satisficing Thompson Sampling for Dynamic Spectrum Access Under Information Asymmetry in Non-Stationary Environments](Bilissel-Radyo/Dinamik-Spektrum-Erisimi/Arastirmalar/2026-He-Adaptive-Satisficing-Thompson-Sampling.md) — He vd. (2026) · *Symmetry* · hakemli
 - [Performance analysis of secure multi-backscatter communications with short and long-packet transmissions](Geri-Sacilim-Haberlesmesi/Arastirmalar/2026-Tran-Performance-analysis-secure-multi.md) — Tran vd. (2026) · *Journal of Information and Telecommunication* · hakemli
 - [Narrowband Internet of Thing Signal Filtering for Enhanced Software Defined Radio Receiver Performance](Yazilim-Tanimli-Radyo/Arastirmalar/2026-Kumar-Narrowband-Internet-Thing-Signal.md) — Kumar vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
 - [Dynamic multi-user optical wireless communication across a wide field-of-view enabled by a metasurface beam router](Arastirmalar/2026-Chen-Dynamic-multi-user-optical.md) — Chen vd. (2026) · *Optics Letters* · hakemli
 - [Recent Trends and Challenges in Deep Learning-Based CSI Feedback in Massive MIMO Systems](MIMO-Sistemleri/Masif-MIMO/Arastirmalar/2026-Kim-Recent-Trends-and-Challenges.md) — Kim vd. (2026) · *한국통신학회논문지* · hakemli
 - [Joint Clustering, Association, and Power Allocation in Cell-Free Massive MIMO-NOMA](MIMO-Sistemleri/Hucresiz-Masif-MIMO/Arastirmalar/2026-Hiremath-Joint-Clustering-Association-and.md) — Hiremath vd. (2026) · *International Journal of Electronics and Communication Engineering* · hakemli
 - [Towards a Universal Semantic Basis: A Survey on the Fundamental Units of Semantic Communication in the LLM Era](Anlamsal-Haberlesme/Arastirmalar/2026-Chen-Towards-Universal-Semantic-Basis.md) — Chen (2026) · *Applied and Computational Engineering* · hakemli
-- [Overview of the Current Development Status and Key Technologies of 6G Integrated Sensing and Communication Technology](Butunlesik-Algilama-ve-Haberlesme/Arastirmalar/2026-Lin-Overview-the-Current-Development.md) — Lin (2026) · *Applied and Computational Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -5,25 +5,25 @@ authors: ["Xue Ping Ren", "Xiao Ran Wang", "Xin Ran Ma", "Xi Hu", "Su Peng Kou"]
 year: 2026
 published_date: 2026-08-21
 updated_date: 2026-08-21
-doi:
+doi: 10.1103/qb8h-xlp9
 arxiv: 2608.20867
 url: https://arxiv.org/abs/2608.20867
-publication: arXiv
-publication_type: preprint
-peer_reviewed: false
+publication: "Physical review. B./Physical review. B"
+publication_type: article
+peer_reviewed: true
 primary_technology: topological-insulators
 related_technologies: []
 classification_confidence: high
 classification_method: deterministic
 keywords: []
-source_ids: ["arxiv:2608.20867"]
-cited_by_count:
+source_ids: ["arxiv:2608.20867", "openalex:W7204113729"]
+cited_by_count: 0
 content_status: abstract_only
 abstract_license: "cc0-1.0 (arxiv metadata)"
 retraction_status: none_reported
-related_versions: []
+related_versions: [{"relation": "preprint", "arxiv": "2608.20867", "source": "merge"}]
 collected_at: 2026-11-22
-last_checked_at: 2026-11-22
+last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: arxiv
 ---
@@ -68,5 +68,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 
 ## 9. Kaynaklar
 
+- DOI: https://doi.org/10.1103/qb8h-xlp9
 - arXiv: https://arxiv.org/abs/2608.20867
-- Metadata kaynakları: arxiv:2608.20867 (toplama: 2026-11-22)
+- OpenAlex: https://openalex.org/W7204113729
+- Ön baskı sürümü: https://arxiv.org/abs/2608.20867
+- Metadata kaynakları: arxiv:2608.20867, openalex:W7204113729 (toplama: 2026-11-22)
+

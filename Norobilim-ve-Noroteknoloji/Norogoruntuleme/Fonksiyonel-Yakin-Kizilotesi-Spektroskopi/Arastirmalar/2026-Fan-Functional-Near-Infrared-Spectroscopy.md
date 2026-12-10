@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # Functional Near-Infrared Spectroscopy in Subjective Tinnitus: A Scoping Review of Resting-State, Stimulus-Evoked, and Treatment-Related Hemodynamic Findings

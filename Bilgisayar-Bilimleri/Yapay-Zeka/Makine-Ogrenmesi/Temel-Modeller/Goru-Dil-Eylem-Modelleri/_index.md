@@ -77,9 +77,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Failure Prediction and Classification in Vision-Language-Action Models Via Calibrated Latent Probing](Arastirmalar/2026-Podolinsky-Failure-Prediction-and-Classification.md) — Podolinsky vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [BiSelect: bias-corrected two-stage token pruning for efficient vision-language-action models](Arastirmalar/2026-Zhu-BiSelect-bias-corrected-two.md) — Zhu vd. (2026) · *Vicinagearth.* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [BiSelect: bias-corrected two-stage token pruning for efficient vision-language-action models](Arastirmalar/2026-Zhu-BiSelect-bias-corrected-two.md) — Zhu vd. (2026) · *Vicinagearth.* · hakemli
 - [Failure Prediction and Classification in Vision-Language-Action Models Via Calibrated Latent Probing](Arastirmalar/2026-Podolinsky-Failure-Prediction-and-Classification.md) — Podolinsky vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 

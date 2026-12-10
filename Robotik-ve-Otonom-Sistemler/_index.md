@@ -89,7 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **21**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **23**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,6 +99,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [GoDeform: A Comprehensive Benchmark for Goal-Conditioned Deformable Object Manipulation](Robot-Manipulasyonu/Sekil-Degistiren-Nesne-Manipulasyonu/Arastirmalar/2026-Sun-GoDeform-Comprehensive-Benchmark-for.md) — Sun vd. (2026) · *Guidance Navigation and Control* · hakemli
 - [Safe image-based visual servoing for nonholonomic mobile manipulators under velocity-level input constraints](Robot-Kontrolu/Gorsel-Servo-Kontrol/Arastirmalar/2026-Doroshenko-Safe-image-based-visual.md) — Doroshenko vd. (2026) · *Control Engineering Practice* · hakemli
 - [The effect of material optical properties and illuminance on the performance of an ai system in a bin-picking task involving 3D-printed parts using a collaborative robot](Robot-Turleri/Isbirlikci-Robotlar/Arastirmalar/2026-Dabrowski-The-effect-material-optical.md) — Dąbrowski vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli · atıf: 1
 - [Safe and Effective Physical Human-Robot Interaction via Directional Kinetic Energy Limitation](Insan-Robot-Etkilesimi/Fiziksel-Insan-Robot-Etkilesimi/Arastirmalar/2026-Zanella-Safe-and-Effective-Physical.md) — Zanella vd. (2026) · *arXiv* · ön baskı / hakemsiz
@@ -106,7 +107,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Smart skin material integration and transduction mechanisms for tactile sensing](Robot-Algilama/Dokunsal-Algilama/Arastirmalar/2026-Nag-Smart-skin-material-integration.md) — Nag (2026) · *Sensor Review* · hakemli
 - [A mini review of adaptive dynamic programming-based reinforcement learning for robot control](Robot-Kontrolu/Arastirmalar/2026-Ji-mini-review-adaptive-dynamic.md) — Ji vd. (2026) · *Frontiers in Robotics and AI* · hakemli
 - [Data-Driven Modeling and Force Control of a Fin-Ray Soft Robotic Gripper Using Deep Neural Networks and Metaheuristic PID Optimization](Robot-Turleri/Yumusak-Robotik/Arastirmalar/2026-EL-Nour-Data-Driven-Modeling-and.md) — EL-Nour vd. (2026) · *Engineering Research Journal* · hakemli
-- [A Single Human Video as a Motion Prior: Residual Reinforcement Learning and Diffusion Distillation for Vision-Based Dexterous Manipulation](Robot-Manipulasyonu/Becerikli-Manipulasyon/Arastirmalar/2026-Huang-Single-Human-Video-Motion.md) — Huang vd. (2026) · *Electronics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

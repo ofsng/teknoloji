@@ -16,14 +16,14 @@ related_technologies: []
 classification_confidence: high
 classification_method: deterministic
 keywords: ["fourth-order gravity", "quadratic gravity", "ghost-free gravity", "gravitational wave emission", "orbital decay", "PSR B1913+16", "GW170817", "chirp mass", "non-unitarity", "torsion", "non-metricity", "modified gravity"]
-source_ids: ["openalex:W4415966856"]
+source_ids: ["openalex:W4415966856", "arxiv:2612.06577"]
 cited_by_count: 6
 content_status: abstract_only
 abstract_license: cc-by
 retraction_status: none_reported
-related_versions: []
+related_versions: [{"relation": "published_version", "doi": "10.1103/2shh-sstq", "journal_ref": "Physical Review Letters 137, 231501 (2026)", "source": "arxiv"}]
 collected_at: 2026-11-07
-last_checked_at: 2026-12-04
+last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
 retraction_checked: 2026-11-08
@@ -72,5 +72,6 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 - DOI: https://doi.org/10.1103/2shh-sstq
 - arXiv: https://arxiv.org/abs/2510.17789
 - OpenAlex: https://openalex.org/W4415966856
-- Metadata kaynakları: openalex:W4415966856 (toplama: 2026-11-07)
+- Yayımlanmış sürüm: https://doi.org/10.1103/2shh-sstq (Physical Review Letters 137, 231501 (2026))
+- Metadata kaynakları: openalex:W4415966856, arxiv:2612.06577 (toplama: 2026-11-07)
 

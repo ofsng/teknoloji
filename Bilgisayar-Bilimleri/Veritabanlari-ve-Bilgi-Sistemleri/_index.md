@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **25**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **26**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -100,6 +100,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Benchmarking Information Retrieval Models on Complex Retrieval Tasks](Bilgi-Erisimi/Erisim-Modelleri/Arastirmalar/2026-Killingback-Benchmarking-Information-Retrieval-M.md) — Killingback vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 17
 - [SOFTWARE ARCHITECTURE OF AN INTELLIGENT SYSTEM FOR LOAD ANALYSIS AND SUPPORT OF ADAPTIVE DESIGN OF DISTRIBUTED DATABASES](Veritabani-Mimarileri/Dagitik-Veritabanlari/Arastirmalar/2026-Pugach-SOFTWARE-ARCHITECTURE-INTELLIGENT-SYSTEM.md) — Pugach vd. (2026) · *Bulletin of the National Technical University «KhPI» Series New solutions in modern technologies* · hakemli
 - [Predictive Agent-Based Framework for Adaptive Lossless Compression and Tiered Storage of Neonatal EEG Data](Veri-Sikistirma/Kayipsiz-Sikistirma/Arastirmalar/2026-Sghir-Predictive-Agent-Based-Framework.md) — Sghir vd. (2026) · *Eng—Advances in Engineering* · hakemli
 - [Measuring Blocking Precision More Accurately in Entity Resolution](Veri-Entegrasyonu/Varlik-Cozumleme/Arastirmalar/2026-Nascimento-Measuring-Blocking-Precision-More.md) — Nascimento vd. (2026) · *Journal of Information and Data Management* · hakemli
@@ -107,7 +108,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [SJG: A Skyline Joint Graph for Multi-Component Approximate Nearest Neighbor Search](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Ma-SJG-Skyline-Joint-Graph.md) — Ma vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Faster and Memory-Efficient Training of Sequential Recommendation Models for Large Catalogs](Bilgi-Erisimi/Oneri-Sistemleri/Sirali-Oneri/Arastirmalar/2026-Zhelnin-Faster-and-Memory-Efficient.md) — Zhelnin vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 2
 - [Privacy-Preserving Data Mining Through Federated Clustering for Distributed Healthcare Data](Veri-Madenciligi/Arastirmalar/2026-Abadi-Privacy-Preserving-Data-Mining.md) — Abadi vd. (2026) · *Journal of Data Sciences* · hakemli
-- [A novel similarity metric to increase the number of rating predictions in recommender systems using hashing and node-embedding](Bilgi-Erisimi/Oneri-Sistemleri/Arastirmalar/2026-Muppana-novel-similarity-metric-increase.md) — Muppana vd. (2026) · *Web Intelligence* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

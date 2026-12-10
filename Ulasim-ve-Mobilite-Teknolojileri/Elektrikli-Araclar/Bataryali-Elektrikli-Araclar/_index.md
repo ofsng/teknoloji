@@ -76,9 +76,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
 - [Incremental Cost-effectiveness Analysis of Battery Electric Vehicle (BEV) Electromobility in Metro Manila](Arastirmalar/2026-Merced-Incremental-Cost-effectiveness-Analysis.md) — Merced (2026) · *Journal of Energy Research and Reviews* · hakemli
+- [Antecedent Factors of Purchase Intention Towards Battery Electric Vehicles in Indonesia](Arastirmalar/2026-Nugroho-Antecedent-Factors-Purchase-Intention.md) — Nugroho vd. (2026) · *Jurnal Ilmiah Manajemen Kesatuan* · hakemli
 - [Safety-constrained Bayesian-optimized fuzzy regenerative braking control for a front-wheel-drive battery electric vehicle](Arastirmalar/2026-Xi-Safety-constrained-Bayesian-optimized.md) — Xi vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Antecedent Factors of Purchase Intention Towards Battery Electric Vehicles in Indonesia](Arastirmalar/2026-Nugroho-Antecedent-Factors-Purchase-Intention.md) — Nugroho vd. (2026) · *Jurnal Ilmiah Manajemen Kesatuan* · hakemli
 - [Safety-constrained Bayesian-optimized fuzzy regenerative braking control for a front-wheel-drive battery electric vehicle](Arastirmalar/2026-Xi-Safety-constrained-Bayesian-optimized.md) — Xi vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering* · hakemli
 - [Incremental Cost-effectiveness Analysis of Battery Electric Vehicle (BEV) Electromobility in Metro Manila](Arastirmalar/2026-Merced-Incremental-Cost-effectiveness-Analysis.md) — Merced (2026) · *Journal of Energy Research and Reviews* · hakemli
 <!-- AUTO:RECENT:END -->

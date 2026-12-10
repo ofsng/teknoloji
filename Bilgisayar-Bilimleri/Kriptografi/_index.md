@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **28**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **29**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -101,6 +101,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [CPBS: A Collaborative Proxy Blind Signature Scheme with Threshold Authorization for Privacy-Preserving Medical IoT](Acik-Anahtarli-Kriptografi/Sayisal-Imzalar/Kor-Imzalar/Arastirmalar/2026-Li-CPBS-Collaborative-Proxy-Blind.md) — Li vd. (2026) · *Peer-to-Peer Networking and Applications* · hakemli
 - [PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation](Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Yuca-PriVELA-Privacy-Preserving-Vehicular.md) — Yuca vd. (2026) · *Cryptology and Network Security (CANS 2026), Proceedings, Part I, Lecture Notes in Computer Science, vol. 17133, pp. 383-411, Springer, Singapore (2027)* · hakemli
 - [Enhancing X.509 certificate revocation through Bitcoin UTXO](Acik-Anahtar-Altyapisi/Arastirmalar/2026-Rodriguez-Enhancing-509-certificate-revocation.md) — Rodríguez vd. (2026) · *Journal of Information Security and Applications* · hakemli
 - [SoK: Bridging Secure Multi-Party Computation Protocols and Open-Source Frameworks](Guvenli-Cok-Tarafli-Hesaplama/Arastirmalar/2026-Wang-SoK-Bridging-Secure-Multi.md) — Wang vd. (2026) · *arXiv* · ön baskı / hakemsiz
@@ -108,7 +109,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A Traceable and Revocable Ciphertext-Policy Attribute-Based Encryption Scheme Based on Dual Key-Encryption-Key Trees](Acik-Anahtarli-Kriptografi/Oznitelik-Tabanli-Sifreleme/Arastirmalar/2026-Gao-Traceable-and-Revocable-Ciphertext.md) — Gao vd. (2026) · *Frontiers in Computing and Intelligent Systems* · hakemli
 - [Feasibility of fully homomorphic encryption in mental health risk detection via text messages](Homomorfik-Sifreleme/Tam-Homomorfik-Sifreleme/Arastirmalar/2026-Wang-Feasibility-fully-homomorphic-encryption.md) — Wang vd. (2026) · *Frontiers in Digital Health* · hakemli
 - [A Machine Learning-Driven Computationally Efficient Encryption Framework for Secure Real-Time Data Processing with Homomorphic Encryption](Homomorfik-Sifreleme/Arastirmalar/2026-Sonam-Machine-Learning-Driven-Computationally.md) — Sonam vd. (2026) · *International journal of research and scientific innovation* · hakemli
-- [A Full-Lifecycle Privacy-Preserving Scheme for Client Selection via Fully Homomorphic Encryption](Homomorfik-Sifreleme/Tam-Homomorfik-Sifreleme/Arastirmalar/2026-Ji-Full-Lifecycle-Privacy-Preserving.md) — Ji vd. (2026) · *Cryptography* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

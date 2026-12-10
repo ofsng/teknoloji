@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **47**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **48**.
 
 - [Text-Free Multi-domain Graph Pre-training: Toward Graph Foundation Models](Arastirmalar/2024-Yu-Text-Free-Multi-domain.md) — Yu vd. (2024) · *arXiv* · ön baskı / hakemsiz
 - [SpaRRTa: A Synthetic Benchmark for Evaluating Spatial Intelligence in Visual Foundation Models](Arastirmalar/2026-Kargin-SpaRRTa-Synthetic-Benchmark-for.md) — Kargin vd. (2026) · *Int. J. Comput. Vis. 134, 521 (2026)* · hakemli
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [BiSelect: bias-corrected two-stage token pruning for efficient vision-language-action models](Goru-Dil-Eylem-Modelleri/Arastirmalar/2026-Zhu-BiSelect-bias-corrected-two.md) — Zhu vd. (2026) · *Vicinagearth.* · hakemli
 - [A Survey on Large Language Model-Based Game Agents](Buyuk-Dil-Modelleri/Arastirmalar/2026-Hu-Survey-Large-Language-Model.md) — Hu vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 201
 - [Distinct mechanisms underlying in-context learning in transformers](Buyuk-Dil-Modelleri/Baglam-Ici-Ogrenme/Arastirmalar/2026-Gibson-Distinct-mechanisms-underlying-context.md) — Gibson vd. (2026) · *Physical Review X* · hakemli · atıf: 5
 - [ECoT: Explicit Chain-of-Thought Reasoning for Zero-Shot Composed Image Retrieval](Buyuk-Dil-Modelleri/LLM-Akil-Yurutme-Yontemleri/Arastirmalar/2026-Xu-ECoT-Explicit-Chain-Thought.md) — Xu vd. (2026) · *Algorithms* · hakemli
@@ -97,7 +98,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [FLowRA: Flow-Guided Rank Allocation for Parameter-Efficient Fine-Tuning of Deep Neural Networks](Buyuk-Dil-Modelleri/Parametre-Verimli-Ince-Ayar/Arastirmalar/2026-Samarin-FLowRA-Flow-Guided-Rank.md) — Samarin vd. (2026) · *Machine Learning and Knowledge Extraction* · hakemli
 - [Understanding the Fundamental Design Decisions of Retrieval-Augmented Generation Systems](Buyuk-Dil-Modelleri/Erisimle-Zenginlestirilmis-Uretim/Arastirmalar/2026-Zhao-Understanding-the-Fundamental-Design.md) — Zhao vd. (2026) · *ACM Transactions on Software Engineering and Methodology* · hakemli · atıf: 49
 - [Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals](Buyuk-Dil-Modelleri/LLM-Hizalama/Arastirmalar/2026-Pasch-Who-Punishes-LLM-Alignment.md) — Pasch vd. (2026) · *International Journal of Human-Computer Interaction* · hakemli
-- [Calibration and Cross-Dataset Behavior in Malaria Microscopy with Parameter-Efficient Fine-Tuning: A Matched LoRA–PiSSA Evaluation](Buyuk-Dil-Modelleri/Parametre-Verimli-Ince-Ayar/Arastirmalar/2026-Boit-Calibration-and-Cross-Dataset.md) — Boit vd. (2026) · *Diagnostics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

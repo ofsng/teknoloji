@@ -77,9 +77,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **8**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **9**.
 
 - [Efficient quantum convolutional neural networks for image classification: overcoming hardware constraints](Arastirmalar/2026-Roseler-Efficient-quantum-convolutional-neural.md) — Röseler vd. (2026) · *Quantum Machine Intelligence* · hakemli · atıf: 10
+- [Convolutional Neural Network-Based Deep Learning Models for Diagnosis of Oral Squamous Cell Carcinoma and Oral Potentially Malignant Disorders: A Scoping Review](Arastirmalar/2026-Gadhvi-Convolutional-Neural-Network-Based.md) — Gadhvi vd. (2026) · *Diagnostics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [An Improved Systolic Array for Efficient Depthwise Separable Convolution](Derinlik-Ayrilabilir-Evrisimler/Arastirmalar/2026-Jo-Improved-Systolic-Array-for.md) — Jo vd. (2026) · *한국통신학회논문지* · hakemli
+- [Convolutional Neural Network-Based Deep Learning Models for Diagnosis of Oral Squamous Cell Carcinoma and Oral Potentially Malignant Disorders: A Scoping Review](Arastirmalar/2026-Gadhvi-Convolutional-Neural-Network-Based.md) — Gadhvi vd. (2026) · *Diagnostics* · hakemli
 - [Efficient quantum convolutional neural networks for image classification: overcoming hardware constraints](Arastirmalar/2026-Roseler-Efficient-quantum-convolutional-neural.md) — Röseler vd. (2026) · *Quantum Machine Intelligence* · hakemli · atıf: 10
 <!-- AUTO:RECENT:END -->
 

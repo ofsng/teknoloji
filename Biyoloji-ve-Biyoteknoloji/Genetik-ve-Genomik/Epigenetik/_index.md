@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
 
 - [Epigenetic Plasticity Linking Drug Resistance and Immune Evasion in Ovarian Cancer: Mechanisms and Therapeutic Opportunities](Arastirmalar/2026-Kandi-Epigenetic-Plasticity-Linking-Drug.md) — Kandi vd. (2026) · *Cancers* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Epigenetic Plasticity Linking Drug Resistance and Immune Evasion in Ovarian Cancer: Mechanisms and Therapeutic Opportunities](Arastirmalar/2026-Kandi-Epigenetic-Plasticity-Linking-Drug.md) — Kandi vd. (2026) · *Cancers* · hakemli
+- [HiCDOC: chromatin compartment prediction and differential analysis from Hi-C data with replicates](Kromatin-Yapisi/Arastirmalar/2026-Maigne-HiCDOC-chromatin-compartment-prediction.md) — Maigné vd. (2026) · *Peer Community Journal* · hakemli
 - [DNA methylation and Polycomb-mediated repression at plant transposable elements: Antagonism, cooperation and a continuum of epigenetic silencing states](DNA-Metilasyonu/Arastirmalar/2026-Hure-DNA-methylation-and-Polycomb.md) — Hure vd. (2026) · *Current Opinion in Plant Biology* · hakemli
 <!-- AUTO:RECENT:END -->
 

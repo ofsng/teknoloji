@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # Decoherence Cartography with Transportable Matter and Antimatter Qubits as Probes of Beyond the Standard Model Sectors

@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **18**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **19**.
 
 - [Smart Grid-Based Enhancement of Renewable Energy Hosting Capacity and Power Quality in Distribution Feeders](Arastirmalar/2026-Lohar-Smart-Grid-Based-Enhancement.md) — Lohar vd. (2026) · *Iconic Research and Engineering Journals* · hakemli
 <!-- AUTO:RESEARCH:END -->

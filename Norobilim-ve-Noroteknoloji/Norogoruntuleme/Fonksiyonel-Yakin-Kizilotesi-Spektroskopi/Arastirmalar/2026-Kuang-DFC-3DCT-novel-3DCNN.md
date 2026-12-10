@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # DFC-3DCT: a novel 3DCNN-Transformer model guided by dynamic functional connectivity for functional near-infrared spectroscopy isometric grip force classification

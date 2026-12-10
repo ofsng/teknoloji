@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # Comparison of Symmetric and Asymmetric Non-Fullerene Acceptors Based on a Benzotriazole Heterocycle DA′D Core for High-Efficiency Organic Solar Cells

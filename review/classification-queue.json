@@ -1310,81 +1310,6 @@
   "url": "https://doi.org/10.1021/acsmaterialsau.6c00100"
  },
  {
-  "added": "2026-11-09",
-  "arxiv": "2510.24833",
-  "candidates": [
-   [
-    "quantum-gravity",
-    7.1
-   ],
-   [
-    "particle-physics",
-    3.48
-   ],
-   [
-    "holography",
-    2.02
-   ],
-   [
-    "algebra",
-    0.66
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1007/jhep11(2026)056",
-  "keys": [
-   "arxiv:2510.24833",
-   "doi:10.1007/jhep11(2026)056",
-   "title:gravitationaldressingfromthecrossedproducttomoregeneralalgebraicandmathematicalstructure|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "A bstract The crossed product, and consequent transition from von Neumann algebras of type III to II, is recovered from a truncation of more general gravitational dressing constructions, about certain spacetimes. This is done by extending “standard dressing” constructions previously used to give a perturbative definition of “gravitational splittings”, defining approximate localization of information. This result appears to illustrate that this algebraic transition is a small piece of a more general algebraic, or other mathematical, structure associated with quantum gravity. The leading-order structure involves noncommutativity from separated regions, and at the nonperturbative level connects with a possible explanation of holographic behavior for gravity.",
-   "abstract_license": "cc-by",
-   "arxiv": "2510.24833",
-   "authors": [
-    "Steven B. Giddings"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 8,
-   "doi": "10.1007/jhep11(2026)056",
-   "is_retracted": false,
-   "keywords": [
-    "gravitational dressing",
-    "crossed products",
-    "von Neumann algebras",
-    "quantum gravity",
-    "non-commutativity",
-    "holography",
-    "spacetime"
-   ],
-   "language": "en",
-   "oa_created": "2025-10-31",
-   "peer_reviewed": true,
-   "publication": "Journal of High Energy Physics",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4416017772"
-   ],
-   "title": "Gravitational dressing: from the crossed product to more general algebraic and mathematical structure",
-   "topics": [
-    "Noncommutative and Quantum Gravity Theories",
-    "Nuclear and High Energy Physics"
-   ],
-   "updated_date": "2026-11-08",
-   "url": "https://doi.org/10.1007/jhep11(2026)056"
-  },
-  "score": 7.1,
-  "seen": 1,
-  "suggested": "quantum-gravity",
-  "title": "Gravitational dressing: from the crossed product to more general algebraic and mathematical structure",
-  "url": "https://doi.org/10.1007/jhep11(2026)056"
- },
- {
   "added": "2026-11-29",
   "arxiv": "2312.11737",
   "candidates": [
@@ -2744,85 +2669,6 @@
   "suggested": "explainable-ai",
   "title": "Conceptual Framework for AI-Augmented Threat Detection in Institutional Networks Using Layered Data Aggregation and Pattern Recognition",
   "url": "https://doi.org/10.56201/wjimt.v8.no6.2024.pg197.227"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": "2604.27679",
-  "candidates": [
-   [
-    "transmon-qubits",
-    6.86
-   ],
-   [
-    "quantum-computing",
-    3.9
-   ],
-   [
-    "molecular-physics",
-    3.1
-   ],
-   [
-    "cryptography",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/kryk-vyxw",
-  "keys": [
-   "arxiv:2604.27679",
-   "doi:10.1103/kryk-vyxw",
-   "title:parametricallydriveniswapgateusingacapacitivelyshunteddoubletransmoncoupleratthezerofluxsweetspot|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "A double-transmon coupler (DTC) enables a fast, high-fidelity CZ gate between two highly detuned, fixed-frequency transmon qubits. Moreover, a recently proposed capacitively shunted DTC (CSDTC) realizes a small residual ZZ interaction over a wide flux-bias range around zero flux, eliminating the necessity of static flux biasing while maintaining high CZ-gate fidelity. However, CZ gates with the DTC and CSDTC require baseband flux pulses with large amplitudes, which are vulnerable to pulse distortion and decoherence due to large qubit-coupler hybridization. To address these issues, we experimentally demonstrate a parametrically driven iSWAP gate operated at zero flux bias between highly detuned, fixed-frequency transmon qubits coupled through a CSDTC. Using a simple flux-drive waveform without predistortion, we realize an average gate fidelity of 99.92(2)% at a total gate time of 112 ns. The observed high-fidelity performance is consistent with small qubit-coupler hybridization and small effective ZZ interaction during the gate. Our numerical simulations reproduce the experimentally observed iSWAP interaction rate and effective ZZ interaction, demonstrating the applicability of the theoretical model not only to spectral information but also to time-domain dynamics such as gate operations. These results boost further progress in the research of superconducting quantum computers.",
-   "abstract_license": "cc-by",
-   "arxiv": "2604.27679",
-   "authors": [
-    "Shinichi Inoue",
-    "Rui Li",
-    "Kentaro Kubo",
-    "Yinghao Ho",
-    "Yasunobu Nakamura",
-    "Hayato Goto"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 4,
-   "doi": "10.1103/kryk-vyxw",
-   "is_retracted": false,
-   "keywords": [
-    "iSWAP gate",
-    "parametric drive",
-    "transmon qubits",
-    "CZ gate",
-    "superconducting quantum computing",
-    "gate fidelity"
-   ],
-   "language": "en",
-   "oa_created": "2026-05-02",
-   "peer_reviewed": true,
-   "publication": "PRX Quantum",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7159653796"
-   ],
-   "title": "Parametrically Driven iSWAP Gate Using a Capacitively Shunted Double-Transmon Coupler at the Zero-Flux Sweet Spot",
-   "topics": [
-    "Quantum Information and Cryptography",
-    "Atomic and Molecular Physics, and Optics"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.1103/kryk-vyxw"
-  },
-  "score": 6.86,
-  "seen": 1,
-  "suggested": "transmon-qubits",
-  "title": "Parametrically Driven iSWAP Gate Using a Capacitively Shunted Double-Transmon Coupler at the Zero-Flux Sweet Spot",
-  "url": "https://doi.org/10.1103/kryk-vyxw"
  },
  {
   "added": "2026-11-14",
@@ -5263,80 +5109,6 @@
   "url": "https://doi.org/10.1016/j.apenergy.2026.129216"
  },
  {
-  "added": "2026-11-09",
-  "arxiv": "2512.04178",
-  "candidates": [
-   [
-    "gravitational-waves",
-    5.5
-   ],
-   [
-    "astronomy-and-astrophysics",
-    3.7
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.3847/1538-4357/aead96",
-  "keys": [
-   "arxiv:2512.04178",
-   "doi:10.3847/1538-4357/aead96",
-   "title:eightnewultramassiveblackholemassesconfirmbestcorrelationwithgalaxycoresizes|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Abstract We analyze black hole (BH) scaling relations at the high-mass end, focusing in particular on the regime of ultramassive black holes, M BH > 10 10 M ⊙ (UMBHs). Building on the new dynamical BH mass measurements presented in our companion paper for a sample of 16 brightest cluster galaxies (BCGs), including eight newly identified UMBHs based on triaxial Schwarzschild models, we investigate the implications of these measurements for BH scaling relations. This first sample of triaxial BH mass determinations increases the number of known UMBHs by a factor of 2 and dramatically increases the constraints for BH mass scaling relations at the high-mass end. We find that BCGs are outliers in the canonical M BH ∝ σ 4−5 relation, while the size of their depleted cores—the central light-deficient region—offers a tighter correlation with M BH with a scatter of 0.22 dex in this mass regime, confirming and extending earlier findings that core size provides a robust proxy at the high-mass end. Our measurements smoothly join the trend already established in previous studies. This also holds for tight correlations between core size and sphere-of-influence radius and core size and core density, which, along with the correlation between M BH and core size, strongly support the BH binary model for the formation of the centers of the most massive galaxies, as the observed core sizes are inconsistent with gravitational-wave recoil predictions and the galaxies display central tangential orbital anisotropy expected from scouring.",
-   "abstract_license": "cc-by",
-   "arxiv": "2512.04178",
-   "authors": [
-    "Stefano de Nicola",
-    "Jens Thomas",
-    "Roberto P. Saglia",
-    "Matthias Kluge",
-    "Jan M. Snigula",
-    "Ralf Bender"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 12,
-   "doi": "10.3847/1538-4357/aead96",
-   "is_retracted": false,
-   "keywords": [
-    "ultramassive black holes",
-    "black hole scaling relations",
-    "brightest cluster galaxies",
-    "black hole mass",
-    "Schwarzschild dynamics",
-    "core density",
-    "gravitational wave recoil",
-    "orbital anisotropy",
-    "galaxy centers"
-   ],
-   "language": "en",
-   "oa_created": "2025-12-06",
-   "peer_reviewed": true,
-   "publication": "The Astrophysical Journal",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4417086469"
-   ],
-   "title": "Eight New Ultramassive Black Hole Masses Confirm Best Correlation with Galaxy Core Sizes",
-   "topics": [
-    "Galaxies: Formation, Evolution, Phenomena",
-    "Astronomy and Astrophysics"
-   ],
-   "updated_date": "2026-11-08",
-   "url": "https://doi.org/10.3847/1538-4357/aead96"
-  },
-  "score": 5.5,
-  "seen": 1,
-  "suggested": "gravitational-waves",
-  "title": "Eight New Ultramassive Black Hole Masses Confirm Best Correlation with Galaxy Core Sizes",
-  "url": "https://doi.org/10.3847/1538-4357/aead96"
- },
- {
   "added": "2026-11-22",
   "arxiv": "2311.08971",
   "candidates": [
@@ -5408,173 +5180,6 @@
   "suggested": "quantum-gravity",
   "title": "Conservation laws and the non-classicality of gravity",
   "url": "https://doi.org/10.1088/1367-2630/aec472"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": "2601.03185",
-  "candidates": [
-   [
-    "quantum-error-correction",
-    5.46
-   ],
-   [
-    "quantum-compilation",
-    4.8
-   ],
-   [
-    "artificial-intelligence",
-    3.1
-   ],
-   [
-    "quantum-computing",
-    3.0
-   ],
-   [
-    "quantum-algorithms",
-    2.4
-   ],
-   [
-    "numerical-analysis",
-    1.2
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1145/3858421",
-  "keys": [
-   "arxiv:2601.03185",
-   "doi:10.1145/3858421",
-   "title:ftcircuitbenchabenchmarksuiteforfaulttolerantquantumcompilationandarchitecture|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Realizing large-scale quantum advantage is expected to require quantum error correction (QEC), making the compilation and optimization of logical operations a critical area of research. Logical computation imposes distinct constraints and operational paradigms that differ from those of the Noisy Intermediate-Scale Quantum (NISQ) regime, motivating the continued evolution of compilation tools. Given the complexity of this emerging stack, where factors such as gate decomposition precision and computational models must be co-designed, standardized benchmarks and toolkits are valuable for evaluating progress. To support this need, we introduce FTCircuitBench, which serves as: (1) a benchmark suite of impactful quantum algorithms, featuring pre-compiled instances in both Clifford+T and Pauli Based Computation models; (2) a modular end-to-end pipeline allowing users to compile and decompose algorithms for various fault-tolerant architectures, supporting both prebuilt and custom optimization passes; and (3) a toolkit for evaluating the impact of algorithms and optimization across the full compilation stack, providing detailed numerical analysis at each stage. FTCircuitBench is fully open-sourced and maintained on GitHub.",
-   "abstract_license": null,
-   "arxiv": "2601.03185",
-   "authors": [
-    "Adrian Harkness",
-    "Shuwen Kan",
-    "Chenxu Liu",
-    "Meng Wang",
-    "John M. Martyn",
-    "Shifan Xu",
-    "Diana Chamaki",
-    "Ethan Decker",
-    "Ying Mao",
-    "Luis F. Zuluaga",
-    "Tamás Terlaky B",
-    "Ang Li",
-    "Samuel Stein"
-   ],
-   "categories": [
-    "OpenAlex-field:Computer Science"
-   ],
-   "cited_by_count": 13,
-   "doi": "10.1145/3858421",
-   "is_retracted": false,
-   "keywords": [
-    "quantum circuit compilation",
-    "fault-tolerant quantum computing",
-    "quantum error correction",
-    "benchmark suite",
-    "gate decomposition",
-    "logical operations"
-   ],
-   "language": "en",
-   "oa_created": "2026-01-08",
-   "peer_reviewed": true,
-   "publication": "ACM Transactions on Quantum Computing",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7118244570"
-   ],
-   "title": "FTCircuitBench: A Benchmark Suite for Fault-Tolerant Quantum Compilation and Architecture",
-   "topics": [
-    "Quantum Computing Algorithms and Architecture",
-    "Artificial Intelligence"
-   ],
-   "updated_date": "2026-11-08",
-   "url": "https://doi.org/10.1145/3858421"
-  },
-  "score": 5.46,
-  "seen": 1,
-  "suggested": "quantum-error-correction",
-  "title": "FTCircuitBench: A Benchmark Suite for Fault-Tolerant Quantum Compilation and Architecture",
-  "url": "https://doi.org/10.1145/3858421"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": "2511.16739",
-  "candidates": [
-   [
-    "tensor-networks",
-    5.5
-   ],
-   [
-    "molecular-physics",
-    3.1
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/xrfl-drcm",
-  "keys": [
-   "arxiv:2511.16739",
-   "doi:10.1103/xrfl-drcm",
-   "title:conservedquantitiesenablethequantummpembaeffectinweaklyopensystems|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Observation of the quantum Mpemba effect has spurred much interest in its enabling conditions and its relation to the classical counterpart. Here, we consider weakly open many-body quantum systems initialized in different thermal states and examine when the initially farther state relaxes to the (non-equilibrium) steady state faster. We claim that the number of conserved quantities in the unitary part plays a crucial role: the Mpemba effect is possible only when the Hamiltonian commutes with other extensive operators or is integrable. The reason lies in the dynamical evolution happening in spaces of different dimensions. When energy is the only approximately conserved quantity, dissipation pushes the dynamics within a single-parameter manifold of different thermal states. In contrast, for Hamiltonians with several conserved quantities, the dynamics drift in the multi-dimensional space of generalized Gibbs ensembles, whose distance to the steady state is less trivial. We provide numerical results for large system sizes using tensor networks and free-fermion techniques, thereby supporting our claim.",
-   "abstract_license": null,
-   "arxiv": "2511.16739",
-   "authors": [
-    "Iris Ulčakar",
-    "Rustem Sharipov",
-    "Gianluca Lagnese",
-    "Zala Lenarčič"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 11,
-   "doi": "10.1103/xrfl-drcm",
-   "is_retracted": false,
-   "keywords": [
-    "quantum Mpemba effect",
-    "first integrals",
-    "quantum many-body systems",
-    "integrability",
-    "generalized Gibbs ensemble",
-    "steady state relaxation",
-    "energy dissipation",
-    "thermalization",
-    "tensor networks",
-    "free fermion systems"
-   ],
-   "language": "en",
-   "oa_created": "2025-11-25",
-   "peer_reviewed": true,
-   "publication": "Physical Review Letters",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4416592714"
-   ],
-   "title": "Conserved quantities enable the quantum Mpemba effect in weakly open systems",
-   "topics": [
-    "Quantum many-body systems",
-    "Atomic and Molecular Physics, and Optics"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.1103/xrfl-drcm"
-  },
-  "score": 5.5,
-  "seen": 1,
-  "suggested": "tensor-networks",
-  "title": "Conserved quantities enable the quantum Mpemba effect in weakly open systems",
-  "url": "https://doi.org/10.1103/xrfl-drcm"
  },
  {
   "added": "2026-11-22",
@@ -5664,91 +5269,6 @@
   "suggested": "sequence-alignment",
   "title": "AlphaInterp: Revealing how AlphaFold 3 processes structure, confidence, and evolutionary information",
   "url": "https://doi.org/10.1371/journal.pcbi.1014981"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": null,
-  "candidates": [
-   [
-    "fuel-cells",
-    6.7
-   ],
-   [
-    "virtual-power-plants",
-    6.6
-   ],
-   [
-    "hydrogen-storage",
-    3.1
-   ],
-   [
-    "renewable-energy",
-    3.1
-   ],
-   [
-    "photovoltaics",
-    2.84
-   ],
-   [
-    "linear-programming",
-    1.8
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1016/j.renene.2026.126634",
-  "keys": [
-   "doi:10.1016/j.renene.2026.126634",
-   "title:multistagestochasticbiddingofhydrogenenabledvirtualpowerplantswithofftakercommitments|2026"
-  ],
-  "reason": "backlog'dan: güven düştü (taksonomi değişmiş olabilir)",
-  "record": {
-   "abstract": "Hydrogen refuelling stations equipped with on-site renewable generation, electrolysers, hydrogen storage and optional reconversion can operate as hydrogen-enabled virtual power plants, arbitraging across electricity markets while meeting contracted hydrogen demand. This paper proposes a multistage stochastic mixed-integer linear program to co-optimise hydrogen procurement with day-ahead bidding and sequential recourse in reserve, intraday and imbalance markets. The model represents electrolyser and fuel cell on, standby, and off states, warm and cold starts, and degradation, while battery ageing is captured through cycle-dependent costs. A case study with real-world data compares four portfolios built around a photovoltaic-driven station: fuel cell with reserve, no reserve, battery replacing the fuel cell, and optional hydrogen sales. Results show that reserve remuneration is the main profitability driver and materially reshapes operating states. The fuel cell rarely generates electricity and is used mainly to support reserve provision, whereas the electrolyser concentrates production to limit starts and degradation. Replacing the fuel cell with a battery provides the strongest profit uplift, while hydrogen sales deliver a smaller, episodic benefit.",
-   "abstract_license": "cc-by-nc",
-   "arxiv": null,
-   "authors": [
-    "Andrea Ademollo",
-    "Albert Solà Vilalta",
-    "Carlo Carcasci",
-    "F.‐Javier Heredia"
-   ],
-   "categories": [
-    "OpenAlex-field:Energy"
-   ],
-   "cited_by_count": 0,
-   "doi": "10.1016/j.renene.2026.126634",
-   "is_retracted": false,
-   "keywords": [
-    "hydrogen refueling stations",
-    "multistage stochastic programming",
-    "mixed-integer linear programming",
-    "reserve markets",
-    "day-ahead bidding",
-    "fuel cell operation",
-    "battery degradation"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-03",
-   "peer_reviewed": true,
-   "publication": "Renewable Energy",
-   "publication_type": "article",
-   "published_date": "2026-11-02",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7225096651"
-   ],
-   "title": "Multistage stochastic bidding of hydrogen-enabled virtual power plants with off-taker commitments",
-   "topics": [
-    "Hybrid Renewable Energy Systems",
-    "Energy Engineering and Power Technology"
-   ],
-   "updated_date": "2026-11-08",
-   "url": "https://doi.org/10.1016/j.renene.2026.126634"
-  },
-  "score": 6.7,
-  "seen": 1,
-  "suggested": "fuel-cells",
-  "title": "Multistage stochastic bidding of hydrogen-enabled virtual power plants with off-taker commitments",
-  "url": "https://doi.org/10.1016/j.renene.2026.126634"
  },
  {
   "added": "2026-12-01",
@@ -6755,83 +6275,6 @@
   "url": "https://doi.org/10.1016/j.celrep.2026.118397"
  },
  {
-  "added": "2026-11-09",
-  "arxiv": "2607.08816",
-  "candidates": [
-   [
-    "foundations-of-quantum-mechanics",
-    5.1
-   ],
-   [
-    "molecular-physics",
-    3.1
-   ],
-   [
-    "cryptography",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/nn51-zg5k",
-  "keys": [
-   "arxiv:2607.08816",
-   "doi:10.1103/nn51-zg5k",
-   "title:highenergyphotonpolarimetryatleptoncollidersquantuminformationfromconvertedphotons|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We study high-energy photons produced at a lepton collider that convert into an e + e − pair in the detector, as a tool for measuring quantum information observables. We consider single- and double-conversion processes in e + e − → γ γ and e + e − → e + e − γ. Single conversions enable an extraction of the spin-analyzing power, while double conversions probe polarization correlations. Focusing on the Belle-II detector, we show that, depending on the reconstruction resolution of the opening angle of the conversion e + e − pair, quantum correlations of the diphoton system can be probed. In particular, measurements of violations of the Bell inequality, quantum discord, concurrence, nonstabilizerness, and steerability with spatially separated GeV-scale photons can be made at high significance.",
-   "abstract_license": "cc-by",
-   "arxiv": "2607.08816",
-   "authors": [
-    "Carlos Henrique de Lima",
-    "Navin McGinnis",
-    "David McKeen"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 7,
-   "doi": "10.1103/nn51-zg5k",
-   "is_retracted": false,
-   "keywords": [
-    "lepton colliders",
-    "photon pair generation",
-    "double conversion",
-    "polarization correlation",
-    "Bell inequality violation",
-    "quantum discord",
-    "concurrence",
-    "nonstabilizerness",
-    "steerability",
-    "Belle II",
-    "quantum information"
-   ],
-   "language": "en",
-   "oa_created": "2026-07-14",
-   "peer_reviewed": true,
-   "publication": "Physical review. D/Physical review. D.",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7168173842"
-   ],
-   "title": "High energy photon polarimetry at lepton colliders: Quantum information from converted photons",
-   "topics": [
-    "Quantum Information and Cryptography",
-    "Atomic and Molecular Physics, and Optics"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.1103/nn51-zg5k"
-  },
-  "score": 5.1,
-  "seen": 2,
-  "suggested": "foundations-of-quantum-mechanics",
-  "title": "High energy photon polarimetry at lepton colliders: Quantum information from converted photons",
-  "url": "https://doi.org/10.1103/nn51-zg5k"
- },
- {
   "added": "2026-11-16",
   "arxiv": "2605.26056",
   "candidates": [
@@ -7132,6 +6575,68 @@
   "url": "https://doi.org/10.1103/658l-x6gx"
  },
  {
+  "added": "2026-12-10",
+  "arxiv": "2612.12288",
+  "candidates": [
+   [
+    "gene-regulatory-networks",
+    7.35
+   ],
+   [
+    "differential-geometry",
+    3.6
+   ],
+   [
+    "statistical-mechanics",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.12288",
+   "title:adifferentialgeometryofgeneregulatorynetworks|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Two emerging narratives seek to understand the dynamics of gene regulation. One of these avoids the complexity of regulatory networks by taking a phenomenological view, painting the cellular decisions as obeying gradient descent along an abstract landscape. The second instead embraces molecular realism and applies statistical mechanics to understand key motifs in regulatory networks. However, while the former landscape models can provide a simple representation for higher dimensional networks, the approach cannot reproduce trajectories from networks which are not gradient flows (i.e., show any non-conservative character, as expected of most regulation). Here, we bridge the gap between these two approaches by both studying how a landscape might be constructed from a regulatory network and quantifying the extent to which such landscapes may recapitulate molecularly explicit dynamics. The crucial feature which permits this bridge is a metric yielding the measurement of distances in gene expression space; this metric qualitatively and quantitatively changes the dynamics of differentiation and has been neglected thus far. We derive exact metric-landscape decompositions for key biological networks, and show how their myriad functionalities, timing, and noise structures are tuned by the nontrivial metrics these networks manifest. Together, these results argue that dominant metaphors for cellular behaviors should be enlarged beyond flows down landscapes, give concrete mathematical tools to do so, and attest to how biology may use these distinct features to steer regulatory dynamics.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.12288",
+   "authors": [
+    "Joseph A. Landsittel",
+    "Gabriel L. Salmon",
+    "Rob Phillips",
+    "Madhav Mani"
+   ],
+   "categories": [
+    "arXiv:physics.bio-ph",
+    "arXiv:q-bio.MN"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-08",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.12288"
+   ],
+   "title": "A differential geometry of gene regulatory networks",
+   "topics": [],
+   "updated_date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.12288"
+  },
+  "score": 7.35,
+  "seen": 1,
+  "suggested": "gene-regulatory-networks",
+  "title": "A differential geometry of gene regulatory networks",
+  "url": "https://arxiv.org/abs/2612.12288"
+ },
+ {
   "added": "2026-12-07",
   "arxiv": "2407.08814",
   "candidates": [
@@ -7205,81 +6710,6 @@
   "suggested": "maximum-likelihood-estimation",
   "title": "Entity Ranking with Covariates and Sparse Intrinsic Scores",
   "url": "https://doi.org/10.1080/01621459.2026.2735065"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": "2606.21439",
-  "candidates": [
-   [
-    "gravitational-waves",
-    4.7
-   ],
-   [
-    "astronomy-and-astrophysics",
-    3.7
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/r6ys-4mhk",
-  "keys": [
-   "arxiv:2606.21439",
-   "doi:10.1103/r6ys-4mhk",
-   "title:relativisticeffectsinextrememassratioinspiralswithinscalarcloudseccentricandinclinedorbits|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We study extreme-mass-ratio inspirals (EMRIs) evolving in a scalar cloud environment that may form through superradiant instabilities, using a fully relativistic perturbative framework that allows for eccentric and inclined orbits. EMRIs, consisting of a stellar-mass compact object inspiraling into a supermassive black hole, are key sources for space-based gravitational-wave detectors such as LISA. Previous relativistic studies of EMRIs in scalar clouds have been restricted to circular, equatorial motion. Here, instead, we focus on a Schwarzschild black hole background to incorporate eccentricity and orbital inclination. By computing the scalar energy and angular momentum scattered off to spatial infinity and absorbed at the event horizon, we show that orbital eccentricity can induce a dense spectrum of resonances near the last stable orbit, associated with strong relativistic apsidal precession. We further find that orbital inclination can significantly modify the orbital energy and angular momentum losses. In particular, we identify a critical inclination angle below which, at sufficiently small orbital radii, there is a net transfer of energy from the scalar cloud to the orbit. Moreover, for sufficiently large eccentricities, resonances associated with relativistic apsidal precession persist across the full range of inclinations, although their structure changes significantly between prograde and retrograde orbits. These results provide a foundation for future studies of EMRIs in scalar cloud environments on fully generic orbits around spinning black holes.",
-   "abstract_license": null,
-   "arxiv": "2606.21439",
-   "authors": [
-    "Qi-Xuan Xu",
-    "Richard Brito",
-    "Riccardo Della Monica",
-    "Rodrigo Vicente",
-    "Chen Yuan"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 13,
-   "doi": "10.1103/r6ys-4mhk",
-   "is_retracted": false,
-   "keywords": [
-    "extreme mass ratio inspirals",
-    "scalar clouds",
-    "superradiant instability",
-    "eccentric orbits",
-    "inclined orbits",
-    "Schwarzschild black hole",
-    "apsidal precession",
-    "orbital resonance",
-    "last stable orbit",
-    "prograde and retrograde orbits",
-    "scalar field scattering"
-   ],
-   "language": "en",
-   "oa_created": "2026-06-24",
-   "peer_reviewed": true,
-   "publication": "Physical review. D/Physical review. D.",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7165643042"
-   ],
-   "title": "Relativistic effects in extreme-mass-ratio inspirals within scalar clouds: Eccentric and inclined orbits",
-   "topics": [
-    "Pulsars and Gravitational Waves Research",
-    "Astronomy and Astrophysics"
-   ],
-   "updated_date": "2026-11-07",
-   "url": "https://doi.org/10.1103/r6ys-4mhk"
-  },
-  "score": 4.7,
-  "seen": 2,
-  "suggested": "gravitational-waves",
-  "title": "Relativistic effects in extreme-mass-ratio inspirals within scalar clouds: Eccentric and inclined orbits",
-  "url": "https://doi.org/10.1103/r6ys-4mhk"
  },
  {
   "added": "2026-12-01",
@@ -8124,6 +7554,81 @@
   "suggested": "cdte-solar-cells",
   "title": "Persistent Neutron Irradiation Effects and Partial Recovery in Thin-Film CdS/CdTe Solar Cells",
   "url": "https://arxiv.org/abs/2611.28472"
+ },
+ {
+  "added": "2026-12-10",
+  "arxiv": "2612.12307",
+  "candidates": [
+   [
+    "phased-array-antennas",
+    7.2
+   ],
+   [
+    "convolutional-neural-networks",
+    6.44
+   ],
+   [
+    "artificial-intelligence",
+    6.3
+   ],
+   [
+    "machine-learning",
+    5.02
+   ],
+   [
+    "antennas",
+    1.35
+   ],
+   [
+    "electromagnetics",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.12307",
+   "title:rapidazeroshotradiationpatternsurrogatemodelusingartificialintelligenceforphasedarrayantennadesign|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Accurate phased-array antenna design depends on full-wave electromagnetic simulations, whose computational cost increases dramatically with antenna array size. Machine Learning (ML) is an established method for replacing expensive and time-consuming numerical simulations in design automation. Most existing ML approaches used as surrogate models for antenna radiation modeling support only a fixed array size. This requires retraining on thousands of expensive simulations if the array size changes. Moreover, they neglect the spurious radiation terms (mutual coupling of antenna elements, unwanted surface waves), leading to inaccurate radiation pattern prediction. In this paper, we present RaPID, an open-source physics-informed surrogate model that performs zero-shot prediction of radiation patterns for arbitrarily large two-dimensional antenna arrays, trained only on inexpensive small-array data. The proposed method is zero-shot because it predicts the radiation pattern of array sizes that are unseen during training. RaPID employs a physics-based approach that composes the radiation pattern from small sub-arrays' radiation. Moreover, a Convolutional Neural Network (CNN)-based method learns the mutual-coupling across antennas that the physics-based approach misses. The physics-based composition method extrapolates to larger arrays with no additional simulations or retraining, leaving the CNN model to focus on fine-tuning the variations due to mutual coupling. Our results show that RaPID's zero-shot approach enables it to determine the radiation patterns of a 28x28 planar antenna array, despite being trained only on small 6x6 array data, while being 1.2x - 3.8x more accurate than state-of-the-art methods. Moreover, for several planar antenna sizes, RaPID achieves a 1.2x - 55.3x reduction in the time needed to procure training data compared to the conventional ML-based approaches.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.12307",
+   "authors": [
+    "Mohammed Ayman Habib",
+    "Yi-Ching Liao",
+    "Natalie Hicks",
+    "Shruti Chakraborty",
+    "Hossein Naghavi",
+    "Morteza Fayazi"
+   ],
+   "categories": [
+    "arXiv:cs.LG"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-08",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.12307"
+   ],
+   "title": "RaPID: A Zero-Shot Radiation Pattern Surrogate Model Using Artificial Intelligence for Phased Array Antenna Design",
+   "topics": [],
+   "updated_date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.12307"
+  },
+  "score": 7.2,
+  "seen": 1,
+  "suggested": "phased-array-antennas",
+  "title": "RaPID: A Zero-Shot Radiation Pattern Surrogate Model Using Artificial Intelligence for Phased Array Antenna Design",
+  "url": "https://arxiv.org/abs/2612.12307"
  },
  {
   "added": "2026-11-30",
@@ -9059,78 +8564,6 @@
   "suggested": "genome-wide-association-studies",
   "title": "Gfa2bin enables graph-based GWAS by converting genome graphs to pan-genomic genotypes",
   "url": "https://doi.org/10.1093/genetics/iyag327"
- },
- {
-  "added": "2026-11-09",
-  "arxiv": "2609.31550",
-  "candidates": [
-   [
-    "gravitational-waves",
-    5.1
-   ],
-   [
-    "astronomy-and-astrophysics",
-    3.7
-   ],
-   [
-    "metrology",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/bycd-9qhq",
-  "keys": [
-   "arxiv:2609.31550",
-   "doi:10.1103/bycd-9qhq",
-   "title:impactofgapsonnoiseandsignalparameterinference|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Gravitational-wave data is never analysed without some conditioning: filtering and tapering act multiplicatively on the noise, destroying the stationarity on which the Whittle likelihood --- the backbone of nearly all gravitational-wave inference --- rests. The problem is particularly evident for LISA, where gaps are expected to overlap almost all signals and the noise must be estimated jointly with those astrophysical signals. We provide an analytical and numerical framework to assess the impact of noise mis-modelling when signal and noise parameters are inferred jointly in the presence of gaps. From a Fisher-matrix formalism verified against Bayesian inference, we obtain closed forms for the model uncertainties, their maximum-likelihood estimates and the true scatter in the latter, for various approximations to the likelihood. The Fisher-based linear formalism is extended through the Godambe--White curvature to the non-linear regime that severe mis-modelling produces. We survey gap families from long, well-tapered interruptions to short, high-rate ones, injecting massive black-hole binaries. Except in the case of frequent gaps, we show that the windowed covariance is well approximated by its leading diagonal --- the window convolved with the power spectral density --- for the estimation of both signal and noise parameters. By omitting the convolution, the signal sector remains unbiased but the noise parameters, in particular the optical-metrology noise which is dominant at high frequency, is displaced by over an order of magnitude in power. At the highest glitch rates the diagonal approximation stays accurate yet loses an order of magnitude in precision. To remedy this, we propose an exact time-domain likelihood of the surviving samples which can be efficiently (and accurately solved) via preconditioned conjugate gradient methods.",
-   "abstract_license": null,
-   "arxiv": "2609.31550",
-   "authors": [
-    "Ollie Burke",
-    "Federico Pozzoli",
-    "M. Muratore",
-    "Jonathan R. Gair"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 4,
-   "doi": "10.1103/bycd-9qhq",
-   "is_retracted": false,
-   "keywords": [
-    "Whittle likelihood",
-    "LISA",
-    "Fisher information matrix",
-    "supermassive black hole binaries",
-    "preconditioned conjugate gradient"
-   ],
-   "language": "en",
-   "oa_created": "2026-09-29",
-   "peer_reviewed": true,
-   "publication": "Physical review. D/Physical review. D.",
-   "publication_type": "article",
-   "published_date": "2026-11-06",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7214660205"
-   ],
-   "title": "Impact of gaps on noise and signal parameter inference",
-   "topics": [
-    "Pulsars and Gravitational Waves Research",
-    "Astronomy and Astrophysics"
-   ],
-   "updated_date": "2026-11-08",
-   "url": "https://doi.org/10.1103/bycd-9qhq"
-  },
-  "score": 5.1,
-  "seen": 1,
-  "suggested": "gravitational-waves",
-  "title": "Impact of gaps on noise and signal parameter inference",
-  "url": "https://doi.org/10.1103/bycd-9qhq"
  },
  {
   "added": "2026-12-05",
@@ -11579,5 +11012,410 @@
   "suggested": "scaling-laws",
   "title": "A Scaling Law for Injected Knowledge over Occurrence Frequency, Model Size, and Token Budget",
   "url": "https://arxiv.org/abs/2612.10204"
+ },
+ {
+  "added": "2026-12-10",
+  "arxiv": "2612.12266",
+  "candidates": [
+   [
+    "adaptive-control",
+    6.3
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.12266",
+   "title:adaptivecontrolofaunicycletractortrailerwithunknownhitchlengthinpolarcoordinates|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "In a companion paper, we design control laws that establish exponential stabilization of a unicycle tractor-trailer with known hitch length. Here, we sacrifice the exponential convergence guarantee to handle an unknown hitch length. The controller uses adaptive backstepping with tuning functions in range-normalized polar coordinates. A single parameter estimate compensates for the unknown length in both the trailer heading and relative heading dynamics. An exponential parameterization preserves positivity of the length estimate. For every non-jackknifed initial configuration at nonzero distance from the target, a composite Lyapunov function establishes asymptotic convergence of the normalized parking errors and avoidance of jackknifing. These guarantees require neither known length bounds nor exact identification of the hitch length. The proposed design is validated via simulation.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.12266",
+   "authors": [
+    "Velimir Todorovski",
+    "Yebin Wang",
+    "Miroslav Krstic"
+   ],
+   "categories": [
+    "arXiv:eess.SY",
+    "arXiv:cs.RO",
+    "arXiv:math.OC"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-08",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.12266"
+   ],
+   "title": "Adaptive Control of a Unicycle Tractor-Trailer with Unknown Hitch Length in Polar Coordinates",
+   "topics": [],
+   "updated_date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.12266"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "adaptive-control",
+  "title": "Adaptive Control of a Unicycle Tractor-Trailer with Unknown Hitch Length in Polar Coordinates",
+  "url": "https://arxiv.org/abs/2612.12266"
+ },
+ {
+  "added": "2026-12-10",
+  "arxiv": "2612.12269",
+  "candidates": [
+   [
+    "mobile-robots",
+    6.3
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.12269",
+   "title:particlenavigationsamplingbasedactiveinferenceforrangebasedmobilerobotnavigationonapriormap|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "This work presents a novel navigation framework that integrates active inference with large-scale sampling-based probabilistic inference for range-based robot navigation on a prior map. To the best of our knowledge, this is the first navigation framework to perform planning and control directly over a complex, multimodal posterior distribution of the robot pose represented by a large number of particles, rather than relying on a single pose estimate as in conventional navigation stacks. By accounting for the full pose uncertainty, the proposed framework enables robust navigation by simultaneously pursuing the navigation goal and information gathering actions that reduce pose uncertainty. Experimental results demonstrated the robustness of the proposed framework even in highly ambiguous conditions in real-world experiments, where no initial pose is given.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.12269",
+   "authors": [
+    "Takumi Nakao",
+    "Kenji Koide",
+    "Mizuho Aoki",
+    "Aoki Takanose",
+    "Shuji Oishi",
+    "Masashi Yokozuka",
+    "Hisashi Date"
+   ],
+   "categories": [
+    "arXiv:cs.RO"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-08",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.12269"
+   ],
+   "title": "ParticleNavigation: Sampling-based Active Inference for Range-based Mobile Robot Navigation on a Prior Map",
+   "topics": [],
+   "updated_date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.12269"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "mobile-robots",
+  "title": "ParticleNavigation: Sampling-based Active Inference for Range-based Mobile Robot Navigation on a Prior Map",
+  "url": "https://arxiv.org/abs/2612.12269"
+ },
+ {
+  "added": "2026-12-10",
+  "arxiv": "2612.12284",
+  "candidates": [
+   [
+    "deep-learning",
+    6.3
+   ],
+   [
+    "optimization",
+    1.05
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.12284",
+   "title:thenatureofoptimizationindeeplearning|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Consider a setting that isolates optimization dynamics. The training data faithfully represent the true distribution, each input uniquely determines its target, and the model can fit that mapping. How far are we from zero training loss, and what stands in the way? Late in training, loss can settle near an apparent floor even while gradients remain large, creating the illusion of a local minimum. Strong motion can cancel across updates while weak motion in a hidden descent space continues to accumulate. Once stability limits step length, an optimizer must allocate each step before it knows which directions will sustain descent. We formulate this problem as output-space descent shaping. A shared descent template specifies the desired distribution, and the relative descent floor measures the least fraction realized on any identifiable output direction. Its maximizer yields YHO and recovers exact Muon for isotropic inputs at zero signal scale. On a nonconvex 64-layer chain plateau, one frozen direction lowers actual loss at all 500 subsequent probe states at the original step size. Net displacement leads the loss crossover in long matched continuations. Fast YHO lowers tail training loss at seven matched 1.34B checkpoints and leads Muon in every trailing 500-update window from step 2,216 onward in 4B training from initialization.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.12284",
+   "authors": [
+    "Yiheng Zhang",
+    "Kaiyan Zhao",
+    "Yiming Wang",
+    "Leong Hou U"
+   ],
+   "categories": [
+    "arXiv:cs.LG",
+    "arXiv:cs.AI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-08",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.12284"
+   ],
+   "title": "The Nature of Optimization in Deep Learning",
+   "topics": [],
+   "updated_date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.12284"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "deep-learning",
+  "title": "The Nature of Optimization in Deep Learning",
+  "url": "https://arxiv.org/abs/2612.12284"
+ },
+ {
+  "added": "2026-12-10",
+  "arxiv": "2612.12332",
+  "candidates": [
+   [
+    "object-detection",
+    6.3
+   ],
+   [
+    "uncertainty-estimation-in-deep-learning",
+    3.3
+   ],
+   [
+    "calibration",
+    0.33
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.12332",
+   "title:scenelevelconformalguaranteesforbirdseyeviewobjectdetectionwithperaxisuncertaintyscales|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Autonomous vehicles plan their motion around the bounding boxes predicted for surrounding objects' locations, and underestimated prediction can cause an unsafe maneuver. Thus, quantifying prediction uncertainty and providing statistical bounds on the errors are crucial. Conformal prediction (CP) provides such bounds by enlarging predicted boxes to contain the true boxes with a guaranteed probability. Under object-level calibration, however, this guarantee holds only on average over objects, not within each driving scene. Detections in a scene share weather, traffic, and sensor conditions, so coverage failures concentrate in difficult scenes. This paper shifts the guarantee from the object to the scene: The proposed post-hoc method guarantees that a prescribed fraction of the objects detected in a new scene lie entirely within their expanded bird's-eye-view boxes. To limit excessive conservativeness in conformal prediction region, the per-axis adaptive uncertainty scaling method is proposed, which adapts each object's expansion margins along the longitudinal and lateral directions. The proposed method is validated by applying four different detectors on nuScenes and Waymo datasets and compared to baseline methods including the object-level CP and hierarchical CP. The results show that our method increases percentage of scenes satisfying the required within-scene coverage by 15.6-34.8 percentage points compared to the baselines. Additionally, the per-axis adaptive uncertainty scaling lowers the median area ratio of the expanded boxes by 18.8-44% relative to unscaled calibration.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.12332",
+   "authors": [
+    "Mehak Saleem",
+    "Eunjeong Hyeon"
+   ],
+   "categories": [
+    "arXiv:cs.CV"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-08",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.12332"
+   ],
+   "title": "Scene-Level Conformal Guarantees for Bird's-Eye-View Object Detection with Per-Axis Uncertainty Scales",
+   "topics": [],
+   "updated_date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.12332"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "object-detection",
+  "title": "Scene-Level Conformal Guarantees for Bird's-Eye-View Object Detection with Per-Axis Uncertainty Scales",
+  "url": "https://arxiv.org/abs/2612.12332"
+ },
+ {
+  "added": "2026-12-10",
+  "arxiv": "2612.12317",
+  "candidates": [
+   [
+    "system-identification",
+    4.8
+   ],
+   [
+    "calibration",
+    0.33
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.12317",
+   "title:calibrateduncertaintyforaiagentsonareimplementedqubitsystemidentificationbenchmarkaconformalstudy|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Agents that fit models to simulated quantum experiments give error bars that miss far more often than claimed, and the standard conformal fix restores the average while hiding large gaps between groups. We show this on QLB-mini, a single-qubit system-identification task in the style of Quantum Lab Bench. It is our own re-implementation, not the original benchmark. An agent sees noisy counts and predicts outcome probabilities, each with a 90% interval, at 12 held-out settings. Its own intervals cover 0.569 of the true values in-distribution and 0.163 on a harder card family. Split conformal calibration brings the average to 0.894, but coverage is 1.000 on one card family and 0.756 on another, and only 0.529 and 0.732 under two of our four shifts. Learned local scales and conformalized quantile regression give narrower intervals, then lose coverage under shift. Among the methods we tested, only labelled data from the shifted condition, used for matched recalibration or adaptive conformal inference, brings coverage back near 0.90, and it costs width. Language-model agents fare worse: with a prompt that does not name the hidden effects, their own intervals cover 0.28 to 0.71, and after calibration the intervals are almost as wide as a constant predictor's. Benchmarks for agents should report coverage by subgroup and under shift.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.12317",
+   "authors": [
+    "Vishwaksena V. Dingari",
+    "Nagendar Gouru",
+    "Sai Praveen Chettupalli",
+    "Narahara Chari Dingari"
+   ],
+   "categories": [
+    "arXiv:cs.LG",
+    "arXiv:quant-ph",
+    "arXiv:stat.ML"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-08",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.12317"
+   ],
+   "title": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
+   "topics": [],
+   "updated_date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.12317"
+  },
+  "score": 4.8,
+  "seen": 1,
+  "suggested": "system-identification",
+  "title": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
+  "url": "https://arxiv.org/abs/2612.12317"
+ },
+ {
+  "added": "2026-12-10",
+  "arxiv": "2612.12334",
+  "candidates": [
+   [
+    "vision-language-models",
+    4.66
+   ],
+   [
+    "multimodal-foundation-models",
+    3.9
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.12334",
+   "title:demandawarevisualtokentransmissionformultiuserwirelessedgevlminference|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Wireless-edge vision-language model (VLM) inference enables resource-constrained user devices to access computation-intensive multimodal reasoning at edge servers, but transmitting dense visual tokens from multiple devices over a shared uplink creates a communication bottleneck under latency constraints. Existing visual-token reduction methods mainly optimize token selection for individual requests, but they do not address how limited wireless resources should be allocated according to the heterogeneous visual information demands of multiple concurrent VLM requests. To address this gap, we propose a query-conditioned demand-aware visual-token transmission framework for multi-user wireless-edge VLM inference. Our proposed framework uses a training-free query-conditioned visual demand estimator (Q-VDE) to estimate request-level visual-token demand before transmission, calibrates the estimated demand into target-dependent token requirements, allocates uplink bandwidth using Target-QoS-aware Resource Allocation (TQRA), and applies diversity-preserving relevance-guided token selection (DPRG-TS) within each allocated transmission budget. Experimental results show that Q-VDE captures request-level differences in visual-token demand, DPRG-TS reduces the token budget needed to reach a target accuracy, and TQRA substantially increases target-accuracy satisfaction under limited bandwidth. Compared with the best evaluated baseline, TQRA improves target satisfaction by 13 percentage points at 60~MHz and reduces the bandwidth required for 85\\% target-accuracy satisfaction by approximately 46\\%.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.12334",
+   "authors": [
+    "Na Yan",
+    "Yansha Deng",
+    "Robert Schober"
+   ],
+   "categories": [
+    "arXiv:cs.AI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-08",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.12334"
+   ],
+   "title": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
+   "topics": [],
+   "updated_date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.12334"
+  },
+  "score": 4.66,
+  "seen": 1,
+  "suggested": "vision-language-models",
+  "title": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
+  "url": "https://arxiv.org/abs/2612.12334"
+ },
+ {
+  "added": "2026-12-10",
+  "arxiv": "2612.12274",
+  "candidates": [
+   [
+    "large-language-models",
+    4.56
+   ],
+   [
+    "smart-environments",
+    4.32
+   ],
+   [
+    "internet-of-things",
+    3.7
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.12274",
+   "title:layeredroleauthorizationforllmenabledsmarthomeassistantsexecutiontimeenforcementagainstpromptinjection|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing unauthorized or unintended operations. This paper presents a layered authorization architecture that separates natural-language interpretation from device execution. Identity and household-role information remain under application control, and an external policy gate checks each proposed action against the authenticated user's permissions immediately before dispatch. We evaluate four local instruction-tuned models, Llama 3.2 3B, Mistral 7B Instruct v0.3, Qwen2 7B Instruct, and Qwen3 4B Instruct 2507, in 11,520 simulated trials covering direct and indirect prompt injection, privilege escalation, and benign household tasks. Role metadata supplied to the LLM without external enforcement still allowed 93 of 120 forbidden role-action probes to execute. By contrast, configurations with execution-time authorization recorded zero targeted attack successes in 1,200 adversarial trials each. Benign-task completion nevertheless differed between these configurations: 73.5% (353/480) for the configuration with pre-inference controls and context rewriting, compared with 96.7% (464/480) for authentication and final authorization operating on raw context. These results show that execution-time authorization enforced the evaluated role-based permissions, but did not by itself guarantee task integrity or functional correctness.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.12274",
+   "authors": [
+    "Shazid Bin Zaman",
+    "Sohan Gyawali",
+    "Ciprian Popoviciu",
+    "Yili Jiang",
+    "Jiaqi Huang",
+    "Robin Chataut"
+   ],
+   "categories": [
+    "arXiv:cs.CR"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-08",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.12274"
+   ],
+   "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
+   "topics": [],
+   "updated_date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.12274"
+  },
+  "score": 4.56,
+  "seen": 1,
+  "suggested": "large-language-models",
+  "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
+  "url": "https://arxiv.org/abs/2612.12274"
  }
 ]

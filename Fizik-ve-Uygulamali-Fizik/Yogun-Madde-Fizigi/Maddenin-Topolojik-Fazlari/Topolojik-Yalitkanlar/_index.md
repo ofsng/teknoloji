@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
 Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
 
-- [Dissipation driven boundary localization in higher order topological insulators](Arastirmalar/2026-Ren-Dissipation-driven-boundary-localization.md) — Ren vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Dissipation driven boundary localization in higher order topological insulators](Arastirmalar/2026-Ren-Dissipation-driven-boundary-localization.md) — Ren vd. (2026) · *Physical review. B./Physical review. B* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [Dissipation driven boundary localization in higher order topological insulators](Arastirmalar/2026-Ren-Dissipation-driven-boundary-localization.md) — Ren vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Dissipation driven boundary localization in higher order topological insulators](Arastirmalar/2026-Ren-Dissipation-driven-boundary-localization.md) — Ren vd. (2026) · *Physical review. B./Physical review. B* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

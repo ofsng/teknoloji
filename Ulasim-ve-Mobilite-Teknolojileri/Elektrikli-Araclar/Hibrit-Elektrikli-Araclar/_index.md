@@ -75,10 +75,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **5**, alt teknolojiler dahil: **5**.
 
 - [Intelligent Energy Management of Renewable Energy–Integrated Hybrid Electric Vehicles](Arastirmalar/2026-Lakshminarayana-Intelligent-Energy-Management-Re.md) — Lakshminarayana (2026) · *International journal of research and scientific innovation* · hakemli
+- [A Review of Intelligent Hybrid Vehicle Control Unit and a Proposed ESP32-Based ECU Framework for an Educational Hybrid Electric Vehicle Trainer](Arastirmalar/2026-Mandhare-Review-Intelligent-Hybrid-Vehicle.md) — Mandhare vd. (2026) · *International Journal for Research in Applied Science and Engineering Technology* · hakemli
+- [Comparative performance evaluation of P2 and P3 hybrid electric vehicle architectures under WLTC driving conditions](Arastirmalar/2026-Radkar-Comparative-performance-evaluation-and.md) — Radkar vd. (2026) · *Next Energy* · hakemli
 - [A Dual-Evaluation Collaborative Decision Deep Reinforcement Learning Strategy for Multi-Constraint Energy Management of Hybrid Electric Vehicles](Arastirmalar/2026-Zeng-Dual-Evaluation-Collaborative-Decision.md) — Zeng vd. (2026) · *Energies* · hakemli
+- [A Driving-Mode-Aware ANP-REDQ-SAC Energy Management Strategy for Hybrid Electric Vehicles](Arastirmalar/2026-Zhu-Driving-Mode-Aware-ANP.md) — Zhu vd. (2026) · *Applied Sciences* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +91,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Driving-Mode-Aware ANP-REDQ-SAC Energy Management Strategy for Hybrid Electric Vehicles](Arastirmalar/2026-Zhu-Driving-Mode-Aware-ANP.md) — Zhu vd. (2026) · *Applied Sciences* · hakemli
+- [A Review of Intelligent Hybrid Vehicle Control Unit and a Proposed ESP32-Based ECU Framework for an Educational Hybrid Electric Vehicle Trainer](Arastirmalar/2026-Mandhare-Review-Intelligent-Hybrid-Vehicle.md) — Mandhare vd. (2026) · *International Journal for Research in Applied Science and Engineering Technology* · hakemli
+- [Comparative performance evaluation of P2 and P3 hybrid electric vehicle architectures under WLTC driving conditions](Arastirmalar/2026-Radkar-Comparative-performance-evaluation-and.md) — Radkar vd. (2026) · *Next Energy* · hakemli
 - [A Dual-Evaluation Collaborative Decision Deep Reinforcement Learning Strategy for Multi-Constraint Energy Management of Hybrid Electric Vehicles](Arastirmalar/2026-Zeng-Dual-Evaluation-Collaborative-Decision.md) — Zeng vd. (2026) · *Energies* · hakemli
 - [Intelligent Energy Management of Renewable Energy–Integrated Hybrid Electric Vehicles](Arastirmalar/2026-Lakshminarayana-Intelligent-Energy-Management-Re.md) — Lakshminarayana (2026) · *International journal of research and scientific innovation* · hakemli
 <!-- AUTO:RECENT:END -->

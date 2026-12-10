@@ -77,7 +77,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
+
+- [Benchmarking Information Retrieval Models on Complex Retrieval Tasks](Arastirmalar/2026-Killingback-Benchmarking-Information-Retrieval-M.md) — Killingback vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 17
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Benchmarking Information Retrieval Models on Complex Retrieval Tasks](Arastirmalar/2026-Killingback-Benchmarking-Information-Retrieval-M.md) — Killingback vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 17
 - [Document Reordering for Efficient Dynamic Pruning in Traditional and Learned Sparse Retrieval](Sinirsel-Bilgi-Erisimi/Ogrenilmis-Seyrek-Erisim/Arastirmalar/2026-Yafay-Document-Reordering-for-Efficient.md) — Yafay vd. (2026) · *IEEE Access* · hakemli
 <!-- AUTO:RECENT:END -->
 

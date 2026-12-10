@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **44**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **48**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,14 +103,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Comparative Study of Lattice Boltzmann Methods for Elastodynamics](Bilimsel-Hesaplama/Hesaplamali-Akiskanlar-Dinamigi/Kafes-Boltzmann-Yontemleri/Arastirmalar/2026-Kaiser-Comparative-Study-Lattice-Boltzmann.md) — Kaiser vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Computational analysis of a fractional typhoid fever model via physics-informed neural networks](Bilimsel-Hesaplama/Bilimsel-Makine-Ogrenmesi/Fizik-Bilgili-Sinir-Aglari/Arastirmalar/2026-Ahmed-Computational-analysis-fractional-typhoid.md) — Ahmed vd. (2026) · *Scientific Reports* · hakemli
+- [The Survival-Power Gamma Distribution: Properties, Maximum Likelihood Estimation and Identifiability](Istatistik/Istatistiksel-Cikarim/Frekansci-Cikarim/En-Cok-Olabilirlik-Kestirimi/Arastirmalar/2026-Ajewole-The-Survival-Power-Gamma.md) — Ajewole vd. (2026) · *African Journal of Mathematics and Statistics Studies* · hakemli
 - [APPLICATIONS OF MEASURES OF CENTRAL TENDENCY IN GRAPH THEORY](Ayrik-Matematik/Cizge-Teorisi/Arastirmalar/2026-Kaur-APPLICATIONS-MEASURES-CENTRAL-TENDENCY.md) — Kaur vd. (2026) · *International Journal of Computer Science and Artificial Intelligence* · hakemli
 - [Applications of Caputo-Fabrizio Fractional Differential Equations to Dynamical Systems](Dinamik-Sistemler/Arastirmalar/2026-Applications-Caputo-Fabrizio-Fractional.md) — ? (2026) · *Advanced mathematical models & applications.* · hakemli
 - [A Semiparametric Nonlinear Mixed Effects Model with Penalized Splines Using Automatic Differentiation](Istatistik/Regresyon-Analizi/Karma-Etkiler-Modelleri/Arastirmalar/2026-D-Alessandro-Semiparametric-Nonlinear-Mixed-Effe.md) — D'Alessandro vd. (2026) · *Journal of Computational and Graphical Statistics* · hakemli
 - [Uncertainty quantification of engineering structures by polynomial chaos expansion and multivariate active learning](Sayisal-Analiz/Belirsizlik-Nicelemesi/Polinom-Kaos-Acilimi/Arastirmalar/2026-Lu-Uncertainty-quantification-engineering-struct.md) — Lu vd. (2026) · *Computers & Structures* · hakemli
 - [A causal inference framework for spatial confounding](Istatistik/Nedensel-Cikarim/Arastirmalar/2026-Gilbert-causal-inference-framework-for.md) — Gilbert vd. (2026) · *Journal of the Royal Statistical Society Series A (Statistics in Society)* · hakemli · atıf: 67
-- [Random matrix theory signatures in free field theory](Olasilik-Teorisi/Rastgele-Matris-Teorisi/Arastirmalar/2026-Ageev-Random-matrix-theory-signatures.md) — Ageev vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 5
-- [Are the Machine Learning-Based Multiple Imputation Methods Superior to the Parametric Imputation Methods for Confirmatory Factor Analysis With Missing Data?](Istatistik/Cok-Degiskenli-Istatistik/Faktor-Analizi/Arastirmalar/2026-Yanarates-Are-the-Machine-Learning.md) — Yanarateş (2026) · *Applied Psychological Measurement* · hakemli
-- [Asymptotic error distribution of accelerated exponential Euler method for parabolic SPDEs](Analiz/Arastirmalar/2026-Hong-Asymptotic-error-distribution-accelerated.md) — Hong vd. (2026) · *The Annals of Applied Probability* · hakemli · atıf: 9
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Design Optimization and Prediction of a New Compliant Mechanism for Vibration-Assisted Drilling by a Hybrid Approach of RSM-GA and ANN-MFO](Mekanizmalar-ve-Kinematik/Esnek-Mekanizmalar/Arastirmalar/2026-Nguyen-Design-Optimization-and-Prediction.md) — Nguyen vd. (2026) · *Machines* · hakemli
 - [Rank reduction autoencoders for mechanical design: Learning structured latent manifolds for topology optimization](Topoloji-Optimizasyonu/Arastirmalar/2026-Ben-Yelun-Rank-reduction-autoencoders-for.md) — Ben-Yelun vd. (2026) · *Computers & Structures* · hakemli · atıf: 3
 <!-- AUTO:RECENT:END -->
 

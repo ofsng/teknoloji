@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
 
 - [Cold Sintering for Pathosystem-Adapted Biological Delivery in Crop Protection: A Perspective](Arastirmalar/2026-Alikarami-Cold-Sintering-for-Pathosystem.md) — Alikarami vd. (2026) · *Agricultural Environment and Sustainability* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [INTEGRATED PEST MANAGEMENT TRAINING AND CROP PROTECTION PRACTICES AMONG AGRICULTURAL TEACHER TRAINEES IN NORTH-WEST NIGERIA](Entegre-Zararli-Yonetimi/Arastirmalar/2026-Babalola-INTEGRATED-PEST-MANAGEMENT-TRAINING.md) — Babalola (2026) · *Nigerian Journal of Agriculture and Agricultural Technology* · hakemli
 - [Cold Sintering for Pathosystem-Adapted Biological Delivery in Crop Protection: A Perspective](Arastirmalar/2026-Alikarami-Cold-Sintering-for-Pathosystem.md) — Alikarami vd. (2026) · *Agricultural Environment and Sustainability* · hakemli
 - [Development of integrated pest management technology for sesame (Sesamum indicum) and its evaluation in farmer participatory mode](Entegre-Zararli-Yonetimi/Arastirmalar/2026-Ahuja-Development-integrated-pest-management.md) — Ahuja vd. (2026) · *The Indian Journal of Agricultural Sciences* · hakemli · atıf: 7
 - [Host range evaluation of Verticillium nonalfalfae isolate Vert56 used for biological control of Ailanthus altissima : grapevine cultivars exhibit resistance](Biyolojik-Mucadele/Arastirmalar/2026-Dauth-Host-range-evaluation-Verticillium.md) — Dauth vd. (2026) · *Biocontrol Science and Technology* · hakemli

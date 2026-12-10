@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A tri-layer dual-mass MEMS gyroscope with fully movable mechanical differential architecture for enhanced environmental robustness](MEMS-Jiroskoplar/Arastirmalar/2026-Ge-tri-layer-dual-mass.md) — Ge vd. (2026) · *Microsystems & Nanoengineering* · hakemli
 - [Modeling zero-bias drift in a fiber-optic gyroscope using Dynamic Mode Decomposition (DMD)](Fiber-Optik-Jiroskoplar/Arastirmalar/2026-Fomichev-Modeling-zero-bias-drift.md) — Fomichev vd. (2026) · *Journal of Radio Electronics* · hakemli
 <!-- AUTO:RECENT:END -->
 

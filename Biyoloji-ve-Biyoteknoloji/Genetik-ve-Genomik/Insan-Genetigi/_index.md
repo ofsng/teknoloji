@@ -77,7 +77,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
+
+- [Functional validation of human genetic variants linked to ageing-related phenotypes using mouse models](Arastirmalar/2026-Afolayan-Functional-validation-human-genetic.md) — Afolayan vd. (2026) · *Essays in Biochemistry* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Functional validation of human genetic variants linked to ageing-related phenotypes using mouse models](Arastirmalar/2026-Afolayan-Functional-validation-human-genetic.md) — Afolayan vd. (2026) · *Essays in Biochemistry* · hakemli
 - [Genome-wide association study of chronic kidney disease in stroke survivors with type 2 diabetes](Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Wu-Genome-wide-association-study.md) — Wu vd. (2026) · *Renal Failure* · hakemli
 - [Candidate gene discovery for rust resistance through multi-locus genome-wide association study in groundnut](Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Bhadragiri-Candidate-gene-discovery-for.md) — Bhadragiri vd. (2026) · *Theoretical and Applied Genetics* · hakemli
 - [Deep phenotyping in medical genetics and genomics: a comprehensive overview](Tibbi-Genetik/Arastirmalar/2026-Li-Deep-phenotyping-medical-genetics.md) — Li vd. (2026) · *Orphanet Journal of Rare Diseases* · hakemli

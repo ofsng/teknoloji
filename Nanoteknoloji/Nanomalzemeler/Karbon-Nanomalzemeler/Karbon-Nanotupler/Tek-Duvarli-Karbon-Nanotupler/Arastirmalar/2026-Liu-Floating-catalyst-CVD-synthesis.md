@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes

@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: not_found
+retraction_checked: 2026-12-10
 ---
 
 # ARTIFICIAL INTELLIGENCE AND EDGE COMPUTING IN INDUSTRIAL INTERNET OF THINGS: ARCHITECTURES, APPLICATIONS, AND IMPLEMENTATION CHALLENGES

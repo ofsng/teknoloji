@@ -75,10 +75,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
 - [Surface-enhanced Raman spectroscopy on the membranes for antimicrobial resistance testing](Arastirmalar/2026-Mushenkov-Surface-enhanced-Raman-spectroscopy.md) — Mushenkov vd. (2026) · *Frontiers in Microbiology* · hakemli · atıf: 1
 - [Field-Deployable and Ultrasensitive Surface-Enhanced Raman Spectroscopy for Waterborne Arsenic Monitoring Based on Headspace Formation of Arsenic–Silver Nanocomposites](Arastirmalar/2026-Chen-Field-Deployable-and-Ultrasensitive.md) — Chen vd. (2026) · *ACS Sensors* · hakemli
+- [Multi-class classification of testosterone concentrations in ultra-diluted solutions by surface-enhanced Raman spectroscopy and machine learning techniques](Arastirmalar/2026-Laurini-Multi-class-classification-testosterone.md) — Laurini vd. (2026) · *Micro and Nano Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Multi-class classification of testosterone concentrations in ultra-diluted solutions by surface-enhanced Raman spectroscopy and machine learning techniques](Arastirmalar/2026-Laurini-Multi-class-classification-testosterone.md) — Laurini vd. (2026) · *Micro and Nano Engineering* · hakemli
 - [Surface-enhanced Raman spectroscopy on the membranes for antimicrobial resistance testing](Arastirmalar/2026-Mushenkov-Surface-enhanced-Raman-spectroscopy.md) — Mushenkov vd. (2026) · *Frontiers in Microbiology* · hakemli · atıf: 1
 - [Field-Deployable and Ultrasensitive Surface-Enhanced Raman Spectroscopy for Waterborne Arsenic Monitoring Based on Headspace Formation of Arsenic–Silver Nanocomposites](Arastirmalar/2026-Chen-Field-Deployable-and-Ultrasensitive.md) — Chen vd. (2026) · *ACS Sensors* · hakemli
 <!-- AUTO:RECENT:END -->

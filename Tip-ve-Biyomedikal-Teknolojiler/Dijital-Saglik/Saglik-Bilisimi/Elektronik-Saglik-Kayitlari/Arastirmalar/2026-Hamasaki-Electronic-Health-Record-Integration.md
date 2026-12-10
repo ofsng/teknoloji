@@ -26,6 +26,7 @@ collected_at: 2026-11-27
 last_checked_at: 2026-11-27
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # Electronic Health Record Integration and Usability of External Clinical Information Among US Office-Based Physicians: A Cross-Sectional Study

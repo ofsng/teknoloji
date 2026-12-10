@@ -5,25 +5,25 @@ authors: ["Cheng-Der Fuh", "Yanwei Jia", "Steven Kou"]
 year: 2023
 published_date: 2023-11-21
 updated_date: 2026-10-22
-doi:
+doi: 10.1287/opre.2024.1034
 arxiv: 2311.12330
 url: https://arxiv.org/abs/2311.12330
-publication: arXiv
-publication_type: preprint
-peer_reviewed: false
+publication: "Operations Research"
+publication_type: article
+peer_reviewed: true
 primary_technology: importance-sampling
 related_technologies: []
 classification_confidence: high
 classification_method: deterministic
 keywords: []
-source_ids: ["arxiv:2311.12330"]
-cited_by_count:
+source_ids: ["arxiv:2311.12330", "openalex:W4388927759"]
+cited_by_count: 0
 content_status: abstract_only
 abstract_license: "cc0-1.0 (arxiv metadata)"
 retraction_status: none_reported
-related_versions: []
+related_versions: [{"relation": "preprint", "arxiv": "2311.12330", "source": "merge"}]
 collected_at: 2026-11-20
-last_checked_at: 2026-11-20
+last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: arxiv
 ---
@@ -68,5 +68,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 
 ## 9. Kaynaklar
 
+- DOI: https://doi.org/10.1287/opre.2024.1034
 - arXiv: https://arxiv.org/abs/2311.12330
-- Metadata kaynakları: arxiv:2311.12330 (toplama: 2026-11-20)
+- OpenAlex: https://openalex.org/W4388927759
+- Ön baskı sürümü: https://arxiv.org/abs/2311.12330
+- Metadata kaynakları: arxiv:2311.12330, openalex:W4388927759 (toplama: 2026-11-20)
+

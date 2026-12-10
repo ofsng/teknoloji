@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **536**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **545**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [CPBS: A Collaborative Proxy Blind Signature Scheme with Threshold Authorization for Privacy-Preserving Medical IoT](Kriptografi/Acik-Anahtarli-Kriptografi/Sayisal-Imzalar/Kor-Imzalar/Arastirmalar/2026-Li-CPBS-Collaborative-Proxy-Blind.md) — Li vd. (2026) · *Peer-to-Peer Networking and Applications* · hakemli
+- [Benchmarking Information Retrieval Models on Complex Retrieval Tasks](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Erisim-Modelleri/Arastirmalar/2026-Killingback-Benchmarking-Information-Retrieval-M.md) — Killingback vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 17
+- [ANOMALY DETECTION IN BANK TRANSACTIONS VIA AN ENSEMBLE METHOD BASED ON ISOLATION FOREST, ONE-CLASS SVM AND AUTOENCODER](Yapay-Zeka/Makine-Ogrenmesi/Gozetimli-Ogrenme/Topluluk-Yontemleri/Arastirmalar/2026-Mikhnova-ANOMALY-DETECTION-BANK-TRANSACTIONS.md) — Mikhnova vd. (2026) · *Information Technology Computer Science Software Engineering and Cyber Security* · hakemli
+- [BiSelect: bias-corrected two-stage token pruning for efficient vision-language-action models](Yapay-Zeka/Makine-Ogrenmesi/Temel-Modeller/Goru-Dil-Eylem-Modelleri/Arastirmalar/2026-Zhu-BiSelect-bias-corrected-two.md) — Zhu vd. (2026) · *Vicinagearth.* · hakemli
 - [Density estimation for compositional data using nonparametric mixtures](Yapay-Zeka/Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Yogunluk-Kestirimi/Arastirmalar/2026-Xie-Density-estimation-for-compositional.md) — Xie vd. (2026) · *Statistics and Computing* · hakemli · atıf: 1
 - [Zero-trust federated temporal fusion transformer for intrusion detection in industrial internet of things networks](Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Agrawal-Zero-trust-federated-temporal.md) — Agrawal vd. (2026) · *Scientific Reports* · hakemli
 - [Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems](Yapay-Zeka/Guvenilir-Yapay-Zeka/Arastirmalar/2026-Shewale-Human-Centered-Artificial-Intelligence.md) — Shewale vd. (2026) · *International Journal of Innovative Research in Technology* · hakemli
-- [Comparative Analysis Of Software Process Model Using Neuro Fuzzy Classifier](Yazilim-Muhendisligi/Yazilim-Surec-Modelleri/Arastirmalar/2026-Polishwala-Comparative-Analysis-Software-Process.md) — Polishwala vd. (2026) · *International Journal of Innovative Research in Technology* · hakemli
-- [Routing in Mobile Ad Hoc Networks from Hand-Designed to Learned Protocols: A Review with an Assessment of the Evidence](Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Mahmood-Routing-Mobile-Hoc-Networks.md) — Mahmood vd. (2026) · *International Journal of Computers and Informatics* · hakemli
-- [FINITE MODEL THEORY FOR PSEUDOVARIETIES AND UNIVERSAL ALGEBRA: PRESERVATION, DEFINABILITY AND COMPLEXITY](Hesaplama-Kurami/Bilgisayar-Biliminde-Mantik/Sonlu-Model-Teorisi/Arastirmalar/2026-Ham-FINITE-MODEL-THEORY-FOR.md) — Ham vd. (2026) · *Journal of Symbolic Logic* · hakemli · atıf: 1
-- [SOFTWARE ARCHITECTURE OF AN INTELLIGENT SYSTEM FOR LOAD ANALYSIS AND SUPPORT OF ADAPTIVE DESIGN OF DISTRIBUTED DATABASES](Veritabanlari-ve-Bilgi-Sistemleri/Veritabani-Mimarileri/Dagitik-Veritabanlari/Arastirmalar/2026-Pugach-SOFTWARE-ARCHITECTURE-INTELLIGENT-SYSTEM.md) — Pugach vd. (2026) · *Bulletin of the National Technical University «KhPI» Series New solutions in modern technologies* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

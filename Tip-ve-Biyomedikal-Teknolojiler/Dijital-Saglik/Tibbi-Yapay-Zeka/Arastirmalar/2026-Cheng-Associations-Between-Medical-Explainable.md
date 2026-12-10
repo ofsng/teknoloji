@@ -26,6 +26,7 @@ collected_at: 2026-11-25
 last_checked_at: 2026-11-25
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-10
 ---
 
 # Associations Between Medical Explainable Artificial Intelligence and Nurses’ Medical AI-Based Innovative Behavior: The Roles of Trust in Medical AI and Medical AI Information Disclosure
