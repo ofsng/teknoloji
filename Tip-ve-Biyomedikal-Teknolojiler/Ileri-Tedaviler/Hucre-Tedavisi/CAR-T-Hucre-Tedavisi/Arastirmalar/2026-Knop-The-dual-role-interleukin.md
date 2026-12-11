@@ -26,6 +26,7 @@ collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-11
 ---
 
 # The dual role of interleukin-7 in CAR-T cell therapy and autoimmune pathogenesis

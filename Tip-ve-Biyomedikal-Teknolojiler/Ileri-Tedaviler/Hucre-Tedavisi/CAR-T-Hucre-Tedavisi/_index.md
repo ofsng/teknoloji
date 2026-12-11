@@ -75,7 +75,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **42**, alt teknolojiler dahil: **42**.
+Arşivdeki kayıtlar — bu düğüm: **45**, alt teknolojiler dahil: **45**.
 
 - [Update on Phase 2 of KYSA-6, an Open-label, Single-arm, Multicenter Phase 2/3 Study of Miv-cel (Mivocabtagene Autoleucel; KYV-101), a Fully Human CD19 Chimeric Antigen Receptor (CAR) T-cell Therapy in Generalized Myasthenia Gravis (gMG)](Arastirmalar/2026-Dalakas-Update-Phase-KYSA-Open.md) — Dalakas vd. (2026) · *Neurology* · hakemli · atıf: 1
 - [Multicenter characterization of enterocolitis associated with BCMA-directed CAR T cell therapy](Arastirmalar/2026-Mikkilineni-Multicenter-characterization-enteroc.md) — Mikkilineni vd. (2026) · *Nature Medicine* · hakemli · atıf: 1
@@ -85,7 +85,7 @@ Arşivdeki kayıtlar — bu düğüm: **42**, alt teknolojiler dahil: **42**.
 - [CAR-T cell therapy in hematology malignancies: breaking barriers, engineering the future](Arastirmalar/2026-Alvizo-Baez-CAR-cell-therapy-hematology.md) — Alvizo-Báez vd. (2026) · *Frontiers in Immunology* · hakemli
 - [PET/CT in CAR T-Cell Therapy for Hematologic Malignancies: A Bibliometric and Clinically Annotated Analysis](Arastirmalar/2026-Arslan-PET-CAR-Cell-Therapy.md) — Arslan vd. (2026) · *Hemato* · hakemli
 - [Before the CAR arrives: how neuro-oncological treatment history shapes CAR-T cell therapy in brain tumors](Arastirmalar/2026-Baldo-Before-the-CAR-arrives.md) — Baldo vd. (2026) · *Frontiers in Immunology* · hakemli
-- … ve 34 kayıt daha: [Arastirmalar/](Arastirmalar/)
+- … ve 37 kayıt daha: [Arastirmalar/](Arastirmalar/)
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -98,11 +98,11 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Quantification of Real-World Hospital Resource Use: A Process-Based Micro-Costing Analysis of CAR-T Cell Therapy in Germany](Arastirmalar/2026-Hee-Quantification-Real-World-Hospital.md) — Heße vd. (2026) · *Oncology Research and Treatment* · hakemli
 - [Precise multiplex genome editing and master cell banking for the generation of allogeneic CAR T-cell therapies](Arastirmalar/2026-Hundal-Precise-multiplex-genome-editing.md) — Hundal vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
 - [Non-ICANS neurotoxicity in CAR-T cell therapy: Mechanisms, monitoring gaps, and implications for expanding indications](Arastirmalar/2026-Noor-Non-ICANS-neurotoxicity-CAR.md) — Noor vd. (2026) · *Journal of Oncology Pharmacy Practice* · hakemli
+- [EEG in immune effector cell-associated neurotoxicity syndrome after CAR T-cell therapy: Risk stratification and clinical applications](Arastirmalar/2026-Lippa-EEG-immune-effector-cell.md) — Lippa vd. (2026) · *Clinical Neurophysiology Practice* · hakemli
+- [CAR-T cell therapy for ¬solid tumors: overcoming resistance and current clinical strategies](Arastirmalar/2026-Golounina-CAR-cell-therapy-for.md) — Golounina vd. (2026) · *Problems of Endocrinology* · hakemli
 - [Engineering CAR-T cell therapies for glioblastoma: overcoming tumor heterogeneity and the blood-brain barrier](Arastirmalar/2026-Devi-Engineering-CAR-cell-therapies.md) — Devi vd. (2026) · *Frontiers in Immunology* · hakemli
 - [CAR T cell therapy for multiple myeloma in a kidney transplant recipient: a case report](Arastirmalar/2026-Firestone-CAR-cell-therapy-for.md) — Firestone vd. (2026) · *Journal of Hematology & Oncology* · hakemli
 - [The dual role of interleukin-7 in CAR-T cell therapy and autoimmune pathogenesis](Arastirmalar/2026-Knop-The-dual-role-interleukin.md) — Knop vd. (2026) · *Frontiers in Immunology* · hakemli
-- [CD19-directed CAR T-cell therapy for relapsed/refractory follicular lymphoma: off-trial outcomes and subsequent therapy](Arastirmalar/2026-RivasDelgado-CD19-directed-CAR-cell.md) — Rivas‐Delgado vd. (2026) · *Blood Cancer Journal* · hakemli
-- [Metabolic fitness of CAR T-cell therapy: an aging approach](Arastirmalar/2026-Sarabia-Sanchez-Metabolic-fitness-CAR-cell.md) — Sarabia-Sánchez vd. (2026) · *Frontiers in Immunology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

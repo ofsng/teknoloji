@@ -75,13 +75,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **5**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **6**, alt teknolojiler dahil: **6**.
 
 - [A 3D distance-augmented Gauss-Markov mobility model for QoS improvement in Mobile Ad hoc Networks](Arastirmalar/2026-Barbhuyan-distance-augmented-Gauss-Markov.md) — Barbhuyan vd. (2026) · *Discover Computing* · hakemli
 - [FSTDO: a hybrid heuristic-algorithm-based multi-objective function formulation for multipath routing mechanism in MANET](Arastirmalar/2026-Brahmaiah-FSTDO-hybrid-heuristic-algorithm.md) — Brahmaiah vd. (2026) · *Journal of Statistical Computation and Simulation* · hakemli
 - [A composable weather-aware NS-3 module for compound environmental modelling in mobile ad hoc network search-and-rescue simulation](Arastirmalar/2026-Ghanem-composable-weather-aware-module.md) — Ghanem vd. (2026) · *SIMULATION* · hakemli
 - [Routing in Mobile Ad Hoc Networks from Hand-Designed to Learned Protocols: A Review with an Assessment of the Evidence](Arastirmalar/2026-Mahmood-Routing-Mobile-Hoc-Networks.md) — Mahmood vd. (2026) · *International Journal of Computers and Informatics* · hakemli
 - [Routing Protocols for Mobile Ad-Hoc Networks (MANETs): A Comparison](Arastirmalar/2026-Mohamed-Routing-Protocols-for-Mobile.md) — Mohamed vd. (2026) · *Silphium Journal of Science and Technology* · hakemli
+- [Congestion-Mobility Coupling in AODV-based Mobile Ad Hoc Networks: Traffic Load, False Link Failures and Routing Stability under Three Mobility Models](Arastirmalar/2026-Zaman-Congestion-Mobility-Coupling-AODV.md) — Zaman vd. (2026) · *International Journal of Electronics and Communication Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -91,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Congestion-Mobility Coupling in AODV-based Mobile Ad Hoc Networks: Traffic Load, False Link Failures and Routing Stability under Three Mobility Models](Arastirmalar/2026-Zaman-Congestion-Mobility-Coupling-AODV.md) — Zaman vd. (2026) · *International Journal of Electronics and Communication Engineering* · hakemli
 - [Routing in Mobile Ad Hoc Networks from Hand-Designed to Learned Protocols: A Review with an Assessment of the Evidence](Arastirmalar/2026-Mahmood-Routing-Mobile-Hoc-Networks.md) — Mahmood vd. (2026) · *International Journal of Computers and Informatics* · hakemli
 - [Routing Protocols for Mobile Ad-Hoc Networks (MANETs): A Comparison](Arastirmalar/2026-Mohamed-Routing-Protocols-for-Mobile.md) — Mohamed vd. (2026) · *Silphium Journal of Science and Technology* · hakemli
 - [A composable weather-aware NS-3 module for compound environmental modelling in mobile ad hoc network search-and-rescue simulation](Arastirmalar/2026-Ghanem-composable-weather-aware-module.md) — Ghanem vd. (2026) · *SIMULATION* · hakemli

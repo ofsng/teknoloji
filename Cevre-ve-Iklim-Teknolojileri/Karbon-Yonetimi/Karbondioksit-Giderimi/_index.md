@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **7**.
 
 - [Enhancing DACCS flexibility: Evaluating hardware modifications for cost-effective carbon dioxide removal](Arastirmalar/2026-Postweiler-Enhancing-DACCS-flexibility-Evaluatin.md) — Postweiler vd. (2026) · *International journal of greenhouse gas control* · hakemli · atıf: 3
 <!-- AUTO:RESEARCH:END -->
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Evaluating ocean alkalinity enhancement for carbon dioxide removal: evidence from a one-year saltmarsh field experiment](Okyanus-Alkalinite-Artirimi/Arastirmalar/2026-Mendes-Evaluating-ocean-alkalinity-enhancement.md) — Mendes vd. (2026) · *Biogeosciences* · hakemli · atıf: 1
 - [Swapping Carbonate for Silicate in Agricultural Enhanced Rock Weathering](Hizlandirilmis-Kaya-Ayrismasi/Arastirmalar/2026-Kukla-Swapping-Carbonate-for-Silicate.md) — Kukla vd. (2026) · *Earth s Future* · hakemli · atıf: 1
 - [Enhancing DACCS flexibility: Evaluating hardware modifications for cost-effective carbon dioxide removal](Arastirmalar/2026-Postweiler-Enhancing-DACCS-flexibility-Evaluatin.md) — Postweiler vd. (2026) · *International journal of greenhouse gas control* · hakemli · atıf: 3
 - [From waste management to carbon removal: Assessing municipal solid waste-based BECCS options in the UAE](BECCS/Arastirmalar/2026-Shbeeb-From-waste-management-carbon.md) — Shbeeb vd. (2026) · *Sustainable Energy Technologies and Assessments* · hakemli

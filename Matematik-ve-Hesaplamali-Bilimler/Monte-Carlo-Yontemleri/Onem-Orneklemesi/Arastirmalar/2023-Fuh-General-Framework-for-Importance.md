@@ -26,6 +26,7 @@ collected_at: 2026-11-20
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: arxiv
+retraction_checked: 2026-12-11
 ---
 
 # A General Framework for Importance Sampling with Markov Random Walks

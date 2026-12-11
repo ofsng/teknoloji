@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **18**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **19**.
 
 - [Demand aware optimization of hybrid energy storage systems for renewable electric vehicle charging stations under variable electricity demand](Arastirmalar/2026-Gamil-Demand-aware-optimization-hybrid.md) — Gamil vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Long-Duration Energy Storage for Renewable Power Systems: A Comparative Review of Pumped Hydro, Thermal, and Compressed Air Energy Storage](Mekanik-Enerji-Depolama/Basincli-Hava-Enerji-Depolama/Arastirmalar/2026-Marshall-Long-Duration-Energy-Storage.md) — Marshall vd. (2026) · *Energies* · hakemli
 - [Sb-based metal oxide and sulfide anode materials for alkali-ion batteries](Elektrokimyasal-Enerji-Depolama/Lityum-Iyon-Bataryalar/Anot-Malzemeleri/Arastirmalar/2026-Wu-based-metal-oxide-and.md) — Wu vd. (2026) · *RSC Advances* · hakemli · atıf: 3
 - [Wellbore Temperature-Pressure Evolution and Casing Stress Response in Compressed Air Energy Storage Using Idle Oil and Gas Wells](Mekanik-Enerji-Depolama/Basincli-Hava-Enerji-Depolama/Arastirmalar/2026-Du-Wellbore-Temperature-Pressure-Evolution.md) — Du vd. (2026) · *Processes* · hakemli
 - [Unlocking Industrial Demand Flexibility Using Flywheel Energy Storage and Incentive Stacking](Mekanik-Enerji-Depolama/Volan-Enerji-Depolama/Arastirmalar/2026-DeHaan-Unlocking-Industrial-Demand-Flexibility.md) — DeHaan vd. (2026) · *Sustainable Energy Grids and Networks* · hakemli
@@ -98,7 +99,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Low-pressure operation of all-solid-state batteries enabled by an organic electrode](Elektrokimyasal-Enerji-Depolama/Kati-Hal-Bataryalari/Arastirmalar/2026-Chen-Low-pressure-operation-all.md) — Chen vd. (2026) · *Nature Communications* · hakemli · atıf: 2
 - [Modeling lead-acid battery with organic materials](Elektrokimyasal-Enerji-Depolama/Kursun-Asit-Bataryalar/Arastirmalar/2026-Rasul-Modeling-lead-acid-battery.md) — Rasul (2026) · *INTERNATIONAL JOURNAL OF CHEMISTRY AND CHEMICAL PROCESSES* · hakemli
 - [Techno-Economic and Performance Assessment of Battery versus Green Hydrogen Storage Systems for Large-Scale Grid Decarbonization](Elektrokimyasal-Enerji-Depolama/Akis-Bataryalari/Vanadyum-Redoks-Akis-Bataryalari/Arastirmalar/2026-Adak-Techno-Economic-and-Performance.md) — Adak vd. (2026) · *International Journal of Scientific Research in Science and Technology* · hakemli
-- [Heat and Mass Transfer Evaluation of Geosynthetic-Insulation Cover for a Pit Thermal Energy Storage System](Isil-Enerji-Depolama/Arastirmalar/2026-Kabir-Heat-and-Mass-Transfer.md) — Kabir vd. (2026) · *Australian Geomechanics Journal* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

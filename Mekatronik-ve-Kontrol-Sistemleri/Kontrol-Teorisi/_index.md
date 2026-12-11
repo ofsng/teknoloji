@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **14**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **15**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -96,6 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Model predictive path integral PID control for learning-based path following](Klasik-Kontrol/PID-Kontrol/Arastirmalar/2026-Kato-Model-predictive-path-integral.md) — Kato vd. (2026) · *IFAC Journal of Systems and Control* · hakemli · atıf: 1
 - [Vision-based UAV Navigation via QR-encoded Setpoints with Fractional-order Control Strategies in GPS-denied Environments](Kesirli-Mertebe-Kontrol/Arastirmalar/2026-Waheed-Vision-based-UAV-Navigation.md) — Waheed vd. (2026) · *Transactions of the Institute of Measurement and Control* · hakemli
 - [Mirror descent for constrained stochastic control problems](Stokastik-Kontrol/Arastirmalar/2026-Sethi-Mirror-descent-for-constrained.md) — Sethi vd. (2026) · *ESAIM Control Optimisation and Calculus of Variations* · hakemli · atıf: 2
 - [Risk Field-Guided Adaptive Nonlinear Model Predictive Control for ROV Path Tracking](Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Dai-Risk-Field-Guided-Adaptive.md) — Dai vd. (2026) · *Journal of Marine Science and Engineering* · hakemli
@@ -103,7 +104,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Regularity and optimal control of nonlocal Cahn–Hilliard–Brinkman system with singular potential](Optimal-Kontrol/Arastirmalar/2026-Dharmatti-Regularity-and-optimal-control.md) — Dharmatti vd. (2026) · *Zeitschrift für Analysis und ihre Anwendungen* · hakemli · atıf: 1
 - [Stabilisation of super-linear hybrid stochastic differential equation by discrete-time trajectory-based event-triggered controls](Dagitik-ve-Ag-Tabanli-Kontrol/Olay-Tetiklemeli-Kontrol/Arastirmalar/2026-Zhang-Stabilisation-super-linear-hybrid.md) — Zhang vd. (2026) · *Systems & Control Letters* · hakemli
 - [Nonlinear model predictive control for lateral path tracking of intelligent vehicles considering model uncertainties](Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Fan-Nonlinear-model-predictive-control.md) — Fan vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering* · hakemli
-- [Research on a novel stability control method of distributed drive electric vehicles based on neural network adaptive terminal sliding mode control](Dogrusal-Olmayan-Kontrol/Kayan-Kipli-Kontrol/Arastirmalar/2026-Liu-Research-novel-stability-control.md) — Liu vd. (2026) · *Engineering Research Express* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

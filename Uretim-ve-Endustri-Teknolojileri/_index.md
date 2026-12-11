@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **55**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **60**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -100,6 +100,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Strategies for Development of Smart Manufacturing Systems in India: An Industry 4.0 Perspective](Endustri-4-0/Arastirmalar/2026-Pasi-Strategies-for-Development-Smart.md) — Pasi vd. (2026) · *Adarsh Journal of Management Research* · hakemli
 - [Machine learning, digital twins and their integration in directed energy deposition: a systematic literature review](Eklemeli-Imalat/Yonlendirilmis-Enerji-Biriktirme/Arastirmalar/2026-Shafin-Machine-learning-digital-twins.md) — Shafin vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
 - [Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments](Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Linde-Microstructure-engineering-6Al-laser.md) — Linde vd. (2026) · *Progress in Additive Manufacturing* · hakemli · atıf: 1
 - [Lattice Structure Design for Additive Manufacturing: Challenges, Optimisation Strategies and Potential Applications](Eklemeli-Imalat/Eklemeli-Imalat-icin-Tasarim/Arastirmalar/2026-Azman-Lattice-Structure-Design-for.md) — Azman vd. (2026) · *Jurnal Kejuruteraan* · hakemli
@@ -107,7 +108,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [LEAN MANUFACTURING DAN CONTINUOUS IMPROVEMENT UNTUK EFISIENSI PRODUKSI TABLET FARMASI: TINJAUAN LITERATUR](Uretim-Sistemleri/Yalin-Uretim/Arastirmalar/2026-Sari-LEAN-MANUFACTURING-DAN-CONTINUOUS.md) — Sari vd. (2026) · *Jambura Industrial Review (JIREV)* · hakemli
 - [Smart Machine Tools Through Mutual Cooperation](Takim-Tezgahlari/Arastirmalar/2026-Kim-Smart-Machine-Tools-Through.md) — Kim (2026) · *International Journal of Research in Engineering and Science* · hakemli
 - [Mathematical Modeling of Resource Allocation to Minimize Makespan in a Flexible Manufacturing System](Uretim-Sistemleri/Esnek-Uretim-Sistemleri/Arastirmalar/2026-Yuningsih-Mathematical-Modeling-Resource-Allocat.md) — Yuningsih vd. (2026) · *International Journal of Global Operations Research* · hakemli
-- [Digital twin mapping model of CNC machining process based on sensor data stream sequence and graph neural network](Talasli-Imalat/CNC-Isleme/Arastirmalar/2026-Wang-Digital-twin-mapping-model.md) — Wang (2026) · *Frontiers in Mechanical Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

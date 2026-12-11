@@ -89,7 +89,7 @@ last_maintained: 2026-11-05
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **5**, alt teknolojiler dahil: **10**.
+Arşivdeki kayıtlar — bu düğüm: **5**, alt teknolojiler dahil: **11**.
 
 - [Mixed-state entanglement and quantum error correction](Arastirmalar/1996-Bennett-Mixed-state-entanglement-and.md) — Bennett vd. (1996) · *Physical Review A* · hakemli · atıf: 5158
 - [Multiple-particle interference and quantum error correction](Arastirmalar/1996-Steane-Multiple-particle-interference-and.md) — Steane (1996) · *Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences* · hakemli · atıf: 1579
@@ -105,6 +105,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders](QEC-Kod-Cozuculeri/Arastirmalar/2026-Liu-SynQBench-Hardware-Grounded-Synthetic.md) — Liu vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Fault-Tolerant Quantum Computation with Static Atomic Buses](Hata-Toleransli-Kuantum-Hesaplama/Arastirmalar/2026-Bergonzoni-Fault-Tolerant-Quantum-Computation.md) — Bergonzoni vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 - [Climbing the Clifford Hierarchy](Hata-Toleransli-Kuantum-Hesaplama/Sihirli-Durum-Damitma/Arastirmalar/2026-Bastioni-Climbing-the-Clifford-Hierarchy.md) — Bastioni vd. (2026) · *Quantum* · hakemli · atıf: 3
 - [QECert: Formal Foundations for Quantum Error-Correction Theory in Lean](Arastirmalar/2026-He-QECert-Formal-Foundations-for.md) — He vd. (2026) · *arXiv* · ön baskı / hakemsiz

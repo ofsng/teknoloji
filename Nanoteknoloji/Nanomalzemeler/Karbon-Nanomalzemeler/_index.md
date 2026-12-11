@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **15**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **16**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Liquid-phase sorting of semiconducting single-walled carbon nanotubes for carbon-based integrated circuits: A material-quality perspective](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Chang-Liquid-phase-sorting-semiconducting.md) — Chang vd. (2026) · *Nano Research* · hakemli
 - [Influence of multi-walled carbon nanotubes on the properties of composite materials](Karbon-Nanotupler/Cok-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Influence-multi-walled-carbon.md) — Карачевцева vd. (2026) · *Himia Fizika ta Tehnologia Poverhni* · hakemli
 - [Graphene nanoplatelets versus multi-walled carbon nanotubes in drum-wound carbon/epoxy prepreg laminates: Static strength and dynamic mechanical response at 0.5 wt% loading](Karbon-Nanotupler/Cok-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Guldas-Graphene-nanoplatelets-versus-multi.md) — Güldaş vd. (2026) · *Engineering Science and Technology an International Journal* · hakemli
 - [Joule Heating Meets Single-Walled Carbon Nanotubes: An Emerging Paradigm for Ultrafast 1D Nanomanufacturing](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Zhu-Joule-Heating-Meets-Single.md) — Zhu (2026) · *ACS Nano* · hakemli
@@ -96,7 +97,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Liu-Floating-catalyst-CVD-synthesis.md) — Liu vd. (2026) · *Fullerenes Nanotubes and Carbon Nanostructures* · hakemli
 - [Molecular Engineering of Graphene Nanoribbons for Controlled Electronic Structure and Charge Transport](Grafen/Grafen-Nanoseritler/Arastirmalar/2026-Thanasekar-Molecular-Engineering-Graphene-Nanori.md) — Thanasekar vd. (2026) · *Small* · hakemli
 - [Ultra-narrow-gate single-electron transistors based on crossed graphene nanoribbons](Grafen/Grafen-Nanoseritler/Arastirmalar/2026-Wu-Ultra-narrow-gate-single.md) — Wu vd. (2026) · *Quantum Frontiers* · hakemli
-- [Reflective, water-permeable diatomite masks enhancing output voltage of water-floating single-walled carbon nanotube thermoelectric generators](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Ochiai-Reflective-water-permeable-diatomite.md) — Ochiai vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

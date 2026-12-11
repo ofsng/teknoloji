@@ -3535,6 +3535,61 @@
   "url": "https://arxiv.org/abs/2612.10137"
  },
  {
+  "added": "2026-12-11",
+  "arxiv": "2612.14126",
+  "candidates": [
+   [
+    "surface-codes",
+    8.3
+   ],
+   [
+    "lattice-surgery",
+    7.9
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.14126",
+   "title:distancepreservingsurfacecodelatticesurgerywithdintermodulebellpairs|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Modular surface-code processors require logical interfaces that tolerate noisy quantum links without demanding an impractical supply of intermodule entanglement. Teleporting every seam-crossing gate of a conventional distance-$d$ lattice-surgery merge preserves distance but consumes $2d-1$ Bell pairs per syndrome round. Bell-measurement surgery lowers this cost to $d$ Bell pairs on a square layout, at the price of shortened logical paths in the detector graph. Here we remove that penalty by embedding the interface in a dynamic surface code with degree-three, hexagonal connectivity. Teleporting the gate on each of them therefore consumes $d$ Bell pairs per syndrome-extraction round, or $d^2$ over a $d$-round merge. The result identifies the spacetime geometry of a modular boundary as a resource for fault-tolerant computation.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.14126",
+   "authors": [
+    "Timo Hillmann",
+    "Trond Hjerpekjøn Haug"
+   ],
+   "categories": [
+    "arXiv:quant-ph"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-09",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.14126"
+   ],
+   "title": "Distance-preserving surface code lattice surgery with $d$ intermodule Bell pairs",
+   "topics": [],
+   "updated_date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.14126"
+  },
+  "score": 8.3,
+  "seen": 1,
+  "suggested": "surface-codes",
+  "title": "Distance-preserving surface code lattice surgery with $d$ intermodule Bell pairs",
+  "url": "https://arxiv.org/abs/2612.14126"
+ },
+ {
   "added": "2026-11-29",
   "arxiv": "2203.02845",
   "candidates": [
@@ -4948,6 +5003,99 @@
   "suggested": "image-restoration",
   "title": "What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration",
   "url": "https://arxiv.org/abs/2611.33636"
+ },
+ {
+  "added": "2026-12-11",
+  "arxiv": null,
+  "candidates": [
+   [
+    "wearable-sensors",
+    6.9
+   ],
+   [
+    "machine-learning",
+    3.0
+   ],
+   [
+    "pharmacology",
+    1.85
+   ],
+   [
+    "physiology",
+    0.79
+   ],
+   [
+    "analysis",
+    0.33
+   ],
+   [
+    "statistics",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1007/s13181-026-01164-2",
+  "keys": [
+   "doi:10.1007/s13181-026-01164-2",
+   "title:investigatingthephysiologyofcannabisintoxicationandimpairmentusingwearablesensors|2026"
+  ],
+  "reason": "backlog'dan: güven düştü (taksonomi değişmiş olabilir)",
+  "record": {
+   "abstract": "INTRODUCTION: Cannabis decriminalization/legalization has increased the availability and recreational use of cannabis products. Unlike ethanol, there are no standard validated assessments to identify cannabis-induced intoxication and impairment. The objective of this study was to show that wearable sensors can objectively identify cannabis intoxication. METHODS: This observational study evaluated participants who smoked their personal cannabis products. Heart rate (HR), skin temperature, electrodermal activity, and accelerometry data were continuously collected using a wrist-worn sensor (Empatica EmbracePlus). Participants were assessed using the DRUID© impairment application, the Subjective High Assessment Scale (SHAS) surveys, and 2-minute periods each of sit/stand/walk exercises. Participants performed the study protocol at home while monitored remotely by study staff. The biometric data, DRUID© scores, and subjective intoxication scores were analyzed using descriptive statistics, paired t-tests, Welch tests, and repeated measures analysis of variance (ANOVA). This data was used to train multiple machine learning (ML) models. RESULTS: Statistical analysis was performed on 17/20 enrolled participants who provided complete data sets. In this cohort, cannabis intoxication caused significant changes in HR and aggregate accelerometry. Non-significant decreases in limb electrodermal activity and increases in limb temperature were recorded. Significant changes in subjective intoxication (SHAS) and objective impairment (DRUID©) were observed. The best performing proof-of-concept ML models were better at detecting subjective intoxication (balanced accuracy of 0.864) than impairment (balanced accuracy of 0.763). CONCLUSIONS: Wearable sensors can detect physiologic changes in participants intoxicated with cannabis. This biometric data can be used to create ML models to detect cannabis-induced impairment and subjective intoxication.",
+   "abstract_license": "cc-by",
+   "arxiv": null,
+   "authors": [
+    "Eric E. Kaczor",
+    "Manohar Golleru",
+    "Emma E. Smith",
+    "Bradley T. Conner",
+    "Raizada A. Vaid",
+    "Morgan Mitchell",
+    "Lora Cavuoto",
+    "Kyle J. Kelleran"
+   ],
+   "categories": [
+    "OpenAlex-field:Medicine"
+   ],
+   "cited_by_count": 0,
+   "doi": "10.1007/s13181-026-01164-2",
+   "is_retracted": false,
+   "keywords": [
+    "cannabis intoxication",
+    "wearable sensors",
+    "physiological biomarkers",
+    "heart rate",
+    "skin temperature",
+    "electrodermal activity",
+    "accelerometry",
+    "subjective intoxication",
+    "machine learning detection",
+    "remote monitoring",
+    "cannabis decriminalization"
+   ],
+   "language": "en",
+   "oa_created": "2026-11-05",
+   "peer_reviewed": true,
+   "publication": "Journal of Medical Toxicology",
+   "publication_type": "article",
+   "published_date": "2026-11-04",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7225253307"
+   ],
+   "title": "Investigating the Physiology of Cannabis Intoxication and Impairment Using Wearable Sensors",
+   "topics": [
+    "Cannabis and Cannabinoid Research",
+    "Pharmacology (medical)"
+   ],
+   "updated_date": "2026-12-09",
+   "url": "https://doi.org/10.1007/s13181-026-01164-2"
+  },
+  "score": 6.9,
+  "seen": 1,
+  "suggested": "wearable-sensors",
+  "title": "Investigating the Physiology of Cannabis Intoxication and Impairment Using Wearable Sensors",
+  "url": "https://doi.org/10.1007/s13181-026-01164-2"
  },
  {
   "added": "2026-12-06",
@@ -6783,75 +6931,6 @@
   "suggested": "quantum-mechanics",
   "title": "Quantum tunneling Mpemba effect",
   "url": "https://doi.org/10.1016/j.physa.2026.132293"
- },
- {
-  "added": "2026-11-10",
-  "arxiv": "2611.11085",
-  "candidates": [
-   [
-    "model-based-reinforcement-learning",
-    7.26
-   ],
-   [
-    "intermediate-representations",
-    3.1
-   ],
-   [
-    "robot-manipulation",
-    3.1
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11085",
-   "title:objectworldscalingobjectcentricworldmodelswithalargescale3dfullobjectflowdataset|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Generative world modeling from large-scale visual data offers a promising path toward scalable robot manipulation. This calls for an intermediate representation that can be supervised at scale and remains actionable for downstream control. We propose 3D full-object flow, an object-centric motion representation that assigns dense 3D trajectories to points across the complete surface of a target object, including its occluded regions. By extending visible-surface object flow to the full object geometry, this representation makes complete object motion explicit and applies uniformly to both rigid and deformable objects. To realize the potential of this representation at scale, we introduce a 1210-hour full-object flow dataset that addresses the scarcity of large-scale supervision for complete 3D object motion. The dataset integrates diverse real-world videos and physical simulations, with a scalable annotation pipeline for recovering full-object motion from real-world observations and quality metrics for systematically assessing annotation quality. We then train a world model that takes an image and a task description as input and predicts dense full-object flow over the reconstructed object geometry. Experiments show reliable annotation quality, data-scalable flow prediction, and effective downstream manipulation across novel scenes and robot embodiments. Project website with additional results and videos: https://nus-lins-lab.github.io/ObjectWorld/.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11085",
-   "authors": [
-    "Haonan Chen",
-    "Sicheng Isabella Lu",
-    "Haitian Li",
-    "Jiajin Wu",
-    "Hexiang Wei",
-    "Jiawei Zhang",
-    "Xin Fei",
-    "Yiwen Hou",
-    "Chenrui Tie",
-    "Chongkai Gao",
-    "Sheng Wang",
-    "Lin Shao"
-   ],
-   "categories": [
-    "arXiv:cs.RO"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11085"
-   ],
-   "title": "ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset",
-   "topics": [],
-   "updated_date": "2026-11-08",
-   "url": "https://arxiv.org/abs/2611.11085"
-  },
-  "score": 7.26,
-  "seen": 1,
-  "suggested": "model-based-reinforcement-learning",
-  "title": "ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset",
-  "url": "https://arxiv.org/abs/2611.11085"
  },
  {
   "added": "2026-11-12",
@@ -9368,138 +9447,6 @@
   "url": "https://doi.org/10.1007/s10654-026-01476-1"
  },
  {
-  "added": "2026-11-10",
-  "arxiv": "2610.15798",
-  "candidates": [
-   [
-    "atomic-layer-deposition",
-    6.74
-   ],
-   [
-    "water-electrolysis",
-    1.2
-   ],
-   [
-    "gas-lasers",
-    0.45
-   ],
-   [
-    "bearings",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2610.15798",
-   "title:ionomerfreeiridiumanodeswithlowloadingforzerogapelectrolyzersviadirectatomiclayerdeposition|2026"
-  ],
-  "reason": "backlog'dan: güven düştü (taksonomi değişmiş olabilir)",
-  "record": {
-   "abstract": "Proton exchange membrane water electrolysis (PEMWE) is among the most promising techniques to provide hydrogen as both energy carrier and feedstock for the chemical industry, due to its compatibility with intermittent renewable electricity sources. However, a major bottleneck in scaling up PEMWE is the limited supply of the anode catalyst Ir. This work shows a novel approach to tailoring ionomer-free catalyst layers based on custom-made microporous substrates and two different atomic layer deposition (ALD) processes, both using Ir(EtCp)(CHD) precursor. Thermal ALD using O3 as counter-reactant yields mostly metallic Ir/IrOx and an electrode Ir loading of 0.21 mg/cm2. The PEMWE cell-level performance is comparable to a commercial catalyst-coated membrane anode despite 7x lower loading, and is maintained over an accelerated durability test equivalent to 600 h of intermittent operation. Moreover, using a low-loading ALD-made cathode, the total platinum group metal loading is only 0.24 mg/cm2. Plasma-enhanced ALD reduces the Ir loading to 0.04 mg/cm2 by tailoring the catalyst distribution, however, yields lower-activity IrO2. Finally, direct ALD catalyst deposition needs no ionomer-bearing ink. The anodes are therefore compatible with various membrane materials, as demonstrated in a CO2 electrolysis experiment with an anion exchange membrane.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2610.15798",
-   "authors": [
-    "Peter M. Piechulla",
-    "Iris Blommestein",
-    "Anne van Gerven",
-    "Henri Pelzer",
-    "Ezgi Demiröz",
-    "Jonas Englhard",
-    "Mingliang Chen",
-    "Julien Bachmann",
-    "J. Ruud van Ommen"
-   ],
-   "categories": [
-    "arXiv:cond-mat.mtrl-sci"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-10-11",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2610.15798"
-   ],
-   "title": "Ionomer-free Iridium Anodes with Low Loading for Zero-gap Electrolyzers via Direct Atomic Layer Deposition",
-   "topics": [],
-   "updated_date": "2026-10-11",
-   "url": "https://arxiv.org/abs/2610.15798"
-  },
-  "score": 6.74,
-  "seen": 1,
-  "suggested": "atomic-layer-deposition",
-  "title": "Ionomer-free Iridium Anodes with Low Loading for Zero-gap Electrolyzers via Direct Atomic Layer Deposition",
-  "url": "https://arxiv.org/abs/2610.15798"
- },
- {
-  "added": "2026-11-10",
-  "arxiv": "2603.17469",
-  "candidates": [
-   [
-    "hidden-markov-models",
-    6.74
-   ],
-   [
-    "partial-differential-equations",
-    3.7
-   ],
-   [
-    "automatic-differentiation",
-    1.2
-   ],
-   [
-    "ecology",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2603.17469",
-   "title:fastandscalableinferenceinhiddenmarkovmodelswithgaussianfields|2026"
-  ],
-  "reason": "backlog'dan: güven düştü (taksonomi değişmiş olabilir)",
-  "record": {
-   "abstract": "Hidden Markov models (HMMs) are powerful tools for analysing time series data that depend on discrete underlying but unobserved states. As such, they have gained prominence across numerous empirical disciplines, in particular ecology, medicine, and economics. However, the increasing complexity of empirical data is often accompanied by additional latent structure such as spatial effects, temporal trends, or measurement perturbations. Gaussian fields provide an attractive building block for incorporating such structured latent variation into HMMs. Fast inference methods for Gaussian fields have emerged through the stochastic partial differential equation (SPDE) approach. Due to their sparse representation, these integrate well with novel frequentist estimation methods for random-effects models via the use of automatic differentiation and the Laplace approximation. Scaling to high dimensions requires tools such as (R)TMB to exploit sparsity in the Hessian w.r.t. the latent variables - a property satisfied by SPDE fields but violated by the HMM likelihood. We present a modified forward algorithm to compute the HMM likelihood, constructing sparsity in the Hessian and consequently enabling fast and scalable inference. We demonstrate the practical feasibility and the usefulness through simulations and two case studies exploring the detection of stellar flares as well as modelling the movement of lions.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2603.17469",
-   "authors": [
-    "Jan-Ole Fischer"
-   ],
-   "categories": [
-    "arXiv:stat.ME"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-03-18",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2603.17469"
-   ],
-   "title": "Fast and scalable inference in hidden Markov models with Gaussian fields",
-   "topics": [],
-   "updated_date": "2026-03-18",
-   "url": "https://arxiv.org/abs/2603.17469"
-  },
-  "score": 6.74,
-  "seen": 1,
-  "suggested": "hidden-markov-models",
-  "title": "Fast and scalable inference in hidden Markov models with Gaussian fields",
-  "url": "https://arxiv.org/abs/2603.17469"
- },
- {
   "added": "2026-11-11",
   "arxiv": "2611.11726",
   "candidates": [
@@ -10711,6 +10658,69 @@
   "url": "https://doi.org/10.1103/q6b9-b43v"
  },
  {
+  "added": "2026-12-11",
+  "arxiv": "2612.14118",
+  "candidates": [
+   [
+    "generative-models",
+    6.46
+   ],
+   [
+    "artificial-intelligence",
+    3.1
+   ],
+   [
+    "analysis",
+    0.79
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.14118",
+   "title:criticalsuccessfactorsingenerativeaiimplementationineducationamultivendorcasestudyanalysis|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Generative artificial intelligence (GenAI) is being implemented rapidly across education, yet the conditions supporting successful, responsible, and sustainable implementation remain fragmented. This study examines critical success factors (CSFs) in 78 educational GenAI implementation cases published by OpenAI, Anthropic, Microsoft, and Google Cloud. Using hybrid deductive-inductive qualitative coding, we evaluated 18 literature-derived CSFs and identified additional education-specific conditions. Impact Evaluation, User-Centric Design, and Customisation were the most frequently evidenced established factors. Three candidate education-specific CSFs were identified: Pedagogical Alignment, Change Management and AI Readiness, and Accessible and Equitable Deployment. Sensitivity analyses showed that the leading patterns remained broadly stable across evidence thresholds and vendor compositions, although responsible implementation factors were less consistently disclosed. The study integrates the 21 CSFs into a three-layer architecture comprising Educational Value and Fit, Operational Embedding and Capability, and Responsible and Adaptive Sustainment, providing guidance for institutions, vendors, and policymakers.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.14118",
+   "authors": [
+    "Anagi Gamachchi",
+    "Ruwan Nagahawatta",
+    "Chandima Wickramatunga",
+    "Chintha Kaluarachchi",
+    "Kaushalya Nallaperuma"
+   ],
+   "categories": [
+    "arXiv:cs.CY",
+    "arXiv:cs.ET"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-09",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.14118"
+   ],
+   "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
+   "topics": [],
+   "updated_date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.14118"
+  },
+  "score": 6.46,
+  "seen": 1,
+  "suggested": "generative-models",
+  "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
+  "url": "https://arxiv.org/abs/2612.14118"
+ },
+ {
   "added": "2026-12-09",
   "arxiv": "2612.10136",
   "candidates": [
@@ -11241,6 +11251,119 @@
   "url": "https://arxiv.org/abs/2612.12332"
  },
  {
+  "added": "2026-12-11",
+  "arxiv": "2612.14151",
+  "candidates": [
+   [
+    "reinforcement-learning",
+    6.3
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.14151",
+   "title:fromaridersmanualtoridinglikeaproskillretainingreinforcementlearningforahumanoidonaselfbalancingwheel|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Can a humanoid learn to ride a self-balancing wheel the way a person does: from a few vague rules in a manual, through supervised practice, to riding like a pro? The rider never commands the wheel; it leans to move and twists its hips to turn. We write the manual as goal and failure predicates, a safe set, and sign rules, and pose each new skill as a constrained problem: improve it while every earlier skill keeps its certificate. Earned-Authority Apprenticeship gives a residual policy more authority over a manual-based prior one tier at a time and keeps a checkpoint only when fresh episodes certify the earlier skills; we prove that kept checkpoints retain them with probability at least $1-δ$. In MuJoCo, practice turns a prior that completes no turn into a rider with at least 87% turn and 90% polygon success, a navigation layer added without retraining raises held-out maze and park success from 17% to 91%, and with an earned posture schedule the rider keeps a quarter of the pro crouch, finishing 9 of 10 polygons without a fall, but does not hold half of it. The retention filter has not yet been run, and all results are single-seed simulation. Videos and interactive demonstrations are at https://aliarb.github.io/humanoid-ride/.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.14151",
+   "authors": [
+    "Aliasghar Arab",
+    "Farshad Khorrami"
+   ],
+   "categories": [
+    "arXiv:cs.RO",
+    "arXiv:eess.SY"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-09",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.14151"
+   ],
+   "title": "From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel",
+   "topics": [],
+   "updated_date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.14151"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "reinforcement-learning",
+  "title": "From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel",
+  "url": "https://arxiv.org/abs/2612.14151"
+ },
+ {
+  "added": "2026-12-11",
+  "arxiv": "2612.14128",
+  "candidates": [
+   [
+    "carbon-nanotubes",
+    4.94
+   ],
+   [
+    "crystallization",
+    2.1
+   ],
+   [
+    "molecular-dynamics-simulation",
+    1.65
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.14128",
+   "title:controllingtheroomtemperaturediffusionofwaterconfinedtocarbonnanotubeselectricfieldinducedcrystallizationversusdeformationinducedmelting|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Structural and dynamical properties of nanoconfined water differ markedly from those of bulk water and are a subject of intense research. In carbon nanotubes (CNTs), applied electric fields and mechanical deformation of the tube are two possible routes to control water transport, yet their combined effect is still unknown. We performed molecular dynamics simulations at 300 K of water confined to CNTs with diameters of 0.94-1.64 nm, under static electric fields of 0.34-1.36 V/nm parallel or perpendicular to the tube axis, considering straight, pristine tubes with circular cross sections and tubes that are wrinkled or kneaded (uniformly elliptical). In pristine tubes, axial fields arrest diffusive water motion above a threshold field that depends on tube geometry, ranging from 0.34 to 1.02 V/nm. In the (9,9) and (16,0) tubes, the diffusion coefficient then falls below 10^-9 cm^2/s and the confined water forms ice-like structures with up to 97% of the molecules fourfold hydrogen-bonded. Transverse fields polarize the water more weakly and can have the opposite effect on diffusion. CNT deformation suppresses the field-induced arrest: the dipoles align as strongly as in the pristine tubes, yet the hydrogen-bond network does not reorganize and the water remains mobile. This indicates a competition between field-induced water crystallization and deformation-induced melting. A neural network trained only on the field-on simulations recovers the zero-field diffusion with a mean relative error of 5.8%. Channel geometry therefore determines whether field-induced polarization results in structurally ordered water, making channel deformation and applied fields complementary tools for nanofluidic control.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.14128",
+   "authors": [
+    "Bruno H. S. Mendonça",
+    "Glauber W. Pereira",
+    "Hélio Chacham",
+    "Elizane E. de Moraes"
+   ],
+   "categories": [
+    "arXiv:cond-mat.soft"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-09",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.14128"
+   ],
+   "title": "Controlling the room-temperature diffusion of water confined to carbon nanotubes: electric field-induced crystallization versus deformation-induced melting",
+   "topics": [],
+   "updated_date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.14128"
+  },
+  "score": 4.94,
+  "seen": 1,
+  "suggested": "carbon-nanotubes",
+  "title": "Controlling the room-temperature diffusion of water confined to carbon nanotubes: electric field-induced crystallization versus deformation-induced melting",
+  "url": "https://arxiv.org/abs/2612.14128"
+ },
+ {
   "added": "2026-12-10",
   "arxiv": "2612.12317",
   "candidates": [
@@ -11298,124 +11421,5 @@
   "suggested": "system-identification",
   "title": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
   "url": "https://arxiv.org/abs/2612.12317"
- },
- {
-  "added": "2026-12-10",
-  "arxiv": "2612.12334",
-  "candidates": [
-   [
-    "vision-language-models",
-    4.66
-   ],
-   [
-    "multimodal-foundation-models",
-    3.9
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.12334",
-   "title:demandawarevisualtokentransmissionformultiuserwirelessedgevlminference|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Wireless-edge vision-language model (VLM) inference enables resource-constrained user devices to access computation-intensive multimodal reasoning at edge servers, but transmitting dense visual tokens from multiple devices over a shared uplink creates a communication bottleneck under latency constraints. Existing visual-token reduction methods mainly optimize token selection for individual requests, but they do not address how limited wireless resources should be allocated according to the heterogeneous visual information demands of multiple concurrent VLM requests. To address this gap, we propose a query-conditioned demand-aware visual-token transmission framework for multi-user wireless-edge VLM inference. Our proposed framework uses a training-free query-conditioned visual demand estimator (Q-VDE) to estimate request-level visual-token demand before transmission, calibrates the estimated demand into target-dependent token requirements, allocates uplink bandwidth using Target-QoS-aware Resource Allocation (TQRA), and applies diversity-preserving relevance-guided token selection (DPRG-TS) within each allocated transmission budget. Experimental results show that Q-VDE captures request-level differences in visual-token demand, DPRG-TS reduces the token budget needed to reach a target accuracy, and TQRA substantially increases target-accuracy satisfaction under limited bandwidth. Compared with the best evaluated baseline, TQRA improves target satisfaction by 13 percentage points at 60~MHz and reduces the bandwidth required for 85\\% target-accuracy satisfaction by approximately 46\\%.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.12334",
-   "authors": [
-    "Na Yan",
-    "Yansha Deng",
-    "Robert Schober"
-   ],
-   "categories": [
-    "arXiv:cs.AI"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.12334"
-   ],
-   "title": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
-   "topics": [],
-   "updated_date": "2026-12-08",
-   "url": "https://arxiv.org/abs/2612.12334"
-  },
-  "score": 4.66,
-  "seen": 1,
-  "suggested": "vision-language-models",
-  "title": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
-  "url": "https://arxiv.org/abs/2612.12334"
- },
- {
-  "added": "2026-12-10",
-  "arxiv": "2612.12274",
-  "candidates": [
-   [
-    "large-language-models",
-    4.56
-   ],
-   [
-    "smart-environments",
-    4.32
-   ],
-   [
-    "internet-of-things",
-    3.7
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.12274",
-   "title:layeredroleauthorizationforllmenabledsmarthomeassistantsexecutiontimeenforcementagainstpromptinjection|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing unauthorized or unintended operations. This paper presents a layered authorization architecture that separates natural-language interpretation from device execution. Identity and household-role information remain under application control, and an external policy gate checks each proposed action against the authenticated user's permissions immediately before dispatch. We evaluate four local instruction-tuned models, Llama 3.2 3B, Mistral 7B Instruct v0.3, Qwen2 7B Instruct, and Qwen3 4B Instruct 2507, in 11,520 simulated trials covering direct and indirect prompt injection, privilege escalation, and benign household tasks. Role metadata supplied to the LLM without external enforcement still allowed 93 of 120 forbidden role-action probes to execute. By contrast, configurations with execution-time authorization recorded zero targeted attack successes in 1,200 adversarial trials each. Benign-task completion nevertheless differed between these configurations: 73.5% (353/480) for the configuration with pre-inference controls and context rewriting, compared with 96.7% (464/480) for authentication and final authorization operating on raw context. These results show that execution-time authorization enforced the evaluated role-based permissions, but did not by itself guarantee task integrity or functional correctness.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.12274",
-   "authors": [
-    "Shazid Bin Zaman",
-    "Sohan Gyawali",
-    "Ciprian Popoviciu",
-    "Yili Jiang",
-    "Jiaqi Huang",
-    "Robin Chataut"
-   ],
-   "categories": [
-    "arXiv:cs.CR"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.12274"
-   ],
-   "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
-   "topics": [],
-   "updated_date": "2026-12-08",
-   "url": "https://arxiv.org/abs/2612.12274"
-  },
-  "score": 4.56,
-  "seen": 1,
-  "suggested": "large-language-models",
-  "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
-  "url": "https://arxiv.org/abs/2612.12274"
  }
 ]

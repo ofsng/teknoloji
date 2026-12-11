@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **47**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **50**.
 
 - [Cell Therapy in Human and Veterinary Medicine: A One Health Perspective on Historical Evolution and European Regulatory Frameworks](Arastirmalar/2026-Gil-Chinchilla-Cell-Therapy-Human-and.md) — Gil-Chinchilla vd. (2026) · *Biomolecules* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -93,10 +93,10 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Stem Cell Therapy as a Modern Treatment Method for the Auto Immune Disease, Type 1 Diabetes Mellitus – A Review Report](Kok-Hucre-Tedavisi/Arastirmalar/2026-Dhanvant-Stem-Cell-Therapy-Modern.md) — Dhanvant vd. (2026) · *International Journal of Innovative Science and Research Technology (IJISRT)* · hakemli
 - [Precise multiplex genome editing and master cell banking for the generation of allogeneic CAR T-cell therapies](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Hundal-Precise-multiplex-genome-editing.md) — Hundal vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
 - [Non-ICANS neurotoxicity in CAR-T cell therapy: Mechanisms, monitoring gaps, and implications for expanding indications](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Noor-Non-ICANS-neurotoxicity-CAR.md) — Noor vd. (2026) · *Journal of Oncology Pharmacy Practice* · hakemli
+- [EEG in immune effector cell-associated neurotoxicity syndrome after CAR T-cell therapy: Risk stratification and clinical applications](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Lippa-EEG-immune-effector-cell.md) — Lippa vd. (2026) · *Clinical Neurophysiology Practice* · hakemli
+- [CAR-T cell therapy for ¬solid tumors: overcoming resistance and current clinical strategies](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Golounina-CAR-cell-therapy-for.md) — Golounina vd. (2026) · *Problems of Endocrinology* · hakemli
 - [Stem cell therapy for multiple sclerosis](Kok-Hucre-Tedavisi/Arastirmalar/2026-Costa-Stem-cell-therapy-for.md) — Costa vd. (2026) · *Cochrane Database of Systematic Reviews* · hakemli
 - [Engineering CAR-T cell therapies for glioblastoma: overcoming tumor heterogeneity and the blood-brain barrier](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Devi-Engineering-CAR-cell-therapies.md) — Devi vd. (2026) · *Frontiers in Immunology* · hakemli
-- [CAR T cell therapy for multiple myeloma in a kidney transplant recipient: a case report](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Firestone-CAR-cell-therapy-for.md) — Firestone vd. (2026) · *Journal of Hematology & Oncology* · hakemli
-- [The dual role of interleukin-7 in CAR-T cell therapy and autoimmune pathogenesis](CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Knop-The-dual-role-interleukin.md) — Knop vd. (2026) · *Frontiers in Immunology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

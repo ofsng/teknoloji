@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **6**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **7**, alt teknolojiler dahil: **7**.
 
 - [Two-Photon Excitation Microscopy of Individual Single-Walled Carbon Nanotubes](Arastirmalar/2026-Akhtar-Two-Photon-Excitation-Microscopy.md) — Akhtar vd. (2026) · *The Journal of Physical Chemistry Letters* · hakemli
+- [Liquid-phase sorting of semiconducting single-walled carbon nanotubes for carbon-based integrated circuits: A material-quality perspective](Arastirmalar/2026-Chang-Liquid-phase-sorting-semiconducting.md) — Chang vd. (2026) · *Nano Research* · hakemli
 - [Thermal transport and expansion behavior of vertically aligned single-walled carbon nanotube block reinforced copper matrix composites by finite element simulation](Arastirmalar/2026-Li-Thermal-transport-and-expansion.md) — Li vd. (2026) · *Materials Today Communications* · hakemli
 - [Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes](Arastirmalar/2026-Liu-Floating-catalyst-CVD-synthesis.md) — Liu vd. (2026) · *Fullerenes Nanotubes and Carbon Nanostructures* · hakemli
 - [Paint-Selectable Polarity of Photothermoelectric Output in Half-Coated Single-Walled Carbon Nanotube Films](Arastirmalar/2026-Nakayama-Paint-Selectable-Polarity-Photothermoel.md) — Nakayama vd. (2026) · *Nanomaterials* · hakemli
@@ -92,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Liquid-phase sorting of semiconducting single-walled carbon nanotubes for carbon-based integrated circuits: A material-quality perspective](Arastirmalar/2026-Chang-Liquid-phase-sorting-semiconducting.md) — Chang vd. (2026) · *Nano Research* · hakemli
 - [Joule Heating Meets Single-Walled Carbon Nanotubes: An Emerging Paradigm for Ultrafast 1D Nanomanufacturing](Arastirmalar/2026-Zhu-Joule-Heating-Meets-Single.md) — Zhu (2026) · *ACS Nano* · hakemli
 - [Paint-Selectable Polarity of Photothermoelectric Output in Half-Coated Single-Walled Carbon Nanotube Films](Arastirmalar/2026-Nakayama-Paint-Selectable-Polarity-Photothermoel.md) — Nakayama vd. (2026) · *Nanomaterials* · hakemli
 - [Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes](Arastirmalar/2026-Liu-Floating-catalyst-CVD-synthesis.md) — Liu vd. (2026) · *Fullerenes Nanotubes and Carbon Nanostructures* · hakemli

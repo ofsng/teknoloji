@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **13**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **14**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,6 +95,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [BGC-Argo+ v1.0: global biogeochemical Argo float dataset with secondary quality control of chemical measurements](Osinografi/Okyanus-Gozlem-Sistemleri/Arastirmalar/2026-Bushinsky-BGC-Argo-global-biogeochemical.md) — Bushinsky vd. (2026) · *Earth system science data* · hakemli · atıf: 4
 - [A differentiable framework for general circulation model precipitation bias correction](Iklim-Bilimi/Iklim-Modelleme/Genel-Dolasim-Modelleri/Arastirmalar/2026-Sawadekar-differentiable-framework-for-general.md) — Sawadekar vd. (2026) · *Geoscientific model development* · hakemli
 - [Estimating the impact of ice-sheet surface height and ice-divide variability on ice-core based climate reconstructions](Iklim-Bilimi/Paleoklimatoloji/Arastirmalar/2026-Wirths-Estimating-the-impact-ice.md) — Wirths vd. (2026) · *The Cryosphere* · hakemli · atıf: 1
 - [A method for estimating urban geometric parameters for numerical weather prediction models by combining ALOS-DSM, GlobeLand30, and OpenStreetMap](Atmosfer-Bilimleri/Meteoroloji/Sayisal-Hava-Tahmini/Arastirmalar/2026-Din-method-for-estimating-urban.md) — Din vd. (2026) · *All Earth* · hakemli
@@ -102,7 +103,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Mapping of Areas Affected by the Eruption of Mount Marapi in West Sumatra Using the Differential Interferometric Synthetic Aperture Radar (DInSAR) Method](Uzaktan-Algilama/Yapay-Aciklikli-Radar/Arastirmalar/2026-Sari-Mapping-Areas-Affected-the.md) — Sari vd. (2026) · *Journal of Multidisciplinary Science MIKAILALSYS* · hakemli
 - [Ensemble Covariance Propagation with Machine Learning Weather Prediction Models in a Realistic Data Assimilation System](Atmosfer-Bilimleri/Meteoroloji/Makine-Ogrenmeli-Hava-Tahmini/Arastirmalar/2026-Toedtli-Ensemble-Covariance-Propagation-with.md) — Toedtli vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Toward Spectrally Consistent Solar Radiative Coupling Between the Atmosphere and the Cryosphere in Earth System Models](Iklim-Bilimi/Iklim-Modelleme/Yer-Sistemi-Modelleri/Arastirmalar/2026-Tolento-Toward-Spectrally-Consistent-Solar.md) — Tolento vd. (2026) · *Journal of Geophysical Research Atmospheres* · hakemli
-- [Distributed acoustic sensing for marine mammal monitoring](Jeofizik/Sismoloji/Dagitik-Akustik-Algilama/Arastirmalar/2026-Bouffaut-Distributed-acoustic-sensing-for.md) — Bouffaut (2026) · *Methods in Ecology and Evolution* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

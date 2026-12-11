@@ -75,7 +75,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
+
+- [Understanding the Sources and Mechanisms of Enantiomeric Bias Induced by pretreatment Procedures in Chiral Capillary Electrophoresis Analysis of β-Blockers](Arastirmalar/2026-Hosseinzadegan-Understanding-the-Sources-and.md) — Hosseinzadegan vd. (2026) · *Critical Reviews in Analytical Chemistry* · hakemli
+- [Capillary Electrophoresis for Chiral Analysis of Central Nervous System Drugs: Assessment of Therapeutic Class Coverage and Analytical Application Gaps](Arastirmalar/2026-Mandrioli-Capillary-Electrophoresis-for-Chiral.md) — Mandrioli vd. (2026) · *Electrophoresis* · hakemli
+- [Design‐of‐Experiments‐Based Development of a Capillary Electrophoresis Method for the Simultaneous Separation of Four Dasotraline‐Related Stereoisomers Using Single‐Isomer 2,3‐Di‐ O ‐Methyl‐6‐Sulfobutyl‐β‐Cyclodextrin](Arastirmalar/2026-Varnagy-DesignofExperimentsBased-Development-Cap.md) — Várnagy vd. (2026) · *Electrophoresis* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -83,7 +87,11 @@ Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [Understanding the Sources and Mechanisms of Enantiomeric Bias Induced by pretreatment Procedures in Chiral Capillary Electrophoresis Analysis of β-Blockers](Arastirmalar/2026-Hosseinzadegan-Understanding-the-Sources-and.md) — Hosseinzadegan vd. (2026) · *Critical Reviews in Analytical Chemistry* · hakemli
+- [Capillary Electrophoresis for Chiral Analysis of Central Nervous System Drugs: Assessment of Therapeutic Class Coverage and Analytical Application Gaps](Arastirmalar/2026-Mandrioli-Capillary-Electrophoresis-for-Chiral.md) — Mandrioli vd. (2026) · *Electrophoresis* · hakemli
+- [Design‐of‐Experiments‐Based Development of a Capillary Electrophoresis Method for the Simultaneous Separation of Four Dasotraline‐Related Stereoisomers Using Single‐Isomer 2,3‐Di‐ O ‐Methyl‐6‐Sulfobutyl‐β‐Cyclodextrin](Arastirmalar/2026-Varnagy-DesignofExperimentsBased-Development-Cap.md) — Várnagy vd. (2026) · *Electrophoresis* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

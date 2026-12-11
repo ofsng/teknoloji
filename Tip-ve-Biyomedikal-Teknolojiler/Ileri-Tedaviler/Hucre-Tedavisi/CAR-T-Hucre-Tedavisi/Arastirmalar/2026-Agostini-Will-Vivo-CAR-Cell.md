@@ -26,6 +26,7 @@ collected_at: 2026-12-08
 last_checked_at: 2026-12-08
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-11
 ---
 
 # Will In Vivo CAR T Cell Therapy Contribute to a More Effective Therapy for Solid Tumors?

@@ -78,7 +78,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **8**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **10**.
+
+- [Investigative study on information system security and audit processes at Windhoek Municipal Council](Arastirmalar/2026-Kapiya-Investigative-study-information-system.md) — Kapiya vd. (2026) · *Namibia Journal of Managerial Sciences* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +90,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Investigative study on information system security and audit processes at Windhoek Municipal Council](Arastirmalar/2026-Kapiya-Investigative-study-information-system.md) — Kapiya vd. (2026) · *Namibia Journal of Managerial Sciences* · hakemli
+- [SoTTEE: A SoC-Architecture Agnostic Trusted Execution Environment Leveraging Bi-Level Isolation for FPGA Platforms](Guvenilir-Yurutme-Ortamlari/Arastirmalar/2026-Baissat-Chavent-SoTTEE-SoC-Architecture-Agnostic.md) — Baissat-Chavent vd. (2026) · *ACM Transactions on Reconfigurable Technology and Systems* · hakemli
 - [A Weak Physically Unclonable Function Security Model for Encapsulated Escherichia coli Colony-Pattern Tokens: Longitudinal Stability, Cross-Device Robustness and Registration-Gated Authentication](Donanim-Guvenligi/Fiziksel-Klonlanamaz-Fonksiyonlar/Arastirmalar/2026-Hu-Weak-Physically-Unclonable-Function.md) — Hu vd. (2026) · *Cryptography* · hakemli
 - [The Expanding Battlefield of Microarchitectural Vulnerabilities: A Survey on Defining and Reducing the Timing Side-Channel Attack Surface through Vulnerability Assessment and Simulation](Donanim-Guvenligi/Yan-Kanal-Saldirilari/Arastirmalar/2026-Khan-The-Expanding-Battlefield-Microarchitectura.md) — Khan vd. (2026) · *ACM Computing Surveys* · hakemli
 <!-- AUTO:RECENT:END -->

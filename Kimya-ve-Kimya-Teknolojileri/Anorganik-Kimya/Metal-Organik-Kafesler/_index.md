@@ -76,9 +76,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Hexafluoroethane purification via molecular sieving in a molecule-trap metal-organic framework](Arastirmalar/2026-Ruan-Hexafluoroethane-purification-via-molecular.md) — Ruan vd. (2026) · *Nature Communications* · hakemli
+- [Silafluorene Metal-Organic Framework for the Photodetection of Nitroaromatic Compounds](Arastirmalar/2026-Xu-Silafluorene-Metal-Organic-Framework.md) — Xu vd. (2026) · *Inorganic Chemistry* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Silafluorene Metal-Organic Framework for the Photodetection of Nitroaromatic Compounds](Arastirmalar/2026-Xu-Silafluorene-Metal-Organic-Framework.md) — Xu vd. (2026) · *Inorganic Chemistry* · hakemli
 - [Hexafluoroethane purification via molecular sieving in a molecule-trap metal-organic framework](Arastirmalar/2026-Ruan-Hexafluoroethane-purification-via-molecular.md) — Ruan vd. (2026) · *Nature Communications* · hakemli
 <!-- AUTO:RECENT:END -->
 

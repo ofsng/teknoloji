@@ -77,7 +77,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+
+- [An Early Warning Machine Learning System for Assessing Student Graduation Delay in Biomedical Engineering](Arastirmalar/2026-Sgouraki-Early-Warning-Machine-Learning.md) — Sgouraki vd. (2026) · *Data* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [An Early Warning Machine Learning System for Assessing Student Graduation Delay in Biomedical Engineering](Arastirmalar/2026-Sgouraki-Early-Warning-Machine-Learning.md) — Sgouraki vd. (2026) · *Data* · hakemli
 - [TinyML on Surface Electromyography: A Systematic Review of On-Device Machine Learning, Hardware, and the Deployment Reality Gap](Cihaz-Ustu-Makine-Ogrenmesi/Arastirmalar/2026-Landazuri-TinyML-Surface-Electromyography-System.md) — Landázuri vd. (2026) · *Applied Sciences* · hakemli
 <!-- AUTO:RECENT:END -->
 

@@ -27,6 +27,7 @@ last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
 authors_truncated: true
+retraction_checked: 2026-12-11
 ---
 
 # Multicenter characterization of enterocolitis associated with BCMA-directed CAR T cell therapy

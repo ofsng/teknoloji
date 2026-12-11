@@ -26,6 +26,7 @@ collected_at: 2026-12-10
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-11
 ---
 
 # Non-line-of-sight imaging using a multimode-fiber-coupled fractal superconducting nanowire single-photon detector

@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **79**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **81**.
 
 - [The Role of Civil Engineering in Renewable Energy Storage: Contributions and Challenges](Arastirmalar/2026-Yao-The-Role-Civil-Engineering.md) — Yao (2026) · *Applied and Computational Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -96,14 +96,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Long-Duration Energy Storage for Renewable Power Systems: A Comparative Review of Pumped Hydro, Thermal, and Compressed Air Energy Storage](Enerji-Depolama/Mekanik-Enerji-Depolama/Basincli-Hava-Enerji-Depolama/Arastirmalar/2026-Marshall-Long-Duration-Energy-Storage.md) — Marshall vd. (2026) · *Energies* · hakemli
+- [DESIGN OPTIMIZATION POSSIBILITIES FOR INCREASING THE PERFORMANCE OF VERTICAL AXIS WIND TURBINES](Yenilenebilir-Enerji/Ruzgar-Enerjisi/Dikey-Eksenli-Ruzgar-Turbinleri/Arastirmalar/2026-Scheaua-DESIGN-OPTIMIZATION-POSSIBILITIES-FOR.md) — Șcheaua (2026) · *Analele Universităţii Dunărea de Jos din Galaţi Fascicula XIV Inginerie mecanică = Annals of “Dunarea de Jos“ University of Galati Fascicle XIV Mechanical Engineering* · hakemli
 - [Controlling wake recovery in a mixed-capacity floating offshore wind farm](Yenilenebilir-Enerji/Ruzgar-Enerjisi/Deniz-Ustu-Ruzgar/Yuzer-Deniz-Ustu-Ruzgar/Arastirmalar/2026-White-Controlling-wake-recovery-mixed.md) — White vd. (2026) · *Scientific Reports* · hakemli
 - [Chlorine-Induced Built-In Spatial Electrostatic Field in Single-Atom Fe–N–C Catalysts for Proton Exchange Membrane Fuel Cells](Hidrojen-Teknolojileri/Yakit-Hucreleri/Proton-Degisim-Membranli-Yakit-Hucreleri/Arastirmalar/2026-Zhang-Chlorine-Induced-Built-Spatial.md) — Zhang vd. (2026) · *ACS Nano* · hakemli
 - [Spatiotemporal dynamics of transport irreversibilities during flooding–dry-out transitions in proton exchange membrane fuel cells](Hidrojen-Teknolojileri/Yakit-Hucreleri/Proton-Degisim-Membranli-Yakit-Hucreleri/Arastirmalar/2026-Alrwashdeh-Spatiotemporal-dynamics-transport-irr.md) — Alrwashdeh vd. (2026) · *Frontiers in Energy Research* · hakemli
 - [Sb-based metal oxide and sulfide anode materials for alkali-ion batteries](Enerji-Depolama/Elektrokimyasal-Enerji-Depolama/Lityum-Iyon-Bataryalar/Anot-Malzemeleri/Arastirmalar/2026-Wu-based-metal-oxide-and.md) — Wu vd. (2026) · *RSC Advances* · hakemli · atıf: 3
 - [Wellbore Temperature-Pressure Evolution and Casing Stress Response in Compressed Air Energy Storage Using Idle Oil and Gas Wells](Enerji-Depolama/Mekanik-Enerji-Depolama/Basincli-Hava-Enerji-Depolama/Arastirmalar/2026-Du-Wellbore-Temperature-Pressure-Evolution.md) — Du vd. (2026) · *Processes* · hakemli
 - [Unlocking Industrial Demand Flexibility Using Flywheel Energy Storage and Incentive Stacking](Enerji-Depolama/Mekanik-Enerji-Depolama/Volan-Enerji-Depolama/Arastirmalar/2026-DeHaan-Unlocking-Industrial-Demand-Flexibility.md) — DeHaan vd. (2026) · *Sustainable Energy Grids and Networks* · hakemli
-- [Thermodynamic and operating-cost assessment of boiler and combined heat and power pathways for coal-based district heating modernization](Enerji-Donusum-Teknolojileri/Birlesik-Isi-ve-Guc/Arastirmalar/2026-Jamroz-Thermodynamic-and-operating-cost.md) — Jamróz vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli
-- [Experimental investigation of piezoelectric energy harvesting in a thin composite shell under dynamic effects](Enerji-Donusum-Teknolojileri/Enerji-Hasadi/Piezoelektrik-Enerji-Hasadi/Arastirmalar/2026-P-Experimental-investigation-piezoelectric-energ.md) — P vd. (2026) · *Journal of Ecological Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

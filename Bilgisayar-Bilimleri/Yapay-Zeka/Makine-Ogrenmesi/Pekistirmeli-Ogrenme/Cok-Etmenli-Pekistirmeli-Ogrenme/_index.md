@@ -75,17 +75,17 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **17**, alt teknolojiler dahil: **17**.
+Arşivdeki kayıtlar — bu düğüm: **19**, alt teknolojiler dahil: **19**.
 
 - [Toward adaptable multi-agent reinforcement learning: an assumption-aware review](Arastirmalar/2026-Hu-Toward-adaptable-multi-agent.md) — Hu vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 5
 - [A diffusion world model and multi-agent reinforcement learning framework for predictive routing in healthcare IoT](Arastirmalar/2026-Biswal-diffusion-world-model-and.md) — Biswal vd. (2026) · *Discover Internet of Things* · hakemli
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
 - [Nash and Correlated-Equilibrium Regularized Self-Play in General-Sum Multi-Agent Reinforcement Learning](Arastirmalar/2026-Hinov-Nash-and-Correlated-Equilibrium.md) — Hinov vd. (2026) · *Contemporary Mathematics* · hakemli
 - [H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control](Arastirmalar/2026-Hu-2MARL-Hierarchical-Heterogeneous-Multi.md) — Hu vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [Orchestrator–Expert Multi-Agent Reinforcement Learning for Cyber Network Defense](Arastirmalar/2026-Huang-OrchestratorExpert-Multi-Agent-Reinforceme.md) — Huang vd. (2026) · *Symmetry* · hakemli
 - [Regulating Autonomous Mobility-on-Demand Operators with Fixed and Adaptive Penalties: A Multi-Agent Reinforcement Learning Approach](Arastirmalar/2026-Kugler-Regulating-Autonomous-Mobility-Demand.md) — Kügler vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [A Gossip Learning-based Multi Agent Reinforcement Learning for Intrusion Detection](Arastirmalar/2026-Louati-Gossip-Learning-based-Multi.md) — Louati vd. (2026) · *JUCS - Journal of Universal Computer Science* · hakemli
-- [JHiMA-WebRL: A Joint Hierarchical Multi-Agent Reinforcement Learning Framework for Long-Horizon Web Tasks](Arastirmalar/2026-Mondal-JHiMA-WebRL-Joint-Hierarchical.md) — Mondal vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- … ve 9 kayıt daha: [Arastirmalar/](Arastirmalar/)
+- … ve 11 kayıt daha: [Arastirmalar/](Arastirmalar/)
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -96,13 +96,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Multi-Agent Reinforcement Learning for Optimal Power Allocation in WSNs under Dynamic Traffic](Arastirmalar/2026-Srinivas-Multi-Agent-Reinforcement-Learning.md) — Srinivas vd. (2026) · *International Journal of Computer Network and Information Security* · hakemli
+- [Orchestrator–Expert Multi-Agent Reinforcement Learning for Cyber Network Defense](Arastirmalar/2026-Huang-OrchestratorExpert-Multi-Agent-Reinforceme.md) — Huang vd. (2026) · *Symmetry* · hakemli
 - [Toward adaptable multi-agent reinforcement learning: an assumption-aware review](Arastirmalar/2026-Hu-Toward-adaptable-multi-agent.md) — Hu vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 5
 - [Nash and Correlated-Equilibrium Regularized Self-Play in General-Sum Multi-Agent Reinforcement Learning](Arastirmalar/2026-Hinov-Nash-and-Correlated-Equilibrium.md) — Hinov vd. (2026) · *Contemporary Mathematics* · hakemli
 - [Application of Self-Play Multi-Agent Reinforcement Learning to a Two-on-Two Dodgeball Game and Analysis of Agent Behavior](Arastirmalar/2026-Park-Application-Self-Play-Multi.md) — Park vd. (2026) · *Journal of Next-generation Convergence Information Services Technology* · hakemli
 - [A Gossip Learning-based Multi Agent Reinforcement Learning for Intrusion Detection](Arastirmalar/2026-Louati-Gossip-Learning-based-Multi.md) — Louati vd. (2026) · *JUCS - Journal of Universal Computer Science* · hakemli
 - [A diffusion world model and multi-agent reinforcement learning framework for predictive routing in healthcare IoT](Arastirmalar/2026-Biswal-diffusion-world-model-and.md) — Biswal vd. (2026) · *Discover Internet of Things* · hakemli
-- [Agentic Multi-Agent Reinforcement Learning for Adaptive and Quantum Aware Network Routing](Arastirmalar/2026-Nur-Agentic-Multi-Agent-Reinforcement.md) — Nur vd. (2026) · *The International journal of networked and distributed computing* · hakemli
-- [Quantum-Resistant Intrusion Detection Using Multi-Agent Reinforcement Learning](Arastirmalar/2026-Padidem-Quantum-Resistant-Intrusion-Detection.md) — Padidem vd. (2026) · *The International Journal of Maritime Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

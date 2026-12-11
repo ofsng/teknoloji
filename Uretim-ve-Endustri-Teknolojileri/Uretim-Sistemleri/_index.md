@@ -79,7 +79,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
+
+- [Leveraging cubism principles to foster innovation in manufacturing systems: an AI-enabled mixed-methods analysis](Arastirmalar/2026-Jahanyan-Leveraging-cubism-principles-foster.md) — Jahanyan vd. (2026) · *Innovation & Management Review* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +95,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Mathematical Modeling of Resource Allocation to Minimize Makespan in a Flexible Manufacturing System](Esnek-Uretim-Sistemleri/Arastirmalar/2026-Yuningsih-Mathematical-Modeling-Resource-Allocat.md) — Yuningsih vd. (2026) · *International Journal of Global Operations Research* · hakemli
 - [Components, Capabilities, Challenges, Characteristics of Reconfigurable Manufacturing System](Yeniden-Yapilandirilabilir-Uretim-Sistemleri/Arastirmalar/2026-Hiwase-Components-Capabilities-Challenges-Charac.md) — Hiwase vd. (2026) · *International Journal of Science and Research (IJSR)* · hakemli
 - [A generic knowledge-based model for manufacturing machine reconfiguration in reconfigurable manufacturing systems](Yeniden-Yapilandirilabilir-Uretim-Sistemleri/Arastirmalar/2026-Allibe-generic-knowledge-based-model.md) — Allibe vd. (2026) · *International Journal of Production Research* · hakemli
+- [Leveraging cubism principles to foster innovation in manufacturing systems: an AI-enabled mixed-methods analysis](Arastirmalar/2026-Jahanyan-Leveraging-cubism-principles-foster.md) — Jahanyan vd. (2026) · *Innovation & Management Review* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **18**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **21**.
 
 - [Comprehensive Review on Additive Manufacturing of Plastic and Composite Parts for Aerospace by Powder Bed Fusion](Arastirmalar/2026-Patrizii-Comprehensive-Review-Additive-Manufactu.md) — Patrizii vd. (2026) · *Powders* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,12 +91,12 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Linde-Microstructure-engineering-6Al-laser.md) — Linde vd. (2026) · *Progress in Additive Manufacturing* · hakemli · atıf: 1
 - [Spatiotemporal variations and control strategies for buckling deformation during laser powder bed fusion of thin-walled structures](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Yin-Spatiotemporal-variations-and-control.md) — Yin vd. (2026) · *International Journal of Extreme Manufacturing* · hakemli
+- [Defect-Related Fatigue Anisotropy in Laser Powder Bed Fusion Ti–6Al–4V: Role of Sub-β-Transus Annealing and Build Orientation](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Ochonogor-Defect-Related-Fatigue-Anisotropy.md) — Ochonogor vd. (2026) · *Metals* · hakemli
 - [Comparing the refreshing and single batch powder reuse methods for AlSi7Mg produced by laser powder bed fusion](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Warner-Comparing-the-refreshing-and.md) — Warner vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
 - [Processing of CuAg7Zr and CuCr1Zr via laser powder bed fusion and the effects of oxidation on reflectance](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Novak-Processing-CuAg7Zr-and-CuCr1Zr.md) — Novak vd. (2026) · *European Journal of Materials* · hakemli
 - [Defect-tolerant and site-specific heterogeneity engineering in laser powder bed fusion metallic alloys](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Zhang-Defect-tolerant-and-site.md) — Zhang vd. (2026) · *Frontiers in Mechanical Engineering* · hakemli
-- [Tuning molten pool dynamics and keyhole formation during laser powder bed fusion through laser beam shaping](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Tang-Tuning-molten-pool-dynamics.md) — Tang vd. (2026) · *npj Computational Materials* · hakemli
-- [Plasma Immersion Ion Implantation of AISI 316L Stainless Steel Parts Manufactured by Laser Powder Bed Fusion](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Jimenez-Plasma-Immersion-Ion-Implantation.md) — Jimenez vd. (2026) · *Journal of Materials Engineering and Performance* · hakemli
-- [Coaxial Monitoring of Meltpool for Laser Powder Bed Fusion Process Control](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Kozjek-Coaxial-Monitoring-Meltpool-for.md) — Kozjek vd. (2026) · *Strojniški vestnik – Journal of Mechanical Engineering* · hakemli
+- [Effect of laser powder bed fusion parameters on the structure and properties of a biodegradable Fe–32Mn alloy for medical implants](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Gracheva-Effect-laser-powder-bed.md) — Gracheva vd. (2026) · *Izvestiya Non-Ferrous Metallurgy* · hakemli
+- [Cradle-to-Gate Energy of Laser Powder Bed Fusion for Aerospace Titanium, Aluminium, and Magnesium Alloys: A Review](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Hrushko-Cradle-Gate-Energy-Laser.md) — Hrushko vd. (2026) · *Journal of Manufacturing and Materials Processing* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

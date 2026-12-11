@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System](Gercek-Zamanli-Isletim-Sistemleri/Arastirmalar/2026-Georgiadis-Implementing-AUTOSAR-Schedule-Tables.md) — Georgiadis (2026) · *arXiv* · ön baskı / hakemsiz
 - [SyzFSPattern: Static‐Analysis‐Based Seed Generation for Directed File System Fuzzing](Dosya-Sistemleri/Arastirmalar/2026-Xie-SyzFSPattern-StaticAnalysisBased-Seed-Genera.md) — Xie vd. (2026) · *Journal of Software Evolution and Process* · hakemli
 <!-- AUTO:RECENT:END -->
 

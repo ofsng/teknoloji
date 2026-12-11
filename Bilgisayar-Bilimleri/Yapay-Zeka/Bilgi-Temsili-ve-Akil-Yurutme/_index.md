@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [On relevance and explanations in abstract argumentation frameworks](Argumantasyon-Cerceveleri/Arastirmalar/2026-Pisano-relevance-and-explanations-abstract.md) — Pisano vd. (2026) · *Argument & Computation* · hakemli
 - [Bayesian network modeling-based prediction and intervention for dropout risk in continuing education learners](Olasiliksal-Akil-Yurutme/Bayes-Aglari/Arastirmalar/2026-Sun-Bayesian-network-modeling-based.md) — Sun (2026) · *Discover Internet of Things* · hakemli
 <!-- AUTO:RECENT:END -->
 

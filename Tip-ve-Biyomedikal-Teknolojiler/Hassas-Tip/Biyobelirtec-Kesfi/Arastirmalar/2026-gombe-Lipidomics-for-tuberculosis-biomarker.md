@@ -26,6 +26,7 @@ collected_at: 2026-12-06
 last_checked_at: 2026-12-06
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-11
 ---
 
 # Lipidomics for tuberculosis biomarker discovery: a scoping review of human, animal, ex vivo, and in vitro evidence

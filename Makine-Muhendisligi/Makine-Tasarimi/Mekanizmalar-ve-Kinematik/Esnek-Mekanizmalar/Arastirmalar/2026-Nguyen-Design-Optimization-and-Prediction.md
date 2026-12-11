@@ -26,6 +26,7 @@ collected_at: 2026-12-10
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-11
 ---
 
 # Design Optimization and Prediction of a New Compliant Mechanism for Vibration-Assisted Drilling by a Hybrid Approach of RSM-GA and ANN-MFO

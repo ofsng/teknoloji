@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **38**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **39**.
 
 - [Life cycle assessment (LCA) in municipal solid waste management: public policies and regulation](Arastirmalar/2026-Schneider-Life-cycle-assessment-LCA.md) — Schneider vd. (2026) · *YACHAQ* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -98,6 +98,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Evaluating ocean alkalinity enhancement for carbon dioxide removal: evidence from a one-year saltmarsh field experiment](Karbon-Yonetimi/Karbondioksit-Giderimi/Okyanus-Alkalinite-Artirimi/Arastirmalar/2026-Mendes-Evaluating-ocean-alkalinity-enhancement.md) — Mendes vd. (2026) · *Biogeosciences* · hakemli · atıf: 1
 - [Leap from Lab to Field: A Tutorial for Scaling up In Situ Groundwater Remediation Technologies](Cevresel-Iyilestirme/Yeralti-Suyu-Iyilestirme/Arastirmalar/2026-Hou-Leap-from-Lab-Field.md) — Hou (2026) · *ACS Environmental Au* · hakemli
 - [Equation-free probabilistic forecasting of activated sludge process dynamics for N 2O-aware aeration decision support](Su-Aritma/Atik-Su-Aritma/Aktif-Camur-Sureci/Arastirmalar/2026-Kandris-Equation-free-probabilistic-forecasting.md) — Kandris vd. (2026) · *Open Research Europe* · hakemli
 - [Swapping Carbonate for Silicate in Agricultural Enhanced Rock Weathering](Karbon-Yonetimi/Karbondioksit-Giderimi/Hizlandirilmis-Kaya-Ayrismasi/Arastirmalar/2026-Kukla-Swapping-Carbonate-for-Silicate.md) — Kukla vd. (2026) · *Earth s Future* · hakemli · atıf: 1
@@ -105,7 +106,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Enhancing DACCS flexibility: Evaluating hardware modifications for cost-effective carbon dioxide removal](Karbon-Yonetimi/Karbondioksit-Giderimi/Arastirmalar/2026-Postweiler-Enhancing-DACCS-flexibility-Evaluatin.md) — Postweiler vd. (2026) · *International journal of greenhouse gas control* · hakemli · atıf: 3
 - [Systematic review of proactive key performance indicators for monitoring and evaluating effective municipal solid waste management performance in Sub-Saharan Africa](Kati-Atik-Yonetimi/Arastirmalar/2026-Dube-Systematic-review-proactive-key.md) — Dube vd. (2026) · *Discover Sustainability* · hakemli
 - [Waste-to-Energy in Malaysia: Technologies, Biomass Resources, Municipal Solid Waste Management, Techno-Economic Feasibility, Environmental Impacts and Future Prospects](Kati-Atik-Yonetimi/Atiktan-Enerji/Arastirmalar/2026-Faizal-Waste-Energy-Malaysia-Technologies.md) — Faizal vd. (2026) · *International Journal of Research and Innovation in Social Science* · hakemli
-- [Simultaneous Ammonia Nitrogen Removal and COD Reduction from Flue-Gas-Desulfurization Wastewater Using KH-550-Modified Tourmaline: Performance and Mechanisms](Hava-Kirliligi-Kontrolu/Baca-Gazi-Kukurt-Giderimi/Arastirmalar/2026-Zhao-Simultaneous-Ammonia-Nitrogen-Removal.md) — Zhao vd. (2026) · *Materials* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

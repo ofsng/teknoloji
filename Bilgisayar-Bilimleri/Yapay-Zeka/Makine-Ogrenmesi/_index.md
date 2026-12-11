@@ -96,7 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **231**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **234**.
 
 - [Training Machine Learning Models at the Edge: A Survey](Arastirmalar/2026-Khouas-Training-Machine-Learning-Models.md) — Khouas vd. (2026) · *ACM Transactions on Intelligent Systems and Technology* · hakemli · atıf: 62
 - [Synergizing foundation models and federated learning: efficiency, adaptability, and trustworthiness](Arastirmalar/2026-Li-Synergizing-foundation-models-and.md) — Li vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 34
@@ -111,13 +111,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [An Early Warning Machine Learning System for Assessing Student Graduation Delay in Biomedical Engineering](Makine-Ogrenmesi-Sistemleri/Arastirmalar/2026-Sgouraki-Early-Warning-Machine-Learning.md) — Sgouraki vd. (2026) · *Data* · hakemli
+- [Multi-Agent Reinforcement Learning for Optimal Power Allocation in WSNs under Dynamic Traffic](Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Srinivas-Multi-Agent-Reinforcement-Learning.md) — Srinivas vd. (2026) · *International Journal of Computer Network and Information Security* · hakemli
 - [ANOMALY DETECTION IN BANK TRANSACTIONS VIA AN ENSEMBLE METHOD BASED ON ISOLATION FOREST, ONE-CLASS SVM AND AUTOENCODER](Gozetimli-Ogrenme/Topluluk-Yontemleri/Arastirmalar/2026-Mikhnova-ANOMALY-DETECTION-BANK-TRANSACTIONS.md) — Mikhnova vd. (2026) · *Information Technology Computer Science Software Engineering and Cyber Security* · hakemli
 - [BiSelect: bias-corrected two-stage token pruning for efficient vision-language-action models](Temel-Modeller/Goru-Dil-Eylem-Modelleri/Arastirmalar/2026-Zhu-BiSelect-bias-corrected-two.md) — Zhu vd. (2026) · *Vicinagearth.* · hakemli
 - [Density estimation for compositional data using nonparametric mixtures](Gozetimsiz-Ogrenme/Yogunluk-Kestirimi/Arastirmalar/2026-Xie-Density-estimation-for-compositional.md) — Xie vd. (2026) · *Statistics and Computing* · hakemli · atıf: 1
 - [No Fear of Representation Bias: Graph Contrastive Learning with Calibration and Fusion](Oz-Gozetimli-Ogrenme/Karsitlikli-Ogrenme/Arastirmalar/2026-Li-Fear-Representation-Bias-Graph.md) — Li vd. (2026) · *Transactions on Graph Intelligence and Network Applications* · hakemli · atıf: 17
 - [Cluster-Weighted Imitation Learning for Multimodality in Offline Reinforcement Learning](Pekistirmeli-Ogrenme/Arastirmalar/2026-Hou-Cluster-Weighted-Imitation-Learning.md) — Hou vd. (2026) · *IEEE Transactions on Neural Networks and Learning Systems* · hakemli
-- [Synergizing foundation models and federated learning: efficiency, adaptability, and trustworthiness](Arastirmalar/2026-Li-Synergizing-foundation-models-and.md) — Li vd. (2026) · *Artificial Intelligence Review* · hakemli · atıf: 34
-- [Training Machine Learning Models at the Edge: A Survey](Arastirmalar/2026-Khouas-Training-Machine-Learning-Models.md) — Khouas vd. (2026) · *ACM Transactions on Intelligent Systems and Technology* · hakemli · atıf: 62
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Toxicity of Resin-Based Dental Materials: Chemistry, Laboratory Detection of Monomer and Bisphenol A Release, Dental Wastewater and Environmental Protection-Updated Review](Dis-Hekimligi/Dis-Malzemeleri/Arastirmalar/2026-Alanazi-Toxicity-Resin-Based-Dental.md) — Alanazi (2026) · *Egyptian Journal of Chemistry* · hakemli
 - [Digital Solutions for Prevention and Control of Infectious Diseases in International air Travel: A Scoping Review](Enfeksiyon-Hastaliklari/Arastirmalar/2026-Pashapour-Digital-Solutions-for-Prevention.md) — Pashapour vd. (2026) · *Journal of Epidemiology and Global Health* · hakemli
 - [Early Infectious Diseases Specialist Involvement and Antimicrobial De-escalation in a Sepsis Code Program: A Propensity Score–Matched Cohort Study](Enfeksiyon-Hastaliklari/Arastirmalar/2026-Suarez-Robles-Early-Infectious-Diseases-Speciali.md) — Suárez-Robles vd. (2026) · *Open Forum Infectious Diseases* · hakemli
 - [Knowledge, awareness, and attitudes toward digital dentistry among dental students and professionals: a systematic review](Dis-Hekimligi/Dijital-Dis-Hekimligi/Arastirmalar/2026-Babak-Knowledge-awareness-and-attitudes.md) — Babak vd. (2026) · *BMC Medical Education* · hakemli

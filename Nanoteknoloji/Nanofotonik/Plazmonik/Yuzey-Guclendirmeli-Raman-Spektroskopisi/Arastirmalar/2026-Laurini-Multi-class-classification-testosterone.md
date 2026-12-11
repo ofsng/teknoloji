@@ -26,6 +26,7 @@ collected_at: 2026-12-10
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-11
 ---
 
 # Multi-class classification of testosterone concentrations in ultra-diluted solutions by surface-enhanced Raman spectroscopy and machine learning techniques

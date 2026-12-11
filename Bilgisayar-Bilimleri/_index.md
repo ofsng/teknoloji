@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **545**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **556**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
-- [CPBS: A Collaborative Proxy Blind Signature Scheme with Threshold Authorization for Privacy-Preserving Medical IoT](Kriptografi/Acik-Anahtarli-Kriptografi/Sayisal-Imzalar/Kor-Imzalar/Arastirmalar/2026-Li-CPBS-Collaborative-Proxy-Blind.md) — Li vd. (2026) · *Peer-to-Peer Networking and Applications* · hakemli
-- [Benchmarking Information Retrieval Models on Complex Retrieval Tasks](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Erisim-Modelleri/Arastirmalar/2026-Killingback-Benchmarking-Information-Retrieval-M.md) — Killingback vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 17
-- [ANOMALY DETECTION IN BANK TRANSACTIONS VIA AN ENSEMBLE METHOD BASED ON ISOLATION FOREST, ONE-CLASS SVM AND AUTOENCODER](Yapay-Zeka/Makine-Ogrenmesi/Gozetimli-Ogrenme/Topluluk-Yontemleri/Arastirmalar/2026-Mikhnova-ANOMALY-DETECTION-BANK-TRANSACTIONS.md) — Mikhnova vd. (2026) · *Information Technology Computer Science Software Engineering and Cyber Security* · hakemli
-- [BiSelect: bias-corrected two-stage token pruning for efficient vision-language-action models](Yapay-Zeka/Makine-Ogrenmesi/Temel-Modeller/Goru-Dil-Eylem-Modelleri/Arastirmalar/2026-Zhu-BiSelect-bias-corrected-two.md) — Zhu vd. (2026) · *Vicinagearth.* · hakemli
-- [Density estimation for compositional data using nonparametric mixtures](Yapay-Zeka/Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Yogunluk-Kestirimi/Arastirmalar/2026-Xie-Density-estimation-for-compositional.md) — Xie vd. (2026) · *Statistics and Computing* · hakemli · atıf: 1
-- [Zero-trust federated temporal fusion transformer for intrusion detection in industrial internet of things networks](Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Agrawal-Zero-trust-federated-temporal.md) — Agrawal vd. (2026) · *Scientific Reports* · hakemli
-- [Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems](Yapay-Zeka/Guvenilir-Yapay-Zeka/Arastirmalar/2026-Shewale-Human-Centered-Artificial-Intelligence.md) — Shewale vd. (2026) · *International Journal of Innovative Research in Technology* · hakemli
+- [Congestion-Mobility Coupling in AODV-based Mobile Ad Hoc Networks: Traffic Load, False Link Failures and Routing Stability under Three Mobility Models](Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Zaman-Congestion-Mobility-Coupling-AODV.md) — Zaman vd. (2026) · *International Journal of Electronics and Communication Engineering* · hakemli
+- [Investigative study on information system security and audit processes at Windhoek Municipal Council](Bilgisayar-Guvenligi/Sistem-Guvenligi/Arastirmalar/2026-Kapiya-Investigative-study-information-system.md) — Kapiya vd. (2026) · *Namibia Journal of Managerial Sciences* · hakemli
+- [SoTTEE: A SoC-Architecture Agnostic Trusted Execution Environment Leveraging Bi-Level Isolation for FPGA Platforms](Bilgisayar-Guvenligi/Sistem-Guvenligi/Guvenilir-Yurutme-Ortamlari/Arastirmalar/2026-Baissat-Chavent-SoTTEE-SoC-Architecture-Agnostic.md) — Baissat-Chavent vd. (2026) · *ACM Transactions on Reconfigurable Technology and Systems* · hakemli
+- [An In-Storage Approximate Nearest Neighbor Search Accelerator with Product Quantization](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Yuan-Storage-Approximate-Nearest-Neighbor.md) — Yuan vd. (2026) · *ACM Transactions on Architecture and Code Optimization* · hakemli
+- [Sense-Query Uncertainty-Aware Semantic Reasoning for Natural-Language Querying of Heterogeneous IOT Time-Series Databases](Veritabanlari-ve-Bilgi-Sistemleri/Veritabani-Mimarileri/Zaman-Serisi-Veritabanlari/Arastirmalar/2026-Bani-Sense-Query-Uncertainty-Aware.md) — Bani (2026) · *International Journal of Informatics and Data Science Research* · hakemli
+- [On relevance and explanations in abstract argumentation frameworks](Yapay-Zeka/Bilgi-Temsili-ve-Akil-Yurutme/Argumantasyon-Cerceveleri/Arastirmalar/2026-Pisano-relevance-and-explanations-abstract.md) — Pisano vd. (2026) · *Argument & Computation* · hakemli
+- [An Early Warning Machine Learning System for Assessing Student Graduation Delay in Biomedical Engineering](Yapay-Zeka/Makine-Ogrenmesi/Makine-Ogrenmesi-Sistemleri/Arastirmalar/2026-Sgouraki-Early-Warning-Machine-Learning.md) — Sgouraki vd. (2026) · *Data* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

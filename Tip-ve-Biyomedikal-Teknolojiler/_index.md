@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **115**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **121**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,14 +97,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Toxicity of Resin-Based Dental Materials: Chemistry, Laboratory Detection of Monomer and Bisphenol A Release, Dental Wastewater and Environmental Protection-Updated Review](Klinik-Tip-Uzmanliklari/Dis-Hekimligi/Dis-Malzemeleri/Arastirmalar/2026-Alanazi-Toxicity-Resin-Based-Dental.md) — Alanazi (2026) · *Egyptian Journal of Chemistry* · hakemli
+- [THEORETICAL FOUNDATIONS OF METROLOGICAL ATTESTATION OF MEDICAL IMAGING EQUIPMENT USING PHANTOMS](Tibbi-Goruntuleme/Arastirmalar/2026-THEORETICAL-FOUNDATIONS-METROLOGICAL-ATTESTATION.md) — Юсупов vd. (2026) · *ECONOSCITECH INTEGRATION* · hakemli
+- [Uncertainty as a foundation for trustworthy medical imaging AI: a comprehensive review](Tibbi-Goruntuleme/Arastirmalar/2026-Xi-Uncertainty-foundation-for-trustworthy.md) — Xi vd. (2026) · *Physics in Medicine and Biology* · hakemli · atıf: 12
 - [AI clinical decision support system (CDSS) for multilingual teleconsultations in eSanjeevani, India telemedicine service: an implementation study](Dijital-Saglik/Saglik-Bilisimi/Klinik-Karar-Destek-Sistemleri/Arastirmalar/2026-Panda-clinical-decision-support-system.md) — Panda vd. (2026) · *BMJ Innovations* · hakemli · atıf: 5
 - [Quantification of Real-World Hospital Resource Use: A Process-Based Micro-Costing Analysis of CAR-T Cell Therapy in Germany](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Hee-Quantification-Real-World-Hospital.md) — Heße vd. (2026) · *Oncology Research and Treatment* · hakemli
 - [Stem Cell Therapy as a Modern Treatment Method for the Auto Immune Disease, Type 1 Diabetes Mellitus – A Review Report](Ileri-Tedaviler/Hucre-Tedavisi/Kok-Hucre-Tedavisi/Arastirmalar/2026-Dhanvant-Stem-Cell-Therapy-Modern.md) — Dhanvant vd. (2026) · *International Journal of Innovative Science and Research Technology (IJISRT)* · hakemli
 - [Lipidomics for tuberculosis biomarker discovery: a scoping review of human, animal, ex vivo, and in vitro evidence](Hassas-Tip/Biyobelirtec-Kesfi/Arastirmalar/2026-gombe-Lipidomics-for-tuberculosis-biomarker.md) — gombe vd. (2026) · *Frontiers in Cellular and Infection Microbiology* · hakemli · atıf: 1
 - [Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions](Eczacilik-Bilimleri/Ilac-Kesfi/Fragman-Tabanli-Ilac-Kesfi/Arastirmalar/2026-Espley-Hybrid-approaches-for-the.md) — Espley vd. (2026) · *Chemical Science* · hakemli · atıf: 1
-- [Advancing Structure-Based Drug Design with Bayesian Flow Networks and Stochastic Differential Equations](Eczacilik-Bilimleri/Ilac-Kesfi/Yapi-Tabanli-Ilac-Tasarimi/Arastirmalar/2026-Wang-Advancing-Structure-Based-Drug.md) — Wang vd. (2026) · *IEEE Journal of Biomedical and Health Informatics* · hakemli
-- [Precise multiplex genome editing and master cell banking for the generation of allogeneic CAR T-cell therapies](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Hundal-Precise-multiplex-genome-editing.md) — Hundal vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
-- [Non-ICANS neurotoxicity in CAR-T cell therapy: Mechanisms, monitoring gaps, and implications for expanding indications](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Noor-Non-ICANS-neurotoxicity-CAR.md) — Noor vd. (2026) · *Journal of Oncology Pharmacy Practice* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -99,7 +99,7 @@ Ana disiplinler:
       - [Bağlantı Katmanı Protokolleri](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ag-Protokolleri/Baglanti-Katmani-Protokolleri/_index.md) — *Link Layer Protocols*
         - [Ethernet](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ag-Protokolleri/Baglanti-Katmani-Protokolleri/Ethernet/_index.md)
           - [Zamana Duyarlı Ağlar](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ag-Protokolleri/Baglanti-Katmani-Protokolleri/Ethernet/Zamana-Duyarli-Aglar/_index.md) — *Time-Sensitive Networking* `[3 araştırma]`
-        - [Ortam Erişim Denetimi Protokolleri](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ag-Protokolleri/Baglanti-Katmani-Protokolleri/Ortam-Erisim-Denetimi-Protokolleri/_index.md) — *Medium Access Control Protocols*
+        - [Ortam Erişim Denetimi Protokolleri](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ag-Protokolleri/Baglanti-Katmani-Protokolleri/Ortam-Erisim-Denetimi-Protokolleri/_index.md) — *Medium Access Control Protocols* `[1 araştırma]`
         - [Yayılan Ağaç Protokolleri](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ag-Protokolleri/Baglanti-Katmani-Protokolleri/Yayilan-Agac-Protokolleri/_index.md) — *Spanning Tree Protocols*
       - [Taşıma Katmanı Protokolleri](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ag-Protokolleri/Tasima-Katmani-Protokolleri/_index.md) — *Transport Layer Protocols*
         - [Çok Yollu Taşıma](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ag-Protokolleri/Tasima-Katmani-Protokolleri/Cok-Yollu-Tasima/_index.md) — *Multipath Transport*
@@ -121,7 +121,7 @@ Ana disiplinler:
     - [Kablosuz Ad Hoc ve Örgü Ağlar](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/_index.md) — *Wireless Ad Hoc and Mesh Networks*
       - [Araçsal Ad Hoc Ağlar](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Aracsal-Ad-Hoc-Aglar/_index.md) — *Vehicular Ad Hoc Networks* `[1 araştırma]`
       - [Kablosuz Algılayıcı Ağları](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Kablosuz-Algilayici-Aglari/_index.md) — *Wireless Sensor Networks* `[3 araştırma]`
-      - [Mobil Ad Hoc Ağlar](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/_index.md) — *Mobile Ad Hoc Networks* `[5 araştırma]`
+      - [Mobil Ad Hoc Ağlar](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/_index.md) — *Mobile Ad Hoc Networks* `[6 araştırma]`
     - [Nesnelerin İnterneti](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Nesnelerin-Interneti/_index.md) — *Internet of Things* `[1 araştırma]`
       - [Endüstriyel Nesnelerin İnterneti](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/_index.md) — *Industrial Internet of Things* `[8 araştırma]`
       - [IoT Protokolleri](Bilgisayar-Bilimleri/Bilgisayar-Aglari/Nesnelerin-Interneti/IoT-Protokolleri/_index.md) — *IoT Protocols*
@@ -176,7 +176,7 @@ Ana disiplinler:
     - [Kimlik ve Erişim Yönetimi](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Kimlik-ve-Erisim-Yonetimi/_index.md) — *Identity and Access Management*
       - [Biyometrik Kimlik Doğrulama](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Kimlik-ve-Erisim-Yonetimi/Biyometrik-Kimlik-Dogrulama/_index.md) — *Biometric Authentication* `[2 araştırma]`
     - [Kullanılabilir Güvenlik](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Kullanilabilir-Guvenlik/_index.md) — *Usable Security*
-    - [Sistem Güvenliği](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/_index.md) — *Systems Security*
+    - [Sistem Güvenliği](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/_index.md) — *Systems Security* `[1 araştırma]`
       - [Donanım Güvenliği](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/Donanim-Guvenligi/_index.md) — *Hardware Security*
         - [Donanım Truva Atları](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/Donanim-Guvenligi/Donanim-Truva-Atlari/_index.md) — *Hardware Trojans*
         - [Fiziksel Klonlanamaz Fonksiyonlar](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/Donanim-Guvenligi/Fiziksel-Klonlanamaz-Fonksiyonlar/_index.md) — *Physically Unclonable Functions* `[1 araştırma]`
@@ -186,7 +186,7 @@ Ana disiplinler:
           - [Güç Analizi Saldırıları](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/Donanim-Guvenligi/Yan-Kanal-Saldirilari/Guc-Analizi-Saldirilari/_index.md) — *Power Analysis Attacks* `[3 araştırma]`
           - [Zamanlama ve Önbellek Saldırıları](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/Donanim-Guvenligi/Yan-Kanal-Saldirilari/Zamanlama-ve-Onbellek-Saldirilari/_index.md) — *Timing and Cache Attacks*
       - [Erişim Denetimi Modelleri](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/Erisim-Denetimi-Modelleri/_index.md) — *Access Control Models*
-      - [Güvenilir Yürütme Ortamları](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/Guvenilir-Yurutme-Ortamlari/_index.md) — *Trusted Execution Environments*
+      - [Güvenilir Yürütme Ortamları](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/Guvenilir-Yurutme-Ortamlari/_index.md) — *Trusted Execution Environments* `[1 araştırma]`
       - [Güvenli Önyükleme ve Tasdik](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Sistem-Guvenligi/Guvenli-Onyukleme/_index.md) — *Secure Boot and Attestation*
     - [Web Güvenliği](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Web-Guvenligi/_index.md) — *Web Security* `[1 araştırma]`
     - [Yazılım Güvenliği](Bilgisayar-Bilimleri/Bilgisayar-Guvenligi/Yazilim-Guvenligi/_index.md) — *Software Security*
@@ -386,7 +386,7 @@ Ana disiplinler:
     - [Eşzamanlılık Denetimi ve Senkronizasyon](Bilgisayar-Bilimleri/Isletim-Sistemleri/Senkronizasyon/_index.md) — *Concurrency Control and Synchronization*
       - [İşlemsel Bellek](Bilgisayar-Bilimleri/Isletim-Sistemleri/Senkronizasyon/Islemsel-Bellek/_index.md) — *Transactional Memory*
       - [Kilitsiz Veri Yapıları](Bilgisayar-Bilimleri/Isletim-Sistemleri/Senkronizasyon/Kilitsiz-Veri-Yapilari/_index.md) — *Lock-Free Data Structures*
-    - [Gerçek Zamanlı İşletim Sistemleri](Bilgisayar-Bilimleri/Isletim-Sistemleri/Gercek-Zamanli-Isletim-Sistemleri/_index.md) — *Real-Time Operating Systems*
+    - [Gerçek Zamanlı İşletim Sistemleri](Bilgisayar-Bilimleri/Isletim-Sistemleri/Gercek-Zamanli-Isletim-Sistemleri/_index.md) — *Real-Time Operating Systems* `[1 araştırma]`
     - [Sanallaştırma](Bilgisayar-Bilimleri/Isletim-Sistemleri/Sanallastirma/_index.md) — *Virtualization*
       - [Hipervizörler](Bilgisayar-Bilimleri/Isletim-Sistemleri/Sanallastirma/Hipervizorler/_index.md) — *Hypervisors*
       - [Konteynerler ve İşletim Sistemi Düzeyi Sanallaştırma](Bilgisayar-Bilimleri/Isletim-Sistemleri/Sanallastirma/Konteyner-Sanallastirma/_index.md) — *Containers and OS-Level Virtualization*
@@ -536,7 +536,7 @@ Ana disiplinler:
       - [Web Arama](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Web-Arama/_index.md) — *Web Search*
         - [Bağlantı Analizi](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Web-Arama/Baglanti-Analizi/_index.md) — *Link Analysis*
         - [Web Tarama](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Web-Arama/Web-Tarama/_index.md) — *Web Crawling*
-      - [Yaklaşık En Yakın Komşu Arama](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/_index.md) — *Approximate Nearest Neighbor Search* `[1 araştırma]`
+      - [Yaklaşık En Yakın Komşu Arama](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/_index.md) — *Approximate Nearest Neighbor Search* `[2 araştırma]`
         - [Çarpım Nicemleme](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Carpim-Nicemleme/_index.md) — *Product Quantization*
         - [Çizge Tabanlı ANN İndeksleri](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Cizge-Tabanli-ANN-Indeksleri/_index.md) — *Graph-Based ANN Indexes*
         - [Yerelliğe Duyarlı Karma](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Yerellige-Duyarli-Karma/_index.md) — *Locality-Sensitive Hashing* `[1 araştırma]`
@@ -594,7 +594,7 @@ Ana disiplinler:
         - [NewSQL Sistemleri](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Veritabani-Mimarileri/Dagitik-Veritabanlari/NewSQL-Sistemleri/_index.md) — *NewSQL Systems*
       - [Sütun Depoları](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Veritabani-Mimarileri/Sutun-Depolari/_index.md) — *Column Stores*
       - [Vektör Veritabanları](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Veritabani-Mimarileri/Vektor-Veritabanlari/_index.md) — *Vector Databases* `[emerging]`
-      - [Zaman Serisi Veritabanları](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Veritabani-Mimarileri/Zaman-Serisi-Veritabanlari/_index.md) — *Time-Series Databases*
+      - [Zaman Serisi Veritabanları](Bilgisayar-Bilimleri/Veritabanlari-ve-Bilgi-Sistemleri/Veritabani-Mimarileri/Zaman-Serisi-Veritabanlari/_index.md) — *Time-Series Databases* `[1 araştırma]`
   - [Yapay Zeka](Bilgisayar-Bilimleri/Yapay-Zeka/_index.md) — *Artificial Intelligence* `[1 araştırma]`
     - [Açıklanabilir Yapay Zeka](Bilgisayar-Bilimleri/Yapay-Zeka/Aciklanabilir-Yapay-Zeka/_index.md) — *Explainable AI* `[1 araştırma]`
       - [Karşı-Olgusal Açıklamalar](Bilgisayar-Bilimleri/Yapay-Zeka/Aciklanabilir-Yapay-Zeka/Karsi-Olgusal-Aciklamalar/_index.md) — *Counterfactual Explanations* `[1 araştırma]`
@@ -637,7 +637,7 @@ Ana disiplinler:
       - [Yüz Tanıma](Bilgisayar-Bilimleri/Yapay-Zeka/Bilgisayarli-Goru/Yuz-Tanima/_index.md) — *Face Recognition* `[2 araştırma]`
     - [Bilgi Temsili ve Akıl Yürütme](Bilgisayar-Bilimleri/Yapay-Zeka/Bilgi-Temsili-ve-Akil-Yurutme/_index.md) — *Knowledge Representation and Reasoning*
       - [Anlamsal Ağlar ve Çerçeveler](Bilgisayar-Bilimleri/Yapay-Zeka/Bilgi-Temsili-ve-Akil-Yurutme/Anlamsal-Aglar-ve-Cerceveler/_index.md) — *Semantic Networks and Frames*
-      - [Argümantasyon Çerçeveleri](Bilgisayar-Bilimleri/Yapay-Zeka/Bilgi-Temsili-ve-Akil-Yurutme/Argumantasyon-Cerceveleri/_index.md) — *Argumentation Frameworks*
+      - [Argümantasyon Çerçeveleri](Bilgisayar-Bilimleri/Yapay-Zeka/Bilgi-Temsili-ve-Akil-Yurutme/Argumantasyon-Cerceveleri/_index.md) — *Argumentation Frameworks* `[1 araştırma]`
       - [Cevap Kümesi Programlama](Bilgisayar-Bilimleri/Yapay-Zeka/Bilgi-Temsili-ve-Akil-Yurutme/Cevap-Kumesi-Programlama/_index.md) — *Answer Set Programming*
       - [Monoton Olmayan Akıl Yürütme](Bilgisayar-Bilimleri/Yapay-Zeka/Bilgi-Temsili-ve-Akil-Yurutme/Monoton-Olmayan-Akil-Yurutme/_index.md) — *Non-Monotonic Reasoning*
       - [Olasılıksal Akıl Yürütme](Bilgisayar-Bilimleri/Yapay-Zeka/Bilgi-Temsili-ve-Akil-Yurutme/Olasiliksal-Akil-Yurutme/_index.md) — *Probabilistic Reasoning*
@@ -799,7 +799,7 @@ Ana disiplinler:
       - [Makine Öğrenmesi Kuramsal Konuları](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/ML-Kuramsal-Konular/_index.md) — *Learning Theory Topics in ML*
         - [Genelleme Teorisi](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/ML-Kuramsal-Konular/Genelleme-Teorisi/_index.md) — *Generalization Theory*
         - [Sinirsel Teğet Çekirdek Teorisi](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/ML-Kuramsal-Konular/Sinirsel-Teget-Cekirdek-Teorisi/_index.md) — *Neural Tangent Kernel Theory*
-      - [Makine Öğrenmesi Sistemleri](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Makine-Ogrenmesi-Sistemleri/_index.md) — *Machine Learning Systems*
+      - [Makine Öğrenmesi Sistemleri](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Makine-Ogrenmesi-Sistemleri/_index.md) — *Machine Learning Systems* `[1 araştırma]`
         - [Cihaz Üstü Makine Öğrenmesi](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Makine-Ogrenmesi-Sistemleri/Cihaz-Ustu-Makine-Ogrenmesi/_index.md) — *On-Device Machine Learning* `[1 araştırma]`
         - [Dağıtık Eğitim](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Makine-Ogrenmesi-Sistemleri/Dagitik-Egitim/_index.md) — *Distributed Training*
         - [Model Sunumu](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Makine-Ogrenmesi-Sistemleri/Model-Sunumu/_index.md) — *Model Serving*
@@ -814,7 +814,7 @@ Ana disiplinler:
         - [Maskeli Modelleme](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Oz-Gozetimli-Ogrenme/Maskeli-Modelleme/_index.md) — *Masked Modeling*
       - [Pekiştirmeli Öğrenme](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/_index.md) — *Reinforcement Learning* `[2 araştırma]`
         - [Çevrimdışı Pekiştirmeli Öğrenme](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cevrimdisi-Pekistirmeli-Ogrenme/_index.md) — *Offline Reinforcement Learning* `[3 araştırma]`
-        - [Çok Etmenli Pekiştirmeli Öğrenme](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/_index.md) — *Multi-Agent Reinforcement Learning* `[17 araştırma]`
+        - [Çok Etmenli Pekiştirmeli Öğrenme](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/_index.md) — *Multi-Agent Reinforcement Learning* `[19 araştırma]`
         - [Çok Kollu Haydutlar](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Kollu-Haydutlar/_index.md) — *Multi-Armed Bandits* `[1 araştırma]`
         - [Değer Tabanlı Yöntemler](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Deger-Tabanli-Yontemler/_index.md) — *Value-Based Methods*
           - [Derin Q-Ağları](Bilgisayar-Bilimleri/Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Deger-Tabanli-Yontemler/Derin-Q-Aglari/_index.md) — *Deep Q-Networks* `[1 araştırma]`
@@ -1077,7 +1077,7 @@ Ana disiplinler:
       - [Biyokömür](Cevre-ve-Iklim-Teknolojileri/Karbon-Yonetimi/Karbondioksit-Giderimi/Biyokomur/_index.md) — *Biochar*
       - [Hızlandırılmış Kaya Ayrışması](Cevre-ve-Iklim-Teknolojileri/Karbon-Yonetimi/Karbondioksit-Giderimi/Hizlandirilmis-Kaya-Ayrismasi/_index.md) — *Enhanced Rock Weathering* `[emerging, 3 araştırma]`
       - [Karbon Yakalamalı Biyoenerji](Cevre-ve-Iklim-Teknolojileri/Karbon-Yonetimi/Karbondioksit-Giderimi/BECCS/_index.md) — *Bioenergy with Carbon Capture and Storage* `[1 araştırma]`
-      - [Okyanus Alkalinite Artırımı](Cevre-ve-Iklim-Teknolojileri/Karbon-Yonetimi/Karbondioksit-Giderimi/Okyanus-Alkalinite-Artirimi/_index.md) — *Ocean Alkalinity Enhancement* `[emerging, güven: medium, 1 araştırma]`
+      - [Okyanus Alkalinite Artırımı](Cevre-ve-Iklim-Teknolojileri/Karbon-Yonetimi/Karbondioksit-Giderimi/Okyanus-Alkalinite-Artirimi/_index.md) — *Ocean Alkalinity Enhancement* `[emerging, güven: medium, 2 araştırma]`
     - [Karbon Kullanımı](Cevre-ve-Iklim-Teknolojileri/Karbon-Yonetimi/Karbon-Kullanimi/_index.md) — *Carbon Utilization*
     - [Karbon Muhasebesi ve MRV](Cevre-ve-Iklim-Teknolojileri/Karbon-Yonetimi/Karbon-Muhasebesi/_index.md) — *Carbon Accounting and MRV*
     - [Karbon Yakalama](Cevre-ve-Iklim-Teknolojileri/Karbon-Yonetimi/Karbon-Yakalama/_index.md) — *Carbon Capture*
@@ -1351,7 +1351,7 @@ Ana disiplinler:
       - [Gizli Isı Depolama](Enerji-Teknolojileri/Enerji-Depolama/Isil-Enerji-Depolama/Gizli-Isi-Depolama/_index.md) — *Latent Heat Storage*
       - [Termokimyasal Enerji Depolama](Enerji-Teknolojileri/Enerji-Depolama/Isil-Enerji-Depolama/Termokimyasal-Enerji-Depolama/_index.md) — *Thermochemical Energy Storage* `[1 araştırma]`
     - [Mekanik Enerji Depolama](Enerji-Teknolojileri/Enerji-Depolama/Mekanik-Enerji-Depolama/_index.md) — *Mechanical Energy Storage* `[1 araştırma]`
-      - [Basınçlı Hava Enerji Depolama](Enerji-Teknolojileri/Enerji-Depolama/Mekanik-Enerji-Depolama/Basincli-Hava-Enerji-Depolama/_index.md) — *Compressed Air Energy Storage* `[2 araştırma]`
+      - [Basınçlı Hava Enerji Depolama](Enerji-Teknolojileri/Enerji-Depolama/Mekanik-Enerji-Depolama/Basincli-Hava-Enerji-Depolama/_index.md) — *Compressed Air Energy Storage* `[3 araştırma]`
       - [Volan Enerji Depolama](Enerji-Teknolojileri/Enerji-Depolama/Mekanik-Enerji-Depolama/Volan-Enerji-Depolama/_index.md) — *Flywheel Energy Storage* `[1 araştırma]`
       - [Yerçekimi Enerji Depolama](Enerji-Teknolojileri/Enerji-Depolama/Mekanik-Enerji-Depolama/Yercekimi-Enerji-Depolama/_index.md) — *Gravity Energy Storage*
     - [Süperiletken Manyetik Enerji Depolama](Enerji-Teknolojileri/Enerji-Depolama/Superiletken-Manyetik-Enerji-Depolama/_index.md) — *Superconducting Magnetic Energy Storage* `[1 araştırma]`
@@ -1444,7 +1444,7 @@ Ana disiplinler:
     - [Rüzgar Enerjisi](Enerji-Teknolojileri/Yenilenebilir-Enerji/Ruzgar-Enerjisi/_index.md) — *Wind Energy* `[1 araştırma]`
       - [Deniz Üstü Rüzgar](Enerji-Teknolojileri/Yenilenebilir-Enerji/Ruzgar-Enerjisi/Deniz-Ustu-Ruzgar/_index.md) — *Offshore Wind* `[1 araştırma]`
         - [Yüzer Deniz Üstü Rüzgar](Enerji-Teknolojileri/Yenilenebilir-Enerji/Ruzgar-Enerjisi/Deniz-Ustu-Ruzgar/Yuzer-Deniz-Ustu-Ruzgar/_index.md) — *Floating Offshore Wind* `[emerging, 3 araştırma]`
-      - [Dikey Eksenli Rüzgar Türbinleri](Enerji-Teknolojileri/Yenilenebilir-Enerji/Ruzgar-Enerjisi/Dikey-Eksenli-Ruzgar-Turbinleri/_index.md) — *Vertical-Axis Wind Turbines* `[3 araştırma]`
+      - [Dikey Eksenli Rüzgar Türbinleri](Enerji-Teknolojileri/Yenilenebilir-Enerji/Ruzgar-Enerjisi/Dikey-Eksenli-Ruzgar-Turbinleri/_index.md) — *Vertical-Axis Wind Turbines* `[4 araştırma]`
       - [Havadan Rüzgar Enerjisi](Enerji-Teknolojileri/Yenilenebilir-Enerji/Ruzgar-Enerjisi/Havadan-Ruzgar-Enerjisi/_index.md) — *Airborne Wind Energy* `[emerging, 1 araştırma]`
       - [Rüzgar Kaynak Değerlendirmesi](Enerji-Teknolojileri/Yenilenebilir-Enerji/Ruzgar-Enerjisi/Ruzgar-Kaynak-Degerlendirmesi/_index.md) — *Wind Resource Assessment* `[1 araştırma]`
       - [Yatay Eksenli Rüzgar Türbinleri](Enerji-Teknolojileri/Yenilenebilir-Enerji/Ruzgar-Enerjisi/Yatay-Eksenli-Ruzgar-Turbinleri/_index.md) — *Horizontal-Axis Wind Turbines* `[3 araştırma]`
@@ -1756,7 +1756,7 @@ Ana disiplinler:
     - [Zigbee ve IEEE 802.15.4](Haberlesme-ve-Telekomunikasyon/Kablosuz-LAN-ve-PAN/Zigbee-ve-802-15-4/_index.md) — *Zigbee and IEEE 802.15.4*
   - [Optik Haberleşme](Haberlesme-ve-Telekomunikasyon/Optik-Haberlesme/_index.md) — *Optical Communications* `[1 araştırma]`
     - [Fiber Optik Haberleşme](Haberlesme-ve-Telekomunikasyon/Optik-Haberlesme/Fiber-Optik-Haberlesme/_index.md) — *Fiber-Optic Communication* `[1 araştırma]`
-      - [Dalga Boyu Bölmeli Çoğullama](Haberlesme-ve-Telekomunikasyon/Optik-Haberlesme/Fiber-Optik-Haberlesme/Dalga-Boyu-Bolmeli-Cogullama/_index.md) — *Wavelength-Division Multiplexing*
+      - [Dalga Boyu Bölmeli Çoğullama](Haberlesme-ve-Telekomunikasyon/Optik-Haberlesme/Fiber-Optik-Haberlesme/Dalga-Boyu-Bolmeli-Cogullama/_index.md) — *Wavelength-Division Multiplexing* `[1 araştırma]`
       - [Eşevreli Optik Haberleşme](Haberlesme-ve-Telekomunikasyon/Optik-Haberlesme/Fiber-Optik-Haberlesme/Esevreli-Optik-Haberlesme/_index.md) — *Coherent Optical Communication*
       - [Optik Kuvvetlendiriciler](Haberlesme-ve-Telekomunikasyon/Optik-Haberlesme/Fiber-Optik-Haberlesme/Optik-Kuvvetlendiriciler/_index.md) — *Optical Amplifiers*
       - [Optik Taşıma Ağları](Haberlesme-ve-Telekomunikasyon/Optik-Haberlesme/Fiber-Optik-Haberlesme/Optik-Tasima-Aglari/_index.md) — *Optical Transport Networks*
@@ -1891,7 +1891,7 @@ Ana disiplinler:
   - [Analitik Kimya](Kimya-ve-Kimya-Teknolojileri/Analitik-Kimya/_index.md) — *Analytical Chemistry* `[1 araştırma]`
     - [Atomik Spektrometri](Kimya-ve-Kimya-Teknolojileri/Analitik-Kimya/Atomik-Spektrometri/_index.md) — *Atomic Spectrometry* `[1 araştırma]`
     - [Elektroanalitik Yöntemler](Kimya-ve-Kimya-Teknolojileri/Analitik-Kimya/Elektroanalitik-Yontemler/_index.md) — *Electroanalytical Methods*
-    - [Kılcal Elektroforez](Kimya-ve-Kimya-Teknolojileri/Analitik-Kimya/Kilcal-Elektroforez/_index.md) — *Capillary Electrophoresis*
+    - [Kılcal Elektroforez](Kimya-ve-Kimya-Teknolojileri/Analitik-Kimya/Kilcal-Elektroforez/_index.md) — *Capillary Electrophoresis* `[3 araştırma]`
     - [Kimyasal Sensörler](Kimya-ve-Kimya-Teknolojileri/Analitik-Kimya/Kimyasal-Sensorler/_index.md) — *Chemical Sensors*
     - [Kromatografi](Kimya-ve-Kimya-Teknolojileri/Analitik-Kimya/Kromatografi/_index.md) — *Chromatography*
       - [Gaz Kromatografisi](Kimya-ve-Kimya-Teknolojileri/Analitik-Kimya/Kromatografi/Gaz-Kromatografisi/_index.md) — *Gas Chromatography* `[1 araştırma]`
@@ -1908,7 +1908,7 @@ Ana disiplinler:
     - [Katı Hal Kimyası](Kimya-ve-Kimya-Teknolojileri/Anorganik-Kimya/Kati-Hal-Kimyasi/_index.md) — *Solid-State Chemistry*
     - [Koordinasyon Kimyası](Kimya-ve-Kimya-Teknolojileri/Anorganik-Kimya/Koordinasyon-Kimyasi/_index.md) — *Coordination Chemistry* `[1 araştırma]`
     - [Kovalent Organik Kafesler](Kimya-ve-Kimya-Teknolojileri/Anorganik-Kimya/Kovalent-Organik-Kafesler/_index.md) — *Covalent Organic Frameworks* `[1 araştırma]`
-    - [Metal-Organik Kafesler](Kimya-ve-Kimya-Teknolojileri/Anorganik-Kimya/Metal-Organik-Kafesler/_index.md) — *Metal-Organic Frameworks* `[1 araştırma]`
+    - [Metal-Organik Kafesler](Kimya-ve-Kimya-Teknolojileri/Anorganik-Kimya/Metal-Organik-Kafesler/_index.md) — *Metal-Organic Frameworks* `[2 araştırma]`
   - [Atmosfer Kimyası](Kimya-ve-Kimya-Teknolojileri/Atmosfer-Kimyasi/_index.md) — *Atmospheric Chemistry*
   - [Elektrokimya](Kimya-ve-Kimya-Teknolojileri/Elektrokimya/_index.md) — *Electrochemistry*
     - [Biyoelektrokimya](Kimya-ve-Kimya-Teknolojileri/Elektrokimya/Biyoelektrokimya/_index.md) — *Bioelectrochemistry*
@@ -2037,7 +2037,7 @@ Ana disiplinler:
         - [Gizli Altgrup Problemi Algoritmaları](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Algoritmalari/QFT-Algoritmalari/Gizli-Altgrup-Algoritmalari/_index.md) — *Hidden Subgroup Problem Algorithms*
         - [Kuantum Faz Kestirimi](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Algoritmalari/QFT-Algoritmalari/Kuantum-Faz-Kestirimi/_index.md) — *Quantum Phase Estimation*
         - [Shor Algoritması](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Algoritmalari/QFT-Algoritmalari/Shor-Algoritmasi/_index.md) — *Shor's Algorithm* `[1 araştırma]`
-      - [Kuantum Hata Azaltma](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Algoritmalari/Kuantum-Hata-Azaltma/_index.md) — *Quantum Error Mitigation* `[1 araştırma]`
+      - [Kuantum Hata Azaltma](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Algoritmalari/Kuantum-Hata-Azaltma/_index.md) — *Quantum Error Mitigation* `[2 araştırma]`
       - [Kuantum Lineer Cebir Algoritmaları](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Algoritmalari/Kuantum-Lineer-Cebir-Algoritmalari/_index.md) — *Quantum Linear Algebra Algorithms*
       - [Kuantum Makine Öğrenmesi](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Algoritmalari/Kuantum-Makine-Ogrenmesi/_index.md) — *Quantum Machine Learning* `[emerging, 1 araştırma]`
         - [Kuantum Çekirdek Yöntemleri](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Algoritmalari/Kuantum-Makine-Ogrenmesi/Kuantum-Cekirdek-Yontemleri/_index.md) — *Quantum Kernel Methods*
@@ -2054,7 +2054,7 @@ Ana disiplinler:
       - [Hata Toleranslı Kuantum Hesaplama](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/_index.md) — *Fault-Tolerant Quantum Computation* `[1 araştırma]`
         - [Kafes Cerrahisi](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Kafes-Cerrahisi/_index.md) — *Lattice Surgery*
         - [Sihirli Durum Damıtma](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Sihirli-Durum-Damitma/_index.md) — *Magic State Distillation* `[1 araştırma]`
-      - [Kuantum Hata Düzeltme Kod Çözücüleri](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/QEC-Kod-Cozuculeri/_index.md) — *Quantum Error Correction Decoders*
+      - [Kuantum Hata Düzeltme Kod Çözücüleri](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/QEC-Kod-Cozuculeri/_index.md) — *Quantum Error Correction Decoders* `[1 araştırma]`
       - [Stabilizatör Kodları](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Stabilizator-Kodlari/_index.md) — *Stabilizer Codes* `[1 araştırma]`
         - [Kuantum LDPC Kodları](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Stabilizator-Kodlari/Kuantum-LDPC-Kodlari/_index.md) — *Quantum LDPC Codes* `[emerging]`
         - [Renk Kodları](Kuantum-Bilimleri-ve-Teknolojileri/Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/Stabilizator-Kodlari/Renk-Kodlari/_index.md) — *Color Codes*
@@ -2292,7 +2292,7 @@ Ana disiplinler:
     - [Metalik Camlar](Malzeme-Bilimi/Metalik-Malzemeler/Metalik-Camlar/_index.md) — *Metallic Glasses* `[1 araştırma]`
     - [Şekil Hafızalı Alaşımlar](Malzeme-Bilimi/Metalik-Malzemeler/Sekil-Hafizali-Alasimlar/_index.md) — *Shape Memory Alloys* `[1 araştırma]`
     - [Süperalaşımlar](Malzeme-Bilimi/Metalik-Malzemeler/Superalasimlar/_index.md) — *Superalloys*
-    - [Toz Metalurjisi](Malzeme-Bilimi/Metalik-Malzemeler/Toz-Metalurjisi/_index.md) — *Powder Metallurgy*
+    - [Toz Metalurjisi](Malzeme-Bilimi/Metalik-Malzemeler/Toz-Metalurjisi/_index.md) — *Powder Metallurgy* `[1 araştırma]`
     - [Yüksek Entropili Alaşımlar](Malzeme-Bilimi/Metalik-Malzemeler/Yuksek-Entropili-Alasimlar/_index.md) — *High-Entropy Alloys* `[emerging, 1 araştırma]`
   - [Polimer Bilimi](Malzeme-Bilimi/Polimer-Bilimi/_index.md) — *Polymer Science*
     - [Biyobozunur Polimerler](Malzeme-Bilimi/Polimer-Bilimi/Biyobozunur-Polimerler/_index.md) — *Biodegradable Polymers* `[1 araştırma]`
@@ -2367,7 +2367,7 @@ Ana disiplinler:
   - [Bilimsel Hesaplama](Matematik-ve-Hesaplamali-Bilimler/Bilimsel-Hesaplama/_index.md) — *Scientific Computing*
     - [Bilimsel Makine Öğrenmesi](Matematik-ve-Hesaplamali-Bilimler/Bilimsel-Hesaplama/Bilimsel-Makine-Ogrenmesi/_index.md) — *Scientific Machine Learning* `[emerging]`
       - [Fizik Bilgili Sinir Ağları](Matematik-ve-Hesaplamali-Bilimler/Bilimsel-Hesaplama/Bilimsel-Makine-Ogrenmesi/Fizik-Bilgili-Sinir-Aglari/_index.md) — *Physics-Informed Neural Networks* `[emerging, 2 araştırma]`
-      - [Sinir Operatörleri](Matematik-ve-Hesaplamali-Bilimler/Bilimsel-Hesaplama/Bilimsel-Makine-Ogrenmesi/Sinir-Operatorleri/_index.md) — *Neural Operators* `[emerging]`
+      - [Sinir Operatörleri](Matematik-ve-Hesaplamali-Bilimler/Bilimsel-Hesaplama/Bilimsel-Makine-Ogrenmesi/Sinir-Operatorleri/_index.md) — *Neural Operators* `[emerging, 1 araştırma]`
     - [Çok Ölçekli Modelleme](Matematik-ve-Hesaplamali-Bilimler/Bilimsel-Hesaplama/Cok-Olcekli-Modelleme/_index.md) — *Multiscale Modeling*
     - [Etmen Tabanlı Modelleme](Matematik-ve-Hesaplamali-Bilimler/Bilimsel-Hesaplama/Etmen-Tabanli-Modelleme/_index.md) — *Agent-Based Modeling*
     - [Hesaplamalı Akışkanlar Dinamiği](Matematik-ve-Hesaplamali-Bilimler/Bilimsel-Hesaplama/Hesaplamali-Akiskanlar-Dinamigi/_index.md) — *Computational Fluid Dynamics* `[1 araştırma]`
@@ -2573,7 +2573,7 @@ Ana disiplinler:
     - [Kesirli Mertebe Kontrol](Mekatronik-ve-Kontrol-Sistemleri/Kontrol-Teorisi/Kesirli-Mertebe-Kontrol/_index.md) — *Fractional-Order Control* `[1 araştırma]`
     - [Klasik Kontrol](Mekatronik-ve-Kontrol-Sistemleri/Kontrol-Teorisi/Klasik-Kontrol/_index.md) — *Classical Control*
       - [Frekans Domeni Yöntemleri](Mekatronik-ve-Kontrol-Sistemleri/Kontrol-Teorisi/Klasik-Kontrol/Frekans-Domeni-Yontemleri/_index.md) — *Frequency-Domain Methods*
-      - [PID Kontrol](Mekatronik-ve-Kontrol-Sistemleri/Kontrol-Teorisi/Klasik-Kontrol/PID-Kontrol/_index.md) — *PID Control*
+      - [PID Kontrol](Mekatronik-ve-Kontrol-Sistemleri/Kontrol-Teorisi/Klasik-Kontrol/PID-Kontrol/_index.md) — *PID Control* `[1 araştırma]`
     - [Öğrenme Tabanlı Kontrol](Mekatronik-ve-Kontrol-Sistemleri/Kontrol-Teorisi/Ogrenme-Tabanli-Kontrol/_index.md) — *Learning-Based Control* `[emerging]`
       - [Güvenli Öğrenme Kontrolü](Mekatronik-ve-Kontrol-Sistemleri/Kontrol-Teorisi/Ogrenme-Tabanli-Kontrol/Guvenli-Ogrenme-Kontrolu/_index.md) — *Safe Learning Control* `[1 araştırma]`
     - [Optimal Kontrol](Mekatronik-ve-Kontrol-Sistemleri/Kontrol-Teorisi/Optimal-Kontrol/_index.md) — *Optimal Control* `[1 araştırma]`
@@ -2628,7 +2628,7 @@ Ana disiplinler:
         - [Grafen Sentezi](Nanoteknoloji/Nanomalzemeler/Karbon-Nanomalzemeler/Grafen/Grafen-Sentezi/_index.md) — *Graphene Synthesis*
       - [Karbon Nanotüpler](Nanoteknoloji/Nanomalzemeler/Karbon-Nanomalzemeler/Karbon-Nanotupler/_index.md) — *Carbon Nanotubes* `[1 araştırma]`
         - [Çok Duvarlı Karbon Nanotüpler](Nanoteknoloji/Nanomalzemeler/Karbon-Nanomalzemeler/Karbon-Nanotupler/Cok-Duvarli-Karbon-Nanotupler/_index.md) — *Multi-Walled Carbon Nanotubes* `[3 araştırma]`
-        - [Tek Duvarlı Karbon Nanotüpler](Nanoteknoloji/Nanomalzemeler/Karbon-Nanomalzemeler/Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/_index.md) — *Single-Walled Carbon Nanotubes* `[6 araştırma]`
+        - [Tek Duvarlı Karbon Nanotüpler](Nanoteknoloji/Nanomalzemeler/Karbon-Nanomalzemeler/Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/_index.md) — *Single-Walled Carbon Nanotubes* `[7 araştırma]`
       - [Karbon Noktalar](Nanoteknoloji/Nanomalzemeler/Karbon-Nanomalzemeler/Karbon-Noktalar/_index.md) — *Carbon Dots* `[1 araştırma]`
       - [Nanoelmaslar](Nanoteknoloji/Nanomalzemeler/Karbon-Nanomalzemeler/Nanoelmaslar/_index.md) — *Nanodiamonds*
     - [Nanogözenekli Malzemeler](Nanoteknoloji/Nanomalzemeler/Nanogozenekli-Malzemeler/_index.md) — *Nanoporous Materials*
@@ -3067,7 +3067,7 @@ Ana disiplinler:
       - [Gıda Orijinallik Tespiti](Tarim-ve-Gida-Teknolojileri/Gida-Bilimi-ve-Teknolojisi/Gida-Guvenligi/Gida-Orijinallik-Tespiti/_index.md) — *Food Authentication*
       - [Gıda Patojeni Tespiti](Tarim-ve-Gida-Teknolojileri/Gida-Bilimi-ve-Teknolojisi/Gida-Guvenligi/Gida-Patojeni-Tespiti/_index.md) — *Food Pathogen Detection*
       - [HACCP Sistemleri](Tarim-ve-Gida-Teknolojileri/Gida-Bilimi-ve-Teknolojisi/Gida-Guvenligi/HACCP-Sistemleri/_index.md) — *HACCP Systems*
-    - [Gıda İşleme](Tarim-ve-Gida-Teknolojileri/Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/_index.md) — *Food Processing*
+    - [Gıda İşleme](Tarim-ve-Gida-Teknolojileri/Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/_index.md) — *Food Processing* `[1 araştırma]`
       - [Ekstrüzyon Pişirme](Tarim-ve-Gida-Teknolojileri/Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/Ekstruzyon-Pisirme/_index.md) — *Extrusion Cooking*
       - [Gıda Kurutma](Tarim-ve-Gida-Teknolojileri/Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/Gida-Kurutma/_index.md) — *Food Drying and Dehydration* `[1 araştırma]`
       - [Gıdanın Isıl İşlenmesi](Tarim-ve-Gida-Teknolojileri/Gida-Bilimi-ve-Teknolojisi/Gida-Isleme/Gida-Isil-Isleme/_index.md) — *Thermal Processing of Food*
@@ -3186,7 +3186,7 @@ Ana disiplinler:
       - [Viral Olmayan Gen Aktarımı](Tip-ve-Biyomedikal-Teknolojiler/Ileri-Tedaviler/Gen-Tedavisi/Viral-Olmayan-Gen-Aktarimi/_index.md) — *Non-Viral Gene Delivery* `[1 araştırma]`
       - [Viral Vektörle Gen Aktarımı](Tip-ve-Biyomedikal-Teknolojiler/Ileri-Tedaviler/Gen-Tedavisi/Viral-Vektorle-Gen-Aktarimi/_index.md) — *Viral Vector Gene Delivery*
     - [Hücre Tedavisi](Tip-ve-Biyomedikal-Teknolojiler/Ileri-Tedaviler/Hucre-Tedavisi/_index.md) — *Cell Therapy* `[1 araştırma]`
-      - [CAR-T Hücre Tedavisi](Tip-ve-Biyomedikal-Teknolojiler/Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/_index.md) — *CAR-T Cell Therapy* `[42 araştırma]`
+      - [CAR-T Hücre Tedavisi](Tip-ve-Biyomedikal-Teknolojiler/Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/_index.md) — *CAR-T Cell Therapy* `[45 araştırma]`
       - [Kök Hücre Tedavisi](Tip-ve-Biyomedikal-Teknolojiler/Ileri-Tedaviler/Hucre-Tedavisi/Kok-Hucre-Tedavisi/_index.md) — *Stem Cell Therapy* `[3 araştırma]`
       - [NK Hücre Tedavisi](Tip-ve-Biyomedikal-Teknolojiler/Ileri-Tedaviler/Hucre-Tedavisi/NK-Hucre-Tedavisi/_index.md) — *NK Cell Therapy* `[emerging, 1 araştırma]`
     - [RNA Tedavileri](Tip-ve-Biyomedikal-Teknolojiler/Ileri-Tedaviler/RNA-Tedavileri/_index.md) — *RNA Therapeutics*
@@ -3204,7 +3204,7 @@ Ana disiplinler:
     - [Anesteziyoloji](Tip-ve-Biyomedikal-Teknolojiler/Klinik-Tip-Uzmanliklari/Anesteziyoloji/_index.md) — *Anesthesiology*
     - [Diş Hekimliği](Tip-ve-Biyomedikal-Teknolojiler/Klinik-Tip-Uzmanliklari/Dis-Hekimligi/_index.md) — *Dentistry*
       - [Dijital Diş Hekimliği](Tip-ve-Biyomedikal-Teknolojiler/Klinik-Tip-Uzmanliklari/Dis-Hekimligi/Dijital-Dis-Hekimligi/_index.md) — *Digital Dentistry* `[1 araştırma]`
-      - [Diş Malzemeleri](Tip-ve-Biyomedikal-Teknolojiler/Klinik-Tip-Uzmanliklari/Dis-Hekimligi/Dis-Malzemeleri/_index.md) — *Dental Materials*
+      - [Diş Malzemeleri](Tip-ve-Biyomedikal-Teknolojiler/Klinik-Tip-Uzmanliklari/Dis-Hekimligi/Dis-Malzemeleri/_index.md) — *Dental Materials* `[1 araştırma]`
     - [Enfeksiyon Hastalıkları](Tip-ve-Biyomedikal-Teknolojiler/Klinik-Tip-Uzmanliklari/Enfeksiyon-Hastaliklari/_index.md) — *Infectious Diseases* `[2 araştırma]`
     - [Kardiyoloji](Tip-ve-Biyomedikal-Teknolojiler/Klinik-Tip-Uzmanliklari/Kardiyoloji/_index.md) — *Cardiology*
     - [Nöroloji](Tip-ve-Biyomedikal-Teknolojiler/Klinik-Tip-Uzmanliklari/Noroloji/_index.md) — *Neurology*
@@ -3229,7 +3229,7 @@ Ana disiplinler:
       - [Ortopedik İmplantlar](Tip-ve-Biyomedikal-Teknolojiler/Tibbi-Cihazlar/Implante-Edilebilir-Tibbi-Cihazlar/Ortopedik-Implantlar/_index.md) — *Orthopedic Implants* `[2 araştırma]`
     - [Minimal İnvaziv Cerrahi Cihazlar](Tip-ve-Biyomedikal-Teknolojiler/Tibbi-Cihazlar/Minimal-Invaziv-Cihazlar/_index.md) — *Minimally Invasive Surgical Devices*
     - [Tıbbi Cihaz Olarak Yazılım](Tip-ve-Biyomedikal-Teknolojiler/Tibbi-Cihazlar/Tibbi-Cihaz-Olarak-Yazilim/_index.md) — *Software as a Medical Device* `[2 araştırma]`
-  - [Tıbbi Görüntüleme](Tip-ve-Biyomedikal-Teknolojiler/Tibbi-Goruntuleme/_index.md) — *Medical Imaging*
+  - [Tıbbi Görüntüleme](Tip-ve-Biyomedikal-Teknolojiler/Tibbi-Goruntuleme/_index.md) — *Medical Imaging* `[2 araştırma]`
     - [Bilgisayarlı Tomografi](Tip-ve-Biyomedikal-Teknolojiler/Tibbi-Goruntuleme/Bilgisayarli-Tomografi/_index.md) — *Computed Tomography* `[1 araştırma]`
       - [BT Görüntü Geriçatımı](Tip-ve-Biyomedikal-Teknolojiler/Tibbi-Goruntuleme/Bilgisayarli-Tomografi/BT-Goruntu-Gericatimi/_index.md) — *CT Image Reconstruction*
       - [Foton Sayan BT](Tip-ve-Biyomedikal-Teknolojiler/Tibbi-Goruntuleme/Bilgisayarli-Tomografi/Foton-Sayan-BT/_index.md) — *Photon-Counting CT* `[emerging, 1 araştırma]`
@@ -3272,7 +3272,7 @@ Ana disiplinler:
     - [Trafik Akım Teorisi](Ulasim-ve-Mobilite-Teknolojileri/Akilli-Ulasim-Sistemleri/Trafik-Akim-Teorisi/_index.md) — *Traffic Flow Theory*
     - [Trafik Benzetimi](Ulasim-ve-Mobilite-Teknolojileri/Akilli-Ulasim-Sistemleri/Trafik-Benzetimi/_index.md) — *Traffic Simulation*
     - [Trafik Sinyal Kontrolü](Ulasim-ve-Mobilite-Teknolojileri/Akilli-Ulasim-Sistemleri/Trafik-Sinyal-Kontrolu/_index.md) — *Traffic Signal Control* `[2 araştırma]`
-  - [Bağlantılı Araçlar](Ulasim-ve-Mobilite-Teknolojileri/Baglantili-Araclar/_index.md) — *Connected Vehicles*
+  - [Bağlantılı Araçlar](Ulasim-ve-Mobilite-Teknolojileri/Baglantili-Araclar/_index.md) — *Connected Vehicles* `[1 araştırma]`
     - [İşbirlikli Sürüş](Ulasim-ve-Mobilite-Teknolojileri/Baglantili-Araclar/Isbirlikli-Surus/_index.md) — *Cooperative Driving*
     - [V2X Haberleşmesi](Ulasim-ve-Mobilite-Teknolojileri/Baglantili-Araclar/V2X-Haberlesmesi/_index.md) — *V2X Communication*
   - [Boru Hattı Taşımacılığı](Ulasim-ve-Mobilite-Teknolojileri/Boru-Hatti-Tasimaciligi/_index.md) — *Pipeline Transport*
@@ -3351,10 +3351,10 @@ Ana disiplinler:
     - [Tabaka Laminasyonu](Uretim-ve-Endustri-Teknolojileri/Eklemeli-Imalat/Tabaka-Laminasyonu/_index.md) — *Sheet Lamination* `[1 araştırma]`
     - [Toz Yatağı Füzyonu](Uretim-ve-Endustri-Teknolojileri/Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/_index.md) — *Powder Bed Fusion* `[1 araştırma]`
       - [Elektron Işınla Ergitme](Uretim-ve-Endustri-Teknolojileri/Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/Elektron-Isinla-Ergitme/_index.md) — *Electron Beam Melting*
-      - [Lazer Toz Yatağı Füzyonu](Uretim-ve-Endustri-Teknolojileri/Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/_index.md) — *Laser Powder Bed Fusion* `[16 araştırma]`
+      - [Lazer Toz Yatağı Füzyonu](Uretim-ve-Endustri-Teknolojileri/Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/_index.md) — *Laser Powder Bed Fusion* `[19 araştırma]`
       - [Seçici Lazer Sinterleme](Uretim-ve-Endustri-Teknolojileri/Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/Secici-Lazer-Sinterleme/_index.md) — *Selective Laser Sintering* `[1 araştırma]`
     - [Yönlendirilmiş Enerji Biriktirme](Uretim-ve-Endustri-Teknolojileri/Eklemeli-Imalat/Yonlendirilmis-Enerji-Biriktirme/_index.md) — *Directed Energy Deposition* `[2 araştırma]`
-  - [Endüstri 4.0](Uretim-ve-Endustri-Teknolojileri/Endustri-4-0/_index.md) — *Industry 4.0* `[2 araştırma]`
+  - [Endüstri 4.0](Uretim-ve-Endustri-Teknolojileri/Endustri-4-0/_index.md) — *Industry 4.0* `[3 araştırma]`
     - [Bulut Üretim](Uretim-ve-Endustri-Teknolojileri/Endustri-4-0/Bulut-Uretim/_index.md) — *Cloud Manufacturing*
     - [Kestirimci Bakım](Uretim-ve-Endustri-Teknolojileri/Endustri-4-0/Kestirimci-Bakim/_index.md) — *Predictive Maintenance* `[1 araştırma]`
   - [Endüstri Mühendisliği](Uretim-ve-Endustri-Teknolojileri/Endustri-Muhendisligi/_index.md) — *Industrial Engineering*
@@ -3396,7 +3396,7 @@ Ana disiplinler:
     - [Tornalama ve Frezeleme](Uretim-ve-Endustri-Teknolojileri/Talasli-Imalat/Tornalama-ve-Frezeleme/_index.md) — *Turning and Milling*
     - [Ultra Hassas İşleme](Uretim-ve-Endustri-Teknolojileri/Talasli-Imalat/Ultra-Hassas-Isleme/_index.md) — *Ultraprecision Machining*
   - [Tekstil Üretimi](Uretim-ve-Endustri-Teknolojileri/Tekstil-Uretimi/_index.md) — *Textile Manufacturing*
-  - [Üretim Sistemleri](Uretim-ve-Endustri-Teknolojileri/Uretim-Sistemleri/_index.md) — *Manufacturing Systems*
+  - [Üretim Sistemleri](Uretim-ve-Endustri-Teknolojileri/Uretim-Sistemleri/_index.md) — *Manufacturing Systems* `[1 araştırma]`
     - [Bilgisayarla Bütünleşik Üretim](Uretim-ve-Endustri-Teknolojileri/Uretim-Sistemleri/Bilgisayarla-Butunlesik-Uretim/_index.md) — *Computer-Integrated Manufacturing*
     - [Esnek Üretim Sistemleri](Uretim-ve-Endustri-Teknolojileri/Uretim-Sistemleri/Esnek-Uretim-Sistemleri/_index.md) — *Flexible Manufacturing Systems* `[1 araştırma]`
     - [Üretim Yürütme Sistemleri](Uretim-ve-Endustri-Teknolojileri/Uretim-Sistemleri/Uretim-Yurutme-Sistemleri/_index.md) — *Manufacturing Execution Systems*
@@ -3441,7 +3441,7 @@ Ana disiplinler:
     - [İHA Sürüleri](Uzay-ve-Havacilik-Teknolojileri/Insansiz-Hava-Araclari/IHA-Suruleri/_index.md) — *UAV Swarms* `[1 araştırma]`
     - [İHA Trafik Yönetimi](Uzay-ve-Havacilik-Teknolojileri/Insansiz-Hava-Araclari/IHA-Trafik-Yonetimi/_index.md) — *UAV Traffic Management*
     - [Sabit Kanatlı İHA'lar](Uzay-ve-Havacilik-Teknolojileri/Insansiz-Hava-Araclari/Sabit-Kanatli-IHA-lar/_index.md) — *Fixed-Wing UAVs* `[1 araştırma]`
-  - [Uçak Tasarımı](Uzay-ve-Havacilik-Teknolojileri/Ucak-Tasarimi/_index.md) — *Aircraft Design*
+  - [Uçak Tasarımı](Uzay-ve-Havacilik-Teknolojileri/Ucak-Tasarimi/_index.md) — *Aircraft Design* `[1 araştırma]`
     - [Döner Kanatlı Hava Araçları](Uzay-ve-Havacilik-Teknolojileri/Ucak-Tasarimi/Doner-Kanatli-Hava-Araclari/_index.md) — *Rotorcraft*
     - [Elektrikli ve Hibrit Elektrikli Uçaklar](Uzay-ve-Havacilik-Teknolojileri/Ucak-Tasarimi/Elektrikli-Ucaklar/_index.md) — *Electric and Hybrid-Electric Aircraft* `[emerging]`
       - [eVTOL Hava Araçları](Uzay-ve-Havacilik-Teknolojileri/Ucak-Tasarimi/Elektrikli-Ucaklar/eVTOL-Hava-Araclari/_index.md) — *eVTOL Aircraft* `[emerging]`
@@ -3604,7 +3604,7 @@ Ana disiplinler:
     - [Fiziksel Oşinografi](Yer-ve-Gezegen-Bilimleri/Osinografi/Fiziksel-Osinografi/_index.md) — *Physical Oceanography*
     - [Kimyasal Oşinografi](Yer-ve-Gezegen-Bilimleri/Osinografi/Kimyasal-Osinografi/_index.md) — *Chemical Oceanography*
     - [Okyanus Asitlenmesi Araştırmaları](Yer-ve-Gezegen-Bilimleri/Osinografi/Okyanus-Asitlenmesi-Arastirmalari/_index.md) — *Ocean Acidification Research*
-    - [Okyanus Gözlem Sistemleri](Yer-ve-Gezegen-Bilimleri/Osinografi/Okyanus-Gozlem-Sistemleri/_index.md) — *Ocean Observing Systems*
+    - [Okyanus Gözlem Sistemleri](Yer-ve-Gezegen-Bilimleri/Osinografi/Okyanus-Gozlem-Sistemleri/_index.md) — *Ocean Observing Systems* `[1 araştırma]`
   - [Toprak Bilimi](Yer-ve-Gezegen-Bilimleri/Toprak-Bilimi/_index.md) — *Soil Science*
   - [Uzaktan Algılama](Yer-ve-Gezegen-Bilimleri/Uzaktan-Algilama/_index.md) — *Remote Sensing* `[1 araştırma]`
     - [Hiperspektral Uzaktan Algılama](Yer-ve-Gezegen-Bilimleri/Uzaktan-Algilama/Hiperspektral-Uzaktan-Algilama/_index.md) — *Hyperspectral Remote Sensing* `[1 araştırma]`

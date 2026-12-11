@@ -78,9 +78,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **3**.
 
 - [SJG: A Skyline Joint Graph for Multi-Component Approximate Nearest Neighbor Search](Arastirmalar/2026-Ma-SJG-Skyline-Joint-Graph.md) — Ma vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [An In-Storage Approximate Nearest Neighbor Search Accelerator with Product Quantization](Arastirmalar/2026-Yuan-Storage-Approximate-Nearest-Neighbor.md) — Yuan vd. (2026) · *ACM Transactions on Architecture and Code Optimization* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [An In-Storage Approximate Nearest Neighbor Search Accelerator with Product Quantization](Arastirmalar/2026-Yuan-Storage-Approximate-Nearest-Neighbor.md) — Yuan vd. (2026) · *ACM Transactions on Architecture and Code Optimization* · hakemli
 - [SJG: A Skyline Joint Graph for Multi-Component Approximate Nearest Neighbor Search](Arastirmalar/2026-Ma-SJG-Skyline-Joint-Graph.md) — Ma vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Cross-Layer BLE Device-Type Identification via Locality-Sensitive Hashing for IoT Security](Yerellige-Duyarli-Karma/Arastirmalar/2026-Saadouni-Cross-Layer-BLE-Device.md) — Saadouni vd. (2026) · *Sensors* · hakemli
 <!-- AUTO:RECENT:END -->

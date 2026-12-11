@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **10**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **11**.
 
 - [Bio-Inspired Hierarchical Carbon Structures Coated with Zeolite for High-Yield Carbon Nanotube Synthesis](Arastirmalar/2026-Fatema-Bio-Inspired-Hierarchical-Carbon.md) — Fatema vd. (2026) · *Nanomanufacturing* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Liquid-phase sorting of semiconducting single-walled carbon nanotubes for carbon-based integrated circuits: A material-quality perspective](Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Chang-Liquid-phase-sorting-semiconducting.md) — Chang vd. (2026) · *Nano Research* · hakemli
 - [Influence of multi-walled carbon nanotubes on the properties of composite materials](Cok-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Influence-multi-walled-carbon.md) — Карачевцева vd. (2026) · *Himia Fizika ta Tehnologia Poverhni* · hakemli
 - [Graphene nanoplatelets versus multi-walled carbon nanotubes in drum-wound carbon/epoxy prepreg laminates: Static strength and dynamic mechanical response at 0.5 wt% loading](Cok-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Guldas-Graphene-nanoplatelets-versus-multi.md) — Güldaş vd. (2026) · *Engineering Science and Technology an International Journal* · hakemli
 - [Joule Heating Meets Single-Walled Carbon Nanotubes: An Emerging Paradigm for Ultrafast 1D Nanomanufacturing](Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Zhu-Joule-Heating-Meets-Single.md) — Zhu (2026) · *ACS Nano* · hakemli
@@ -95,7 +96,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes](Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Liu-Floating-catalyst-CVD-synthesis.md) — Liu vd. (2026) · *Fullerenes Nanotubes and Carbon Nanostructures* · hakemli
 - [Reflective, water-permeable diatomite masks enhancing output voltage of water-floating single-walled carbon nanotube thermoelectric generators](Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Ochiai-Reflective-water-permeable-diatomite.md) — Ochiai vd. (2026) · *Scientific Reports* · hakemli
 - [Fabrication of a Cellulolytic Enzyme Cocktail Immobilised on Magnetic Multi-walled Carbon Nanotubes: Catalytic Kinetics and Reusability](Cok-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Low-Fabrication-Cellulolytic-Enzyme-Cocktail.md) — Low vd. (2026) · *Chemical and Biochemical Engineering Quarterly* · hakemli
-- [Bio-Inspired Hierarchical Carbon Structures Coated with Zeolite for High-Yield Carbon Nanotube Synthesis](Arastirmalar/2026-Fatema-Bio-Inspired-Hierarchical-Carbon.md) — Fatema vd. (2026) · *Nanomanufacturing* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

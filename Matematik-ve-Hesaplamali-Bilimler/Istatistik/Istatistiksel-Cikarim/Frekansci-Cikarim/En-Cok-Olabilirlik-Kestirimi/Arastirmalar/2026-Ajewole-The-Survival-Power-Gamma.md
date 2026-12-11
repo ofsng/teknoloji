@@ -26,6 +26,7 @@ collected_at: 2026-12-10
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-11
 ---
 
 # The Survival-Power Gamma Distribution: Properties, Maximum Likelihood Estimation and Identifiability

@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **30**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **33**.
 
 - [Metal Additive Manufacturing of Engineering Alloys: Process–Material Interactions, Defect Formation, Property Optimization and a Decision-Making Framework](Arastirmalar/2026-Rocha-Metal-Additive-Manufacturing-Engineering.md) — Rocha vd. (2026) · *Journal of Mechanical Engineering and Manufacturing* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -102,9 +102,9 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Lattice Structure Design for Additive Manufacturing: Challenges, Optimisation Strategies and Potential Applications](Eklemeli-Imalat-icin-Tasarim/Arastirmalar/2026-Azman-Lattice-Structure-Design-for.md) — Azman vd. (2026) · *Jurnal Kejuruteraan* · hakemli
 - [Spatiotemporal variations and control strategies for buckling deformation during laser powder bed fusion of thin-walled structures](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Yin-Spatiotemporal-variations-and-control.md) — Yin vd. (2026) · *International Journal of Extreme Manufacturing* · hakemli
 - [Fundamentals of Sheet Lamination Additive Manufacturing](Tabaka-Laminasyonu/Arastirmalar/2026-Uyar-Fundamentals-Sheet-Lamination-Additive.md) — Uyar (2026) · *Journal of Engineering and Applied Sciences Technology* · hakemli
+- [Defect-Related Fatigue Anisotropy in Laser Powder Bed Fusion Ti–6Al–4V: Role of Sub-β-Transus Annealing and Build Orientation](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Ochonogor-Defect-Related-Fatigue-Anisotropy.md) — Ochonogor vd. (2026) · *Metals* · hakemli
 - [Comparing the refreshing and single batch powder reuse methods for AlSi7Mg produced by laser powder bed fusion](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Warner-Comparing-the-refreshing-and.md) — Warner vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
 - [Processing of CuAg7Zr and CuCr1Zr via laser powder bed fusion and the effects of oxidation on reflectance](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Novak-Processing-CuAg7Zr-and-CuCr1Zr.md) — Novak vd. (2026) · *European Journal of Materials* · hakemli
-- [Defect-tolerant and site-specific heterogeneity engineering in laser powder bed fusion metallic alloys](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Zhang-Defect-tolerant-and-site.md) — Zhang vd. (2026) · *Frontiers in Mechanical Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Sense-Query Uncertainty-Aware Semantic Reasoning for Natural-Language Querying of Heterogeneous IOT Time-Series Databases](Zaman-Serisi-Veritabanlari/Arastirmalar/2026-Bani-Sense-Query-Uncertainty-Aware.md) — Bani (2026) · *International Journal of Informatics and Data Science Research* · hakemli
 - [SOFTWARE ARCHITECTURE OF AN INTELLIGENT SYSTEM FOR LOAD ANALYSIS AND SUPPORT OF ADAPTIVE DESIGN OF DISTRIBUTED DATABASES](Dagitik-Veritabanlari/Arastirmalar/2026-Pugach-SOFTWARE-ARCHITECTURE-INTELLIGENT-SYSTEM.md) — Pugach vd. (2026) · *Bulletin of the National Technical University «KhPI» Series New solutions in modern technologies* · hakemli
 <!-- AUTO:RECENT:END -->
 

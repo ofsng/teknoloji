@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
 
 - [Design and experimental investigation of magneto-optical waveguide logic gates for fiber-optic communication systems](Arastirmalar/2026-Khidirov-Design-and-experimental-investigation.md) — Khidirov vd. (2026) · *Международный Журнал Теоретических и Прикладных Вопросов Цифровых Технологий* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Low-Insertion-Loss and Ultracompact Multicore Fiber Fan-In/Out Device Fabricated by In Situ 3D Nanoprinting](Uzay-Bolmeli-Cogullama/Arastirmalar/2026-Chen-Low-Insertion-Loss-and.md) — Chen vd. (2026) · *ACS Photonics* · hakemli
+- [Hybrid MDRZ–BPSK optical modulation technique for improved spectral efficiency in WDM optical communication systems](Dalga-Boyu-Bolmeli-Cogullama/Arastirmalar/2026-Singh-Hybrid-MDRZBPSK-optical-modulation.md) — Singh vd. (2026) · *Journal of Optical Communications* · hakemli
 - [Design and experimental investigation of magneto-optical waveguide logic gates for fiber-optic communication systems](Arastirmalar/2026-Khidirov-Design-and-experimental-investigation.md) — Khidirov vd. (2026) · *Международный Журнал Теоретических и Прикладных Вопросов Цифровых Технологий* · hakemli
 <!-- AUTO:RECENT:END -->
 

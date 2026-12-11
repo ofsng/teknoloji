@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **310**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **314**.
 
 - [Artificial Intelligence Changes Cognition Systems](Arastirmalar/2026-Vorozhikhin-Artificial-Intelligence-Changes-Cogn.md) — Vorozhikhin vd. (2026) · *Statistics and Economics* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -104,13 +104,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [On relevance and explanations in abstract argumentation frameworks](Bilgi-Temsili-ve-Akil-Yurutme/Argumantasyon-Cerceveleri/Arastirmalar/2026-Pisano-relevance-and-explanations-abstract.md) — Pisano vd. (2026) · *Argument & Computation* · hakemli
+- [An Early Warning Machine Learning System for Assessing Student Graduation Delay in Biomedical Engineering](Makine-Ogrenmesi/Makine-Ogrenmesi-Sistemleri/Arastirmalar/2026-Sgouraki-Early-Warning-Machine-Learning.md) — Sgouraki vd. (2026) · *Data* · hakemli
+- [Multi-Agent Reinforcement Learning for Optimal Power Allocation in WSNs under Dynamic Traffic](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Srinivas-Multi-Agent-Reinforcement-Learning.md) — Srinivas vd. (2026) · *International Journal of Computer Network and Information Security* · hakemli
 - [ANOMALY DETECTION IN BANK TRANSACTIONS VIA AN ENSEMBLE METHOD BASED ON ISOLATION FOREST, ONE-CLASS SVM AND AUTOENCODER](Makine-Ogrenmesi/Gozetimli-Ogrenme/Topluluk-Yontemleri/Arastirmalar/2026-Mikhnova-ANOMALY-DETECTION-BANK-TRANSACTIONS.md) — Mikhnova vd. (2026) · *Information Technology Computer Science Software Engineering and Cyber Security* · hakemli
 - [BiSelect: bias-corrected two-stage token pruning for efficient vision-language-action models](Makine-Ogrenmesi/Temel-Modeller/Goru-Dil-Eylem-Modelleri/Arastirmalar/2026-Zhu-BiSelect-bias-corrected-two.md) — Zhu vd. (2026) · *Vicinagearth.* · hakemli
 - [Density estimation for compositional data using nonparametric mixtures](Makine-Ogrenmesi/Gozetimsiz-Ogrenme/Yogunluk-Kestirimi/Arastirmalar/2026-Xie-Density-estimation-for-compositional.md) — Xie vd. (2026) · *Statistics and Computing* · hakemli · atıf: 1
 - [Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems](Guvenilir-Yapay-Zeka/Arastirmalar/2026-Shewale-Human-Centered-Artificial-Intelligence.md) — Shewale vd. (2026) · *International Journal of Innovative Research in Technology* · hakemli
-- [Domain-Adaptive Relation Extraction Model for the Identification of Railway Safety Risk](Dogal-Dil-Isleme/Bilgi-Cikarimi/Iliski-Cikarimi/Arastirmalar/2026-Wu-Domain-Adaptive-Relation-Extraction.md) — Wu vd. (2026) · *Technologies* · hakemli
-- [No Fear of Representation Bias: Graph Contrastive Learning with Calibration and Fusion](Makine-Ogrenmesi/Oz-Gozetimli-Ogrenme/Karsitlikli-Ogrenme/Arastirmalar/2026-Li-Fear-Representation-Bias-Graph.md) — Li vd. (2026) · *Transactions on Graph Intelligence and Network Applications* · hakemli · atıf: 17
-- [Cluster-Weighted Imitation Learning for Multimodality in Offline Reinforcement Learning](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Arastirmalar/2026-Hou-Cluster-Weighted-Imitation-Learning.md) — Hou vd. (2026) · *IEEE Transactions on Neural Networks and Learning Systems* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

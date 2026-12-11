@@ -79,7 +79,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+
+- [Barriers and Enablers to HACCP Implementation in Food Processing Small and Medium Enterprises in Southern Africa: A Scoping Review of Challenges and Opportunities for Food Safety Enhancement](Arastirmalar/2026-Didi-Barriers-and-Enablers-HACCP.md) — Didi vd. (2026) · *International Journal For Multidisciplinary Research* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -91,6 +93,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [High-pressure processing (HPP) mitigation of physicochemical changes and biochemical degradation in vacuum-packed sardine fillets](Isil-Olmayan-Gida-Isleme/Yuksek-Basinc-Isleme/Arastirmalar/2026-Oliveira-High-pressure-processing-HPP.md) — Oliveira vd. (2026) · *Food Science and Technology International* · hakemli
 - [Influence of Pilot-Scale Spray- and Freeze-Drying on the Compositional, Structural, and Functional Properties of Rapeseed Protein Concentrate](Gida-Kurutma/Arastirmalar/2026-Schumacher-Influence-Pilot-Scale-Spray.md) — Schumacher vd. (2026) · *Foods* · hakemli
+- [Barriers and Enablers to HACCP Implementation in Food Processing Small and Medium Enterprises in Southern Africa: A Scoping Review of Challenges and Opportunities for Food Safety Enhancement](Arastirmalar/2026-Didi-Barriers-and-Enablers-HACCP.md) — Didi vd. (2026) · *International Journal For Multidisciplinary Research* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-11
 ---
 
 # Clinical and economic assessment of CAR-T cell therapy for hematologic malignancies: systematization of global experience and prospects for the healthcare system of the Russian Federation
