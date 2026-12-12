@@ -26,6 +26,7 @@ collected_at: 2026-11-28
 last_checked_at: 2026-11-28
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # CD19-directed CAR T-cell therapy for relapsed/refractory follicular lymphoma: off-trial outcomes and subsequent therapy

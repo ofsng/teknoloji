@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
 
 - [APPLICATIONS OF MEASURES OF CENTRAL TENDENCY IN GRAPH THEORY](Arastirmalar/2026-Kaur-APPLICATIONS-MEASURES-CENTRAL-TENDENCY.md) — Kaur vd. (2026) · *International Journal of Computer Science and Artificial Intelligence* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Physics-based molecular fingerprints from spectral graph theory provide efficient geometry-aware measures of chemical similarity](Spektral-Cizge-Teorisi/Arastirmalar/2026-Toney-Physics-based-molecular-fingerprints.md) — Toney vd. (2026) · *Chemical Science* · hakemli · atıf: 1
 - [APPLICATIONS OF MEASURES OF CENTRAL TENDENCY IN GRAPH THEORY](Arastirmalar/2026-Kaur-APPLICATIONS-MEASURES-CENTRAL-TENDENCY.md) — Kaur vd. (2026) · *International Journal of Computer Science and Artificial Intelligence* · hakemli
 - [Extreme Local Statistics in Random Graphs: Maximum Tree Extension Counts](Rastgele-Cizgeler/Arastirmalar/2026-Araujo-Extreme-Local-Statistics-Random.md) — Araújo vd. (2026) · *Random Structures and Algorithms* · hakemli · atıf: 2
 <!-- AUTO:RECENT:END -->

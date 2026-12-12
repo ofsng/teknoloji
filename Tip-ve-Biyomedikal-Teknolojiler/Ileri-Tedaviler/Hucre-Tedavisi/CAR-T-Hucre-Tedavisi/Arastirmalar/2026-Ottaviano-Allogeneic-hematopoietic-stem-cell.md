@@ -26,6 +26,7 @@ collected_at: 2026-12-10
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # Allogeneic hematopoietic stem cell transplantation after CD19-directed CAR T-cell therapy in children and adults with B-cell acute lymphoblastic leukemia: a GoCART coalition study on behalf of the PDWP, ALWP, and CTIWP of the EBMT

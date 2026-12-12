@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # Long-Duration Energy Storage for Renewable Power Systems: A Comparative Review of Pumped Hydro, Thermal, and Compressed Air Energy Storage

@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # Barriers and Enablers to HACCP Implementation in Food Processing Small and Medium Enterprises in Southern Africa: A Scoping Review of Challenges and Opportunities for Food Safety Enhancement

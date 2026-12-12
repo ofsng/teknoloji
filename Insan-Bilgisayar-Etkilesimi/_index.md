@@ -88,7 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **18**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **19**.
 
 - [Human-Computer Interaction Insights from Web Portals in Consumer Banking](Arastirmalar/2026-Shrivastav-Human-Computer-Interaction-Insights.md) — Shrivastav (2026) · *International Journal of Medical Research And Innovation in Applied Science (IJMRIAS)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -104,10 +104,10 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [An LLM-driven virtual ALS patient method grounded in real cases for early-stage user research in assistive technology design](Erisilebilirlik/Yardimci-Teknolojiler/Arastirmalar/2026-Zhou-LLM-driven-virtual-ALS.md) — Zhou vd. (2026) · *Journal of Engineering Design* · hakemli
 - [Dual Visual Load: Interaction Design Tradeoffs in Deaf-Accessible Multimodal Interfaces](Etkilesim-Tasarimi/Arastirmalar/2026-Traitruengsakul-Dual-Visual-Load-Interaction.md) — Traitruengsakul (2026) · *International Journal of Human-Computer Interaction* · hakemli
 - [DESIGNING A PARENT-CENTERED INFORMATION ARCHITECTURE FOR AN EARLY CHILDHOOD UNPLUGGED CODING REPOSITORY USING OPEN CARD SORTING](Etkilesim-Tasarimi/Bilgi-Mimarisi/Arastirmalar/2026-Sipahutar-DESIGNING-PARENT-CENTERED-INFORMATION.md) — Sipahutar vd. (2026) · *INTERNATIONAL SEMINAR* · hakemli
+- [A SLM-Based Automated Method to Evaluate the Expected Output of Graphical User Interface for Web Applications](Etkilesim-Teknikleri/Grafiksel-Kullanici-Arayuzleri/Arastirmalar/2026-Nguyen-SLM-Based-Automated-Method.md) — Nguyen vd. (2026) · *VNU Journal of Science Computer Science and Communication Engineering* · hakemli
 - [AI-Driven Emotion Recognition and Decision-Making in Mental Health: Ethical and Psychological Implications for Early Detection and Human-Computer Interaction](Duygusal-Bilisim/Arastirmalar/2026-Sultana-Driven-Emotion-Recognition-and.md) — Sultana vd. (2026) · *AI Computer Science and Robotics Technology* · hakemli
 - [Personalized Learning in Mixed Reality: A Systematic Review of Adaptive Feedback, Coaching, and AI in Higher and Professional Education](Genisletilmis-Gerceklik/Karma-Gerceklik/Arastirmalar/2026-Marougkas-Personalized-Learning-Mixed-Reality.md) — Marougkas vd. (2026) · *Applied Sciences* · hakemli
 - [Data visualization and visual analytics as support for the investigation of document and identity fraud in the public sector](Bilgi-Gorsellestirme/Gorsel-Analitik/Arastirmalar/2026-Abreu-Data-visualization-and-visual.md) — Abreu (2026) · *RCMOS - Revista Científica Multidisciplinar O Saber* · hakemli
-- [Augmented Reality, Virtual Reality, and the Metaverse in Cybersecurity Education and Training: A Systematic Literature Review](Genisletilmis-Gerceklik/Arastirmalar/2026-Augmented-Reality-Virtual-Reality.md) — Λαμπρόπουλος vd. (2026) · *Information* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # Design‐of‐Experiments‐Based Development of a Capillary Electrophoresis Method for the Simultaneous Separation of Four Dasotraline‐Related Stereoisomers Using Single‐Isomer 2,3‐Di‐ O ‐Methyl‐6‐Sulfobutyl‐β‐Cyclodextrin

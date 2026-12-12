@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: not_found
+retraction_checked: 2026-12-12
 ---
 
 # DESIGN OPTIMIZATION POSSIBILITIES FOR INCREASING THE PERFORMANCE OF VERTICAL AXIS WIND TURBINES

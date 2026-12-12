@@ -77,7 +77,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+
+- [Development of a multi-level software architecture for the human-machine interface of the radio navigation module of the flight guidance system](Arastirmalar/2026-Lezin-Development-multi-level-software.md) — Lezin vd. (2026) · *Computational nanotechnology* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Development of a multi-level software architecture for the human-machine interface of the radio navigation module of the flight guidance system](Arastirmalar/2026-Lezin-Development-multi-level-software.md) — Lezin vd. (2026) · *Computational nanotechnology* · hakemli
 - [Implementation of Service Oriented Architecture for Data Management Using Binary Search Trees](Servis-Odakli-Mimari/Arastirmalar/2026-Lemin-Implementation-Service-Oriented-Architectu.md) — Lemin (2026) · *International Journal of Innovative Science and Research Technology (IJISRT)* · hakemli
 <!-- AUTO:RECENT:END -->
 

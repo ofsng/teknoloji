@@ -89,7 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **30**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **32**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,14 +99,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Neural spectral prediction for structure annotation with tandem mass spectrometry](Analitik-Kimya/Kutle-Spektrometrisi/Tandem-Kutle-Spektrometrisi/Arastirmalar/2026-Wang-Neural-spectral-prediction-for.md) — Wang vd. (2026) · *Nature Methods* · hakemli · atıf: 28
+- [False Metallization in Short-Ranged Machine Learned Interatomic Potentials](Hesaplamali-Kimya/Kuvvet-Alanlari/Makine-Ogrenmeli-Atomlar-Arasi-Potansiyeller/Arastirmalar/2026-Parker-False-Metallization-Short-Ranged.md) — Parker vd. (2026) · *PRX Intelligence* · hakemli · atıf: 14
 - [Understanding the Sources and Mechanisms of Enantiomeric Bias Induced by pretreatment Procedures in Chiral Capillary Electrophoresis Analysis of β-Blockers](Analitik-Kimya/Kilcal-Elektroforez/Arastirmalar/2026-Hosseinzadegan-Understanding-the-Sources-and.md) — Hosseinzadegan vd. (2026) · *Critical Reviews in Analytical Chemistry* · hakemli
 - [Capillary Electrophoresis for Chiral Analysis of Central Nervous System Drugs: Assessment of Therapeutic Class Coverage and Analytical Application Gaps](Analitik-Kimya/Kilcal-Elektroforez/Arastirmalar/2026-Mandrioli-Capillary-Electrophoresis-for-Chiral.md) — Mandrioli vd. (2026) · *Electrophoresis* · hakemli
 - [Design‐of‐Experiments‐Based Development of a Capillary Electrophoresis Method for the Simultaneous Separation of Four Dasotraline‐Related Stereoisomers Using Single‐Isomer 2,3‐Di‐ O ‐Methyl‐6‐Sulfobutyl‐β‐Cyclodextrin](Analitik-Kimya/Kilcal-Elektroforez/Arastirmalar/2026-Varnagy-DesignofExperimentsBased-Development-Cap.md) — Várnagy vd. (2026) · *Electrophoresis* · hakemli
 - [Development of an Integrated Ambient Ionization Mass Spectrometry Platform with Magnetic Funnel Arrays and Liquid Microjunction Surface Sampling Probe for Biological Sample Analysis](Analitik-Kimya/Kutle-Spektrometrisi/Ortam-Iyonlasmali-Kutle-Spektrometrisi/Arastirmalar/2026-Fan-Development-Integrated-Ambient-Ionization.md) — Fan vd. (2026) · *Journal of the American Society for Mass Spectrometry* · hakemli
 - [Silafluorene Metal-Organic Framework for the Photodetection of Nitroaromatic Compounds](Anorganik-Kimya/Metal-Organik-Kafesler/Arastirmalar/2026-Xu-Silafluorene-Metal-Organic-Framework.md) — Xu vd. (2026) · *Inorganic Chemistry* · hakemli
 - [The Case for Radial Flow Stream Splitting in Liquid Chromatography: An Alternative Approach to Improving Column Performance](Analitik-Kimya/Kromatografi/Sivi-Kromatografisi/Arastirmalar/2026-Cravino-The-Case-for-Radial.md) — Cravino vd. (2026) · *Processes* · hakemli
-- [Coordination Chemistry-Regulated Bioactive Functions of Metal–Organic Frameworks for Tissue Regeneration](Anorganik-Kimya/Koordinasyon-Kimyasi/Arastirmalar/2026-Sun-Coordination-Chemistry-Regulated-Bioactive.md) — Sun vd. (2026) · *Inorganics* · hakemli
-- [Synthesis of glycerol carbonate via heterogeneous catalysis for effective utilization of byproducts from plant oil-based biodiesel production](Kataliz/Heterojen-Kataliz/Arastirmalar/2026-Blyum-Synthesis-glycerol-carbonate-via.md) — Blyum vd. (2026) · *Faktori eksperimental noi evolucii organizmiv* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

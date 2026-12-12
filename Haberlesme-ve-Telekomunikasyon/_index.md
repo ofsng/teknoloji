@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **31**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **32**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,6 +95,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Analysis of satellite communication systems for building a domestic automated data processing system](Uydu-Haberlesmesi/Arastirmalar/2026-Belikov-Analysis-satellite-communication-systems.md) — Belikov vd. (2026) · *Computational nanotechnology* · hakemli
 - [mmWave Massive MIMO Hybrid Beamforming: Architectures, Design Methods, and Deployment Constraints](Kablosuz-Haberlesme/MIMO-Sistemleri/Arastirmalar/2026-Yin-mmWave-Massive-MIMO-Hybrid.md) — Yin vd. (2026) · *Mathematics* · hakemli
 - [High-rate long-range 256QAM underwater acoustic communication via cascaded soft-information-guided Turbo equalization](Sualti-Haberlesmesi/Sualti-Akustik-Haberlesmesi/Arastirmalar/2026-Zheng-High-rate-long-range.md) — Zheng vd. (2026) · *National Science Review* · hakemli
 - [Adaptive Satisficing Thompson Sampling for Dynamic Spectrum Access Under Information Asymmetry in Non-Stationary Environments](Kablosuz-Haberlesme/Bilissel-Radyo/Dinamik-Spektrum-Erisimi/Arastirmalar/2026-He-Adaptive-Satisficing-Thompson-Sampling.md) — He vd. (2026) · *Symmetry* · hakemli
@@ -102,7 +103,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Reinforcement learning assisted utility optimization for adaptive cross domain rf visible light and underwater acoustic communications in 6G networks](Sualti-Haberlesmesi/Sualti-Akustik-Haberlesmesi/Arastirmalar/2026-Sathishkumar-Reinforcement-learning-assisted-uti.md) — Sathishkumar vd. (2026) · *Discover Applied Sciences* · hakemli
 - [Narrowband Internet of Thing Signal Filtering for Enhanced Software Defined Radio Receiver Performance](Kablosuz-Haberlesme/Yazilim-Tanimli-Radyo/Arastirmalar/2026-Kumar-Narrowband-Internet-Thing-Signal.md) — Kumar vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
 - [Sensing-Assisted Cross-Domain Channel Estimation for UAV-OFDM Systems Under Impulsive Noise](Haberlesme-Kurami/Haberlesmede-Sezim-ve-Kestirim/Kanal-Kestirimi/Arastirmalar/2026-Luo-Sensing-Assisted-Cross-Domain.md) — Luo vd. (2026) · *Sensors* · hakemli
-- [A 6 G-Oriented simulation framework for ultra-reliable low-latency communication in real-time skeletal tissue injury detection](Hucresel-Aglar/5G-Yeni-Radyo/Ultra-Guvenilir-Dusuk-Gecikmeli-Haberlesme/Arastirmalar/2026-Nagappan-Oriented-simulation-framework-for.md) — Nagappan vd. (2026) · *Discover Computing* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

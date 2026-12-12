@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # Capillary Electrophoresis for Chiral Analysis of Central Nervous System Drugs: Assessment of Therapeutic Class Coverage and Analytical Application Gaps

@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # Multi-Agent Reinforcement Learning for Optimal Power Allocation in WSNs under Dynamic Traffic

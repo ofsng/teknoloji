@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **11**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **12**.
 
 - [Physics-informed quantum algorithms for glueball-like excitations in a Z 2 lattice gauge theory](Arastirmalar/2026-Zhang-Physics-informed-quantum-algorithms.md) — Zhang (2026) · *Physical review. D/Physical review. D.* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -95,6 +95,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Recent developments and perspectives in variational quantum eigensolvers for molecular electronic structure: methods, tradeoffs, and benchmarking](Varyasyonel-Kuantum-Algoritmalari/Varyasyonel-Kuantum-Ozdeger-Cozucu/Arastirmalar/2026-Harville-Recent-developments-and-perspectives.md) — Harville vd. (2026) · *Physical Chemistry Chemical Physics* · hakemli · atıf: 8
 - [Physics-inspired machine learning for quantum error mitigation](Kuantum-Hata-Azaltma/Arastirmalar/2026-Xu-Physics-inspired-machine-learning.md) — Xu vd. (2026) · *Reports on Progress in Physics* · hakemli · atıf: 8
 - [Mechanics Applications of Physics‐Informed Quantum Neural Networks](Kuantum-Makine-Ogrenmesi/Kuantum-Sinir-Aglari/Arastirmalar/2026-Li-Mechanics-Applications-PhysicsInformed-Quantu.md) — Li vd. (2026) · *Applied Mechanics Reviews* · hakemli
 - [Physics-informed quantum algorithms for glueball-like excitations in a Z 2 lattice gauge theory](Arastirmalar/2026-Zhang-Physics-informed-quantum-algorithms.md) — Zhang (2026) · *Physical review. D/Physical review. D.* · hakemli
@@ -102,7 +103,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Augmenting Quantum Neural Networks with Contractive Layers](Kuantum-Makine-Ogrenmesi/Kuantum-Sinir-Aglari/Arastirmalar/2026-Huang-Augmenting-Quantum-Neural-Networks.md) — Huang vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Quantum approximate optimization algorithm with cat qubits](Varyasyonel-Kuantum-Algoritmalari/Kuantum-Yaklasik-Optimizasyon-Algoritmasi/Arastirmalar/2026-Vikstal-Quantum-approximate-optimization-algorit.md) — Vikstål vd. (2026) · *Scientific Reports* · hakemli · atıf: 6
 - [Statistical benchmarking of optimization methods for a variational quantum eigensolver under quantum noise](Varyasyonel-Kuantum-Algoritmalari/Varyasyonel-Kuantum-Ozdeger-Cozucu/Arastirmalar/2026-Illesova-Statistical-benchmarking-optimization-m.md) — Illésová vd. (2026) · *Physical Review A* · hakemli · atıf: 14
-- [A Variational Quantum Algorithm for Multi-Skill Project Scheduling](Varyasyonel-Kuantum-Algoritmalari/Arastirmalar/2026-Martinez-Variational-Quantum-Algorithm-for.md) — Martinez vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

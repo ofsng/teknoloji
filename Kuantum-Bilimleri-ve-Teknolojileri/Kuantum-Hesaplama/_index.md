@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **34**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **35**.
 
 - [Full-stack analog Gaussian optical quantum computing platform with one hundred inputs](Arastirmalar/2026-Yokoyama-Full-stack-analog-Gaussian.md) — Yokoyama vd. (2026) · *Physical Review Applied* · hakemli · atıf: 14
 <!-- AUTO:RESEARCH:END -->
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Recent developments and perspectives in variational quantum eigensolvers for molecular electronic structure: methods, tradeoffs, and benchmarking](Kuantum-Algoritmalari/Varyasyonel-Kuantum-Algoritmalari/Varyasyonel-Kuantum-Ozdeger-Cozucu/Arastirmalar/2026-Harville-Recent-developments-and-perspectives.md) — Harville vd. (2026) · *Physical Chemistry Chemical Physics* · hakemli · atıf: 8
 - [Physics-inspired machine learning for quantum error mitigation](Kuantum-Algoritmalari/Kuantum-Hata-Azaltma/Arastirmalar/2026-Xu-Physics-inspired-machine-learning.md) — Xu vd. (2026) · *Reports on Progress in Physics* · hakemli · atıf: 8
 - [Mechanics Applications of Physics‐Informed Quantum Neural Networks](Kuantum-Algoritmalari/Kuantum-Makine-Ogrenmesi/Kuantum-Sinir-Aglari/Arastirmalar/2026-Li-Mechanics-Applications-PhysicsInformed-Quantu.md) — Li vd. (2026) · *Applied Mechanics Reviews* · hakemli
 - [SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders](Kuantum-Hata-Duzeltme/QEC-Kod-Cozuculeri/Arastirmalar/2026-Liu-SynQBench-Hardware-Grounded-Synthetic.md) — Liu vd. (2026) · *arXiv* · ön baskı / hakemsiz
@@ -100,7 +101,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Superconducting qubits pass quantum computing milestone](Kubit-Teknolojileri/Arastirmalar/2026-Cho-Superconducting-qubits-pass-quantum.md) — Cho (2026) · *Science* · hakemli
 - [Fault-Tolerant Quantum Computation with Static Atomic Buses](Kuantum-Hata-Duzeltme/Hata-Toleransli-Kuantum-Hesaplama/Arastirmalar/2026-Bergonzoni-Fault-Tolerant-Quantum-Computation.md) — Bergonzoni vd. (2026) · *PRX Quantum* · hakemli · atıf: 3
 - [Gaussian boson sampling for asset clustering in statistical arbitrage portfolios](Kubit-Teknolojileri/Fotonik-Kubitler/Bozon-Ornekleme/Arastirmalar/2026-Lopena-Gaussian-boson-sampling-for.md) — Lopena vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 1
-- [Adaptive Encoding Strategy for Quantum Annealing in Mixed‐Variable Engineering Optimization](Kuantum-Hesaplama-Modelleri/Adyabatik-Kuantum-Hesaplama/Kuantum-Tavlama/Arastirmalar/2026-Key-Adaptive-Encoding-Strategy-for.md) — Key vd. (2026) · *International Journal for Numerical Methods in Engineering* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

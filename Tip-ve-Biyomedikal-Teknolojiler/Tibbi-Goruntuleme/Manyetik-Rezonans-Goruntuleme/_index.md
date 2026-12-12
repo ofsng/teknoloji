@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
 
 - [Magnetic Resonance Imaging in the Preoperative Assessment of Anal Fistula: Diagnostic Performance and Comparison of the St. James and Garg Classifications](Arastirmalar/2026-Hung-Magnetic-Resonance-Imaging-the.md) — Hung vd. (2026) · *Journal of Coloproctology* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Automated hippocampal sclerosis detection, using AID‐HS, shows robust performance across multicenter paired 7 T and 3 T magnetic resonance imaging](Ultra-Yuksek-Alan-MRG/Arastirmalar/2026-Kronlage-Automated-hippocampal-sclerosis-detecti.md) — Kronlage vd. (2026) · *Epilepsia* · hakemli · atıf: 1
 - [Diagnostic Efficacy of Magnetic Resonance Spectroscopy at Perilesional Edema of Neoplastic Brain Lesion for Detection of Glioma](Manyetik-Rezonans-Spektroskopisi/Arastirmalar/2026-Kamal-Diagnostic-Efficacy-Magnetic-Resonance.md) — Kamal vd. (2026) · *Journal of National Institute of Neurosciences Bangladesh* · hakemli
 - [Magnetic Resonance Imaging in the Preoperative Assessment of Anal Fistula: Diagnostic Performance and Comparison of the St. James and Garg Classifications](Arastirmalar/2026-Hung-Magnetic-Resonance-Imaging-the.md) — Hung vd. (2026) · *Journal of Coloproctology* · hakemli
 - [Integrating Regulatory Planning and Metrology into Open-Source Medical Device Research: A Proposed Practice-Informed Framework from the A4IM Low-Field MRI Project](Dusuk-Alan-MRG/Arastirmalar/2026-Hanusova-Integrating-Regulatory-Planning-and.md) — Hanušová vd. (2026) · *Bioengineering* · hakemli

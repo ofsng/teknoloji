@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **81**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **83**.
 
 - [The Role of Civil Engineering in Renewable Energy Storage: Contributions and Challenges](Arastirmalar/2026-Yao-The-Role-Civil-Engineering.md) — Yao (2026) · *Applied and Computational Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -96,14 +96,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Pulsed Joule-Heated Steam Methane Reforming over Framework-Anchored Ni−B−ZSM-5 for Energy-Efficient and Durable Hydrogen Production](Hidrojen-Teknolojileri/Hidrojen-Uretimi/Buhar-Metan-Reformlama/Arastirmalar/2026-Kim-Pulsed-Joule-Heated-Steam.md) — Kim vd. (2026) · *ACS Sustainable Chemistry & Engineering* · hakemli
+- [The 4E Analysis of an Ammonia-fueled Solid Oxide Fuel Cell and Rankine Cycle Integrated Power System for an LNG Carrier](Hidrojen-Teknolojileri/Yakit-Hucreleri/Kati-Oksit-Yakit-Hucreleri/Arastirmalar/2026-Guler-The-Analysis-Ammonia-fueled.md) — Güler (2026) · *Journal of Naval Architecture and Marine Technology* · hakemli
 - [Long-Duration Energy Storage for Renewable Power Systems: A Comparative Review of Pumped Hydro, Thermal, and Compressed Air Energy Storage](Enerji-Depolama/Mekanik-Enerji-Depolama/Basincli-Hava-Enerji-Depolama/Arastirmalar/2026-Marshall-Long-Duration-Energy-Storage.md) — Marshall vd. (2026) · *Energies* · hakemli
 - [DESIGN OPTIMIZATION POSSIBILITIES FOR INCREASING THE PERFORMANCE OF VERTICAL AXIS WIND TURBINES](Yenilenebilir-Enerji/Ruzgar-Enerjisi/Dikey-Eksenli-Ruzgar-Turbinleri/Arastirmalar/2026-Scheaua-DESIGN-OPTIMIZATION-POSSIBILITIES-FOR.md) — Șcheaua (2026) · *Analele Universităţii Dunărea de Jos din Galaţi Fascicula XIV Inginerie mecanică = Annals of “Dunarea de Jos“ University of Galati Fascicle XIV Mechanical Engineering* · hakemli
 - [Controlling wake recovery in a mixed-capacity floating offshore wind farm](Yenilenebilir-Enerji/Ruzgar-Enerjisi/Deniz-Ustu-Ruzgar/Yuzer-Deniz-Ustu-Ruzgar/Arastirmalar/2026-White-Controlling-wake-recovery-mixed.md) — White vd. (2026) · *Scientific Reports* · hakemli
 - [Chlorine-Induced Built-In Spatial Electrostatic Field in Single-Atom Fe–N–C Catalysts for Proton Exchange Membrane Fuel Cells](Hidrojen-Teknolojileri/Yakit-Hucreleri/Proton-Degisim-Membranli-Yakit-Hucreleri/Arastirmalar/2026-Zhang-Chlorine-Induced-Built-Spatial.md) — Zhang vd. (2026) · *ACS Nano* · hakemli
 - [Spatiotemporal dynamics of transport irreversibilities during flooding–dry-out transitions in proton exchange membrane fuel cells](Hidrojen-Teknolojileri/Yakit-Hucreleri/Proton-Degisim-Membranli-Yakit-Hucreleri/Arastirmalar/2026-Alrwashdeh-Spatiotemporal-dynamics-transport-irr.md) — Alrwashdeh vd. (2026) · *Frontiers in Energy Research* · hakemli
 - [Sb-based metal oxide and sulfide anode materials for alkali-ion batteries](Enerji-Depolama/Elektrokimyasal-Enerji-Depolama/Lityum-Iyon-Bataryalar/Anot-Malzemeleri/Arastirmalar/2026-Wu-based-metal-oxide-and.md) — Wu vd. (2026) · *RSC Advances* · hakemli · atıf: 3
-- [Wellbore Temperature-Pressure Evolution and Casing Stress Response in Compressed Air Energy Storage Using Idle Oil and Gas Wells](Enerji-Depolama/Mekanik-Enerji-Depolama/Basincli-Hava-Enerji-Depolama/Arastirmalar/2026-Du-Wellbore-Temperature-Pressure-Evolution.md) — Du vd. (2026) · *Processes* · hakemli
-- [Unlocking Industrial Demand Flexibility Using Flywheel Energy Storage and Incentive Stacking](Enerji-Depolama/Mekanik-Enerji-Depolama/Volan-Enerji-Depolama/Arastirmalar/2026-DeHaan-Unlocking-Industrial-Demand-Flexibility.md) — DeHaan vd. (2026) · *Sustainable Energy Grids and Networks* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

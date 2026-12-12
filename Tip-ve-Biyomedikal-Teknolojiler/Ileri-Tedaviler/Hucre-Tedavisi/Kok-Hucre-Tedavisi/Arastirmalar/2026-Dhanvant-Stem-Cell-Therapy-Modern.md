@@ -26,6 +26,7 @@ collected_at: 2026-12-10
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # Stem Cell Therapy as a Modern Treatment Method for the Auto Immune Disease, Type 1 Diabetes Mellitus – A Review Report

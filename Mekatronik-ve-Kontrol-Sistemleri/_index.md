@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **27**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **28**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Velocity-obstacle risk-driven nonlinear model predictive control for autonomous ship collision avoidance in constrained waters](Kontrol-Teorisi/Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Li-Velocity-obstacle-risk-driven.md) — Li vd. (2026) · *Ocean Engineering* · hakemli
 - [Model predictive path integral PID control for learning-based path following](Kontrol-Teorisi/Klasik-Kontrol/PID-Kontrol/Arastirmalar/2026-Kato-Model-predictive-path-integral.md) — Kato vd. (2026) · *IFAC Journal of Systems and Control* · hakemli · atıf: 1
 - [Vision-based UAV Navigation via QR-encoded Setpoints with Fractional-order Control Strategies in GPS-denied Environments](Kontrol-Teorisi/Kesirli-Mertebe-Kontrol/Arastirmalar/2026-Waheed-Vision-based-UAV-Navigation.md) — Waheed vd. (2026) · *Transactions of the Institute of Measurement and Control* · hakemli
 - [ARTIFICIAL INTELLIGENCE-BASED FAULT DETECTION AND DIAGNOSIS FOR INDUSTRIAL MECHANICAL SYSTEMS: A DATA-DRIVEN APPROACH](Ariza-Tespiti-ve-Teshisi/Arastirmalar/2026-Liang-ARTIFICIAL-INTELLIGENCE-BASED-FAULT.md) — Liang vd. (2026) · *Global Journal of Engineering and Technology Advances* · hakemli
@@ -97,7 +98,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Risk Field-Guided Adaptive Nonlinear Model Predictive Control for ROV Path Tracking](Kontrol-Teorisi/Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Dai-Risk-Field-Guided-Adaptive.md) — Dai vd. (2026) · *Journal of Marine Science and Engineering* · hakemli
 - [In-context learning for system identification: Probabilistic formulation, long-sequence handling, and benchmark validation](Sistem-Tanilama/Arastirmalar/2026-Rufolo-context-learning-for-system.md) — Rufolo vd. (2026) · *Automatica* · hakemli
 - [Advanced Materials for Soft Pneumatic Actuators: From Elastomers to Smart Multifunctional Composites](Mekatronik-Sistem-Tasarimi/Eyleyiciler/Pnomatik-Eyleyiciler/Arastirmalar/2026-Chowdhury-Advanced-Materials-for-Soft.md) — Chowdhury vd. (2026) · *Actuators* · hakemli
-- [Nonlinear model predictive control for railway stabilization operation based on spatial-domain receding horizon optimization](Kontrol-Teorisi/Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Chen-Nonlinear-model-predictive-control.md) — Chen vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part F Journal of Rail and Rapid Transit* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **121**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **125**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,14 +97,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Emerging Directions in CAR-T Cell Therapy: Neurology](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Magiera-Emerging-Directions-CAR-Cell.md) — Magiera vd. (2026) · *Journal of Education Health and Sport* · hakemli
+- [Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Zhang-Early-Clinical-Manifestations-IEC.md) — Zhang vd. (2026) · *New England Journal of Medicine* · hakemli · atıf: 1
+- [Automated hippocampal sclerosis detection, using AID‐HS, shows robust performance across multicenter paired 7 T and 3 T magnetic resonance imaging](Tibbi-Goruntuleme/Manyetik-Rezonans-Goruntuleme/Ultra-Yuksek-Alan-MRG/Arastirmalar/2026-Kronlage-Automated-hippocampal-sclerosis-detecti.md) — Kronlage vd. (2026) · *Epilepsia* · hakemli · atıf: 1
 - [Toxicity of Resin-Based Dental Materials: Chemistry, Laboratory Detection of Monomer and Bisphenol A Release, Dental Wastewater and Environmental Protection-Updated Review](Klinik-Tip-Uzmanliklari/Dis-Hekimligi/Dis-Malzemeleri/Arastirmalar/2026-Alanazi-Toxicity-Resin-Based-Dental.md) — Alanazi (2026) · *Egyptian Journal of Chemistry* · hakemli
 - [THEORETICAL FOUNDATIONS OF METROLOGICAL ATTESTATION OF MEDICAL IMAGING EQUIPMENT USING PHANTOMS](Tibbi-Goruntuleme/Arastirmalar/2026-THEORETICAL-FOUNDATIONS-METROLOGICAL-ATTESTATION.md) — Юсупов vd. (2026) · *ECONOSCITECH INTEGRATION* · hakemli
 - [Uncertainty as a foundation for trustworthy medical imaging AI: a comprehensive review](Tibbi-Goruntuleme/Arastirmalar/2026-Xi-Uncertainty-foundation-for-trustworthy.md) — Xi vd. (2026) · *Physics in Medicine and Biology* · hakemli · atıf: 12
 - [AI clinical decision support system (CDSS) for multilingual teleconsultations in eSanjeevani, India telemedicine service: an implementation study](Dijital-Saglik/Saglik-Bilisimi/Klinik-Karar-Destek-Sistemleri/Arastirmalar/2026-Panda-clinical-decision-support-system.md) — Panda vd. (2026) · *BMJ Innovations* · hakemli · atıf: 5
 - [Quantification of Real-World Hospital Resource Use: A Process-Based Micro-Costing Analysis of CAR-T Cell Therapy in Germany](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Hee-Quantification-Real-World-Hospital.md) — Heße vd. (2026) · *Oncology Research and Treatment* · hakemli
-- [Stem Cell Therapy as a Modern Treatment Method for the Auto Immune Disease, Type 1 Diabetes Mellitus – A Review Report](Ileri-Tedaviler/Hucre-Tedavisi/Kok-Hucre-Tedavisi/Arastirmalar/2026-Dhanvant-Stem-Cell-Therapy-Modern.md) — Dhanvant vd. (2026) · *International Journal of Innovative Science and Research Technology (IJISRT)* · hakemli
-- [Lipidomics for tuberculosis biomarker discovery: a scoping review of human, animal, ex vivo, and in vitro evidence](Hassas-Tip/Biyobelirtec-Kesfi/Arastirmalar/2026-gombe-Lipidomics-for-tuberculosis-biomarker.md) — gombe vd. (2026) · *Frontiers in Cellular and Infection Microbiology* · hakemli · atıf: 1
-- [Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions](Eczacilik-Bilimleri/Ilac-Kesfi/Fragman-Tabanli-Ilac-Kesfi/Arastirmalar/2026-Espley-Hybrid-approaches-for-the.md) — Espley vd. (2026) · *Chemical Science* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A SLM-Based Automated Method to Evaluate the Expected Output of Graphical User Interface for Web Applications](Grafiksel-Kullanici-Arayuzleri/Arastirmalar/2026-Nguyen-SLM-Based-Automated-Method.md) — Nguyen vd. (2026) · *VNU Journal of Science Computer Science and Communication Engineering* · hakemli
 - [Design and Fabrication of mmWave Radar-Based Eye Tracking Smart Glasses](Goz-Izleme/Arastirmalar/2026-Ma-Design-and-Fabrication-mmWave.md) — Ma vd. (2026) · *GetMobile Mobile Computing and Communications* · hakemli
 - [Methodological Reporting and Reproducibility in Eye-Tracking Research on School-Age Specific Learning Disorders: A Systematic Methodological Review and Evidence Map](Goz-Izleme/Arastirmalar/2026-Mancone-Methodological-Reporting-and-Reproducibi.md) — Mancone vd. (2026) · *Vision* · hakemli
 - [An Integrated Virtual Reality and Wearable Eye-Tracking Framework for Objective Characterization of Visual Behavior in Competitive Archers](Goz-Izleme/Arastirmalar/2026-Vilaboa-Integrated-Virtual-Reality-and.md) — Vilaboa vd. (2026) · *Eng—Advances in Engineering* · hakemli

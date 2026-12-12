@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Extended single-atom tweezer arrays in high-cooperativity cavity QED](Kavite-Kuantum-Elektrodinamigi/Arastirmalar/2026-Picot-Extended-single-atom-tweezer.md) — Picot vd. (2026) · *Physical Review Letters* · hakemli · atıf: 8
 - [Sub-shot-noise emission statistics of a CW-excited single photon source](Tek-Foton-Kaynaklari/Arastirmalar/2026-Gavello-Sub-shot-noise-emission.md) — Gavello vd. (2026) · *EPJ Quantum Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 

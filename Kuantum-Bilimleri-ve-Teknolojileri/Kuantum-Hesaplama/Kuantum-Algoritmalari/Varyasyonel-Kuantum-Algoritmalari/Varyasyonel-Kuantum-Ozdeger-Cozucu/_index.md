@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Statistical benchmarking of optimization methods for a variational quantum eigensolver under quantum noise](Arastirmalar/2026-Illesova-Statistical-benchmarking-optimization-m.md) — Illésová vd. (2026) · *Physical Review A* · hakemli · atıf: 14
+- [Recent developments and perspectives in variational quantum eigensolvers for molecular electronic structure: methods, tradeoffs, and benchmarking](Arastirmalar/2026-Harville-Recent-developments-and-perspectives.md) — Harville vd. (2026) · *Physical Chemistry Chemical Physics* · hakemli · atıf: 8
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Recent developments and perspectives in variational quantum eigensolvers for molecular electronic structure: methods, tradeoffs, and benchmarking](Arastirmalar/2026-Harville-Recent-developments-and-perspectives.md) — Harville vd. (2026) · *Physical Chemistry Chemical Physics* · hakemli · atıf: 8
 - [Statistical benchmarking of optimization methods for a variational quantum eigensolver under quantum noise](Arastirmalar/2026-Illesova-Statistical-benchmarking-optimization-m.md) — Illésová vd. (2026) · *Physical Review A* · hakemli · atıf: 14
 <!-- AUTO:RECENT:END -->
 

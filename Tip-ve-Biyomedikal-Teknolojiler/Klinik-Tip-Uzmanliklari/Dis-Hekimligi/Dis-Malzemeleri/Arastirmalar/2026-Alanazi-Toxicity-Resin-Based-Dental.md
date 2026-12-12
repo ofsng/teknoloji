@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # Toxicity of Resin-Based Dental Materials: Chemistry, Laboratory Detection of Monomer and Bisphenol A Release, Dental Wastewater and Environmental Protection-Updated Review

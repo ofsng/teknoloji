@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **28**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **29**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -100,6 +100,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Implementasi Vector Space Model dengan Pembobotan Metadata pada Mesin Pencari Materi Pembelajaran EduAISearch](Bilgi-Erisimi/Erisim-Modelleri/Vektor-Uzayi-Modeli/Arastirmalar/2026-Danti-Implementasi-Vector-Space-Model.md) — Danti vd. (2026) · *Journal of Engineering and Science Application* · hakemli
 - [An In-Storage Approximate Nearest Neighbor Search Accelerator with Product Quantization](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Yuan-Storage-Approximate-Nearest-Neighbor.md) — Yuan vd. (2026) · *ACM Transactions on Architecture and Code Optimization* · hakemli
 - [Sense-Query Uncertainty-Aware Semantic Reasoning for Natural-Language Querying of Heterogeneous IOT Time-Series Databases](Veritabani-Mimarileri/Zaman-Serisi-Veritabanlari/Arastirmalar/2026-Bani-Sense-Query-Uncertainty-Aware.md) — Bani (2026) · *International Journal of Informatics and Data Science Research* · hakemli
 - [Benchmarking Information Retrieval Models on Complex Retrieval Tasks](Bilgi-Erisimi/Erisim-Modelleri/Arastirmalar/2026-Killingback-Benchmarking-Information-Retrieval-M.md) — Killingback vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 17
@@ -107,7 +108,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Predictive Agent-Based Framework for Adaptive Lossless Compression and Tiered Storage of Neonatal EEG Data](Veri-Sikistirma/Kayipsiz-Sikistirma/Arastirmalar/2026-Sghir-Predictive-Agent-Based-Framework.md) — Sghir vd. (2026) · *Eng—Advances in Engineering* · hakemli
 - [Measuring Blocking Precision More Accurately in Entity Resolution](Veri-Entegrasyonu/Varlik-Cozumleme/Arastirmalar/2026-Nascimento-Measuring-Blocking-Precision-More.md) — Nascimento vd. (2026) · *Journal of Information and Data Management* · hakemli
 - [Rate–Distortion-Optimized Arithmetic Coding for Parallel JPEG](Veri-Sikistirma/Kayipsiz-Sikistirma/Entropi-Kodlama/Arastirmalar/2026-Stankowski-RateDistortion-Optimized-Arithmetic-C.md) — Stankowski vd. (2026) · *Applied Sciences* · hakemli
-- [SJG: A Skyline Joint Graph for Multi-Component Approximate Nearest Neighbor Search](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Ma-SJG-Skyline-Joint-Graph.md) — Ma vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

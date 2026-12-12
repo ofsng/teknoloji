@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # Intrathecal dexamethasone as an approach for immune effector cell-associated neurotoxicity syndrome after CAR T cell therapies

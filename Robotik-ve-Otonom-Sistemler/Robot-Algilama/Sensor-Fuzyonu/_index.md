@@ -76,7 +76,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+
+- [An IoT-Based Autonomous Firefighting Robot Using Multi-Sensor Fusion for Early Fire Detection](Arastirmalar/2026-Intan-IoT-Based-Autonomous-Firefighting.md) — Intan vd. (2026) · *International Journal of Online and Biomedical Engineering (iJOE)* · hakemli
+- [Auto-tuned Discrete GPI+ Observers based on a Bayesian Optimization Strategy for Robust Sensor Fusion in Noisy Environments](Arastirmalar/2026-Sanchez-Ramirez-Auto-tuned-Discrete-GPI.md) — Sánchez-Ramírez vd. (2026) · *Journal of Intelligent & Robotic Systems* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -84,7 +87,10 @@ Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [An IoT-Based Autonomous Firefighting Robot Using Multi-Sensor Fusion for Early Fire Detection](Arastirmalar/2026-Intan-IoT-Based-Autonomous-Firefighting.md) — Intan vd. (2026) · *International Journal of Online and Biomedical Engineering (iJOE)* · hakemli
+- [Auto-tuned Discrete GPI+ Observers based on a Bayesian Optimization Strategy for Robust Sensor Fusion in Noisy Environments](Arastirmalar/2026-Sanchez-Ramirez-Auto-tuned-Discrete-GPI.md) — Sánchez-Ramírez vd. (2026) · *Journal of Intelligent & Robotic Systems* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

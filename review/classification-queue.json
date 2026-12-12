@@ -2837,76 +2837,6 @@
   "url": "https://doi.org/10.5194/nhess-26-5769-2026"
  },
  {
-  "added": "2026-11-11",
-  "arxiv": "2611.11793",
-  "candidates": [
-   [
-    "vision-transformers",
-    8.54
-   ],
-   [
-    "foundation-models",
-    7.9
-   ],
-   [
-    "decision-analysis",
-    3.6
-   ],
-   [
-    "deep-learning",
-    3.1
-   ],
-   [
-    "magnetic-resonance-imaging",
-    1.8
-   ],
-   [
-    "power-transformers",
-    1.05
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11793",
-   "title:benchmarkingcnnsvisiontransformersandfoundationmodelsforexplainablebraintumormriclassificationcalibrationdecisionanalysisandexternalvalidation|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Deep learning models for brain tumor MRI classification are usually compared by accuracy alone, on public datasets whose independence is rarely checked. We benchmarked six architectures: two convolutional networks (EfficientNetV2-M and ConvNeXt-V2-Tiny), two vision transformers (Swin-V2-S and ViT-L/16), and two foundation models (DINOv2-L and MedSigLIP-448), for four-class classification of 7,216 public MRI images. We assessed accuracy, calibration, explainability, ensembles, and decision curves, with every fitted quantity estimated on validation data only. Pixel-verified duplicate screening showed that 36% of the test images had a near-duplicate in the training data. Test accuracy ranged from 94.5% to 95.6%, with no pairwise difference after Holm correction, and fell to 90.3% to 91.7% on the 773 test images free of duplicates and shared patients. Ensembles did not outperform the best single model. Attribution maps passed a model-randomization test but localized expert-annotated tumors poorly. On 1,675 external BDNeuro-MRI images that did not duplicate the training data, accuracy ranged from 77.6% (MedSigLIP-448) to 95.0% (ViT-L/16), and 12 of 15 pairwise differences were significant. Internal accuracy on this public collection therefore did not distinguish the architectures, whereas the duplicate-filtered external test did.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11793",
-   "authors": [
-    "Akwasi Asare"
-   ],
-   "categories": [
-    "arXiv:cs.CV"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11793"
-   ],
-   "title": "Benchmarking CNNs, Vision Transformers, and Foundation Models for Explainable Brain Tumor MRI Classification: Calibration, Decision Analysis, and External Validation",
-   "topics": [],
-   "updated_date": "2026-11-09",
-   "url": "https://arxiv.org/abs/2611.11793"
-  },
-  "score": 8.54,
-  "seen": 1,
-  "suggested": "vision-transformers",
-  "title": "Benchmarking CNNs, Vision Transformers, and Foundation Models for Explainable Brain Tumor MRI Classification: Calibration, Decision Analysis, and External Validation",
-  "url": "https://arxiv.org/abs/2611.11793"
- },
- {
   "added": "2026-11-23",
   "arxiv": "2506.22087",
   "candidates": [
@@ -4152,79 +4082,6 @@
   "url": "https://doi.org/10.1103/zbxp-fp54"
  },
  {
-  "added": "2026-11-11",
-  "arxiv": "2611.11755",
-  "candidates": [
-   [
-    "robot-motion-planning",
-    8.1
-   ],
-   [
-    "motion-planning",
-    7.9
-   ],
-   [
-    "model-predictive-control",
-    3.13
-   ],
-   [
-    "safe-learning-control",
-    2.73
-   ],
-   [
-    "secure-multi-party-computation",
-    2.1
-   ],
-   [
-    "optimization",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11755",
-   "title:graphsparsedistributedpredictivecontrolformultirobotmotionplanningvianedgeconsensusadmm|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "This paper presents a distributed model predictive control (MPC) architecture for collision-avoiding motion planning of planar robots with double-integrator dynamics. To reduce coordination demands, a time-varying predicted conflict graph selects relevant pairwise interactions. The associated collision-avoidance constraints are convexified once per MPC update using warm-start trajectories, yielding a fixed convex quadratic program (QP). The resulting QP is then decomposed using an edge-consensus formulation of the alternating direction method of multipliers (ADMM), enabling parallel robot-local optimization and independent closed-form projections onto separating half-spaces. Execution is selectively supervised by a centralized high-order control barrier function (HOCBF) QP when the distributed candidate does not satisfy the direct-execution conditions. Evaluated in C++ simulations involving 8, 16, and 32 robots, the proposed architecture achieves collision-free execution and substantially improves computational scalability while maintaining task-level performance comparable to a centralized complete-graph baseline.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11755",
-   "authors": [
-    "Josep Borras-Borras",
-    "Pablo Segovia",
-    "Carlos Ocampo-Martinez"
-   ],
-   "categories": [
-    "arXiv:cs.RO",
-    "arXiv:eess.SY"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11755"
-   ],
-   "title": "Graph-Sparse Distributed Predictive Control for Multi-Robot Motion Planning vianEdge-Consensus ADMM",
-   "topics": [],
-   "updated_date": "2026-11-09",
-   "url": "https://arxiv.org/abs/2611.11755"
-  },
-  "score": 8.1,
-  "seen": 1,
-  "suggested": "robot-motion-planning",
-  "title": "Graph-Sparse Distributed Predictive Control for Multi-Robot Motion Planning vianEdge-Consensus ADMM",
-  "url": "https://arxiv.org/abs/2611.11755"
- },
- {
   "added": "2026-11-21",
   "arxiv": "2611.25336",
   "candidates": [
@@ -4726,78 +4583,6 @@
   "suggested": "precision-medicine",
   "title": "Frequency of pharmacogenomic variation and medication exposures among participants in the All of Us Research Program",
   "url": "https://doi.org/10.1126/scitranslmed.adt8040"
- },
- {
-  "added": "2026-11-11",
-  "arxiv": "2611.11718",
-  "candidates": [
-   [
-    "reinforcement-learning",
-    7.9
-   ],
-   [
-    "soft-robotics",
-    7.9
-   ],
-   [
-    "recurrent-neural-networks",
-    3.88
-   ],
-   [
-    "ordinary-differential-equations",
-    2.95
-   ],
-   [
-    "power-transformers",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11718",
-   "title:acceleratedreinforcementlearningforsoftroboticshoursinsteadofyears|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Reinforcement learning (RL) requires large amounts of interaction data or a reliable simulator, both hard to obtain for nonlinear soft robotic hardware. Recent work shows that a time-scale separation inherent to soft robot dynamics justifies their reduction to low-dimensional invariant manifolds, known as adiabatic spectral submanifolds (aSSMs). We demonstrate that an aSSM-reduced model, a simple polynomial ordinary differential equation learned purely from pre-collected data, can serve as an RL training environment. On a pneumatically actuated soft arm, we train a trajectory-tracking policy in 3 hours on a six-dimensional aSSM-reduced model and deploy it without fine-tuning, whereas reproducing this policy training extrapolates to 3 years of hardware interaction. Our policy tracks dynamic targets with 40% lower error than otherwise identical policies trained on a 4.8-million-parameter recurrent neural network (RNN) or a 1.7-million-parameter transformer, which take 13 and 100 hours to identify, against 5 minutes for our mathematically justified 6,924-parameter model.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11718",
-   "authors": [
-    "Roshan S. Kaundinya",
-    "Hehui Zheng",
-    "Robert K. Katzschmann",
-    "George Haller"
-   ],
-   "categories": [
-    "arXiv:cs.RO",
-    "arXiv:cs.AI",
-    "arXiv:cs.LG",
-    "arXiv:math.DS"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11718"
-   ],
-   "title": "Accelerated Reinforcement Learning for Soft Robotics: Hours Instead of Years",
-   "topics": [],
-   "updated_date": "2026-11-09",
-   "url": "https://arxiv.org/abs/2611.11718"
-  },
-  "score": 7.9,
-  "seen": 1,
-  "suggested": "reinforcement-learning",
-  "title": "Accelerated Reinforcement Learning for Soft Robotics: Hours Instead of Years",
-  "url": "https://arxiv.org/abs/2611.11718"
  },
  {
   "added": "2026-11-22",
@@ -6860,6 +6645,107 @@
   "url": "https://doi.org/10.1080/01621459.2026.2735065"
  },
  {
+  "added": "2026-11-23",
+  "arxiv": "2603.21969",
+  "candidates": [
+   [
+    "altermagnetism",
+    4.48
+   ],
+   [
+    "condensed-matter-physics",
+    3.7
+   ],
+   [
+    "magnetism",
+    3.25
+   ],
+   [
+    "tunneling",
+    1.12
+   ],
+   [
+    "nanowires",
+    0.52
+   ],
+   [
+    "fast-fourier-transform",
+    0.45
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/jndg-x9tw",
+  "keys": [
+   "arxiv:2603.21969",
+   "doi:10.1103/jndg-x9tw",
+   "title:visualizingspinpolarizationofanaltermagnetkv2se2oviaspinselectivetunneling|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Altermagnetism, a recently identified magnetic phase that combines vanishing net magnetization with momentum-dependent spin splitting, challenges the conventional dichotomy between ferromagnets and antiferromagnets. While several candidate materials have been proposed, microscopic experimental evidence linking crystal symmetry, electronic structure and d-wave spin polarization remains scarce. Here we report spin-sensitive tunneling and quasiparticle-interference (QPI) measurements on the metallic surface altermagnet KV2Se2O. Using an SmB6-nanowire tip, we observe a temperature-dependent phase contrast of impurity-induced Friedel oscillations and a bias-dependent reversal of the raw-FFT QPI anisotropy between the qx and qy channels. The W-tip controls instead show mostly in-phase oscillations and a non-sign-reversing QPI anisotropy. Together with numerical simulations, these observations support momentum-dependent spin polarization that follows a characteristic d-wave form factor. Our results establish KV2Se2O as a material platform to study the interplay between spin-valley locking, Fermi-surface instability and unconventional magnetism, and highlight spin-selective tunneling as a local probe of compensated magnetic spin textures.",
+   "abstract_license": "cc-by",
+   "arxiv": "2603.21969",
+   "authors": [
+    "Guofei Yang",
+    "Chuang Li",
+    "Chengwei Wang",
+    "Xudong Zhao",
+    "Yifan Wan",
+    "Hengrui Gui",
+    "Guoqing Zeng",
+    "Saizheng Cao",
+    "Chuqiao Hu",
+    "Qihe Yu",
+    "Yujia Zhang",
+    "Dong Chen",
+    "Yu Liu",
+    "Yu Song",
+    "Yongjun Zhang",
+    "Fei Liu",
+    "Lun‐Hui Hu",
+    "Lin Jiao",
+    "Huiqiu Yuan"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 21,
+   "doi": "10.1103/jndg-x9tw",
+   "is_retracted": false,
+   "keywords": [
+    "altermagnetism",
+    "quasiparticle interference",
+    "Friedel oscillations",
+    "spin-valley locking",
+    "Fermi surface instability",
+    "unconventional magnetism",
+    "momentum-dependent spin splitting"
+   ],
+   "language": "en",
+   "oa_created": "2026-03-25",
+   "peer_reviewed": true,
+   "publication": "Physical Review X",
+   "publication_type": "article",
+   "published_date": "2026-11-20",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7140223060"
+   ],
+   "title": "Visualizing spin-polarization of an altermagnet KV 2 Se 2 O via spin-selective tunneling",
+   "topics": [
+    "Magnetic properties of thin films",
+    "Condensed Matter Physics"
+   ],
+   "updated_date": "2026-11-23",
+   "url": "https://doi.org/10.1103/jndg-x9tw"
+  },
+  "score": 4.48,
+  "seen": 2,
+  "suggested": "altermagnetism",
+  "title": "Visualizing spin-polarization of an altermagnet KV 2 Se 2 O via spin-selective tunneling",
+  "url": "https://doi.org/10.1103/jndg-x9tw"
+ },
+ {
   "added": "2026-12-01",
   "arxiv": "2607.03845",
   "candidates": [
@@ -7381,6 +7267,60 @@
   "suggested": "model-based-reinforcement-learning",
   "title": "Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification",
   "url": "https://arxiv.org/abs/2612.10183"
+ },
+ {
+  "added": "2026-12-12",
+  "arxiv": "2612.15947",
+  "candidates": [
+   [
+    "qubit-technologies",
+    7.26
+   ],
+   [
+    "calibration",
+    1.25
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.15947",
+   "title:calibrationbasednoisysimulatorsversusrealquantumhardwareacrosssessions|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Calibration-based noisy simulators are a common way to predict how a circuit will run on quantum hardware. We test that prediction on two IBM Heron processors and IQM Garnet, running twelve circuits from four families (GHZ, Bernstein-Vazirani, Grover, QFT round trip) in seven sessions over five weeks and simulating every job with the calibration captured at submission. The simulator over-predicts fidelity on all three devices, by 0.085 to 0.114 on average (95% confidence intervals exclude zero), and the gap grows with two-qubit gate count, reaching 0.30 on QFT circuits. The device ranking was the same in every session, while session-to-session variation was significant on both IBM devices and only weakly related to calibration values. The estimated success probability, computed from calibration alone, predicts held-out fidelity nearly as well as the simulator (mean absolute error 0.085 vs. 0.079), and rescaling two error rates per device, fitted on the first three sessions, roughly halves the simulator's error on the four later ones. Raw data and code are openly available.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.15947",
+   "authors": [
+    "Asif Mohammed Saad"
+   ],
+   "categories": [
+    "arXiv:quant-ph"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.15947"
+   ],
+   "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions",
+   "topics": [],
+   "updated_date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.15947"
+  },
+  "score": 7.26,
+  "seen": 1,
+  "suggested": "qubit-technologies",
+  "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions",
+  "url": "https://arxiv.org/abs/2612.15947"
  },
  {
   "added": "2026-11-13",
@@ -8396,105 +8336,68 @@
   "url": "https://arxiv.org/abs/2611.33596"
  },
  {
-  "added": "2026-11-23",
-  "arxiv": "2603.21969",
+  "added": "2026-12-12",
+  "arxiv": "2612.15938",
   "candidates": [
    [
-    "altermagnetism",
-    4.48
+    "state-space-models",
+    7.01
    ],
    [
-    "condensed-matter-physics",
-    3.7
+    "self-attention",
+    3.1
    ],
    [
-    "magnetism",
-    3.25
-   ],
-   [
-    "tunneling",
-    1.12
-   ],
-   [
-    "nanowires",
-    0.52
-   ],
-   [
-    "fast-fourier-transform",
-    0.45
+    "power-transformers",
+    0.33
    ]
   ],
   "confidence": "medium",
-  "doi": "10.1103/jndg-x9tw",
+  "doi": null,
   "keys": [
-   "arxiv:2603.21969",
-   "doi:10.1103/jndg-x9tw",
-   "title:visualizingspinpolarizationofanaltermagnetkv2se2oviaspinselectivetunneling|2026"
+   "arxiv:2612.15938",
+   "title:recurrentvisioninparallelspectralconvolutionalstatespacemodels|2026"
   ],
   "reason": "orta güven: kesin konum için inceleme gerekli",
   "record": {
-   "abstract": "Altermagnetism, a recently identified magnetic phase that combines vanishing net magnetization with momentum-dependent spin splitting, challenges the conventional dichotomy between ferromagnets and antiferromagnets. While several candidate materials have been proposed, microscopic experimental evidence linking crystal symmetry, electronic structure and d-wave spin polarization remains scarce. Here we report spin-sensitive tunneling and quasiparticle-interference (QPI) measurements on the metallic surface altermagnet KV2Se2O. Using an SmB6-nanowire tip, we observe a temperature-dependent phase contrast of impurity-induced Friedel oscillations and a bias-dependent reversal of the raw-FFT QPI anisotropy between the qx and qy channels. The W-tip controls instead show mostly in-phase oscillations and a non-sign-reversing QPI anisotropy. Together with numerical simulations, these observations support momentum-dependent spin polarization that follows a characteristic d-wave form factor. Our results establish KV2Se2O as a material platform to study the interplay between spin-valley locking, Fermi-surface instability and unconventional magnetism, and highlight spin-selective tunneling as a local probe of compensated magnetic spin textures.",
-   "abstract_license": "cc-by",
-   "arxiv": "2603.21969",
+   "abstract": "Brains and deep neural networks share the goal of building rich and robust visual representations but pursue it through different means. Cortical circuits route sensory signals through re-entrant feedback, refining their representations iteratively over time. Deep neural networks (DNNs), by contrast, refine theirs across layers of distinct parameters, in a single feedforward pass. This distinction becomes especially pronounced for high-dimensional signals like video, where capturing rich spatiotemporal structure either demands many sequential refinement steps or a rapid growth in model size to encode it all at once. Brains take the first route via recurrence, but its sequential nature does not translate easily to GPUs. Here, we close this gap with a parallelizable state space model (SSM) formulation that lifts convolutional recurrence into the spectral domain, where composing convolutions reduces to pointwise multiplication and yields linear-time scaling. We instantiate this idea as spectral convolutional state space models (sCSSMs): a drop-in primitive that composes with other SSM circuits including Mamba and Gated Delta Networks. A single sCSSM layer approaches published human accuracy on visual reasoning challenges where transformers fail, and parallels the time-accuracy tradeoff that humans display on these tasks. Replacing self-attention with sCSSMs on ImageNet-1K and as a LoRA adapter on a video generation model beats Standard and Transformer baselines with fewer parameters on VideoPhy-2.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.15938",
    "authors": [
-    "Guofei Yang",
-    "Chuang Li",
-    "Chengwei Wang",
-    "Xudong Zhao",
-    "Yifan Wan",
-    "Hengrui Gui",
-    "Guoqing Zeng",
-    "Saizheng Cao",
-    "Chuqiao Hu",
-    "Qihe Yu",
-    "Yujia Zhang",
-    "Dong Chen",
-    "Yu Liu",
-    "Yu Song",
-    "Yongjun Zhang",
-    "Fei Liu",
-    "Lun‐Hui Hu",
-    "Lin Jiao",
-    "Huiqiu Yuan"
+    "Drew Linsley",
+    "Grégoire Dhimoïla",
+    "Alekh Karkada Ashok",
+    "Brian Kim",
+    "Thomas Serre"
    ],
    "categories": [
-    "OpenAlex-field:Physics and Astronomy"
+    "arXiv:cs.CV",
+    "arXiv:cs.AI",
+    "arXiv:cs.NE"
    ],
-   "cited_by_count": 17,
-   "doi": "10.1103/jndg-x9tw",
-   "is_retracted": false,
-   "keywords": [
-    "altermagnetism",
-    "quasiparticle interference",
-    "Friedel oscillations",
-    "spin-valley locking",
-    "Fermi surface instability",
-    "unconventional magnetism",
-    "momentum-dependent spin splitting"
-   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
    "language": "en",
-   "oa_created": "2026-03-25",
-   "peer_reviewed": true,
-   "publication": "Physical Review X",
-   "publication_type": "article",
-   "published_date": "2026-11-20",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-10",
    "related_versions": [],
    "source_ids": [
-    "openalex:W7140223060"
+    "arxiv:2612.15938"
    ],
-   "title": "Visualizing spin-polarization of an altermagnet KV 2 Se 2 O via spin-selective tunneling",
-   "topics": [
-    "Magnetic properties of thin films",
-    "Condensed Matter Physics"
-   ],
-   "updated_date": "2026-11-23",
-   "url": "https://doi.org/10.1103/jndg-x9tw"
+   "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+   "topics": [],
+   "updated_date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.15938"
   },
-  "score": 4.48,
+  "score": 7.01,
   "seen": 1,
-  "suggested": "altermagnetism",
-  "title": "Visualizing spin-polarization of an altermagnet KV 2 Se 2 O via spin-selective tunneling",
-  "url": "https://doi.org/10.1103/jndg-x9tw"
+  "suggested": "state-space-models",
+  "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+  "url": "https://arxiv.org/abs/2612.15938"
  },
  {
   "added": "2026-11-29",
@@ -9088,72 +8991,6 @@
   "url": "https://doi.org/10.1103/x9zb-n892"
  },
  {
-  "added": "2026-11-11",
-  "arxiv": "2611.11761",
-  "candidates": [
-   [
-    "llm-inference-optimization",
-    6.78
-   ],
-   [
-    "large-language-models",
-    3.9
-   ],
-   [
-    "translation",
-    0.79
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11761",
-   "title:bridgekvlargemodelprefillandsmallmodeldecodingforllminferenceviakvcachetranslation|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "LLM inference has two phases with different bottlenecks: LLM prefill runs once per request and is compute-intensive. Decoding repeats for every output token and is limited by memory bandwidth. To address the challenges associated with this issue, different solutions have been proposed. All of these solutions use the same model for both prefill and decode phases. We propose BridgeKV, which uses a larger model for prefill and a smaller model of the same family for decoding. A lightweight KV-stitching module translates the larger model's prompt cache into the smaller model's cache layout. It handles differences in cache shape and representation through learned local layer mixing and separate nonlinear maps for keys and values. With both models frozen, we train the module to align their caches and make the smaller model follow the larger model's next-token predictions. A second training stage adds low-rank adapters when further task adaptation is needed. Across six model pairs and five datasets, BridgeKV outperforms fine-tuned small-model baselines with matched trainable parameter budgets in all 30 settings. It closes up to 80% of the quality gap to using the larger model for both phases. On one A40 GPU, Llama-3.1-Instruct-8B to Llama-3.2-Instruct-1B achieves 3.0X faster requests than the larger model alone, with latency close to the smaller model alone. BridgeKV can improve the hardware and system solutions that separate prefill and decode phases across GPUs. A separate serving simulation models request arrivals, queues, and cache transfer. For Llama-3.1-Instruct-70B to Llama-3.2-Instruct-1B, it predicts up to 33.86X faster requests and 27.5X lower energy use than using the larger model for both prefill and decode phases.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11761",
-   "authors": [
-    "Payman Behnam",
-    "Debopam Sanyal",
-    "Pranav Ponnusamy",
-    "Kusum Meda Ravi",
-    "Pranav Sastry",
-    "Mani Chandana Bandaru",
-    "Alind Khare",
-    "Myungjin Lee",
-    "Alexey Tumanov"
-   ],
-   "categories": [
-    "arXiv:cs.CL"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11761"
-   ],
-   "title": "BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation",
-   "topics": [],
-   "updated_date": "2026-11-09",
-   "url": "https://arxiv.org/abs/2611.11761"
-  },
-  "score": 6.78,
-  "seen": 1,
-  "suggested": "llm-inference-optimization",
-  "title": "BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation",
-  "url": "https://arxiv.org/abs/2611.11761"
- },
- {
   "added": "2026-11-20",
   "arxiv": "2611.23698",
   "candidates": [
@@ -9445,78 +9282,6 @@
   "suggested": "genome-wide-association-studies",
   "title": "Heritable confounding of an exposure and outcome in Mendelian randomization studies",
   "url": "https://doi.org/10.1007/s10654-026-01476-1"
- },
- {
-  "added": "2026-11-11",
-  "arxiv": "2611.11726",
-  "candidates": [
-   [
-    "electronic-health-records",
-    6.74
-   ],
-   [
-    "dark-matter",
-    3.6
-   ],
-   [
-    "physiology",
-    1.25
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11726",
-   "title:thedarkmatterofclinicaldataanidentificationlimitondisentanglingphysiologyfromcareprocessinelectronichealthrecords|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Representations learned from electronic health record (EHR) data encode patient physiology together with the clinical process that decides what is measured, when, and for whom. We formalize the data-generating process with latent physiology, ordering intent, laboratory values that exist only when measured, a learned representation, and clinical environments, and analyze two strategies for undoing this entanglement. First, no division of the information carried by laboratory \"value\" and \"ordering\" channels is identified from a single dataset: when ordering depends on the analyte, its distribution among untested patients is not recoverable, and a sentinel code for the undefined recorded value makes it carry all the entropy of the ordering indicator, fixing partial information decomposition (PID) for every redundancy measure satisfying the Williams-Beer axioms and invariant under injective re-encoding. Second, cross-site invariance of representation-conditional outcomes is a falsifiable implication of biological invariance taken jointly with exclusion and representation-sufficiency conditions, but not an identification strategy: we construct observationally equivalent models that disagree about biological invariance, whether the invariance test fails or passes. For binary physiology this happens exactly when case mix differs, the representation is lossy, and physiology affects the outcome. A worked example yields a 9.6-percentage-point cross-site gap under an unchanged biological mechanism. Tests performed for every patient remove the ordering gate, and measured tests can restore identification: biological invariance is identified when a test exactly summarizes outcome-relevant physiology, or, for binary physiology, when two tests with independent errors are available at sites with different case mix. Cross-site analyses should be reported as tests of a stated joint hypothesis.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11726",
-   "authors": [
-    "Mohammad Shahin",
-    "Krittaphas Chaisutyakorn",
-    "Dimitrios Proios",
-    "David Restrepo",
-    "Vishala Mishra",
-    "Boya Zhang",
-    "Aadarsh Sivaraman",
-    "Sparsh Roy",
-    "Benet Fité Abril",
-    "Tina Yen-Ting Chen",
-    "Hyunjung Gloria Kwak",
-    "Andre Kurepa Waschka",
-    "Vinayak Mathur",
-    "Leo Anthony Celi"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:stat.ME"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11726"
-   ],
-   "title": "The Dark Matter of Clinical Data: An Identification Limit on Disentangling Physiology from Care Process in electronic health records",
-   "topics": [],
-   "updated_date": "2026-11-09",
-   "url": "https://arxiv.org/abs/2611.11726"
-  },
-  "score": 6.74,
-  "seen": 1,
-  "suggested": "electronic-health-records",
-  "title": "The Dark Matter of Clinical Data: An Identification Limit on Disentangling Physiology from Care Process in electronic health records",
-  "url": "https://arxiv.org/abs/2611.11726"
  },
  {
   "added": "2026-11-15",
@@ -9822,73 +9587,6 @@
   "suggested": "cosmic-microwave-background",
   "title": "A Measurement of CO(3–2) Line Emission from eBOSS Galaxies at z ∼ 0.5 Using Planck Data",
   "url": "https://doi.org/10.3847/2041-8213/aebb26"
- },
- {
-  "added": "2026-11-11",
-  "arxiv": "2611.11768",
-  "candidates": [
-   [
-    "quantum-imaging",
-    6.73
-   ],
-   [
-    "super-resolution",
-    5.7
-   ],
-   [
-    "lithography",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.11768",
-   "title:superresolutionquantumimagingviamultiphotoncorrelation|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "The resolution of conventional imaging is fundamentally constrained by the diffraction limit. Here we demonstrate that this limit can be overcome using classical thermal light, through the correlation of multiphoton subsystems. By resolving the photon numbers detected in the two arms of a Hanbury Brown-Twiss interferometer, the correlation function exhibits a narrowed peak or dip whose width is tunable via the average photon number. Temporal and spatial super-resolution enhancements up to 11.8-fold and 5.1-fold, respectively, are experimentally achieved. As a proof-of-principle experiment, a double-pinhole that is completely unresolved by standard ghost imaging becomes clearly distinguishable via the correlation of two-photon versus zero-photon. The principle of this super-resolution imaging can be interpreted as a combination of classical super-resolution imaging and quantum super-resolution imaging. This work provides a versatile platform for super-resolution imaging and lithography, and opens a new avenue for exploring the boundary between classical and nonclassical phenomena.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.11768",
-   "authors": [
-    "Yu Gu",
-    "Yiqi Song",
-    "Meixue Chen",
-    "Yuchen He",
-    "Hui Chen",
-    "Huaibin Zheng",
-    "Yu Zhou",
-    "Fuli Li",
-    "Zhuo Xu",
-    "Jianbin Liu"
-   ],
-   "categories": [
-    "arXiv:quant-ph"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.11768"
-   ],
-   "title": "Super-resolution quantum imaging via multiphoton correlation",
-   "topics": [],
-   "updated_date": "2026-11-09",
-   "url": "https://arxiv.org/abs/2611.11768"
-  },
-  "score": 6.73,
-  "seen": 1,
-  "suggested": "quantum-imaging",
-  "title": "Super-resolution quantum imaging via multiphoton correlation",
-  "url": "https://arxiv.org/abs/2611.11768"
  },
  {
   "added": "2026-12-06",
@@ -11303,6 +11001,188 @@
   "url": "https://arxiv.org/abs/2612.14151"
  },
  {
+  "added": "2026-12-12",
+  "arxiv": "2612.15933",
+  "candidates": [
+   [
+    "quantum-simulation",
+    6.3
+   ],
+   [
+    "variational-quantum-eigensolver",
+    3.88
+   ],
+   [
+    "quantum-phase-estimation",
+    3.7
+   ],
+   [
+    "satisfiability",
+    0.45
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.15933",
+   "title:quantumbenchphaseaquantumsimulationandbenchmarkinglibraryforgeneratingphasediagrams|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Application-oriented quantum benchmarking increasingly centers on Hamiltonians rather than hardware metrics, but a Hamiltonian alone is not a benchmark: it must be mapped, swept across a parameter family, executed, and reduced to an observable. We argue that phase diagrams organize this workflow, asking whether a method reproduces the shape of an entire parameterized family, including any boundary where behavior changes, rather than a single circuit. We present QuantumBenchPhase (QBP), a modular open-source Python library that configures this workflow in one command. QBP provides built-in lattice models, the variational quantum eigensolver (VQE), iterative quantum phase estimation (IQPE), the density matrix renormalization group (DMRG), open and periodic boundaries, and parallel execution, and ingests any HamLib Hamiltonian. Its error mitigation (dynamical decoupling, zero-noise extrapolation, and M3 readout correction) shares a common interface, so new techniques plug in modularly. Because model, geometry, observable, method, backend, and mitigation are independent parameters of one specification, a single change isolates one variable, and quantum results are checked against classical or exact references. VQE reproduces the analytic Haldane energy landscape to a mean absolute error of 0.90 against DMRG's 0.011, and a noisy single-qubit band-structure run holds VQE's mean error to 0.013 against IQPE's 0.036. Hubbard spin structure factors recover paramagnetic, ferromagnetic, and antiferromagnetic phases, site densities separate hard-wall from soft-confinement boundaries, and on IQM Garnet our error mitigation cuts mean energy error from 2.08 to 0.79. HamLib's molecular hydrogen, transverse-field Ising, and 3-SAT Hamiltonians run through the same interface, resolving on hardware where a fixed 3-SAT instance family becomes unsatisfiable, to within 0.10 clauses.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.15933",
+   "authors": [
+    "Adam Godel",
+    "Adrian Acosta",
+    "Maggie Bao",
+    "Connor Howe",
+    "Sarah Chehade",
+    "Vardaan Sahgal",
+    "Joan Étude Arrow",
+    "Brian J. McDermott"
+   ],
+   "categories": [
+    "arXiv:quant-ph"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.15933"
+   ],
+   "title": "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams",
+   "topics": [],
+   "updated_date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.15933"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "quantum-simulation",
+  "title": "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams",
+  "url": "https://arxiv.org/abs/2612.15933"
+ },
+ {
+  "added": "2026-12-12",
+  "arxiv": "2612.15952",
+  "candidates": [
+   [
+    "pose-estimation",
+    6.3
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.15952",
+   "title:rfkeypointcontinuousdensityforefficientposeestimation|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "The most accurate keypoint estimators lean on choices tied to one domain: pretraining on a corpus curated for humans, extra pose datasets, anatomical priors built into the architecture, or hand-tuned heatmap bandwidths. Each must be redone for a new set of keypoints. We introduce RF-Keypoint, a top-down pose estimator that uses none of them. RF-Keypoint is a pure ViT on a foundation backbone pretrained on general web images. It accepts native-aspect-ratio crops and processes them in a dense batch with no distortion and minimal padding. It predicts a continuous (possibly multimodal) Gaussian-mixture density over each keypoint's location and reads out the pose with an efficient mode-seeking step. With 40x fewer FLOPs, our largest model edges out Sapiens-2B on COCO (82.4 vs. 82.2 AP) and surpasses it on COCO-WholeBody (75.9 vs. 74.5 AP), establishing new state-of-the-art results. Despite our high accuracy, all our models run in real time on a T4 GPU, and our smallest model reaches 61.0 AP on COCO-WholeBody in ~1ms per crop. Beyond humans, RF-Keypoint also sets a new state of the art of 84.1 AP on AP-10K. All results use no pose data beyond each benchmark's own training set, except that our COCO-WholeBody models are initialized from COCO.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.15952",
+   "authors": [
+    "Isaac Robinson",
+    "Sergii Bondariev",
+    "Jiří Borovec"
+   ],
+   "categories": [
+    "arXiv:cs.CV"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.15952"
+   ],
+   "title": "RF-Keypoint: Continuous Density for Efficient Pose Estimation",
+   "topics": [],
+   "updated_date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.15952"
+  },
+  "score": 6.3,
+  "seen": 1,
+  "suggested": "pose-estimation",
+  "title": "RF-Keypoint: Continuous Density for Efficient Pose Estimation",
+  "url": "https://arxiv.org/abs/2612.15952"
+ },
+ {
+  "added": "2026-12-12",
+  "arxiv": "2612.15950",
+  "candidates": [
+   [
+    "bayesian-optimization",
+    5.3
+   ],
+   [
+    "optimization",
+    1.25
+   ],
+   [
+    "gaussian-processes",
+    1.2
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.15950",
+   "title:boingoptimizingbayesianoptimizationwithinformationgeometry|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "As the dimensionality of Bayesian Optimization (BO) increases, maximizing the Acquisition Function (AF) becomes the dominant computational bottleneck, even outweighing the cost of updating the model with new evidence. Previous methods rely on iterative numerical optimization, such as gradient-based ADAM, L-BFGS, or trust-region optimization. We introduce BOING, a single-step AF optimizer that exploits the information geometry of the statistical manifold on which the AF is defined. It performs optimization on the manifold (2-dimensional for Gaussian Processes) instead of the high-dimensional input space. BOING achieves competitive or superior BO performance on a wide range of benchmark examples and acquisition functions. We report better AF optimization and multifold computation speedups compared to L-BFGS for high-dimensional BO while using similar GPU memory as other iterative methods like L-BFGS or Adam.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.15950",
+   "authors": [
+    "Saksham Kiroriwal",
+    "Julius Pfrommer",
+    "Jürgen Beyerer"
+   ],
+   "categories": [
+    "arXiv:cs.LG",
+    "arXiv:cs.AI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.15950"
+   ],
+   "title": "BOING: Optimizing Bayesian Optimization with Information Geometry",
+   "topics": [],
+   "updated_date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.15950"
+  },
+  "score": 5.3,
+  "seen": 1,
+  "suggested": "bayesian-optimization",
+  "title": "BOING: Optimizing Bayesian Optimization with Information Geometry",
+  "url": "https://arxiv.org/abs/2612.15950"
+ },
+ {
   "added": "2026-12-11",
   "arxiv": "2612.14128",
   "candidates": [
@@ -11362,6 +11242,62 @@
   "suggested": "carbon-nanotubes",
   "title": "Controlling the room-temperature diffusion of water confined to carbon nanotubes: electric field-induced crystallization versus deformation-induced melting",
   "url": "https://arxiv.org/abs/2612.14128"
+ },
+ {
+  "added": "2026-12-12",
+  "arxiv": "2612.15930",
+  "candidates": [
+   [
+    "phylogenetics",
+    4.82
+   ],
+   [
+    "conservation-biology",
+    3.5
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.15930",
+   "title:phylogeneticdiversityunderestimatesthelossoffeaturediversityevenwhenextinctionsarecorrelated|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "In conservation biology, the potential loss of biodiversity due to rapid extinction events in the near future is a topical issue. Biodiversity can be measured in various ways, including phylogenetic diversity (how much of the `tree of life' will survive), feature diversity (what proportion of traits will be retained) and, more simply, species richness (what proportion of species will survive). Earlier work derived analytical results to describe the expected relationship between these three measures on fixed phylogenetic trees and random (birth--death) trees. However, these approaches assumed that the extinctions of the species are (stochastically) independent events (the `field-of-bullets' model). In this paper, we investigate the relationship between the proportions of surviving feature diversity and surviving phylogenetic diversity, both on fixed and random (birth--death) trees. For random trees, we {formally establish a suggested} inequality between these two proportions, and extend this result to models that allow correlation between extinction events. Specifically, we investigate the impact of `extinction cascades' where the extinction of any species $x$ can alter the extinction probabilities of other species according to how close they are to $x$ in an underlying phylogenetic tree. One consequence of our results for conservation biology is that the expected proportion of phylogenetic diversity lost in an extinction event is likely to underestimate the expected proportion of feature diversity lost, both in field-of-bullets models and in their extension to extinction cascades.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.15930",
+   "authors": [
+    "Carola Sophia Heinzel",
+    "Mike Steel"
+   ],
+   "categories": [
+    "arXiv:q-bio.PE",
+    "arXiv:math.PR"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.15930"
+   ],
+   "title": "Phylogenetic diversity underestimates the loss of feature diversity, even when extinctions are correlated",
+   "topics": [],
+   "updated_date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.15930"
+  },
+  "score": 4.82,
+  "seen": 1,
+  "suggested": "phylogenetics",
+  "title": "Phylogenetic diversity underestimates the loss of feature diversity, even when extinctions are correlated",
+  "url": "https://arxiv.org/abs/2612.15930"
  },
  {
   "added": "2026-12-10",

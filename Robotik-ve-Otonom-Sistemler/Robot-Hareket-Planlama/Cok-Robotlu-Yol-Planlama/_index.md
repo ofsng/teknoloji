@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Fog-Based Multi-Robot Path Planning in Route-Oriented Environments: A Comprehensive Review](Arastirmalar/2026-ElSayyad-Fog-Based-Multi-Robot.md) — ElSayyad (2026) · *Horus University Journal of Engineering* · hakemli
+- [Delay-Aware Traffic Flow Optimization with Bumblebee-Inspired Repellent Footprints for Lifelong Multi-Robot Path Planning](Arastirmalar/2026-Zhang-Delay-Aware-Traffic-Flow.md) — Zhang vd. (2026) · *Biomimetics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Delay-Aware Traffic Flow Optimization with Bumblebee-Inspired Repellent Footprints for Lifelong Multi-Robot Path Planning](Arastirmalar/2026-Zhang-Delay-Aware-Traffic-Flow.md) — Zhang vd. (2026) · *Biomimetics* · hakemli
 - [Fog-Based Multi-Robot Path Planning in Route-Oriented Environments: A Comprehensive Review](Arastirmalar/2026-ElSayyad-Fog-Based-Multi-Robot.md) — ElSayyad (2026) · *Horus University Journal of Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 

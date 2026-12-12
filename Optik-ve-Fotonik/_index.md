@@ -96,7 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **43**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **44**.
 
 - [Beyond the lossless idealization: disturbance, losses, and real-air detection limits of a topological photonic crystal gas sensor](Arastirmalar/2026-Elsayed-Beyond-the-lossless-idealization.md) — Elsayed vd. (2026) · *Modern Physics Letters B* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -108,6 +108,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Extended single-atom tweezer arrays in high-cooperativity cavity QED](Kuantum-Optigi/Kavite-Kuantum-Elektrodinamigi/Arastirmalar/2026-Picot-Extended-single-atom-tweezer.md) — Picot vd. (2026) · *Physical Review Letters* · hakemli · atıf: 8
 - [Non-line-of-sight imaging using a multimode-fiber-coupled fractal superconducting nanowire single-photon detector](Fotodedektorler/Superiletken-Nanotel-Tek-Foton-Dedektorleri/Arastirmalar/2026-Li-Non-line-sight-imaging.md) — Li vd. (2026) · *Optics Express* · hakemli
 - [High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing](Fotonik-Hesaplama/Optik-Sinir-Aglari/Arastirmalar/2026-Yang-High-accuracy-Braille-interaction.md) — Yang vd. (2026) · *Nature Communications* · hakemli
 - [Modular Designs of Iridium(III) Carbene Phosphors for Blue Organic Light Emitting Diodes](Isik-Kaynaklari/Organik-Isik-Yayan-Diyotlar/Arastirmalar/2026-Sang-Modular-Designs-Iridium-III.md) — Sang vd. (2026) · *Advanced Optical Materials* · hakemli
@@ -115,7 +116,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A Heterogeneous 200 mm Silicon Nitride Photonics Platform for Visible-to-Near-Infrared Applications via Micro-Transfer Printing](Tumlesik-Fotonik/Silisyum-Nitrur-Fotonigi/Arastirmalar/2026-Akritidis-Heterogeneous-200-Silicon-Nitride.md) — Akritidis vd. (2026) · *Optica* · hakemli · atıf: 2
 - [Monolithically Integrated Gate‐Driven Macro‐ and Micro‐Diodes for On‐Chip and Free Space Optical Interconnects](Fotonik-Hesaplama/Optik-Ara-Baglantilar/Arastirmalar/2026-Memon-Monolithically-Integrated-GateDriven-Macro.md) — Memon vd. (2026) · *Advanced Materials* · hakemli
 - [Small-molecule RGB emitters for organic light-emitting diodes: a focus on device operational lifetime](Isik-Kaynaklari/Organik-Isik-Yayan-Diyotlar/Arastirmalar/2026-Zhao-Small-molecule-RGB-emitters.md) — Zhao vd. (2026) · *Chemical Society Reviews* · hakemli
-- [34.68 GHz 850 nm VCSEL with optimized carrier transport and thermal escape for 100 Gbit/s PAM-4 transmission](Lazerler/Yari-Iletken-Lazerler/Dikey-Kavite-Yuzey-Yayinimli-Lazerler/Arastirmalar/2026-Zhou-GHz-850-VCSEL-with.md) — Zhou vd. (2026) · *Optics Express* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

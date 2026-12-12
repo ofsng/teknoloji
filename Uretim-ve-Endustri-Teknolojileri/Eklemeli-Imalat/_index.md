@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **33**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **36**.
 
 - [Metal Additive Manufacturing of Engineering Alloys: Process–Material Interactions, Defect Formation, Property Optimization and a Decision-Making Framework](Arastirmalar/2026-Rocha-Metal-Additive-Manufacturing-Engineering.md) — Rocha vd. (2026) · *Journal of Mechanical Engineering and Manufacturing* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -97,14 +97,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Laser powder bed fusion production and featuring of boron carbide and titanium diboride on functional properties of aluminium alloy composites](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Madhu-Laser-powder-bed-fusion.md) — Madhu vd. (2026) · *Materialwissenschaft und Werkstofftechnik* · hakemli
 - [Machine learning, digital twins and their integration in directed energy deposition: a systematic literature review](Yonlendirilmis-Enerji-Biriktirme/Arastirmalar/2026-Shafin-Machine-learning-digital-twins.md) — Shafin vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
 - [Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Linde-Microstructure-engineering-6Al-laser.md) — Linde vd. (2026) · *Progress in Additive Manufacturing* · hakemli · atıf: 1
 - [Lattice Structure Design for Additive Manufacturing: Challenges, Optimisation Strategies and Potential Applications](Eklemeli-Imalat-icin-Tasarim/Arastirmalar/2026-Azman-Lattice-Structure-Design-for.md) — Azman vd. (2026) · *Jurnal Kejuruteraan* · hakemli
 - [Spatiotemporal variations and control strategies for buckling deformation during laser powder bed fusion of thin-walled structures](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Yin-Spatiotemporal-variations-and-control.md) — Yin vd. (2026) · *International Journal of Extreme Manufacturing* · hakemli
+- [Mechanical property enhancement of laser powder bed fusion additive manufacturing – AlSi10Mg parts with aging and hot isostatic pressing processes: Mechanical considerations](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Ece-Mechanical-property-enhancement-laser.md) — Ece vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part L Journal of Materials Design and Applications* · hakemli
+- [High‐Temperature Ti 2 AlNb Alloy Processed by Laser Powder Bed Fusion: Post‐Processing‐Microstructure‐Tensile Property Relationships](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Zhao-HighTemperature-AlNb-Alloy-Processed.md) — Zhao vd. (2026) · *Rare Metals* · hakemli
 - [Fundamentals of Sheet Lamination Additive Manufacturing](Tabaka-Laminasyonu/Arastirmalar/2026-Uyar-Fundamentals-Sheet-Lamination-Additive.md) — Uyar (2026) · *Journal of Engineering and Applied Sciences Technology* · hakemli
-- [Defect-Related Fatigue Anisotropy in Laser Powder Bed Fusion Ti–6Al–4V: Role of Sub-β-Transus Annealing and Build Orientation](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Ochonogor-Defect-Related-Fatigue-Anisotropy.md) — Ochonogor vd. (2026) · *Metals* · hakemli
-- [Comparing the refreshing and single batch powder reuse methods for AlSi7Mg produced by laser powder bed fusion](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Warner-Comparing-the-refreshing-and.md) — Warner vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
-- [Processing of CuAg7Zr and CuCr1Zr via laser powder bed fusion and the effects of oxidation on reflectance](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Novak-Processing-CuAg7Zr-and-CuCr1Zr.md) — Novak vd. (2026) · *European Journal of Materials* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

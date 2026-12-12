@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **11**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **12**.
 
 - [Green Analytical Chemistry-Oriented RPLC Method for Determining the Dissociation Constant of the Nootropic Drug Piracetam in Binary Solvent Systems](Arastirmalar/2026-Daldal-Green-Analytical-Chemistry-Oriented.md) — Daldal vd. (2026) · *Journal of Chemical & Engineering Data* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Neural spectral prediction for structure annotation with tandem mass spectrometry](Kutle-Spektrometrisi/Tandem-Kutle-Spektrometrisi/Arastirmalar/2026-Wang-Neural-spectral-prediction-for.md) — Wang vd. (2026) · *Nature Methods* · hakemli · atıf: 28
 - [Understanding the Sources and Mechanisms of Enantiomeric Bias Induced by pretreatment Procedures in Chiral Capillary Electrophoresis Analysis of β-Blockers](Kilcal-Elektroforez/Arastirmalar/2026-Hosseinzadegan-Understanding-the-Sources-and.md) — Hosseinzadegan vd. (2026) · *Critical Reviews in Analytical Chemistry* · hakemli
 - [Capillary Electrophoresis for Chiral Analysis of Central Nervous System Drugs: Assessment of Therapeutic Class Coverage and Analytical Application Gaps](Kilcal-Elektroforez/Arastirmalar/2026-Mandrioli-Capillary-Electrophoresis-for-Chiral.md) — Mandrioli vd. (2026) · *Electrophoresis* · hakemli
 - [Design‐of‐Experiments‐Based Development of a Capillary Electrophoresis Method for the Simultaneous Separation of Four Dasotraline‐Related Stereoisomers Using Single‐Isomer 2,3‐Di‐ O ‐Methyl‐6‐Sulfobutyl‐β‐Cyclodextrin](Kilcal-Elektroforez/Arastirmalar/2026-Varnagy-DesignofExperimentsBased-Development-Cap.md) — Várnagy vd. (2026) · *Electrophoresis* · hakemli
@@ -99,7 +100,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [The Case for Radial Flow Stream Splitting in Liquid Chromatography: An Alternative Approach to Improving Column Performance](Kromatografi/Sivi-Kromatografisi/Arastirmalar/2026-Cravino-The-Case-for-Radial.md) — Cravino vd. (2026) · *Processes* · hakemli
 - [Gas chromatography with a twist: Enhancing separation performance through flow inertia](Kromatografi/Gaz-Kromatografisi/Arastirmalar/2026-Biagioni-Gas-chromatography-with-twist.md) — Biagioni vd. (2026) · *Journal of Chromatography A* · hakemli
 - [Assessing the Representativeness of Cell Sampling in Single Cell-ICP-MS Using Ru-Based Cell Size Markers and LA-ICP-MS](Atomik-Spektrometri/Arastirmalar/2026-Nikolic-Assessing-the-Representativeness-Cell.md) — Nikolić vd. (2026) · *Analytical Chemistry* · hakemli
-- [Development and full validation of a UPLC-MS/MS method for the simultaneous quantification of esketamine, noresketamine, and hydroxynoresketamine in beagle dog plasma and its application to a pharmacokinetic study](Kutle-Spektrometrisi/Tandem-Kutle-Spektrometrisi/Arastirmalar/2026-Zhou-Development-and-full-validation.md) — Zhou vd. (2026) · *Frontiers in Pharmacology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

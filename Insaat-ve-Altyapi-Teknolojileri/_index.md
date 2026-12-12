@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **17**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **18**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -94,6 +94,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Perceived Barriers and Implementation Strategies for Construction Robotics Adoption: An Exploratory Survey Across Organization Types and Sizes](Insaat-Teknolojileri/Insaat-Robotigi/Arastirmalar/2026-Zeng-Perceived-Barriers-and-Implementation.md) — Zeng vd. (2026) · *Sustainability* · hakemli
 - [An Adjoint Optimization and k-Nearest Neighbor Search Data-Driven Algorithm for Rock Mechanics](Geoteknik-Muhendisligi/Kaya-Mekanigi/Arastirmalar/2026-Bao-Adjoint-Optimization-and-Nearest.md) — Bao (2026) · *Processes* · hakemli
 - [Evaluation Of Progressive Collapse Due to Fire in High-Rise Steel Structures with Eccentrically Bracing](Yapi-Muhendisligi/Celik-Yapilar/Arastirmalar/2026-Sabti-Evaluation-Progressive-Collapse-Due.md) — Sabti (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
 - [Comparative Analysis of RCC, Steel and Steel-Concrete Composite Structures for G+10 Multi-Storey Building: A Seismic and Wind Load Performance Study](Yapi-Muhendisligi/Kompozit-Yapilar/Arastirmalar/2026-Tushar-Comparative-Analysis-RCC-Steel.md) — Tushar (2026) · *Dandao Xuebao/Journal of Ballistics* · hakemli
@@ -101,7 +102,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Reliability of Prestressed Concrete Sleepers](Yapi-Muhendisligi/Ongerilmeli-Beton/Arastirmalar/2026-Chudyba-Reliability-Prestressed-Concrete-Sleeper.md) — Chudyba vd. (2026) · *Applied Sciences* · hakemli
 - [Seismic Isolation Retrofit Following Early Design Standards: A Case Study](Yapi-Muhendisligi/Deprem-Muhendisligi/Sismik-Izolasyon/Arastirmalar/2026-Bustamante-Seismic-Isolation-Retrofit-Following.md) — Bustamante vd. (2026) · *Earthquake Spectra* · hakemli
 - [Geotechnical assessment of the effects of blast-induced ground vibrations on structural integrity and open-pit slope stability](Geoteknik-Muhendisligi/Sev-Stabilitesi/Arastirmalar/2026-Kanu-Geotechnical-assessment-the-effects.md) — Kanu vd. (2026) · *PLoS ONE* · hakemli
-- [Low-Damping and Lightweight Advantages of Suspending Inerter-Enabled Tuned Mass Dampers](Yapi-Muhendisligi/Deprem-Muhendisligi/Yapisal-Kontrol/Arastirmalar/2026-Zhao-Low-Damping-and-Lightweight.md) — Zhao vd. (2026) · *Journal of Structural Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

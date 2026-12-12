@@ -26,6 +26,7 @@ collected_at: 2026-11-26
 last_checked_at: 2026-11-26
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-12
 ---
 
 # CAR T-cell Therapy for Acute Myeloid Leukemia: Matching Target, Product and Treatment Context

@@ -27,6 +27,7 @@ last_checked_at: 2026-11-25
 content_verified: false
 identifier_verified: crossref
 authors_truncated: true
+retraction_checked: 2026-12-12
 ---
 
 # Early Infectious Diseases Specialist Involvement and Antimicrobial De-escalation in a Sepsis Code Program: A Propensity Score–Matched Cohort Study

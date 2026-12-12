@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **556**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **564**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Graph Algorithms and Network Analysis: Classical Foundations, Computational Techniques and Emerging Applications](Algoritmalar-ve-Veri-Yapilari/Cizge-Algoritmalari/Arastirmalar/2026-Kaur-Graph-Algorithms-and-Network.md) — Kaur vd. (2026) · *Journal of basic and applied research international* · hakemli
+- [Implementasi Vector Space Model dengan Pembobotan Metadata pada Mesin Pencari Materi Pembelajaran EduAISearch](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Erisim-Modelleri/Vektor-Uzayi-Modeli/Arastirmalar/2026-Danti-Implementasi-Vector-Space-Model.md) — Danti vd. (2026) · *Journal of Engineering and Science Application* · hakemli
+- [Preprocessing of Sensory Data of the Models of Friction Coefficients of Automobile Tires Evolved via Genetic Programming](Yapay-Zeka/Evrimsel-Hesaplama/Genetik-Programlama/Arastirmalar/2026-Tanev-Preprocessing-Sensory-Data-the.md) — Tanev vd. (2026) · *Sensors* · hakemli
+- [A Survey on Personalized Large Language Models](Yapay-Zeka/Makine-Ogrenmesi/Temel-Modeller/Buyuk-Dil-Modelleri/Arastirmalar/2026-Liu-Survey-Personalized-Large-Language.md) — Liu vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 175
+- [Development of a multi-level software architecture for the human-machine interface of the radio navigation module of the flight guidance system](Yazilim-Muhendisligi/Yazilim-Mimarisi/Arastirmalar/2026-Lezin-Development-multi-level-software.md) — Lezin vd. (2026) · *Computational nanotechnology* · hakemli
+- [A Study of Software Testing Techniques and Automation Tools](Yazilim-Muhendisligi/Yazilim-Testi/Arastirmalar/2026-Bulkunde-Study-Software-Testing-Techniques.md) — Bulkunde (2026) · *International Journal of Creative and Open Research in Engineering and Management* · hakemli
 - [Congestion-Mobility Coupling in AODV-based Mobile Ad Hoc Networks: Traffic Load, False Link Failures and Routing Stability under Three Mobility Models](Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Zaman-Congestion-Mobility-Coupling-AODV.md) — Zaman vd. (2026) · *International Journal of Electronics and Communication Engineering* · hakemli
-- [Investigative study on information system security and audit processes at Windhoek Municipal Council](Bilgisayar-Guvenligi/Sistem-Guvenligi/Arastirmalar/2026-Kapiya-Investigative-study-information-system.md) — Kapiya vd. (2026) · *Namibia Journal of Managerial Sciences* · hakemli
-- [SoTTEE: A SoC-Architecture Agnostic Trusted Execution Environment Leveraging Bi-Level Isolation for FPGA Platforms](Bilgisayar-Guvenligi/Sistem-Guvenligi/Guvenilir-Yurutme-Ortamlari/Arastirmalar/2026-Baissat-Chavent-SoTTEE-SoC-Architecture-Agnostic.md) — Baissat-Chavent vd. (2026) · *ACM Transactions on Reconfigurable Technology and Systems* · hakemli
-- [An In-Storage Approximate Nearest Neighbor Search Accelerator with Product Quantization](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Yuan-Storage-Approximate-Nearest-Neighbor.md) — Yuan vd. (2026) · *ACM Transactions on Architecture and Code Optimization* · hakemli
-- [Sense-Query Uncertainty-Aware Semantic Reasoning for Natural-Language Querying of Heterogeneous IOT Time-Series Databases](Veritabanlari-ve-Bilgi-Sistemleri/Veritabani-Mimarileri/Zaman-Serisi-Veritabanlari/Arastirmalar/2026-Bani-Sense-Query-Uncertainty-Aware.md) — Bani (2026) · *International Journal of Informatics and Data Science Research* · hakemli
-- [On relevance and explanations in abstract argumentation frameworks](Yapay-Zeka/Bilgi-Temsili-ve-Akil-Yurutme/Argumantasyon-Cerceveleri/Arastirmalar/2026-Pisano-relevance-and-explanations-abstract.md) — Pisano vd. (2026) · *Argument & Computation* · hakemli
-- [An Early Warning Machine Learning System for Assessing Student Graduation Delay in Biomedical Engineering](Yapay-Zeka/Makine-Ogrenmesi/Makine-Ogrenmesi-Sistemleri/Arastirmalar/2026-Sgouraki-Early-Warning-Machine-Learning.md) — Sgouraki vd. (2026) · *Data* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

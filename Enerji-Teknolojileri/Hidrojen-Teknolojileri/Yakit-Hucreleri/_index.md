@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **7**.
 
 - [Cost-Effective Microwave-Assisted Synthesis of Nanomaterials for Direct Alcohol Fuel Cell Applications](Arastirmalar/2026-GonzalezQuijano-Cost-Effective-Microwave-Assiste.md) — González‐Quijano vd. (2026) · *International Journal of Electrical and Electronics Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [The 4E Analysis of an Ammonia-fueled Solid Oxide Fuel Cell and Rankine Cycle Integrated Power System for an LNG Carrier](Kati-Oksit-Yakit-Hucreleri/Arastirmalar/2026-Guler-The-Analysis-Ammonia-fueled.md) — Güler (2026) · *Journal of Naval Architecture and Marine Technology* · hakemli
 - [Chlorine-Induced Built-In Spatial Electrostatic Field in Single-Atom Fe–N–C Catalysts for Proton Exchange Membrane Fuel Cells](Proton-Degisim-Membranli-Yakit-Hucreleri/Arastirmalar/2026-Zhang-Chlorine-Induced-Built-Spatial.md) — Zhang vd. (2026) · *ACS Nano* · hakemli
 - [Spatiotemporal dynamics of transport irreversibilities during flooding–dry-out transitions in proton exchange membrane fuel cells](Proton-Degisim-Membranli-Yakit-Hucreleri/Arastirmalar/2026-Alrwashdeh-Spatiotemporal-dynamics-transport-irr.md) — Alrwashdeh vd. (2026) · *Frontiers in Energy Research* · hakemli
 - [Cost-Effective Microwave-Assisted Synthesis of Nanomaterials for Direct Alcohol Fuel Cell Applications](Arastirmalar/2026-GonzalezQuijano-Cost-Effective-Microwave-Assiste.md) — González‐Quijano vd. (2026) · *International Journal of Electrical and Electronics Engineering* · hakemli
