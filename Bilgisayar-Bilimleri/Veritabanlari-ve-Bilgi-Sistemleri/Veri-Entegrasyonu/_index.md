@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [ConStruM: A Structure-Guided LLM Framework for Context-Aware Schema Matching](Sema-Esleme/Arastirmalar/2026-Chen-ConStruM-Structure-Guided-LLM.md) — Chen vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli · atıf: 4
 - [Measuring Blocking Precision More Accurately in Entity Resolution](Varlik-Cozumleme/Arastirmalar/2026-Nascimento-Measuring-Blocking-Precision-More.md) — Nascimento vd. (2026) · *Journal of Information and Data Management* · hakemli
 <!-- AUTO:RECENT:END -->
 

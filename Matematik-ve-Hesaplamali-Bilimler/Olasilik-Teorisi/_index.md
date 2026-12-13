@@ -78,7 +78,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
+
+- [Application of Probability Theory and Mathematical Statistics in Big Data Analysis](Arastirmalar/2026-Tang-Application-Probability-Theory-and.md) — Tang (2026) · *Theoretical and Natural Science* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +92,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Random matrix theory signatures in free field theory](Rastgele-Matris-Teorisi/Arastirmalar/2026-Ageev-Random-matrix-theory-signatures.md) — Ageev vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 5
 - [Spatio-temporal Hawkes point processes: statistical inference and simulation strategies](Stokastik-Surecler/Nokta-Surecleri/Arastirmalar/2026-Bernabeu-Spatio-temporal-Hawkes-point.md) — Bernabeu vd. (2026) · *Communications in Statistics - Simulation and Computation* · hakemli · atıf: 3
+- [Application of Probability Theory and Mathematical Statistics in Big Data Analysis](Arastirmalar/2026-Tang-Application-Probability-Theory-and.md) — Tang (2026) · *Theoretical and Natural Science* · hakemli
 - [Nonparametric modelling of continuous-time Markov chains with scalable exact and approximate gradients](Stokastik-Surecler/Markov-Zincirleri/Arastirmalar/2026-Monti-Nonparametric-modelling-continuous-time.md) — Monti vd. (2026) · *Journal of the Royal Statistical Society Series B (Statistical Methodology)* · hakemli · atıf: 4
 <!-- AUTO:RECENT:END -->
 

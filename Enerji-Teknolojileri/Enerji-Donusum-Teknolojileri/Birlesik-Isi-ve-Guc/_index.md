@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Techno-Economic and Environmental Feasibility of a Decentralized 8.0 TPD Mesophilic Anaerobic Co-Digestion and Combined Heat and Power (CHP) Facility for Grid-Connected Electricity and Bio-Fertilizer Production](Arastirmalar/2026-Danila-Techno-Economic-and-Environmental.md) — Danila vd. (2026) · *International Journal of Research and Innovation in Applied Science* · hakemli
 - [Thermodynamic and operating-cost assessment of boiler and combined heat and power pathways for coal-based district heating modernization](Arastirmalar/2026-Jamroz-Thermodynamic-and-operating-cost.md) — Jamróz vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Techno-Economic and Environmental Feasibility of a Decentralized 8.0 TPD Mesophilic Anaerobic Co-Digestion and Combined Heat and Power (CHP) Facility for Grid-Connected Electricity and Bio-Fertilizer Production](Arastirmalar/2026-Danila-Techno-Economic-and-Environmental.md) — Danila vd. (2026) · *International Journal of Research and Innovation in Applied Science* · hakemli
 - [Thermodynamic and operating-cost assessment of boiler and combined heat and power pathways for coal-based district heating modernization](Arastirmalar/2026-Jamroz-Thermodynamic-and-operating-cost.md) — Jamróz vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli
 <!-- AUTO:RECENT:END -->
 

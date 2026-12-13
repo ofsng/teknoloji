@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **125**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **130**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,14 +97,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Knowledge, Attitudes, Perceptions, and Career Intentions Toward Prosthetics and Orthotics Among Undergraduate Medical Students: A Cross-Sectional Mixed-Methods Study](Biyomedikal-Muhendisligi/Rehabilitasyon-Muhendisligi/Protez-ve-Ortezler/Arastirmalar/2026-Gurav-Knowledge-Attitudes-Perceptions-and.md) — Gurav vd. (2026) · *International Journal of Science and Healthcare Research* · hakemli
+- [Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Flaherty-Cumulative-antibiotic-burden-before.md) — Flaherty vd. (2026) · *medRxiv* · ön baskı / hakemsiz
+- [Association Between Early ICANS and Subsequent Dementia-Related Diagnoses After CAR-T Cell Therapy: A Multicenter Retrospective Cohort Study](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Griffin-Association-Between-Early-ICANS.md) — Griffin vd. (2026) · *Pharmaceuticals* · hakemli
 - [Emerging Directions in CAR-T Cell Therapy: Neurology](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Magiera-Emerging-Directions-CAR-Cell.md) — Magiera vd. (2026) · *Journal of Education Health and Sport* · hakemli
 - [Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Zhang-Early-Clinical-Manifestations-IEC.md) — Zhang vd. (2026) · *New England Journal of Medicine* · hakemli · atıf: 1
 - [Automated hippocampal sclerosis detection, using AID‐HS, shows robust performance across multicenter paired 7 T and 3 T magnetic resonance imaging](Tibbi-Goruntuleme/Manyetik-Rezonans-Goruntuleme/Ultra-Yuksek-Alan-MRG/Arastirmalar/2026-Kronlage-Automated-hippocampal-sclerosis-detecti.md) — Kronlage vd. (2026) · *Epilepsia* · hakemli · atıf: 1
 - [Toxicity of Resin-Based Dental Materials: Chemistry, Laboratory Detection of Monomer and Bisphenol A Release, Dental Wastewater and Environmental Protection-Updated Review](Klinik-Tip-Uzmanliklari/Dis-Hekimligi/Dis-Malzemeleri/Arastirmalar/2026-Alanazi-Toxicity-Resin-Based-Dental.md) — Alanazi (2026) · *Egyptian Journal of Chemistry* · hakemli
 - [THEORETICAL FOUNDATIONS OF METROLOGICAL ATTESTATION OF MEDICAL IMAGING EQUIPMENT USING PHANTOMS](Tibbi-Goruntuleme/Arastirmalar/2026-THEORETICAL-FOUNDATIONS-METROLOGICAL-ATTESTATION.md) — Юсупов vd. (2026) · *ECONOSCITECH INTEGRATION* · hakemli
-- [Uncertainty as a foundation for trustworthy medical imaging AI: a comprehensive review](Tibbi-Goruntuleme/Arastirmalar/2026-Xi-Uncertainty-foundation-for-trustworthy.md) — Xi vd. (2026) · *Physics in Medicine and Biology* · hakemli · atıf: 12
-- [AI clinical decision support system (CDSS) for multilingual teleconsultations in eSanjeevani, India telemedicine service: an implementation study](Dijital-Saglik/Saglik-Bilisimi/Klinik-Karar-Destek-Sistemleri/Arastirmalar/2026-Panda-clinical-decision-support-system.md) — Panda vd. (2026) · *BMJ Innovations* · hakemli · atıf: 5
-- [Quantification of Real-World Hospital Resource Use: A Process-Based Micro-Costing Analysis of CAR-T Cell Therapy in Germany](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Hee-Quantification-Real-World-Hospital.md) — Heße vd. (2026) · *Oncology Research and Treatment* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-13
 ---
 
 # Uncertainty as a foundation for trustworthy medical imaging AI: a comprehensive review

@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **52**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **54**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,6 +103,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [From causal diagrams to estimation: a tutorial on structural causal models](Istatistik/Nedensel-Cikarim/Yapisal-Nedensel-Modeller/Arastirmalar/2026-Ahsen-From-causal-diagrams-estimation.md) — Ahsen vd. (2026) · *Foundations and Trends® in Technology Information and Operations Management* · hakemli
 - [Physics-based molecular fingerprints from spectral graph theory provide efficient geometry-aware measures of chemical similarity](Ayrik-Matematik/Cizge-Teorisi/Spektral-Cizge-Teorisi/Arastirmalar/2026-Toney-Physics-based-molecular-fingerprints.md) — Toney vd. (2026) · *Chemical Science* · hakemli · atıf: 1
 - [Pre-Emptive Diagnosis of Predictability for COVID-19 Epidemics Using a Time Series Analysis Framework](Istatistik/Zaman-Serisi-Analizi/Arastirmalar/2026-Sumi-Pre-Emptive-Diagnosis-Predictability.md) — Sumi vd. (2026) · *Reports — Medical Cases Images and Videos* · hakemli
 - [Numerical integration formulas with odd-order derivatives](Sayisal-Analiz/Sayisal-Integrasyon/Arastirmalar/2026-Nuraliev-Numerical-integration-formulas-with.md) — Nuraliev vd. (2026) · *Uzbek Mathematical Journal* · hakemli
@@ -110,7 +111,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Computational analysis of a fractional typhoid fever model via physics-informed neural networks](Bilimsel-Hesaplama/Bilimsel-Makine-Ogrenmesi/Fizik-Bilgili-Sinir-Aglari/Arastirmalar/2026-Ahmed-Computational-analysis-fractional-typhoid.md) — Ahmed vd. (2026) · *Scientific Reports* · hakemli
 - [The Survival-Power Gamma Distribution: Properties, Maximum Likelihood Estimation and Identifiability](Istatistik/Istatistiksel-Cikarim/Frekansci-Cikarim/En-Cok-Olabilirlik-Kestirimi/Arastirmalar/2026-Ajewole-The-Survival-Power-Gamma.md) — Ajewole vd. (2026) · *African Journal of Mathematics and Statistics Studies* · hakemli
 - [APPLICATIONS OF MEASURES OF CENTRAL TENDENCY IN GRAPH THEORY](Ayrik-Matematik/Cizge-Teorisi/Arastirmalar/2026-Kaur-APPLICATIONS-MEASURES-CENTRAL-TENDENCY.md) — Kaur vd. (2026) · *International Journal of Computer Science and Artificial Intelligence* · hakemli
-- [Applications of Caputo-Fabrizio Fractional Differential Equations to Dynamical Systems](Dinamik-Sistemler/Arastirmalar/2026-Applications-Caputo-Fabrizio-Fractional.md) — ? (2026) · *Advanced mathematical models & applications.* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

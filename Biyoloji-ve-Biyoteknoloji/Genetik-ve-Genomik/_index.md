@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **27**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **29**.
 
 - [The Role of Molecular Genetics and Genomics to Fight Blast of Finger Millet](Arastirmalar/2026-Wambua-The-Role-Molecular-Genetics.md) — Wambua vd. (2026) · *Crops* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -98,6 +98,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Ranking candidate tumor phylogenies using single-cell DNA sequencing with Arborist](DNA-Dizileme/Arastirmalar/2026-Weber-Ranking-candidate-tumor-phylogenies.md) — Weber vd. (2026) · *Genome Research* · hakemli
 - [Functional validation of human genetic variants linked to ageing-related phenotypes using mouse models](Insan-Genetigi/Arastirmalar/2026-Afolayan-Functional-validation-human-genetic.md) — Afolayan vd. (2026) · *Essays in Biochemistry* · hakemli
 - [The Role of Molecular Genetics and Genomics to Fight Blast of Finger Millet](Arastirmalar/2026-Wambua-The-Role-Molecular-Genetics.md) — Wambua vd. (2026) · *Crops* · hakemli
 - [CRISPR-Cas Systems in Modern Biotechnology: Molecular Mechanisms, Genome Engineering Applications, and Clinical Perspectives in Personalized Medicine](Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Hadian-CRISPR-Cas-Systems-Modern.md) — Hadian (2026) · *High Yield Medical Reviews* · hakemli
@@ -105,7 +106,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Genome-wide association study of chronic kidney disease in stroke survivors with type 2 diabetes](Insan-Genetigi/Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Wu-Genome-wide-association-study.md) — Wu vd. (2026) · *Renal Failure* · hakemli
 - [Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder](Fonksiyonel-Genomik/Transkriptomik/Arastirmalar/2026-Kim-Generating-scRNA-seq-data.md) — Kim vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 2
 - [NanoHIV-DR: a Nextflow workflow for consensus and read level HIV-1 drug resistance profiling from Oxford Nanopore sequencing](DNA-Dizileme/Uzun-Okuma-Dizileme/Nanopor-Dizileme/Arastirmalar/2026-Bugembe-NanoHIV-Nextflow-workflow-for.md) — Bugembe vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
-- [Candidate gene discovery for rust resistance through multi-locus genome-wide association study in groundnut](Insan-Genetigi/Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Bhadragiri-Candidate-gene-discovery-for.md) — Bhadragiri vd. (2026) · *Theoretical and Applied Genetics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

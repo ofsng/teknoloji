@@ -26,6 +26,7 @@ collected_at: 2026-12-12
 last_checked_at: 2026-12-12
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-13
 ---
 
 # Preprocessing of Sensory Data of the Models of Friction Coefficients of Automobile Tires Evolved via Genetic Programming

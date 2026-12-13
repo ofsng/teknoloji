@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **65**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **66**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,7 +103,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Secure Data Replication in Edge and Fog Computing Environments](Kenar-ve-Sis-Hesaplama/Arastirmalar/2026-Alalibo-Secure-Data-Replication-Edge.md) — Alalibo (2026) · *INTERNATIONAL JOURNAL OF COMPUTER SCIENCE AND MATHEMATICAL THEORY E-ISSN* · hakemli
 - [Energy-Aware Scheduling Using Nature-Inspired Algorithms in Cloud Computing](Bulut-Bilisim/Arastirmalar/2026-Memon-Energy-Aware-Scheduling-Using.md) — Memon vd. (2026) · *Computers* · hakemli
 - [Digital Registry in Securing Patient Health Care Data through Blockchain Encryption](Dagitik-Defter-Teknolojileri/Blokzincir/Arastirmalar/2026-Acquah-Amoah-Digital-Registry-Securing-Patient.md) — Acquah-Amoah vd. (2026) · *African Journal Of Applied Research* · hakemli
-- [Blockchain Integrated Decentralized Cloud Storage and Immutable Smart Contract Platform for Secure and Trustworthy Collaborative BIM](Dagitik-Defter-Teknolojileri/Blokzincir/Akilli-Sozlesmeler/Arastirmalar/2026-Sonmez-Blockchain-Integrated-Decentralized-Cloud.md) — Sönmez vd. (2026) · *Journal of Construction Engineering and Management* · hakemli
+- [Storage Virtualization for Hybrid Cloud: A Policy-Driven Object Storage Layer with Placement, Compliance, and Cost Constraints](Dagitik-Depolama-Sistemleri/Nesne-Depolama/Arastirmalar/2026-Dhulipudi-Storage-Virtualization-for-Hybrid.md) — Dhulipudi vd. (2026) · *International Journal of Sustainability and Innovation in Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

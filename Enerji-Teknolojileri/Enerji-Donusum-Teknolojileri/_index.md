@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Techno-Economic and Environmental Feasibility of a Decentralized 8.0 TPD Mesophilic Anaerobic Co-Digestion and Combined Heat and Power (CHP) Facility for Grid-Connected Electricity and Bio-Fertilizer Production](Birlesik-Isi-ve-Guc/Arastirmalar/2026-Danila-Techno-Economic-and-Environmental.md) — Danila vd. (2026) · *International Journal of Research and Innovation in Applied Science* · hakemli
 - [Thermodynamic and operating-cost assessment of boiler and combined heat and power pathways for coal-based district heating modernization](Birlesik-Isi-ve-Guc/Arastirmalar/2026-Jamroz-Thermodynamic-and-operating-cost.md) — Jamróz vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli
 - [Experimental investigation of piezoelectric energy harvesting in a thin composite shell under dynamic effects](Enerji-Hasadi/Piezoelektrik-Enerji-Hasadi/Arastirmalar/2026-P-Experimental-investigation-piezoelectric-energ.md) — P vd. (2026) · *Journal of Ecological Engineering* · hakemli
 - [ENHANCING SOLAR STILL THERMAL PERFORMANCE USING WASTE HEAT RECOVERY AND OPTIMIZED FIN CONFIGURATIONS](Atik-Isi-Geri-Kazanimi/Arastirmalar/2026-mustafa-ENHANCING-SOLAR-STILL-THERMAL.md) — mustafa vd. (2026) · *Journal of Al-Azhar University Engineering Sector* · hakemli

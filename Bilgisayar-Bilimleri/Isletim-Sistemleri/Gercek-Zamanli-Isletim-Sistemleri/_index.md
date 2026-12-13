@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System](Arastirmalar/2026-Georgiadis-Implementing-AUTOSAR-Schedule-Tables.md) — Georgiadis (2026) · *arXiv* · ön baskı / hakemsiz
+- [COMPARATIVE EXPERIMENTAL EVALUATION OF REAL-TIME OPERATING SYSTEMS FOR AN INDOOR TEMPERATURE AND HUMIDITY MONITORING SYSTEM](Arastirmalar/2026-Ivashko-COMPARATIVE-EXPERIMENTAL-EVALUATION-REAL.md) — Ivashko vd. (2026) · *Measuring and computing devices in technological processes* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [COMPARATIVE EXPERIMENTAL EVALUATION OF REAL-TIME OPERATING SYSTEMS FOR AN INDOOR TEMPERATURE AND HUMIDITY MONITORING SYSTEM](Arastirmalar/2026-Ivashko-COMPARATIVE-EXPERIMENTAL-EVALUATION-REAL.md) — Ivashko vd. (2026) · *Measuring and computing devices in technological processes* · hakemli
 - [Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System](Arastirmalar/2026-Georgiadis-Implementing-AUTOSAR-Schedule-Tables.md) — Georgiadis (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 

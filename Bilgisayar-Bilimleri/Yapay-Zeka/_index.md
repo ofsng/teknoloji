@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **318**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **321**.
 
 - [Artificial Intelligence Changes Cognition Systems](Arastirmalar/2026-Vorozhikhin-Artificial-Intelligence-Changes-Cogn.md) — Vorozhikhin vd. (2026) · *Statistics and Economics* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -104,13 +104,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [A Parallel Stereo Vision System Design Using Anisotropic Geodesic Diffusion](Bilgisayarli-Goru/3B-Bilgisayarli-Goru/Stereo-Goru/Arastirmalar/2026-Kang-Parallel-Stereo-Vision-System.md) — Kang vd. (2026) · *The Transactions of The Korean Institute of Electrical Engineers* · hakemli
+- [Event-based vision for online inference of fine-grained manipulation actions](Bilgisayarli-Goru/Olay-Tabanli-Goru/Arastirmalar/2026-Novo-Event-based-vision-for.md) — Novo vd. (2026) · *Engineering Applications of Artificial Intelligence* · hakemli
 - [Preprocessing of Sensory Data of the Models of Friction Coefficients of Automobile Tires Evolved via Genetic Programming](Evrimsel-Hesaplama/Genetik-Programlama/Arastirmalar/2026-Tanev-Preprocessing-Sensory-Data-the.md) — Tanev vd. (2026) · *Sensors* · hakemli
 - [A Survey on Personalized Large Language Models](Makine-Ogrenmesi/Temel-Modeller/Buyuk-Dil-Modelleri/Arastirmalar/2026-Liu-Survey-Personalized-Large-Language.md) — Liu vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 175
 - [On relevance and explanations in abstract argumentation frameworks](Bilgi-Temsili-ve-Akil-Yurutme/Argumantasyon-Cerceveleri/Arastirmalar/2026-Pisano-relevance-and-explanations-abstract.md) — Pisano vd. (2026) · *Argument & Computation* · hakemli
 - [An Early Warning Machine Learning System for Assessing Student Graduation Delay in Biomedical Engineering](Makine-Ogrenmesi/Makine-Ogrenmesi-Sistemleri/Arastirmalar/2026-Sgouraki-Early-Warning-Machine-Learning.md) — Sgouraki vd. (2026) · *Data* · hakemli
 - [Multi-Agent Reinforcement Learning for Optimal Power Allocation in WSNs under Dynamic Traffic](Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Srinivas-Multi-Agent-Reinforcement-Learning.md) — Srinivas vd. (2026) · *International Journal of Computer Network and Information Security* · hakemli
-- [ANOMALY DETECTION IN BANK TRANSACTIONS VIA AN ENSEMBLE METHOD BASED ON ISOLATION FOREST, ONE-CLASS SVM AND AUTOENCODER](Makine-Ogrenmesi/Gozetimli-Ogrenme/Topluluk-Yontemleri/Arastirmalar/2026-Mikhnova-ANOMALY-DETECTION-BANK-TRANSACTIONS.md) — Mikhnova vd. (2026) · *Information Technology Computer Science Software Engineering and Cyber Security* · hakemli
-- [BiSelect: bias-corrected two-stage token pruning for efficient vision-language-action models](Makine-Ogrenmesi/Temel-Modeller/Goru-Dil-Eylem-Modelleri/Arastirmalar/2026-Zhu-BiSelect-bias-corrected-two.md) — Zhu vd. (2026) · *Vicinagearth.* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **49**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **50**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Nullifiers of non-Gaussian cluster states through homodyne measurement](Kuantum-Hesaplama/Kuantum-Hesaplama-Modelleri/Olcum-Tabanli-Kuantum-Hesaplama/Arastirmalar/2026-Kala-Nullifiers-non-Gaussian-cluster.md) — Kala vd. (2026) · *Physical Review Research* · hakemli · atıf: 9
 - [Recent developments and perspectives in variational quantum eigensolvers for molecular electronic structure: methods, tradeoffs, and benchmarking](Kuantum-Hesaplama/Kuantum-Algoritmalari/Varyasyonel-Kuantum-Algoritmalari/Varyasyonel-Kuantum-Ozdeger-Cozucu/Arastirmalar/2026-Harville-Recent-developments-and-perspectives.md) — Harville vd. (2026) · *Physical Chemistry Chemical Physics* · hakemli · atıf: 8
 - [Physics-inspired machine learning for quantum error mitigation](Kuantum-Hesaplama/Kuantum-Algoritmalari/Kuantum-Hata-Azaltma/Arastirmalar/2026-Xu-Physics-inspired-machine-learning.md) — Xu vd. (2026) · *Reports on Progress in Physics* · hakemli · atıf: 8
 - [Eliminating density shifts in a dynamically localized optical lattice clock](Kuantum-Algilama-ve-Metroloji/Atom-Saatleri/Optik-Kafes-Saatleri/Arastirmalar/2026-Zhou-Eliminating-density-shifts-dynamically.md) — Zhou vd. (2026) · *Physical Review A* · hakemli
@@ -96,7 +97,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders](Kuantum-Hesaplama/Kuantum-Hata-Duzeltme/QEC-Kod-Cozuculeri/Arastirmalar/2026-Liu-SynQBench-Hardware-Grounded-Synthetic.md) — Liu vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Quantum Energetic Advantage before Computational Advantage in Boson Sampling](Kuantum-Hesaplama/Kubit-Teknolojileri/Fotonik-Kubitler/Bozon-Ornekleme/Arastirmalar/2026-Soret-Quantum-Energetic-Advantage-before.md) — Soret vd. (2026) · *Physical Review Letters* · hakemli · atıf: 12
 - [Superconducting qubits pass quantum computing milestone](Kuantum-Hesaplama/Kubit-Teknolojileri/Arastirmalar/2026-Cho-Superconducting-qubits-pass-quantum.md) — Cho (2026) · *Science* · hakemli
-- [Parallel analog quantum simulation in homogeneous quantum gases](Kuantum-Benzetim/Arastirmalar/2026-Hernandez-Rajkov-Parallel-analog-quantum-simulat.md) — Hernández-Rajkov vd. (2026) · *PRX Quantum* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

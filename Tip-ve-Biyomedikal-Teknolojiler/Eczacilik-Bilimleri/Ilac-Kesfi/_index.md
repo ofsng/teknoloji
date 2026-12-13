@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **7**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **8**.
 
 - [Perspectives for building a computational drug discovery program in resource-limited settings](Arastirmalar/2026-Betow-Perspectives-for-building-computational.md) — Betow vd. (2026) · *Frontiers in Drug Discovery* · hakemli
 - [From Generative Molecular Design to Agentic Artificial Intelligence in Drug Discovery](Arastirmalar/2026-Mastropietro-From-Generative-Molecular-Design.md) — Mastropietro vd. (2026) · *ChemMedChem* · hakemli
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Molecular Docking and Molecular Dynamics Simulations in Structure-Based Drug Design: Current Advances and Future Directions](Yapi-Tabanli-Ilac-Tasarimi/Arastirmalar/2026-Kumari-Molecular-Docking-and-Molecular.md) — Kumari vd. (2026) · *Current Drug Discovery Technologies* · hakemli
 - [Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions](Fragman-Tabanli-Ilac-Kesfi/Arastirmalar/2026-Espley-Hybrid-approaches-for-the.md) — Espley vd. (2026) · *Chemical Science* · hakemli · atıf: 1
 - [Advancing Structure-Based Drug Design with Bayesian Flow Networks and Stochastic Differential Equations](Yapi-Tabanli-Ilac-Tasarimi/Arastirmalar/2026-Wang-Advancing-Structure-Based-Drug.md) — Wang vd. (2026) · *IEEE Journal of Biomedical and Health Informatics* · hakemli
 - [AI Driven Drug Discovery and Pharmaceutical Development: A Critical Review of Regulatory Validation, GMP Translation, and Industrial Pharmacy Readiness](Yapay-Zeka-Destekli-Ilac-Kesfi/Arastirmalar/2026-Chauhan-Driven-Drug-Discovery-and.md) — Chauhan vd. (2026) · *Drug Development and Industrial Pharmacy* · hakemli

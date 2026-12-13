@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **25**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **26**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Evolutionary Participatory Plant Breeding for Organic Conditions: A Case Study in Horticultural Crops](Bitki-Islahi/Arastirmalar/2026-Natalini-Evolutionary-Participatory-Plant-Breedi.md) — Natalini vd. (2026) · *Plants* · hakemli
 - [A Critical Review on Smart Irrigation Systems for Enhancing Water Use Efficiency and Environmental Sustainability in Agriculture](Agronomi/Sulama-Teknolojisi/Akilli-Sulama/Arastirmalar/2026-Shende-Critical-Review-Smart-Irrigation.md) — Shende (2026) · *Nature Environment and Pollution Technology* · hakemli · atıf: 1
 - [Internet of Things Architecture for Real-Time Asset Management of Government-Owned Agricultural Machinery](Tarim-Makineleri/Arastirmalar/2026-Widianingsih-Internet-Things-Architecture-for.md) — Widianingsih vd. (2026) · *International Journal of Advances in Data and Information Systems* · hakemli
 - [INTEGRATED PEST MANAGEMENT TRAINING AND CROP PROTECTION PRACTICES AMONG AGRICULTURAL TEACHER TRAINEES IN NORTH-WEST NIGERIA](Agronomi/Bitki-Koruma/Entegre-Zararli-Yonetimi/Arastirmalar/2026-Babalola-INTEGRATED-PEST-MANAGEMENT-TRAINING.md) — Babalola (2026) · *Nigerian Journal of Agriculture and Agricultural Technology* · hakemli
@@ -100,7 +101,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Regionally adapted conservation agriculture enhances global soil fertility and crop productivity](Agronomi/Koruyucu-Tarim/Arastirmalar/2026-Liu-Regionally-adapted-conservation-agriculture.md) — Liu vd. (2026) · *The Innovation* · hakemli
 - [Alternative Protein Sources in Aquaculture Feeds: Adoption, Perception, and Constraints Among Fish Farmers in Osun State, Nigeria](Gida-Bilimi-ve-Teknolojisi/Alternatif-Proteinler/Arastirmalar/2026-Ajayi-Alternative-Protein-Sources-Aquaculture.md) — Ajayi vd. (2026) · *Cureus Journal of Agriculture and Food Science* · hakemli
 - [Development of Machine Learning Models Using Python for Future Forecasting in Precision Agriculture Technology Adoption](Hassas-Tarim/Arastirmalar/2026-Kumawat-Development-Machine-Learning-Models.md) — Kumawat vd. (2026) · *International Journal of Advance Engineering and Research Development* · hakemli
-- [Navigating the analytical limits of genome-edited crops: a four-class target-information guideline for regulatory governance](Bitki-Islahi/Genom-Duzenlenmis-Bitkiler/Arastirmalar/2026-Song-Navigating-the-analytical-limits.md) — Song vd. (2026) · *GM crops & food* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

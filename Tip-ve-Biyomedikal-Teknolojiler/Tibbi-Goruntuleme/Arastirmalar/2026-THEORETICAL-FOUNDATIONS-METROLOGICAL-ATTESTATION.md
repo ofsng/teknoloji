@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: doi.org
+retraction_checked: 2026-12-13
 ---
 
 # THEORETICAL FOUNDATIONS OF METROLOGICAL ATTESTATION OF MEDICAL IMAGING EQUIPMENT USING PHANTOMS

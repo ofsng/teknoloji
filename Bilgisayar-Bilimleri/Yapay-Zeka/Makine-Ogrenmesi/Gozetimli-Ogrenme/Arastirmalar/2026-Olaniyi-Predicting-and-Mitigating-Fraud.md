@@ -26,6 +26,7 @@ collected_at: 2026-12-12
 last_checked_at: 2026-12-12
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-13
 ---
 
 # Predicting and Mitigating Fraud and Money Laundering Using Machine Learning Models: Logistic Regression, Support Vector Machines, Decision Trees and KNN

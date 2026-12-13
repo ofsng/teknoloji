@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [FLEXIBLE MANUFACTURING SYSTEMS: THEORETICAL FOUNDATIONS OF DESIGN, PLANNING AND PERFORMANCE MODELLING](Arastirmalar/2026-Daschievici-FLEXIBLE-MANUFACTURING-SYSTEMS-THEOR.md) — Daschievici (2026) · *Analele Universităţii Dunărea de Jos din Galaţi Fascicula XIV Inginerie mecanică = Annals of “Dunarea de Jos“ University of Galati Fascicle XIV Mechanical Engineering* · hakemli
 - [Mathematical Modeling of Resource Allocation to Minimize Makespan in a Flexible Manufacturing System](Arastirmalar/2026-Yuningsih-Mathematical-Modeling-Resource-Allocat.md) — Yuningsih vd. (2026) · *International Journal of Global Operations Research* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [FLEXIBLE MANUFACTURING SYSTEMS: THEORETICAL FOUNDATIONS OF DESIGN, PLANNING AND PERFORMANCE MODELLING](Arastirmalar/2026-Daschievici-FLEXIBLE-MANUFACTURING-SYSTEMS-THEOR.md) — Daschievici (2026) · *Analele Universităţii Dunărea de Jos din Galaţi Fascicula XIV Inginerie mecanică = Annals of “Dunarea de Jos“ University of Galati Fascicle XIV Mechanical Engineering* · hakemli
 - [Mathematical Modeling of Resource Allocation to Minimize Makespan in a Flexible Manufacturing System](Arastirmalar/2026-Yuningsih-Mathematical-Modeling-Resource-Allocat.md) — Yuningsih vd. (2026) · *International Journal of Global Operations Research* · hakemli
 <!-- AUTO:RECENT:END -->
 

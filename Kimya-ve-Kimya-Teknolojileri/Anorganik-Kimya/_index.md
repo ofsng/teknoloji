@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Metal-organic frameworks: Intelligent nanoplatforms for sustainable plant bacterial disease management](Metal-Organik-Kafesler/Arastirmalar/2026-Ijaz-Metal-organic-frameworks-Intelligent.md) — Ijaz vd. (2026) · *Materials Today Sustainability* · hakemli
 - [Silafluorene Metal-Organic Framework for the Photodetection of Nitroaromatic Compounds](Metal-Organik-Kafesler/Arastirmalar/2026-Xu-Silafluorene-Metal-Organic-Framework.md) — Xu vd. (2026) · *Inorganic Chemistry* · hakemli
 - [Coordination Chemistry-Regulated Bioactive Functions of Metal–Organic Frameworks for Tissue Regeneration](Koordinasyon-Kimyasi/Arastirmalar/2026-Sun-Coordination-Chemistry-Regulated-Bioactive.md) — Sun vd. (2026) · *Inorganics* · hakemli
 - [Quantum Sensing of Lithium Ions with Defect-Engineered Recognition Pockets in a TEMPO-Modified Covalent Organic Framework](Kovalent-Organik-Kafesler/Arastirmalar/2026-Sun-Quantum-Sensing-Lithium-Ions.md) — Sun vd. (2026) · *Journal of the American Chemical Society* · hakemli

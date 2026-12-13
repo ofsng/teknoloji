@@ -26,6 +26,7 @@ collected_at: 2026-12-12
 last_checked_at: 2026-12-12
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-13
 ---
 
 # Sustainable mechanical recycling of cotton textile waste: impact of structure based feedstock optimisation on fibre length outcomes and closed-loop recovery

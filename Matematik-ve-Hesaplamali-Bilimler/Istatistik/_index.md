@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **12**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **13**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -96,6 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [From causal diagrams to estimation: a tutorial on structural causal models](Nedensel-Cikarim/Yapisal-Nedensel-Modeller/Arastirmalar/2026-Ahsen-From-causal-diagrams-estimation.md) — Ahsen vd. (2026) · *Foundations and Trends® in Technology Information and Operations Management* · hakemli
 - [Pre-Emptive Diagnosis of Predictability for COVID-19 Epidemics Using a Time Series Analysis Framework](Zaman-Serisi-Analizi/Arastirmalar/2026-Sumi-Pre-Emptive-Diagnosis-Predictability.md) — Sumi vd. (2026) · *Reports — Medical Cases Images and Videos* · hakemli
 - [The Survival-Power Gamma Distribution: Properties, Maximum Likelihood Estimation and Identifiability](Istatistiksel-Cikarim/Frekansci-Cikarim/En-Cok-Olabilirlik-Kestirimi/Arastirmalar/2026-Ajewole-The-Survival-Power-Gamma.md) — Ajewole vd. (2026) · *African Journal of Mathematics and Statistics Studies* · hakemli
 - [A Semiparametric Nonlinear Mixed Effects Model with Penalized Splines Using Automatic Differentiation](Regresyon-Analizi/Karma-Etkiler-Modelleri/Arastirmalar/2026-D-Alessandro-Semiparametric-Nonlinear-Mixed-Effe.md) — D'Alessandro vd. (2026) · *Journal of Computational and Graphical Statistics* · hakemli
@@ -103,7 +104,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Are the Machine Learning-Based Multiple Imputation Methods Superior to the Parametric Imputation Methods for Confirmatory Factor Analysis With Missing Data?](Cok-Degiskenli-Istatistik/Faktor-Analizi/Arastirmalar/2026-Yanarates-Are-the-Machine-Learning.md) — Yanarateş (2026) · *Applied Psychological Measurement* · hakemli
 - [Quantitative bounds for high-dimensional nonlinear functionals of Gaussian processes](Istatistiksel-Cikarim/Bayesci-Istatistik/Bayesci-Parametrik-Olmayan-Yontemler/Gauss-Surecleri/Arastirmalar/2026-Basse-OConnor-Quantitative-bounds-for-high.md) — Basse-O’Connor vd. (2026) · *The Annals of Applied Probability* · hakemli · atıf: 1
 - [Quantum-enhanced Markov Chain Monte Carlo for Combinatorial Optimization](Istatistiksel-Cikarim/Bayesci-Istatistik/Markov-Zinciri-Monte-Carlo/Arastirmalar/2026-Marshall-Quantum-enhanced-Markov-Chain.md) — Marshall vd. (2026) · *Physical Review Research* · hakemli · atıf: 11
-- [Inference on the significance of modalities in multimodal generalized linear models](Regresyon-Analizi/Genellestirilmis-Dogrusal-Modeller/Arastirmalar/2026-Jin-Inference-the-significance-modalities.md) — Jin vd. (2026) · *Statistical Theory and Related Fields* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

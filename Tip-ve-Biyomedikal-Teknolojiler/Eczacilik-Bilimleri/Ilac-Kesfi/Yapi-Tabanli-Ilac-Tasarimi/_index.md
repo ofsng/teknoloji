@@ -76,8 +76,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Molecular Docking and Molecular Dynamics Simulations in Structure-Based Drug Design: Current Advances and Future Directions](Arastirmalar/2026-Kumari-Molecular-Docking-and-Molecular.md) — Kumari vd. (2026) · *Current Drug Discovery Technologies* · hakemli
 - [Advancing Structure-Based Drug Design with Bayesian Flow Networks and Stochastic Differential Equations](Arastirmalar/2026-Wang-Advancing-Structure-Based-Drug.md) — Wang vd. (2026) · *IEEE Journal of Biomedical and Health Informatics* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -88,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Molecular Docking and Molecular Dynamics Simulations in Structure-Based Drug Design: Current Advances and Future Directions](Arastirmalar/2026-Kumari-Molecular-Docking-and-Molecular.md) — Kumari vd. (2026) · *Current Drug Discovery Technologies* · hakemli
 - [Advancing Structure-Based Drug Design with Bayesian Flow Networks and Stochastic Differential Equations](Arastirmalar/2026-Wang-Advancing-Structure-Based-Drug.md) — Wang vd. (2026) · *IEEE Journal of Biomedical and Health Informatics* · hakemli
 <!-- AUTO:RECENT:END -->
 

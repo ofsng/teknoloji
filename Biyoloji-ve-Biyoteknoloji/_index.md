@@ -94,7 +94,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **65**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **67**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -104,6 +104,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Ranking candidate tumor phylogenies using single-cell DNA sequencing with Arborist](Genetik-ve-Genomik/DNA-Dizileme/Arastirmalar/2026-Weber-Ranking-candidate-tumor-phylogenies.md) — Weber vd. (2026) · *Genome Research* · hakemli
 - [Functional validation of human genetic variants linked to ageing-related phenotypes using mouse models](Genetik-ve-Genomik/Insan-Genetigi/Arastirmalar/2026-Afolayan-Functional-validation-human-genetic.md) — Afolayan vd. (2026) · *Essays in Biochemistry* · hakemli
 - [Benchmarking open source and commercial germline SNV variant calling pipelines across multiple computational infrastructures](Biyoenformatik-ve-Hesaplamali-Biyoloji/Dizi-Analizi/Varyant-Belirleme/Arastirmalar/2026-Baudet-Benchmarking-open-source-and.md) — Baudet vd. (2026) · *BMC Genomics* · hakemli
 - [The Role of Molecular Genetics and Genomics to Fight Blast of Finger Millet](Genetik-ve-Genomik/Arastirmalar/2026-Wambua-The-Role-Molecular-Genetics.md) — Wambua vd. (2026) · *Crops* · hakemli
@@ -111,7 +112,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A Conversation with Professor Maria Cristina Nonato, PhD: From Physics to Structural Biology: Structure, Drug Discovery, and the Future of Science](Yapisal-Biyoloji/Arastirmalar/2026-Nonato-Conversation-with-Professor-Maria.md) — Nonato vd. (2026) · *Direct Science Open Journal* · hakemli
 - [CRISPR-Cas Systems in Modern Biotechnology: Molecular Mechanisms, Genome Engineering Applications, and Clinical Perspectives in Personalized Medicine](Genetik-ve-Genomik/Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Hadian-CRISPR-Cas-Systems-Modern.md) — Hadian (2026) · *High Yield Medical Reviews* · hakemli
 - [Multiplexed detection technology based on the CRISPR-Cas system: current status, strategies, and challenges](Genetik-ve-Genomik/Genom-Muhendisligi/Gen-Duzenleme/CRISPR-Cas-Sistemleri/Arastirmalar/2026-Wang-Multiplexed-detection-technology-based.md) — Wang vd. (2026) · *Analytical Methods* · hakemli
-- [Genome-wide association study of chronic kidney disease in stroke survivors with type 2 diabetes](Genetik-ve-Genomik/Insan-Genetigi/Genom-Boyu-Iliskilendirme-Calismalari/Arastirmalar/2026-Wu-Genome-wide-association-study.md) — Wu vd. (2026) · *Renal Failure* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

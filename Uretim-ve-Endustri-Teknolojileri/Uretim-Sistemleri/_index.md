@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **6**.
 
 - [Leveraging cubism principles to foster innovation in manufacturing systems: an AI-enabled mixed-methods analysis](Arastirmalar/2026-Jahanyan-Leveraging-cubism-principles-foster.md) — Jahanyan vd. (2026) · *Innovation & Management Review* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [FLEXIBLE MANUFACTURING SYSTEMS: THEORETICAL FOUNDATIONS OF DESIGN, PLANNING AND PERFORMANCE MODELLING](Esnek-Uretim-Sistemleri/Arastirmalar/2026-Daschievici-FLEXIBLE-MANUFACTURING-SYSTEMS-THEOR.md) — Daschievici (2026) · *Analele Universităţii Dunărea de Jos din Galaţi Fascicula XIV Inginerie mecanică = Annals of “Dunarea de Jos“ University of Galati Fascicle XIV Mechanical Engineering* · hakemli
 - [LEAN MANUFACTURING DAN CONTINUOUS IMPROVEMENT UNTUK EFISIENSI PRODUKSI TABLET FARMASI: TINJAUAN LITERATUR](Yalin-Uretim/Arastirmalar/2026-Sari-LEAN-MANUFACTURING-DAN-CONTINUOUS.md) — Sari vd. (2026) · *Jambura Industrial Review (JIREV)* · hakemli
 - [Mathematical Modeling of Resource Allocation to Minimize Makespan in a Flexible Manufacturing System](Esnek-Uretim-Sistemleri/Arastirmalar/2026-Yuningsih-Mathematical-Modeling-Resource-Allocat.md) — Yuningsih vd. (2026) · *International Journal of Global Operations Research* · hakemli
 - [Components, Capabilities, Challenges, Characteristics of Reconfigurable Manufacturing System](Yeniden-Yapilandirilabilir-Uretim-Sistemleri/Arastirmalar/2026-Hiwase-Components-Capabilities-Challenges-Charac.md) — Hiwase vd. (2026) · *International Journal of Science and Research (IJSR)* · hakemli

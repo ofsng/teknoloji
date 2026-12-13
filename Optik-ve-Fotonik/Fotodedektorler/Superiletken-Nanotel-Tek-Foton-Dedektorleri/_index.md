@@ -75,10 +75,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
 - [Mapping the High-Field Response of Superconducting Nanowire Single-Photon Detectors](Arastirmalar/2026-Agarwal-Mapping-the-High-Field.md) — Agarwal vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Non-line-of-sight imaging using a multimode-fiber-coupled fractal superconducting nanowire single-photon detector](Arastirmalar/2026-Li-Non-line-sight-imaging.md) — Li vd. (2026) · *Optics Express* · hakemli
+- [Superconducting nanowire single-photon detector array toward 10 Gcps](Arastirmalar/2026-You-Superconducting-nanowire-single-photon.md) — You vd. (2026) · *Optica* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Superconducting nanowire single-photon detector array toward 10 Gcps](Arastirmalar/2026-You-Superconducting-nanowire-single-photon.md) — You vd. (2026) · *Optica* · hakemli
 - [Non-line-of-sight imaging using a multimode-fiber-coupled fractal superconducting nanowire single-photon detector](Arastirmalar/2026-Li-Non-line-sight-imaging.md) — Li vd. (2026) · *Optics Express* · hakemli
 - [Mapping the High-Field Response of Superconducting Nanowire Single-Photon Detectors](Arastirmalar/2026-Agarwal-Mapping-the-High-Field.md) — Agarwal vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->

@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **23**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **24**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,6 +95,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Should Your Database Systems Use Hardware-Assisted Memory Safety Extensions in Production?](Yazilim-Guvenligi/Bellek-Guvenligi/Arastirmalar/2026-Meignan-Masson-Should-Your-Database-Systems.md) — Meignan--Masson vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
 - [Investigative study on information system security and audit processes at Windhoek Municipal Council](Sistem-Guvenligi/Arastirmalar/2026-Kapiya-Investigative-study-information-system.md) — Kapiya vd. (2026) · *Namibia Journal of Managerial Sciences* · hakemli
 - [SoTTEE: A SoC-Architecture Agnostic Trusted Execution Environment Leveraging Bi-Level Isolation for FPGA Platforms](Sistem-Guvenligi/Guvenilir-Yurutme-Ortamlari/Arastirmalar/2026-Baissat-Chavent-SoTTEE-SoC-Architecture-Agnostic.md) — Baissat-Chavent vd. (2026) · *ACM Transactions on Reconfigurable Technology and Systems* · hakemli
 - [Optimizing Banking Security: A Comparative Study of Biometric Authentication Methods](Kimlik-ve-Erisim-Yonetimi/Biyometrik-Kimlik-Dogrulama/Arastirmalar/2026-Mani-Optimizing-Banking-Security-Comparative.md) — Mani (2026) · *REST Journal on Data Analytics and Artificial Intelligence* · hakemli
@@ -102,7 +103,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Federated machine learning and differential privacy in big data processing: a curriculum module for pre-service informatics teacher education](Gizliligi-Artiran-Teknolojiler/Diferansiyel-Gizlilik/Arastirmalar/2026-Federated-machine-learning-and.md) — Нурбекова vd. (2026) · *Frontiers in Education* · hakemli · atıf: 1
 - [Privacy-Utility Tradeoffs with Quantum Local Differential Privacy](Gizliligi-Artiran-Teknolojiler/Diferansiyel-Gizlilik/Yerel-Diferansiyel-Gizlilik/Arastirmalar/2026-Nuradha-Privacy-Utility-Tradeoffs-with.md) — Nuradha vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 3
 - [Cyber Threat Detection Dashboard a Centralized Platform for Network Security Monitoring and Threat Analysis](Ag-Guvenligi/Arastirmalar/2026-Bembade-Cyber-Threat-Detection-Dashboard.md) — Bembade vd. (2026) · *International Journal of Scientific Research in Computer Science Engineering and Information Technology* · hakemli
-- [A Zero-Trust Architecture for Multinational Military Logistics Data Exchange: A Breach-Propagation Model of Coalition Cyber Resilience](Ag-Guvenligi/Sifir-Guven-Mimarisi/Arastirmalar/2026-Chlebicki-Zero-Trust-Architecture-for.md) — Chlebicki (2026) · *Systemy Logistyczne Wojsk* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

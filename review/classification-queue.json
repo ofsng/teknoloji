@@ -245,6 +245,93 @@
   "url": "https://arxiv.org/abs/2501.08686"
  },
  {
+  "added": "2026-12-13",
+  "arxiv": "2407.19602",
+  "candidates": [
+   [
+    "markov-chain-monte-carlo",
+    8.64
+   ],
+   [
+    "markov-chains",
+    7.1
+   ],
+   [
+    "linear-models",
+    5.64
+   ],
+   [
+    "generalized-linear-models",
+    4.94
+   ],
+   [
+    "monte-carlo-methods",
+    3.7
+   ],
+   [
+    "statistics",
+    1.85
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1080/01621459.2026.2710382",
+  "keys": [
+   "arxiv:2407.19602",
+   "doi:10.1080/01621459.2026.2710382",
+   "title:metropolishastingswithscalablesubsampling|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "The Metropolis–Hastings (MH) algorithm is one of the most widely used Markov Chain Monte Carlo schemes for generating samples from Bayesian posterior distributions. The algorithm is asymptotically exact, flexible and easy to implement. However, in the context of Bayesian inference for large datasets, evaluating the likelihood on the full data for thousands of iterations until convergence can be prohibitively expensive. This paper introduces a new subsample MH algorithm that satisfies detailed balance with respect to the target posterior and utilises control variates to enable exact, efficient Bayesian inference on datasets with large numbers of observations. Through theoretical results, simulation experiments and real-world applications on certain generalised linear models, we demonstrate that our method requires substantially smaller subsamples and is computationally more efficient than the standard MH algorithm and other exact subsample MH algorithms.",
+   "abstract_license": "cc-by",
+   "arxiv": "2407.19602",
+   "authors": [
+    "Estevão B. Prado",
+    "Christopher Nemeth",
+    "Chris Sherlock"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 11,
+   "doi": "10.1080/01621459.2026.2710382",
+   "is_retracted": false,
+   "keywords": [
+    "Metropolis-Hastings algorithm",
+    "subsampling",
+    "control variates",
+    "Markov chain Monte Carlo",
+    "Bayesian posterior inference",
+    "big data",
+    "computational efficiency",
+    "detailed balance",
+    "generalized linear models"
+   ],
+   "language": "en",
+   "oa_created": "2024-08-01",
+   "peer_reviewed": true,
+   "publication": "Journal of the American Statistical Association",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4401201849"
+   ],
+   "title": "Metropolis–Hastings with Scalable Subsampling",
+   "topics": [
+    "Markov Chains and Monte Carlo Methods",
+    "Statistics and Probability"
+   ],
+   "updated_date": "2026-12-12",
+   "url": "https://doi.org/10.1080/01621459.2026.2710382"
+  },
+  "score": 8.64,
+  "seen": 1,
+  "suggested": "markov-chain-monte-carlo",
+  "title": "Metropolis–Hastings with Scalable Subsampling",
+  "url": "https://doi.org/10.1080/01621459.2026.2710382"
+ },
+ {
   "added": "2026-11-15",
   "arxiv": "2611.16151",
   "candidates": [
@@ -819,6 +906,82 @@
   "url": "https://doi.org/10.1145/3871043"
  },
  {
+  "added": "2026-12-13",
+  "arxiv": "2310.02492",
+  "candidates": [
+   [
+    "deep-learning",
+    6.94
+   ],
+   [
+    "medical-imaging",
+    3.3
+   ],
+   [
+    "artificial-intelligence",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1109/tpami.2026.3762017",
+  "keys": [
+   "arxiv:2310.02492",
+   "doi:10.1109/tpami.2026.3762017",
+   "title:fairvisionfairidentityscalingforequitabledeeplearningineyediseasescreening|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Equity in AI for healthcare is crucial due to its direct impact on human well-being. Despite advancements in two-dimensional (2D) medical imaging fairness, the fairness of 3D models remains underexplored, hindered by the small sizes of three-dimensional (3D) fairness datasets. Since 3D imaging surpasses 2D imaging in clinical diagnosis, it is critical to understand the fairness of these 3D models. To address this research gap, we conduct a comprehensive study on the fairness of 3D medical imaging models across multiple protected attributes. Our investigation spans both 2D and 3D models and evaluates fairness across five architectures on three common eye diseases, revealing significant biases across race, gender, and ethnicity. To alleviate these biases, we propose a novel fair identity scaling (FIS) method that improves both overall performance and fairness, outperforming various state-of-the-art fairness methods. Moreover, we release Harvard-FairVision, a large-scale medical fairness dataset with 30,000 subjects featuring both 2D and 3D imaging data and six demographic identity attributes. Harvard-FairVision provides labels for three major eye disorders affecting about 380 million people worldwide, serving as a valuable resource for both 2D and 3D fairness learning.",
+   "abstract_license": null,
+   "arxiv": "2310.02492",
+   "authors": [
+    "Yan Luo",
+    "Muhammad Osama Khan",
+    "Yu Tian",
+    "Zehao Dou",
+    "Hao Huang",
+    "Congcong Wen",
+    "Yi Fang",
+    "Mengyu Wang"
+   ],
+   "categories": [
+    "OpenAlex-field:Computer Science"
+   ],
+   "cited_by_count": 46,
+   "doi": "10.1109/tpami.2026.3762017",
+   "is_retracted": false,
+   "keywords": [
+    "algorithmic fairness",
+    "3D medical imaging",
+    "eye disease screening",
+    "protected characteristics",
+    "demographic bias"
+   ],
+   "language": "en",
+   "oa_created": "2023-10-06",
+   "peer_reviewed": true,
+   "publication": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4387389835"
+   ],
+   "title": "FairVision: Fair Identity Scaling for Equitable Deep Learning in Eye Disease Screening",
+   "topics": [
+    "Ethics and Social Impacts of AI",
+    "Artificial Intelligence"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1109/tpami.2026.3762017"
+  },
+  "score": 6.94,
+  "seen": 1,
+  "suggested": "deep-learning",
+  "title": "FairVision: Fair Identity Scaling for Equitable Deep Learning in Eye Disease Screening",
+  "url": "https://doi.org/10.1109/tpami.2026.3762017"
+ },
+ {
   "added": "2026-12-07",
   "arxiv": "2505.20003",
   "candidates": [
@@ -982,6 +1145,189 @@
   "url": "https://doi.org/10.1103/rzbt-glhr"
  },
  {
+  "added": "2026-12-13",
+  "arxiv": "2512.16676",
+  "candidates": [
+   [
+    "retrieval-augmented-generation",
+    6.84
+   ],
+   [
+    "large-language-models",
+    5.2
+   ],
+   [
+    "artificial-intelligence",
+    3.1
+   ],
+   [
+    "compilers",
+    2.2
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1145/3856326",
+  "keys": [
+   "arxiv:2512.16676",
+   "doi:10.1145/3856326",
+   "title:dataflowanllmdrivenframeworkforunifieddatapreparationandworkflowautomationintheeraofdatacentricai|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "The increasing demand for high-quality data to train Large Language Models (LLMs) has highlighted the need for scalable, reliable, and semantically rich data preparation pipelines. However, such pipelines are still commonly assembled from ad-hoc scripts and loosely defined workflows with implicit data dependencies and fragmented intermediate state, complicating validation, reuse, and replay across costly stochastic model calls. To address these issues, we present DataFlow, a unified, programmable, and extensible framework for LLM-driven data preparation. DataFlow represents transformations as operators with explicit input/output key contracts over shared storage and provides a PyTorch-style API for composing them into pipelines whose key dependencies and execution order are validated before execution. The runtime records model-call metadata and intermediate artifacts to support replay. DataFlow instantiates this programming model in 195 operators and six end-to-end pipelines spanning text, reasoning, code, Text-to-SQL, RAG, and knowledge extraction. Building on these contracts, DataFlow-Agent constructs pipelines from natural-language specifications using the operator registry and validates them with the pipeline compiler. In a matched coding-agent setup, DataFlow-Agent raises executable-workflow success rate from 88.3% to 96.5% and cuts per-run cost by 72.5% versus the same agent using ad-hoc scripts. At the system level, matched operator benchmarks show competitive throughput relative to Data-Juicer and NeMo Curator. At the application level, datasets produced by DataFlow yield competitive or improved downstream performance across six workflows at matched training scales, with gains spanning Text-to-SQL, code, and mathematical reasoning. Further, a unified 10K-sample dataset produced by DataFlow enables base models to surpass those trained on the 1M Infinity-Instruct data. These results demonstrate that DataFlow provides a practical and high-performance foundation for reusable, inspectable, and scalable LLM data preparation, establishing a system-level basis for data-centric AI development.",
+   "abstract_license": "cc-by",
+   "arxiv": "2512.16676",
+   "authors": [
+    "Xiaochen Ma",
+    "Hao Liang",
+    "Zhou Liu",
+    "Zhen Hao Wong",
+    "Zhengyang Zhao",
+    "Zimo Meng",
+    "Runming He",
+    "Chengyu Shen",
+    "Qifeng Cai",
+    "Zhaoyang Han",
+    "Meiyi Qiang",
+    "Yalin Feng",
+    "Tianyi Bai",
+    "Zewei Pan",
+    "Ziyi Guo",
+    "Yizhen Jiang",
+    "Jingwen Deng",
+    "Qijie You",
+    "Peichao Lai",
+    "Tianyu Guo",
+    "Chi Hsu Tsai",
+    "Hengyi Feng",
+    "Junzhu Liang",
+    "Rui Hu",
+    "Wenkai Yu",
+    "Junbo Niu",
+    "Bohan Zeng",
+    "Ruichuan An",
+    "Lu Ma",
+    "Jihao Huang",
+    "Yaowei Zheng",
+    "Conghui He",
+    "Linpeng Tang",
+    "Bin Cui",
+    "E Weinan",
+    "Wentao Zhang"
+   ],
+   "categories": [
+    "OpenAlex-field:Computer Science"
+   ],
+   "cited_by_count": 40,
+   "doi": "10.1145/3856326",
+   "is_retracted": false,
+   "keywords": [
+    "data preparation pipeline",
+    "workflow automation",
+    "data-centric AI",
+    "coding agents",
+    "text-to-SQL",
+    "code generation",
+    "mathematical reasoning",
+    "knowledge extraction",
+    "retrieval-augmented generation"
+   ],
+   "language": "en",
+   "oa_created": "2025-12-21",
+   "peer_reviewed": true,
+   "publication": "Proceedings of the ACM on Management of Data",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4417531015"
+   ],
+   "title": "DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI",
+   "topics": [
+    "Topic Modeling",
+    "Artificial Intelligence"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1145/3856326"
+  },
+  "score": 6.84,
+  "seen": 1,
+  "suggested": "retrieval-augmented-generation",
+  "title": "DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI",
+  "url": "https://doi.org/10.1145/3856326"
+ },
+ {
+  "added": "2026-11-22",
+  "arxiv": "2512.01918",
+  "candidates": [
+   [
+    "gravitational-waves",
+    7.1
+   ],
+   [
+    "astronomy-and-astrophysics",
+    3.7
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/5xhw-xk98",
+  "keys": [
+   "arxiv:2512.01918",
+   "doi:10.1103/5xhw-xk98",
+   "title:tightestconstraintsontidallovenumbersofblackholesfromgw250114|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Tidal Love numbers of black holes, zero in classical general relativity for Kerr black holes in vacuum, become non-vanishing in the presence of exotic matter or in alternative theories of gravity, making them a powerful probe of fundamental physics. The gravitational-wave event GW250114, observed with an exceptionally high signal-to-noise ratio, provides a unique opportunity to test this prediction. By analyzing this event, we conclude that the data are consistent with the binary black hole hypothesis, and we place a 90% upper limit on the effective tidal deformability of Λ ̃ < 34.8 . These bounds imply that any matter distribution surrounding each black hole individually must contribute less than ∼ 7 × 10 − 3 of its mass, and they rule out some models of boson stars. Our findings provide the strongest observational constraints yet on black hole tidal deformability and show that the data remain fully consistent with the Kerr black hole prediction of vanishing tidal Love numbers.",
+   "abstract_license": null,
+   "arxiv": "2512.01918",
+   "authors": [
+    "Marc Andrés-Carcasona",
+    "G. Caneva Santoro"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 12,
+   "doi": "10.1103/5xhw-xk98",
+   "is_retracted": false,
+   "keywords": [
+    "tidal Love numbers",
+    "black holes",
+    "GW250114",
+    "binary black holes",
+    "rotating black holes",
+    "modified gravity",
+    "exotic matter",
+    "boson stars",
+    "gravitational waves",
+    "binary neutron stars"
+   ],
+   "language": "en",
+   "oa_created": "2025-12-03",
+   "peer_reviewed": true,
+   "publication": "Physical review. D/Physical review. D.",
+   "publication_type": "article",
+   "published_date": "2026-11-19",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4416968666"
+   ],
+   "title": "Tightest constraints on tidal Love numbers of black holes from GW250114",
+   "topics": [
+    "Pulsars and Gravitational Waves Research",
+    "Astronomy and Astrophysics"
+   ],
+   "updated_date": "2026-11-21",
+   "url": "https://doi.org/10.1103/5xhw-xk98"
+  },
+  "score": 7.1,
+  "seen": 2,
+  "suggested": "gravitational-waves",
+  "title": "Tightest constraints on tidal Love numbers of black holes from GW250114",
+  "url": "https://doi.org/10.1103/5xhw-xk98"
+ },
+ {
   "added": "2026-12-01",
   "arxiv": "2511.03122",
   "candidates": [
@@ -1072,75 +1418,82 @@
   "url": "https://doi.org/10.1038/s41467-026-79640-0"
  },
  {
-  "added": "2026-11-22",
-  "arxiv": "2512.01918",
+  "added": "2026-12-13",
+  "arxiv": "2604.09944",
   "candidates": [
    [
-    "gravitational-waves",
-    7.1
+    "large-language-models",
+    7.18
    ],
    [
-    "astronomy-and-astrophysics",
-    3.7
+    "dynamic-programming",
+    1.49
+   ],
+   [
+    "optimization",
+    0.72
    ]
   ],
   "confidence": "medium",
-  "doi": "10.1103/5xhw-xk98",
+  "doi": "10.1145/3857757",
   "keys": [
-   "arxiv:2512.01918",
-   "doi:10.1103/5xhw-xk98",
-   "title:tightestconstraintsontidallovenumbersofblackholesfromgw250114|2026"
+   "arxiv:2604.09944",
+   "doi:10.1145/3857757",
+   "title:plopcostbasedplacementofsemanticoperatorsinhybridqueryplans|2026"
   ],
   "reason": "orta güven: kesin konum için inceleme gerekli",
   "record": {
-   "abstract": "Tidal Love numbers of black holes, zero in classical general relativity for Kerr black holes in vacuum, become non-vanishing in the presence of exotic matter or in alternative theories of gravity, making them a powerful probe of fundamental physics. The gravitational-wave event GW250114, observed with an exceptionally high signal-to-noise ratio, provides a unique opportunity to test this prediction. By analyzing this event, we conclude that the data are consistent with the binary black hole hypothesis, and we place a 90% upper limit on the effective tidal deformability of Λ ̃ < 34.8 . These bounds imply that any matter distribution surrounding each black hole individually must contribute less than ∼ 7 × 10 − 3 of its mass, and they rule out some models of boson stars. Our findings provide the strongest observational constraints yet on black hole tidal deformability and show that the data remain fully consistent with the Kerr black hole prediction of vanishing tidal Love numbers.",
-   "abstract_license": null,
-   "arxiv": "2512.01918",
+   "abstract": "Recent database systems have introduced semantic operators that leverage large language models (LLMs) to filter, join, and project over structured data using natural language predicates. These operators are often combined with traditional relational operators to produce hybrid query plans whose execution cost depends on both expensive LLM calls and conventional database processing. A key optimization question is where to place each semantic operator relative to the relational operators in the plan: placing them early reduces the data that subsequent operators process, but requires more LLM calls; placing them late reduces LLM calls through deduplication, but forces relational operators to process larger intermediate data. Existing systems either ignore this placement question or apply simple heuristics without considering the full cost trade-off. We present PLOP, a plan-level optimizer for hybrid semantic-relational queries. PLOP performs post-optimization placement of semantic operators over a fixed relational plan. PLOP reduces hybrid query planning to semantic filter placement via two equivalence-preserving rewrites. We prove that deferring all semantic filters to the latest possible position minimizes LLM invocations under function caching, but this heuristic can cause relational processing cost to dominate on complex multi-table queries. To balance LLM cost against relational cost, PLOP uses a dynamic-programming-based cost model that finds the placement of semantic operators minimizing their weighted sum. On 44 semantic SQL queries across five schemas and two benchmarks, PLOP-Cost achieves a 1.5x average speedup and PLOP-Pullup achieves a 4.29x average cost reduction while maintaining an average F1 of 0.85 against an unoptimized baseline and 0.84 against human-annotated ground truth. Overall, PLOP achieves significant cost reduction while preserving the highest accuracy among six publicly available systems for semantic query processing.",
+   "abstract_license": "cc-by",
+   "arxiv": "2604.09944",
    "authors": [
-    "Marc Andrés-Carcasona",
-    "G. Caneva Santoro"
+    "Qiuyang Mang",
+    "Yufan Xiang",
+    "Hangrui Zhou",
+    "Runyuan He",
+    "Jiaxiang Yu",
+    "Hanchen Li",
+    "Huanchen Zhang",
+    "Aditya Parameswaran",
+    "Alvin Cheung"
    ],
    "categories": [
-    "OpenAlex-field:Physics and Astronomy"
+    "OpenAlex-field:Computer Science"
    ],
    "cited_by_count": 11,
-   "doi": "10.1103/5xhw-xk98",
+   "doi": "10.1145/3857757",
    "is_retracted": false,
    "keywords": [
-    "tidal Love numbers",
-    "black holes",
-    "GW250114",
-    "binary black holes",
-    "rotating black holes",
-    "modified gravity",
-    "exotic matter",
-    "boson stars",
-    "gravitational waves",
-    "binary neutron stars"
+    "semantic operators",
+    "operator placement",
+    "plan optimization",
+    "large language models",
+    "natural language queries",
+    "relational operators"
    ],
    "language": "en",
-   "oa_created": "2025-12-03",
+   "oa_created": "2026-04-15",
    "peer_reviewed": true,
-   "publication": "Physical review. D/Physical review. D.",
+   "publication": "Proceedings of the ACM on Management of Data",
    "publication_type": "article",
-   "published_date": "2026-11-19",
+   "published_date": "2026-12-10",
    "related_versions": [],
    "source_ids": [
-    "openalex:W4416968666"
+    "openalex:W7154380691"
    ],
-   "title": "Tightest constraints on tidal Love numbers of black holes from GW250114",
+   "title": "PLOP: Cost-Based Placement of Semantic Operators in Hybrid Query Plans",
    "topics": [
-    "Pulsars and Gravitational Waves Research",
-    "Astronomy and Astrophysics"
+    "Advanced Database Systems and Queries",
+    "Information Systems"
    ],
-   "updated_date": "2026-11-21",
-   "url": "https://doi.org/10.1103/5xhw-xk98"
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1145/3857757"
   },
-  "score": 7.1,
+  "score": 7.18,
   "seen": 1,
-  "suggested": "gravitational-waves",
-  "title": "Tightest constraints on tidal Love numbers of black holes from GW250114",
-  "url": "https://doi.org/10.1103/5xhw-xk98"
+  "suggested": "large-language-models",
+  "title": "PLOP: Cost-Based Placement of Semantic Operators in Hybrid Query Plans",
+  "url": "https://doi.org/10.1145/3857757"
  },
  {
   "added": "2026-12-01",
@@ -1733,6 +2086,90 @@
   "url": "https://doi.org/10.1103/1nvh-twns"
  },
  {
+  "added": "2026-12-13",
+  "arxiv": "2603.02952",
+  "candidates": [
+   [
+    "foundation-models",
+    6.6
+   ],
+   [
+    "gene-regulatory-networks",
+    4.8
+   ],
+   [
+    "transcriptomics",
+    3.25
+   ],
+   [
+    "spatial-transcriptomics",
+    3.1
+   ],
+   [
+    "molecular-biology",
+    3.1
+   ],
+   [
+    "autoencoders",
+    2.89
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1038/s41598-026-82660-x",
+  "keys": [
+   "arxiv:2603.02952",
+   "doi:10.1038/s41598-026-82660-x",
+   "title:sparseautoencodersrevealorganizedbiologicalknowledgebutminimalregulatorylogicinsinglecellfoundationmodels|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Whether single-cell foundation models encode causal regulatory logic, rather than statistical co-expression, remains unclear. We trained TopK sparse autoencoders on residual-stream activations from every layer of Geneformer V2-316M and scGPT whole-human, producing atlases of 82,525 and 24,527 features, released as interactive platforms. The features are biologically organized: 29–59% annotate to standard ontologies and form co-activation modules. Under a capacity-matched comparison they are not hidden from linear decomposition—truncated SVD needs rank 250–403 to match their reconstruction quality—but give a sparse parameterization supporting per-feature intervention. Ablating one feature disrupts the genes it fires on by 35–67 $$\\times $$, but not the wider process it is annotated with. Against CRISPRi perturbation in four cell lines, only 1 of 66 transcription factors shows target-specific responses. Benchmarking against differential expression on the same perturbed cells, established network inference and random controls explains why: that assay measures 6546 genes and the median perturbed factor has one curated target among them, so target-specific recovery is undefined for most of the panel. On perturbation data covering the transcriptome the features do enrich for curated regulons under a permissive response threshold, for 3 of 13 factors against 1 of 10 perturbations of non-regulatory genes—the direction specificity predicts, on a panel too small to establish it ($$p = 0.60$$). Whether these representations carry a small amount of factor-specific regulatory information is therefore not settled by currently available assays, and how much of a regulon a screen can measure is essential to interpreting any claim about what a model encodes.",
+   "abstract_license": "cc-by",
+   "arxiv": "2603.02952",
+   "authors": [
+    "Ihor Kendiukhov"
+   ],
+   "categories": [
+    "OpenAlex-field:Biochemistry, Genetics and Molecular Biology"
+   ],
+   "cited_by_count": 14,
+   "doi": "10.1038/s41598-026-82660-x",
+   "is_retracted": false,
+   "keywords": [
+    "sparse autoencoders",
+    "single-cell foundation models",
+    "Geneformer",
+    "scGPT",
+    "gene regulatory networks",
+    "regulon",
+    "feature ablation",
+    "single-cell transcriptomics"
+   ],
+   "language": "en",
+   "oa_created": "2026-03-05",
+   "peer_reviewed": true,
+   "publication": "Scientific Reports",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7133532037"
+   ],
+   "title": "Sparse autoencoders reveal organized biological knowledge but minimal regulatory logic in single-cell foundation models",
+   "topics": [
+    "Single-cell and spatial transcriptomics",
+    "Molecular Biology"
+   ],
+   "updated_date": "2026-12-12",
+   "url": "https://doi.org/10.1038/s41598-026-82660-x"
+  },
+  "score": 6.6,
+  "seen": 1,
+  "suggested": "foundation-models",
+  "title": "Sparse autoencoders reveal organized biological knowledge but minimal regulatory logic in single-cell foundation models",
+  "url": "https://doi.org/10.1038/s41598-026-82660-x"
+ },
+ {
   "added": "2026-12-07",
   "arxiv": "2507.17886",
   "candidates": [
@@ -1877,6 +2314,90 @@
   "suggested": "particle-detectors",
   "title": "Particle detector in a position-superposed black hole spacetime",
   "url": "https://doi.org/10.1103/x6fp-ph3x"
+ },
+ {
+  "added": "2026-12-13",
+  "arxiv": "2506.08201",
+  "candidates": [
+   [
+    "machine-learning",
+    6.14
+   ],
+   [
+    "differential-privacy",
+    5.5
+   ],
+   [
+    "artificial-intelligence",
+    3.1
+   ],
+   [
+    "analysis",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1108/ftsec-08-2025-0052",
+  "keys": [
+   "arxiv:2506.08201",
+   "doi:10.1108/ftsec-08-2025-0052",
+   "title:correlatednoisemechanismsfordifferentiallyprivatelearningatutorialonmathematicalfoundationsandpracticalaspects|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "This monograph explores the design and analysis of correlated noise mechanisms for differential privacy (DP), focusing on private training of AI and machine learning models via the core primitive of estimating weighted prefix sums. While typical DP mechanisms inject independent noise into each step of a stochastic gradient (SGD) learning algorithm to protect the privacy of the training data, a growing body of research demonstrates that introducing (anti-)correlations in the noise can significantly improve privacy-utility trade-offs by carefully canceling out some of the noise added in previous steps. Such correlated noise mechanisms, known variously as matrix mechanisms, factorization mechanisms, and DP-Follow-the-Regularized-Leader (DP-FTRL), when applied to learning algorithms, have also been influential in practice, with industrial deployment at a global scale. Unfortunately, the rapid development of this field along with complex mathematical foundations, poses a high barrier to entry for researchers and practitioners. This monograph provides a pedagogical tutorial on correlated noise mechanisms, with an emphasis on the theoretical principles governing their design and derivation, as well as practical considerations such as scalability and runtime. The authors start with private prefix sum estimation in the streaming setting, where each example is only processed in a single training step. The authors focus on mechanisms with structural constraints designed to balance high utility with low time and space complexity. Next, the authors allow each example to participate in multiple training steps to accommodate practical private AI model training. While the authors focus on the example-level notion of privacy, the authors also discuss the straightforward generalization to user-level privacy (where the DP guarantee extends to possibly multiple training examples all associated with the same user). The authors also discuss how to numerically find the precise correlations (that is, the noise cancellation schedule) and offer implementation details and guidance for practitioners. Finally, the authors survey promising theoretical and applied open problems for researchers to contribute to this active and growing area.",
+   "abstract_license": null,
+   "arxiv": "2506.08201",
+   "authors": [
+    "Krishna Pillutla",
+    "Jalaj Upadhyay",
+    "Christopher A. Choquette-Choo",
+    "Krishnamurthy Dvijotham",
+    "Arun Ganesh",
+    "Monika Rauch Henzinger",
+    "Jonathan Katz",
+    "Ryan McKenna",
+    "H. Brendan McMahan",
+    "Keith Rush",
+    "Thomas Steinke",
+    "Abhradeep Thakurta"
+   ],
+   "categories": [
+    "OpenAlex-field:Computer Science"
+   ],
+   "cited_by_count": 29,
+   "doi": "10.1108/ftsec-08-2025-0052",
+   "is_retracted": false,
+   "keywords": [
+    "differential privacy",
+    "private machine learning",
+    "stochastic gradient descent",
+    "noise cancellation",
+    "privacy-utility trade-off"
+   ],
+   "language": "en",
+   "oa_created": "2025-10-10",
+   "peer_reviewed": true,
+   "publication": "Foundations and Trends® in Privacy and Security",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4417255491"
+   ],
+   "title": "Correlated noise mechanisms for differentially private learning: a tutorial on mathematical foundations and practical aspects",
+   "topics": [
+    "Privacy-Preserving Technologies in Data",
+    "Artificial Intelligence"
+   ],
+   "updated_date": "2026-12-11",
+   "url": "https://doi.org/10.1108/ftsec-08-2025-0052"
+  },
+  "score": 6.14,
+  "seen": 1,
+  "suggested": "machine-learning",
+  "title": "Correlated noise mechanisms for differentially private learning: a tutorial on mathematical foundations and practical aspects",
+  "url": "https://doi.org/10.1108/ftsec-08-2025-0052"
  },
  {
   "added": "2026-12-07",
@@ -2116,6 +2637,82 @@
   "suggested": "point-processes",
   "title": "Smallest gaps of the two-dimensional Coulomb gas",
   "url": "https://doi.org/10.1017/fms.2026.10326"
+ },
+ {
+  "added": "2026-12-13",
+  "arxiv": "2602.04430",
+  "candidates": [
+   [
+    "llm-inference-optimization",
+    6.42
+   ],
+   [
+    "large-language-models",
+    4.8
+   ],
+   [
+    "optimization",
+    0.66
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1145/3858432",
+  "keys": [
+   "arxiv:2602.04430",
+   "doi:10.1145/3858432",
+   "title:thestrettoexecutionengineforsemanticdatasystems|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Semantic data systems enable querying over both structured and unstructured data using LLMs, but a central challenge is navigating the performance--accuracy trade-off when selecting among alternative strategies for executing semantic operators. In this paper, we present Stretto, a new execution engine for semantic query processing that combines a novel optimizer with a rich set of physical execution strategies for semantic operators. Unlike prior work, Stretto provides global --- rather than per-operator --- accuracy guarantees while optimizing query performance. To this end, Stretto formulates query planning as a constrained optimization problem and employs a gradient-based optimizer to jointly select operator implementations and allocate error budgets across the full query plan. Furthermore, to enable diverse execution choices, Stretto introduces a new technique that builds on KV-cache compression to realize a spectrum of physical execution strategies for semantic operators with controllable runtime--accuracy trade-offs. Experimental results demonstrate that Stretto outperforms state-of-the-art systems while consistently satisfying quality guarantees.",
+   "abstract_license": "cc-by",
+   "arxiv": "2602.04430",
+   "authors": [
+    "Gabriele Sanmartino",
+    "Matthias Urban",
+    "Paolo Papotti",
+    "Carsten Binnig"
+   ],
+   "categories": [
+    "OpenAlex-field:Computer Science"
+   ],
+   "cited_by_count": 13,
+   "doi": "10.1145/3858432",
+   "is_retracted": false,
+   "keywords": [
+    "semantic query processing",
+    "execution engine",
+    "query optimization",
+    "guaranteed accuracy",
+    "gradient-based optimizer",
+    "KV cache compression",
+    "large language models",
+    "accuracy-performance trade-off",
+    "query planning"
+   ],
+   "language": "en",
+   "oa_created": "2026-02-07",
+   "peer_reviewed": true,
+   "publication": "Proceedings of the ACM on Management of Data",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7127981330"
+   ],
+   "title": "The Stretto Execution Engine for Semantic Data Systems",
+   "topics": [
+    "Advanced Database Systems and Queries",
+    "Information Systems"
+   ],
+   "updated_date": "2026-12-12",
+   "url": "https://doi.org/10.1145/3858432"
+  },
+  "score": 6.42,
+  "seen": 1,
+  "suggested": "llm-inference-optimization",
+  "title": "The Stretto Execution Engine for Semantic Data Systems",
+  "url": "https://doi.org/10.1145/3858432"
  },
  {
   "added": "2026-11-23",
@@ -2485,6 +3082,86 @@
   "suggested": "causal-inference",
   "title": "Deep Learning for Individual Heterogeneity*",
   "url": "https://doi.org/10.1080/01621459.2026.2763634"
+ },
+ {
+  "added": "2026-12-13",
+  "arxiv": "2601.15523",
+  "candidates": [
+   [
+    "quantum-algorithms",
+    6.54
+   ],
+   [
+    "hamiltonian-simulation",
+    5.5
+   ],
+   [
+    "molecular-physics",
+    3.1
+   ],
+   [
+    "quantum-computing",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/r888-s8t3",
+  "keys": [
+   "arxiv:2601.15523",
+   "doi:10.1103/r888-s8t3",
+   "title:provablequantumspeedupsforreactionrateestimationinhighdimensionalfokkerplanckdynamics|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "The Fokker-Planck equation models rare events across sciences, but direct solution of the PDE is intractable for classical computers due to its high-dimensional nature. Classical stochastic methods circumvent this curse-of-dimensionality and serve as the standard for practicing computational scientists. Quantum algorithms for such non-unitary dynamics often suffer from exponential decay in success probability. We introduce a quantum algorithm that overcomes this bottleneck for estimating reaction rates and dynamical correlation functions more generally. Using a sum-of-squares representation, we develop a Gaussian linear combination of Hamiltonian simulations (Gaussian-LCHS) to represent the non-unitary propagator with O (t ∥ H ∥ log (1 / ϵ)) queries to its block encoding. Crucially, we pair this with a novel technique to directly estimate matrix elements without exponential decay. For η pairwise interacting particles discretized with N plane waves per degree of freedom, we estimate reactive flux to error ϵ using O ˜ ((η 5 / 2 t β α V + η 3 / 2 t / β N) / ϵ) quantum gates, where α V = max r | V ′ (r) / r |. We further prove that under comparable worst-case analytical guarantees, the sharpest classical bounds for estimating reaction rates via simulation of the associated overdamped Langevin dynamics scale as O (t η 2 e Ω (η) / ϵ 4), yielding an exponential improvement in η, a quartic speedup in ϵ, and quadratic speedup in the time horizon t. While classical algorithms may outperform these bounds in practice, this work demonstrates a rigorous route toward quantum advantage for high-dimensional dissipative dynamics.",
+   "abstract_license": "cc-by",
+   "arxiv": "2601.15523",
+   "authors": [
+    "Tyler Kharazi",
+    "Ahmad M. Alkadri",
+    "Kranthi Kiran Mandadapu",
+    "K. Birgitta Whaley"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 9,
+   "doi": "10.1103/r888-s8t3",
+   "is_retracted": false,
+   "keywords": [
+    "quantum algorithms",
+    "reaction rate estimation",
+    "Fokker-Planck equation",
+    "overdamped Langevin dynamics",
+    "block encoding",
+    "sums of squares",
+    "reactive flux",
+    "quantum advantage",
+    "curse of dimensionality"
+   ],
+   "language": "en",
+   "oa_created": "2026-07-22",
+   "peer_reviewed": true,
+   "publication": "PRX Quantum",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7169828780"
+   ],
+   "title": "Provable Quantum Speedups for Reaction-Rate Estimation in High-Dimensional Fokker-Planck Dynamics",
+   "topics": [
+    "Quantum Computing Algorithms and Architecture",
+    "Atomic and Molecular Physics, and Optics"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1103/r888-s8t3"
+  },
+  "score": 6.54,
+  "seen": 1,
+  "suggested": "quantum-algorithms",
+  "title": "Provable Quantum Speedups for Reaction-Rate Estimation in High-Dimensional Fokker-Planck Dynamics",
+  "url": "https://doi.org/10.1103/r888-s8t3"
  },
  {
   "added": "2026-11-23",
@@ -3062,6 +3739,83 @@
   "suggested": "activation-functions",
   "title": "Fractal and regular geometry of deep neural networks",
   "url": "https://doi.org/10.1214/26-aap2344"
+ },
+ {
+  "added": "2026-12-13",
+  "arxiv": null,
+  "candidates": [
+   [
+    "image-segmentation",
+    6.14
+   ],
+   [
+    "computer-vision",
+    3.1
+   ],
+   [
+    "medical-image-segmentation",
+    1.65
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1038/s41467-026-80285-2",
+  "keys": [
+   "doi:10.1038/s41467-026-80285-2",
+   "title:sproutauserfriendlyandscalabletoolkitformulticlasssegmentationofvolumetricimages|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "The manual segmentation of fine-grained, multi-class structures from 3D volumetric data remains a labour-intensive and subjective process. Furthermore, the transition to full automation is frequently hindered by the scarcity of annotated training data and the challenge of adapting complex AI models to specialised biomedical datasets. Here, we introduce SPROUT, an accessible and interpretable framework that uses expert knowledge of image intensity, connectivity and morphology to generate reproducible segmentations without training data. Its adaptive design facilitates parameter reuse across structurally related datasets, supporting both interactive 3D editing and scalable batch processing through an open-source Python library and interactive graphical interface, which can lower the technical barrier for domain experts. We applied the framework to datasets spanning different imaging modalities, anatomical complexities and specimen poses, demonstrating its applicability across selected 2D and 3D tasks. Together with the release of these curated datasets, quantitative benchmarking clarifies how SPROUT and alternative paradigms trade off accuracy against the manual interaction and training data they require. Finally, we show that SPROUT’s results can serve as prompts for interactive AI frameworks, illustrating the potential for synergistic, hybrid segmentation workflows.",
+   "abstract_license": "cc-by",
+   "arxiv": null,
+   "authors": [
+    "Yichen He",
+    "Marco Camaiti",
+    "Lucy E. Roberts",
+    "James M. Mulqueeney",
+    "Eleftherios Ioannou",
+    "Marius Didziokas",
+    "Anjali Goswami"
+   ],
+   "categories": [
+    "OpenAlex-field:Computer Science"
+   ],
+   "cited_by_count": 11,
+   "doi": "10.1038/s41467-026-80285-2",
+   "is_retracted": false,
+   "keywords": [
+    "multi-class segmentation",
+    "3D image segmentation",
+    "sprouts",
+    "image intensity",
+    "connectivity",
+    "morphology",
+    "hybrid segmentation",
+    "biomedical imaging"
+   ],
+   "language": "en",
+   "oa_created": "2024-11-24",
+   "peer_reviewed": true,
+   "publication": "Nature Communications",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4404648091"
+   ],
+   "title": "SPROUT: a user-friendly and scalable toolkit for multi-class segmentation of volumetric images",
+   "topics": [
+    "Medical Image Segmentation Techniques",
+    "Computer Vision and Pattern Recognition"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1038/s41467-026-80285-2"
+  },
+  "score": 6.14,
+  "seen": 1,
+  "suggested": "image-segmentation",
+  "title": "SPROUT: a user-friendly and scalable toolkit for multi-class segmentation of volumetric images",
+  "url": "https://doi.org/10.1038/s41467-026-80285-2"
  },
  {
   "added": "2026-12-01",
@@ -4585,6 +5339,82 @@
   "url": "https://doi.org/10.1126/scitranslmed.adt8040"
  },
  {
+  "added": "2026-12-13",
+  "arxiv": "2602.03128",
+  "candidates": [
+   [
+    "large-language-models",
+    5.44
+   ],
+   [
+    "multi-agent-systems",
+    4.34
+   ],
+   [
+    "artificial-intelligence",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1145/3856318",
+  "keys": [
+   "arxiv:2602.03128",
+   "doi:10.1145/3856318",
+   "title:architecturaldesignnotonlymodelintelligencegovernsmultiagentllmperformance|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Multi-agent LLM frameworks are data-intensive systems that govern how agents orchestrate tasks, manage state, and coordinate decisions. These architectural choices control execution overhead, memory behavior, planning effectiveness, and coordination scalability. Their impact on system performance remains poorly understood. Existing benchmarks evaluate individual agent capabilities in isolation and lack standardized framework-level comparison. We make four contributions. We introduce an architectural taxonomy that decomposes multi-agent LLM frameworks along five dimensions: orchestration, memory, planning interfaces, specialization, and communication topology. We develop MAFBench, a unified evaluation suite that integrates existing benchmarks within a standardized execution pipeline. We conduct a controlled empirical study across nine frameworks, fixing the underlying LLM and varying only architectural design choices. We distill the results into six evidence-based design principles. Architectural design, not only model intelligence, governs performance. Orchestration alone increases latency by over 60×, and a minimal implementation of the same paradigm isolates that cost as implementation rather than paradigm. Schema-constrained planning interfaces reduce accuracy by up to 32 points through formatting failures, not reasoning errors. Communication topology drops coordination success from above 90% to below 30% under mismatched structure. Memory architecture controls recall and scalability independent of context window size, and no evaluated framework natively supports controlled knowledge revision.",
+   "abstract_license": "cc-by",
+   "arxiv": "2602.03128",
+   "authors": [
+    "Abdelghny Orogat",
+    "Ana Rostam",
+    "Essam A. H. Mansour"
+   ],
+   "categories": [
+    "OpenAlex-field:Computer Science"
+   ],
+   "cited_by_count": 20,
+   "doi": "10.1145/3856318",
+   "is_retracted": false,
+   "keywords": [
+    "multi-agent LLM framework",
+    "architectural design",
+    "benchmarking",
+    "orchestration",
+    "memory architecture",
+    "communication topology",
+    "agent specialization",
+    "execution latency",
+    "knowledge revision",
+    "design principles"
+   ],
+   "language": "en",
+   "oa_created": "2026-02-06",
+   "peer_reviewed": true,
+   "publication": "Proceedings of the ACM on Management of Data",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7127576860"
+   ],
+   "title": "Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance",
+   "topics": [
+    "Multi-Agent Systems and Negotiation",
+    "Artificial Intelligence"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1145/3856318"
+  },
+  "score": 5.44,
+  "seen": 1,
+  "suggested": "large-language-models",
+  "title": "Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance",
+  "url": "https://doi.org/10.1145/3856318"
+ },
+ {
   "added": "2026-11-22",
   "arxiv": "2611.24967",
   "candidates": [
@@ -5675,6 +6505,75 @@
   "url": "https://doi.org/10.1086/743475"
  },
  {
+  "added": "2026-12-13",
+  "arxiv": "2409.05050",
+  "candidates": [
+   [
+    "polynomial-chaos-expansion",
+    5.32
+   ],
+   [
+    "uncertainty-quantification",
+    3.0
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1093/imanum/drag121",
+  "keys": [
+   "arxiv:2409.05050",
+   "doi:10.1093/imanum/drag121",
+   "title:samplingrecoveryinbochnerspacesandapplicationstoparametricpdes|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We prove convergence rates of linear sampling recovery of functions in abstract Bochner spaces satisfying weighted summability of their generalized polynomial chaos expansion coefficients. The underlying algorithm is a function-valued extension of the least-squares method widely used and thoroughly studied in scalar-valued function recovery. We apply our theory to two core problems in computational uncertainty quantification. First, we address nonintrusive approximations of solutions to parametric elliptic or parabolic PDEs with log-normal or affine inputs using a finite set of particular solvers. Second, we consider approximating infinite-dimensional holomorphic functions that arise as solutions to more general parametric PDEs with Gaussian random field inputs. Our framework allows a unified treatment of the log-normal and affine input models and yields substantial improvements to the state of the art of these problems. More specifically, we obtain convergence rates that improve known results by a polynomial factor in the log-normal case and by a logarithmic factor in the affine case.",
+   "abstract_license": null,
+   "arxiv": "2409.05050",
+   "authors": [
+    "Felix Bartel",
+    "Ðinh Dũng"
+   ],
+   "categories": [
+    "OpenAlex-field:Engineering"
+   ],
+   "cited_by_count": 11,
+   "doi": "10.1093/imanum/drag121",
+   "is_retracted": false,
+   "keywords": [
+    "sampling recovery",
+    "Bochner spaces",
+    "polynomial chaos expansion",
+    "convergence rate",
+    "parametric PDEs",
+    "uncertainty quantification",
+    "Gaussian random fields",
+    "analytic functions"
+   ],
+   "language": "en",
+   "oa_created": "2024-10-22",
+   "peer_reviewed": true,
+   "publication": "IMA Journal of Numerical Analysis",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4403617444"
+   ],
+   "title": "Sampling recovery in Bochner spaces and applications to parametric PDEs",
+   "topics": [
+    "Probabilistic and Robust Engineering Design",
+    "Computational Mechanics"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1093/imanum/drag121"
+  },
+  "score": 5.32,
+  "seen": 1,
+  "suggested": "polynomial-chaos-expansion",
+  "title": "Sampling recovery in Bochner spaces and applications to parametric PDEs",
+  "url": "https://doi.org/10.1093/imanum/drag121"
+ },
+ {
   "added": "2026-11-14",
   "arxiv": "2509.14203",
   "candidates": [
@@ -5832,6 +6731,85 @@
   "suggested": "digital-twins",
   "title": "Natural language querying of IFC models through complementary relational and graph representations",
   "url": "https://doi.org/10.1016/j.autcon.2026.107390"
+ },
+ {
+  "added": "2026-12-13",
+  "arxiv": null,
+  "candidates": [
+   [
+    "magnetic-resonance-imaging",
+    5.16
+   ],
+   [
+    "radiology",
+    1.85
+   ],
+   [
+    "storage-interfaces",
+    0.45
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1162/imag.a.1487",
+  "keys": [
+   "doi:10.1162/imag.a.1487",
+   "title:quantifyingbrainwidecerebrospinalfluidflowdynamicsusingslowflowsensitizedphasecontrastmri|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Cerebrospinal fluid (CSF) flow is a key component of the brain’s waste clearance system. However, our understanding of CSF flow in the human brain is limited due to a lack of non-invasive tools for measuring slow flow. Here, we propose a CSF flowmetry technique using phase-contrast Magnetic Resonance Imaging (MRI) combined with a slow-flow-sensitized echo planar imaging (EPI) acquisition. It achieves high sensitivity in measuring slow CSF flow (e.g., 100 μm/s) compared to conventional phase-contrast MRI, and demonstrates the feasibility of quantitative measurement of the slow-flow velocity and direction with whole-brain coverage, spanning from ventricles to subarachnoid space (SAS). Our proof-of-concept results demonstrate repeatable flow measurements and show that both cardiac pulsation and respiration can induce detectable SAS CSF flow changes. Our data also suggest that cardiac pulsation has a stronger driving effect on brain-wide CSF flow compared to respiration. This technique provides a valuable tool for investigating CSF flow dynamics and their driving factors.",
+   "abstract_license": "cc-by",
+   "arxiv": null,
+   "authors": [
+    "Zijing Dong",
+    "Fuyixue Wang",
+    "Amelia Strom",
+    "Korbinian Eckstein",
+    "Beata Bachrátá",
+    "Simon Robinson",
+    "Bruce Robert Rosen",
+    "Lawrence L. Wald",
+    "Laura D. Lewis",
+    "Jon̈athan R. Polimeni"
+   ],
+   "categories": [
+    "OpenAlex-field:Medicine"
+   ],
+   "cited_by_count": 14,
+   "doi": "10.1162/imag.a.1487",
+   "is_retracted": false,
+   "keywords": [
+    "cerebrospinal fluid flow",
+    "echo planar imaging",
+    "brain waste clearance",
+    "subarachnoid space",
+    "ventricles",
+    "cardiac pulsation",
+    "respiration"
+   ],
+   "language": "en",
+   "oa_created": "2025-03-27",
+   "peer_reviewed": true,
+   "publication": "Imaging Neuroscience",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4408874428"
+   ],
+   "title": "Quantifying brain-wide cerebrospinal fluid flow dynamics using slow-flow-sensitized phase-contrast MRI",
+   "topics": [
+    "Advanced MRI Techniques and Applications",
+    "Radiology, Nuclear Medicine and Imaging"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1162/imag.a.1487"
+  },
+  "score": 5.16,
+  "seen": 1,
+  "suggested": "magnetic-resonance-imaging",
+  "title": "Quantifying brain-wide cerebrospinal fluid flow dynamics using slow-flow-sensitized phase-contrast MRI",
+  "url": "https://doi.org/10.1162/imag.a.1487"
  },
  {
   "added": "2026-11-14",
@@ -6819,73 +7797,6 @@
   "url": "https://doi.org/10.1016/j.physa.2026.132293"
  },
  {
-  "added": "2026-11-12",
-  "arxiv": "2611.13447",
-  "candidates": [
-   [
-    "hexagonal-boron-nitride",
-    7.26
-   ],
-   [
-    "two-dimensional-materials",
-    1.65
-   ],
-   [
-    "analysis",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.13447",
-   "title:doublequantumenhancedcoherentcontrolandmagneticsensingofspindefectsinhexagonalboronnitride|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "The negatively charged boron vacancy ($V_{\\mathrm{B}}^{-}$) in hexagonal boron nitride (hBN) is a promising spin defect for quantum sensing in two-dimensional material systems. Previous hBN experiments have mainly exploited the two spin-triplet ground-state single-quantum transitions separately. Here we implement a double-quantum driving scheme based on simultaneous resonant microwave excitation of both ground-state single-quantum transitions, establishing coherent control of the $Δm_s=2$ manifold in a $V_{\\mathrm{B}}^{-}$ ensemble. We compare the resulting double-quantum response with the corresponding single-quantum protocol under identical experimental conditions. The double-quantum protocol enhances the optical readout contrast and yields a 2.6-fold signal-to-noise improvement in AC magnetometry. We further use the double-quantum relaxation channel as a differential probe of electric-field and strain noise, showing that the present data are compatible with correlated-surface or volume-distributed fluctuations, while short-range uncorrelated surface-noise models are disfavored within the assumptions of our analysis. These results establish double-quantum coherent control and frequency-resolved AC magnetometry in hBN spin ensembles, and identify the sample-dependent measurements needed to determine the microscopic origin of the dominant relaxation channels.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.13447",
-   "authors": [
-    "Shihao Ru",
-    "Abdullah Rasmita",
-    "Jiakai Chen",
-    "Yuzhe Yang",
-    "Xiaodan Lyu",
-    "Robert Cernansky",
-    "Edwin Hang Tong Teo",
-    "Jesús Zúñiga-Pérez",
-    "Fedor Jelezko",
-    "Weibo Gao"
-   ],
-   "categories": [
-    "arXiv:quant-ph"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-10",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.13447"
-   ],
-   "title": "Double-quantum enhanced coherent control and magnetic sensing of spin defects in hexagonal boron nitride",
-   "topics": [],
-   "updated_date": "2026-11-10",
-   "url": "https://arxiv.org/abs/2611.13447"
-  },
-  "score": 7.26,
-  "seen": 1,
-  "suggested": "hexagonal-boron-nitride",
-  "title": "Double-quantum enhanced coherent control and magnetic sensing of spin defects in hexagonal boron nitride",
-  "url": "https://arxiv.org/abs/2611.13447"
- },
- {
   "added": "2026-11-17",
   "arxiv": "2611.19049",
   "candidates": [
@@ -7650,6 +8561,88 @@
   "url": "https://arxiv.org/abs/2612.12307"
  },
  {
+  "added": "2026-12-13",
+  "arxiv": "2604.16015",
+  "candidates": [
+   [
+    "neutral-atom-qubits",
+    5.1
+   ],
+   [
+    "variational-autoencoders",
+    4.92
+   ],
+   [
+    "machine-learning",
+    4.8
+   ],
+   [
+    "condensed-matter-physics",
+    3.7
+   ],
+   [
+    "autoencoders",
+    3.23
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1038/s42005-026-02977-x",
+  "keys": [
+   "arxiv:2604.16015",
+   "doi:10.1038/s42005-026-02977-x",
+   "title:discoveringquantumphenomenawithinterpretablemachinelearning|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Interpretable machine learning techniques are becoming essential tools for extracting physical insights from complex quantum data. We build on recent advances in variational autoencoders to demonstrate that such models can learn physically meaningful and interpretable representations from a broad class of unlabeled quantum datasets. From raw measurement data alone, the learned representation reveals rich information about the underlying structure of quantum phase diagrams. We further augment the learning pipeline with symbolic methods, enabling the discovery of compact analytical descriptors that serve as order parameters for the distinct regimes emerging in the learned representations. We demonstrate the framework on experimental Rydberg-atom snapshots, classical shadows of the cluster Ising model, and hybrid discrete-continuous fermionic data, revealing previously unreported phenomena such as a corner-ordering pattern in the Rydberg arrays. These results establish a general framework, which constitutes an important step toward the autonomous discovery of physical descriptors from diverse quantum datasets. All methods are available through qdisc, an open-source Python library designed to make these tools accessible to the broader community.",
+   "abstract_license": "cc-by",
+   "arxiv": "2604.16015",
+   "authors": [
+    "Paulin de Schoulepnikoff",
+    "Hendrik Poulsen Nautrup",
+    "Hans J. Briegel",
+    "Gorka Muñoz-Gil"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 8,
+   "doi": "10.1038/s42005-026-02977-x",
+   "is_retracted": false,
+   "keywords": [
+    "model interpretability",
+    "variational autoencoder",
+    "quantum phase diagram",
+    "order parameter",
+    "symbolic regression",
+    "Rydberg atom arrays",
+    "classical shadows"
+   ],
+   "language": "en",
+   "oa_created": "2026-04-21",
+   "peer_reviewed": true,
+   "publication": "Communications Physics",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7154975017"
+   ],
+   "title": "Discovering quantum phenomena with interpretable machine learning",
+   "topics": [
+    "Quantum many-body systems",
+    "Condensed Matter Physics"
+   ],
+   "updated_date": "2026-12-12",
+   "url": "https://doi.org/10.1038/s42005-026-02977-x"
+  },
+  "score": 5.1,
+  "seen": 1,
+  "suggested": "neutral-atom-qubits",
+  "title": "Discovering quantum phenomena with interpretable machine learning",
+  "url": "https://doi.org/10.1038/s42005-026-02977-x"
+ },
+ {
   "added": "2026-11-30",
   "arxiv": null,
   "candidates": [
@@ -8336,6 +9329,98 @@
   "url": "https://arxiv.org/abs/2611.33596"
  },
  {
+  "added": "2026-12-04",
+  "arxiv": "2612.02989",
+  "candidates": [
+   [
+    "quantum-neural-networks",
+    5.44
+   ],
+   [
+    "quantum-machine-learning",
+    5.44
+   ],
+   [
+    "molecular-physics",
+    3.1
+   ],
+   [
+    "quantum-computing",
+    3.1
+   ],
+   [
+    "image-classification",
+    3.0
+   ],
+   [
+    "machine-learning",
+    1.8
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.02989",
+   "doi:10.1088/1402-4896/aec90d",
+   "title:mitigatingbarrenplateauswithmeasurementnormalization|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Training variational quantum circuits (VQCs) can be hindered by barren plateaus (BPs), where gradients become exponentially suppressed as the system size increases. Here, we introduce the measurement-normalized variational quantum circuit (MNVQC), which applies normalization directly to the vector of quantum measurement outcomes without modifying the underlying circuit ansatz. We show theoretically that, in a simplified Haar-random setting, the gradient variance of an unnormalized objective scales as $\\Theta(2^{-n_q})$, whereas $L_2$ measurement normalization changes this scaling to $\\Theta(1)$. Numerical experiments on both MNVQCs and random parameterized quantum circuits further demonstrate that measurement normalization substantially suppresses system-size-dependent gradient decay across a wide range of circuit depths. In image-classification tasks on MNIST, Fashion-MNIST, and CIFAR-10, normalized models consistently achieve improved trainability and higher test accuracy than their unnormalized counterparts, particularly for more challenging multi-class tasks. These results identify measurement normalization as a simple classical post-processing strategy for mitigating gradient suppression in VQCs and improving their trainability without altering the quantum circuit architecture.",
+   "abstract_license": "cc-by",
+   "arxiv": "2612.02989",
+   "authors": [
+    "Sheng-Chieh Tseng",
+    "Samuel Yen-Chi Chen",
+    "Ying-Jer Kao"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy",
+    "arXiv:quant-ph"
+   ],
+   "cited_by_count": 0,
+   "doi": "10.1088/1402-4896/aec90d",
+   "is_retracted": false,
+   "keywords": [
+    "barren plateaus",
+    "variational quantum circuits",
+    "quantum machine learning",
+    "image classification",
+    "classical post-processing",
+    "trainability"
+   ],
+   "language": "en",
+   "oa_created": "2026-12-02",
+   "peer_reviewed": true,
+   "publication": "Physica Scripta",
+   "publication_type": "article",
+   "published_date": "2026-12-01",
+   "related_versions": [
+    {
+     "arxiv": "2612.02989",
+     "relation": "preprint",
+     "source": "merge"
+    }
+   ],
+   "source_ids": [
+    "openalex:W7241992588",
+    "arxiv:2612.02989"
+   ],
+   "title": "Mitigating barren plateaus with measurement normalization",
+   "topics": [
+    "Quantum Computing Algorithms and Architecture",
+    "Atomic and Molecular Physics, and Optics"
+   ],
+   "updated_date": "2026-12-03",
+   "url": "https://doi.org/10.1088/1402-4896/aec90d"
+  },
+  "score": 5.44,
+  "seen": 3,
+  "suggested": "quantum-neural-networks",
+  "title": "Mitigating Barren Plateaus with Measurement Normalization",
+  "url": "https://arxiv.org/abs/2612.02989"
+ },
+ {
   "added": "2026-12-12",
   "arxiv": "2612.15938",
   "candidates": [
@@ -8546,6 +9631,80 @@
   "suggested": "genome-wide-association-studies",
   "title": "Gfa2bin enables graph-based GWAS by converting genome graphs to pan-genomic genotypes",
   "url": "https://doi.org/10.1093/genetics/iyag327"
+ },
+ {
+  "added": "2026-12-13",
+  "arxiv": "2103.00460",
+  "candidates": [
+   [
+    "optimal-control",
+    4.8
+   ],
+   [
+    "greedy-algorithms",
+    1.8
+   ],
+   [
+    "partial-differential-equations",
+    1.65
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1515/jnma-2025-0145",
+  "keys": [
+   "arxiv:2103.00460",
+   "doi:10.1515/jnma-2025-0145",
+   "title:acertifiedreducedbasismethodforlinearparametrizedparabolicoptimalcontrolproblemsinspacetimeformulation|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "In this work, we propose to efficiently solve time dependent parametrized optimal control problems governed by parabolic partial differential equations through the certified reduced basis method. In particular, we will exploit an error estimator procedure, based on easy-to-compute quantities which guarantees a rigorous and efficient bound for the error of the involved variables. First, we propose analyzing the problem at hand, proving its well-posedness thanks to Nečas - Babuška theory in a space-time formulation. Then, we derive error estimators to apply a Greedy method during the offline stage, to perform, during the online stage, a Galerkin projection onto a low-dimensional space spanned by properly chosen high-fidelity solutions. We tested the error estimators on two model problems governed by a Graetz flow with physical and geometrical parametrization. The results have been compared to a previously proposed bound, based on the exact computation of the Babuška inf-sup constant, in terms of reliability and computational costs. We remark that our findings still hold in the steady setting, and we also propose a brief insight for this simpler formulation.",
+   "abstract_license": "cc-by",
+   "arxiv": "2103.00460",
+   "authors": [
+    "Maria Strazzullo",
+    "Francesco Ballarin",
+    "Gianluigi Rozza"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 8,
+   "doi": "10.1515/jnma-2025-0145",
+   "is_retracted": false,
+   "keywords": [
+    "parabolic equations",
+    "space-time formulation",
+    "error estimation",
+    "greedy algorithm",
+    "Galerkin projection",
+    "well-posedness",
+    "inf-sup constant",
+    "time-dependent problems"
+   ],
+   "language": "en",
+   "oa_created": "2021-03-15",
+   "peer_reviewed": true,
+   "publication": "Journal of Numerical Mathematics",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W3134618657"
+   ],
+   "title": "A certified reduced basis method for linear parametrized parabolic optimal control problems in space-time formulation",
+   "topics": [
+    "Model Reduction and Neural Networks",
+    "Statistical and Nonlinear Physics"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1515/jnma-2025-0145"
+  },
+  "score": 4.8,
+  "seen": 1,
+  "suggested": "optimal-control",
+  "title": "A certified reduced basis method for linear parametrized parabolic optimal control problems in space-time formulation",
+  "url": "https://doi.org/10.1515/jnma-2025-0145"
  },
  {
   "added": "2026-12-05",
@@ -9429,97 +10588,6 @@
   "url": "https://arxiv.org/abs/2611.23680"
  },
  {
-  "added": "2026-12-04",
-  "arxiv": "2612.02989",
-  "candidates": [
-   [
-    "quantum-neural-networks",
-    5.44
-   ],
-   [
-    "quantum-machine-learning",
-    5.44
-   ],
-   [
-    "molecular-physics",
-    3.1
-   ],
-   [
-    "quantum-computing",
-    3.1
-   ],
-   [
-    "image-classification",
-    3.0
-   ],
-   [
-    "machine-learning",
-    1.8
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.02989",
-   "doi:10.1088/1402-4896/aec90d",
-   "title:mitigatingbarrenplateauswithmeasurementnormalization|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Training variational quantum circuits (VQCs) can be hindered by barren plateaus (BPs), where gradients become exponentially suppressed as the system size increases. Here, we introduce the measurement-normalized variational quantum circuit (MNVQC), which applies normalization directly to the vector of quantum measurement outcomes without modifying the underlying circuit ansatz. We show theoretically that, in a simplified Haar-random setting, the gradient variance of an unnormalized objective scales as $\\Theta(2^{-n_q})$, whereas $L_2$ measurement normalization changes this scaling to $\\Theta(1)$. Numerical experiments on both MNVQCs and random parameterized quantum circuits further demonstrate that measurement normalization substantially suppresses system-size-dependent gradient decay across a wide range of circuit depths. In image-classification tasks on MNIST, Fashion-MNIST, and CIFAR-10, normalized models consistently achieve improved trainability and higher test accuracy than their unnormalized counterparts, particularly for more challenging multi-class tasks. These results identify measurement normalization as a simple classical post-processing strategy for mitigating gradient suppression in VQCs and improving their trainability without altering the quantum circuit architecture.",
-   "abstract_license": "cc-by",
-   "arxiv": "2612.02989",
-   "authors": [
-    "Sheng-Chieh Tseng",
-    "Samuel Yen-Chi Chen",
-    "Ying-Jer Kao"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy",
-    "arXiv:quant-ph"
-   ],
-   "cited_by_count": 0,
-   "doi": "10.1088/1402-4896/aec90d",
-   "is_retracted": false,
-   "keywords": [
-    "barren plateaus",
-    "variational quantum circuits",
-    "quantum machine learning",
-    "image classification",
-    "classical post-processing"
-   ],
-   "language": "en",
-   "oa_created": "2026-12-02",
-   "peer_reviewed": true,
-   "publication": "Physica Scripta",
-   "publication_type": "article",
-   "published_date": "2026-12-01",
-   "related_versions": [
-    {
-     "arxiv": "2612.02989",
-     "relation": "preprint",
-     "source": "merge"
-    }
-   ],
-   "source_ids": [
-    "openalex:W7241992588",
-    "arxiv:2612.02989"
-   ],
-   "title": "Mitigating barren plateaus with measurement normalization",
-   "topics": [
-    "Quantum Computing Algorithms and Architecture",
-    "Atomic and Molecular Physics, and Optics"
-   ],
-   "updated_date": "2026-12-03",
-   "url": "https://doi.org/10.1088/1402-4896/aec90d"
-  },
-  "score": 5.44,
-  "seen": 2,
-  "suggested": "quantum-neural-networks",
-  "title": "Mitigating Barren Plateaus with Measurement Normalization",
-  "url": "https://arxiv.org/abs/2612.02989"
- },
- {
   "added": "2026-11-14",
   "arxiv": "2406.07861",
   "candidates": [
@@ -9587,6 +10655,75 @@
   "suggested": "cosmic-microwave-background",
   "title": "A Measurement of CO(3–2) Line Emission from eBOSS Galaxies at z ∼ 0.5 Using Planck Data",
   "url": "https://doi.org/10.3847/2041-8213/aebb26"
+ },
+ {
+  "added": "2026-12-13",
+  "arxiv": "2206.12041",
+  "candidates": [
+   [
+    "supervised-learning",
+    4.38
+   ],
+   [
+    "machine-learning",
+    3.74
+   ],
+   [
+    "artificial-intelligence",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1080/01621459.2026.2744433",
+  "keys": [
+   "arxiv:2206.12041",
+   "doi:10.1080/01621459.2026.2744433",
+   "title:howmanylabelersdoyouhaveacloserlookatgoldstandardlabels|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "The construction of most supervised learning datasets revolves around collecting multiple labels for each instance, then aggregating the labels to form a type of “true” label. We question the wisdom of this pipeline by developing a (stylized) theoretical model of this process and analyzing its statistical consequences, showing how access to non-aggregated label information can make training well-calibrated models more feasible than it is with cleaned labels. The entire story, however, is subtle, and the contrasts between aggregated and fuller label information depend on the particulars of the problem, where estimators that use aggregated information exhibit robust but slower rates of convergence, while estimators that can effectively leverage all labels converge more quickly if they have fidelity to (or can learn) the true labeling process. The theory makes several predictions for real-world datasets, including when non-aggregate labels should improve learning performance, which we test to corroborate the validity of our predictions.",
+   "abstract_license": null,
+   "arxiv": "2206.12041",
+   "authors": [
+    "Cheng Chen",
+    "Hilal Asi",
+    "John C. Duchi"
+   ],
+   "categories": [
+    "OpenAlex-field:Computer Science"
+   ],
+   "cited_by_count": 13,
+   "doi": "10.1080/01621459.2026.2744433",
+   "is_retracted": false,
+   "keywords": [
+    "label aggregation",
+    "label noise",
+    "convergence rate"
+   ],
+   "language": "en",
+   "oa_created": "2022-06-29",
+   "peer_reviewed": true,
+   "publication": "Journal of the American Statistical Association",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4283655777"
+   ],
+   "title": "How Many Labelers Do You Have? A Closer Look at Gold-Standard Labels",
+   "topics": [
+    "Machine Learning and Data Classification",
+    "Artificial Intelligence"
+   ],
+   "updated_date": "2026-12-12",
+   "url": "https://doi.org/10.1080/01621459.2026.2744433"
+  },
+  "score": 4.38,
+  "seen": 1,
+  "suggested": "supervised-learning",
+  "title": "How Many Labelers Do You Have? A Closer Look at Gold-Standard Labels",
+  "url": "https://doi.org/10.1080/01621459.2026.2744433"
  },
  {
   "added": "2026-12-06",
@@ -9749,62 +10886,6 @@
   "suggested": "dark-energy",
   "title": "A new sample of little red dots at z<0.45 in DESI DR1. Broad Balmer lines, low ionization spectrum, and no variability",
   "url": "https://doi.org/10.1051/0004-6361/202660929"
- },
- {
-  "added": "2026-11-12",
-  "arxiv": "2611.13463",
-  "candidates": [
-   [
-    "finite-volume-method",
-    6.6
-   ],
-   [
-    "parametric-curves-and-surfaces",
-    1.8
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.13463",
-   "title:anurbsenhancedhighorderfinitevolumemethodforcompressiblelaminarboundarylayersoncurveddomainswithhybridmeshes|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "High-fidelity simulation of compressible laminar boundary layers on curved domains requires physical wall boundary treatment and geometric representation compatible with high-order reconstruction, since viscous shear stresses and conductive heat fluxes are concentrated in a thin near-wall region. Conventional high-order methods often suffer from loss of accuracy near curved walls or require complicated wall treatments. To address these issues, in this paper, we develop a NURBS-enhanced $k$-exact finite-volume method for the steady compressible Navier--Stokes equations on hybrid meshes. To incorporate physical wall conditions into the high-order discretization, we develop a wall boundary treatment that employs sequential reconstruction without requiring the reconstruction variables to coincide with those used to prescribe the boundary conditions. The NURBS-based boundary representation is used to obtain a high-order accurate description of curved boundaries, and the diffusive generalized Riemann problem (dGRP) viscous flux is employed to enhance numerical robustness. A variety of numerical examples are provided to demonstrate the high-order accuracy and effectiveness of the proposed method.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.13463",
-   "authors": [
-    "Yisu Li",
-    "Xucheng Meng",
-    "Guanghui Hu"
-   ],
-   "categories": [
-    "arXiv:physics.comp-ph"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-10",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.13463"
-   ],
-   "title": "A NURBS-enhanced high-order finite-volume method for compressible laminar boundary layers on curved domains with hybrid meshes",
-   "topics": [],
-   "updated_date": "2026-11-10",
-   "url": "https://arxiv.org/abs/2611.13463"
-  },
-  "score": 6.6,
-  "seen": 1,
-  "suggested": "finite-volume-method",
-  "title": "A NURBS-enhanced high-order finite-volume method for compressible laminar boundary layers on curved domains with hybrid meshes",
-  "url": "https://arxiv.org/abs/2611.13463"
  },
  {
   "added": "2026-11-14",
@@ -10419,6 +11500,160 @@
   "url": "https://arxiv.org/abs/2612.14118"
  },
  {
+  "added": "2026-12-13",
+  "arxiv": "2501.13164",
+  "candidates": [
+   [
+    "random-matrix-theory",
+    4.12
+   ],
+   [
+    "condensed-matter-physics",
+    3.7
+   ],
+   [
+    "statistics",
+    0.39
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/6vcf-rz3w",
+  "keys": [
+   "arxiv:2501.13164",
+   "doi:10.1103/6vcf-rz3w",
+   "title:quantumchaosatfinitetemperatureinlocalspinhamiltonians|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Understanding the emergence of chaos in many-body quantum systems away from semi-classical limits has been a long-standing problem. In these intrinsically quantum regimes, quantum chaos has been primarily understood through the correspondence between the eigensystem statistics of {} eigenstates and the universal statistics described by random matrix theory (RMT). However, this correspondence no longer holds for finite-temperature eigenstates. Here we show that the statistical properties of finite-temperature eigenstates of quantum chaotic Hamiltonians can be accurately described by pure random states constrained by a local charge, with the average charge density of the constrained random state ensemble playing the same role as the average energy density of the eigenstates. Leveraging this correspondence, rooted in symmetry and spatial locality, we show that constrained random states quantitatively reproduce the entanglement-entropy statistics of finite-energy eigenstates within narrow microcanonical windows. Remarkably, in regions of Hamiltonian parameter space that we previously identified as `maximally chaotic’ [PRX {}, 031014~(2024)], we find excellent agreement not only for the mean entanglement entropy, including its O ( 1 ) corrections, but also for its statistical fluctuations. These results suggest that a notion of maximal quantum chaos—quantified through the randomness of eigenstates—can remain well defined at finite temperature in physical Hamiltonian systems, even away from semiclassical and large- N limits.",
+   "abstract_license": null,
+   "arxiv": "2501.13164",
+   "authors": [
+    "Christopher M. Langlett",
+    "Cheryne Jonay",
+    "Vedika Khemani",
+    "Joaquin F. Rodriguez-Nieva"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 13,
+   "doi": "10.1103/6vcf-rz3w",
+   "is_retracted": false,
+   "keywords": [
+    "quantum chaos",
+    "finite temperature",
+    "random matrix theory",
+    "entanglement entropy",
+    "microcanonical ensemble",
+    "quantum many-body systems",
+    "energy density"
+   ],
+   "language": "en",
+   "oa_created": "2025-01-25",
+   "peer_reviewed": true,
+   "publication": "Physical review. B./Physical review. B",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4406785194"
+   ],
+   "title": "Quantum chaos at finite temperature in local spin Hamiltonians",
+   "topics": [
+    "Quantum many-body systems",
+    "Condensed Matter Physics"
+   ],
+   "updated_date": "2026-12-12",
+   "url": "https://doi.org/10.1103/6vcf-rz3w"
+  },
+  "score": 4.12,
+  "seen": 1,
+  "suggested": "random-matrix-theory",
+  "title": "Quantum chaos at finite temperature in local spin Hamiltonians",
+  "url": "https://doi.org/10.1103/6vcf-rz3w"
+ },
+ {
+  "added": "2026-12-13",
+  "arxiv": "2602.08752",
+  "candidates": [
+   [
+    "spectroscopy",
+    4.12
+   ],
+   [
+    "nuclear-magnetic-resonance-spectroscopy",
+    4.05
+   ],
+   [
+    "machine-learning",
+    1.2
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1038/s41467-026-79806-w",
+  "keys": [
+   "arxiv:2602.08752",
+   "doi:10.1038/s41467-026-79806-w",
+   "title:nmrpeakacrossmodallearningsystemformolecularstructureelucidation|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "One-dimensional nuclear magnetic resonance (NMR) spectroscopy is widely used to determine organic molecular structures, but interpreting spectra requires expertise and is difficult to automate. Existing machine learning methods often address spectrum prediction, database searching and structure generation separately, and models trained on simulated spectra can perform poorly on experimental data. Here we present NMRPeak, a system that learns relationships between molecular structures and NMR spectra and integrates these three tasks to improve experimental structure elucidation. Using a benchmark of approximately 1.8 million experimental and simulated spectra, we develop an adaptive representation of spectral peaks and a method for comparing spectra without assigning peaks to individual atoms. NMRPeak overcomes the longstanding simulation-to-experiment gap in spectrum prediction while achieving over 95% top-1 accuracy in molecular retrieval and approximately 75% top-1 accuracy in stereochemistry-aware de novo structure generation with carbon and proton spectra and molecular formulas, substantially outperforming prior methods under experimental conditions. These results support the integration of complementary learning tasks as a practical approach to automated molecular structure elucidation.",
+   "abstract_license": "cc-by-nc-nd",
+   "arxiv": "2602.08752",
+   "authors": [
+    "Fanjie Xu",
+    "Jinyuan Hu",
+    "Jingxiang Zou",
+    "Junjie Wang",
+    "Boying Huang",
+    "Zhifeng Gao",
+    "Xiaohong Ji",
+    "Weinan E",
+    "Zhong-Qun Tian",
+    "Fujie Tang",
+    "Jun Cheng"
+   ],
+   "categories": [
+    "OpenAlex-field:Chemistry"
+   ],
+   "cited_by_count": 12,
+   "doi": "10.1038/s41467-026-79806-w",
+   "is_retracted": false,
+   "keywords": [
+    "NMR spectroscopy",
+    "chemical structure elucidation",
+    "NMR spectrum prediction",
+    "stereochemistry",
+    "simulated spectra",
+    "cross-modal learning"
+   ],
+   "language": "en",
+   "oa_created": "2026-02-11",
+   "peer_reviewed": true,
+   "publication": "Nature Communications",
+   "publication_type": "article",
+   "published_date": "2026-12-10",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7128510091"
+   ],
+   "title": "NMRPeak: a cross-modal learning system for molecular structure elucidation",
+   "topics": [
+    "Molecular spectroscopy and chirality",
+    "Spectroscopy"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1038/s41467-026-79806-w"
+  },
+  "score": 4.12,
+  "seen": 1,
+  "suggested": "spectroscopy",
+  "title": "NMRPeak: a cross-modal learning system for molecular structure elucidation",
+  "url": "https://doi.org/10.1038/s41467-026-79806-w"
+ },
+ {
   "added": "2026-12-09",
   "arxiv": "2612.10136",
   "candidates": [
@@ -10486,876 +11721,5 @@
   "suggested": "dexterous-manipulation",
   "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
   "url": "https://arxiv.org/abs/2612.10136"
- },
- {
-  "added": "2026-12-09",
-  "arxiv": "2612.10160",
-  "candidates": [
-   [
-    "vulnerability-discovery",
-    6.3
-   ],
-   [
-    "large-language-models",
-    2.1
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.10160",
-   "title:practicalbinary1dayvulnerabilitydiscoveryviabinarytosourcecodematching|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Detecting vulnerabilities in binary code, such as third-party library packages, is an important task, because many software applications are distributed without source code and only release stripped binary packages. Previous studies achieved promising performance on this task by employing the \\textit{binary-to-binary} matching techniques. However, \\textit{binary-to-binary} matching heavily relies on the availability of a binary vulnerability database, which is hard to obtain and update. For example, the newest binary vulnerability database was constructed in 2025 and only contains around 600 CVEs, severely limiting its practical usage. To address the shortcomings of \\textit{binary-to-binary} matching methods, in this study, we propose a \\textit{binary-to-source} vulnerability detection approach, \\tool, to detect binary vulnerabilities by directly matching binary functions to the CVE-related source code. Specifically, \\tool first trains a binary-to-source alignment model to retrieve possible vulnerabilities for the binary functions. Following that, it uses a context-aware vulnerability filter to alleviate the false positive problem and uses an LLM-based validator to further distinguish patched and unpatched cases. The evaluation results demonstrate that \\tool outperforms the state-of-the-art baseline, BinaryAI, by 25.0\\%, 9.5\\%, and 18.0\\% in Precision, Recall, and F1 score, respectively. Our practical case study shows that \\tool successfully detects two newly exploited vulnerabilities, highlighting its practicality and effectiveness in real-world applications.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.10160",
-   "authors": [
-    "Zhipeng Xue",
-    "Zhijie Liu",
-    "Zhipeng Gao",
-    "Yutian Tang",
-    "Ling Jiang",
-    "Sen Nie",
-    "Shi Wu"
-   ],
-   "categories": [
-    "arXiv:cs.SE",
-    "arXiv:cs.CR"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-07",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.10160"
-   ],
-   "title": "Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching",
-   "topics": [],
-   "updated_date": "2026-12-07",
-   "url": "https://arxiv.org/abs/2612.10160"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "vulnerability-discovery",
-  "title": "Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching",
-  "url": "https://arxiv.org/abs/2612.10160"
- },
- {
-  "added": "2026-12-09",
-  "arxiv": "2612.10171",
-  "candidates": [
-   [
-    "systems-security",
-    6.3
-   ],
-   [
-    "analysis",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.10171",
-   "title:aicontainmentasystemssecurityperspective|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "As AI agents are increasingly deployed across a wide range of tasks, they have caused several major cybersecurity incidents by taking unintended and harmful actions in pursuit of those tasks. These incidents show that the community's two main interventions, alignment and sandboxing, are insufficient for providing strong security guarantees in practice. We analyze the root causes of these incidents and, building on this analysis, propose a framework for designing \\textit{AI agent containment systems}, which reduce the likelihood that an agent circumvents its restrictions and limit the damage when it does. Where ad-hoc, purely technical mechanisms have failed in the past, our framework combines security policies, enforcement mechanisms, and human procedures that, implemented together, would have contained the agents in these incidents. We further analyze the framework to identify residual attack surfaces and how additional mechanisms or procedures can mitigate them. We hope the framework gives organizations a systematic way to approach AI agent containment and to apply current cybersecurity best practices when handling cyber-capable models, and we intend it as a foundation for future work, to be revised as mandatory incident reporting informs the necessary security posture.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.10171",
-   "authors": [
-    "Meenatchi Sundaram Muthu Selva Annamalai",
-    "Jonas Guan",
-    "Tom Blanchard",
-    "Guozhen Ding",
-    "Kelvin Yuxiang Huang",
-    "Hengrui Jia",
-    "Kexin Li",
-    "Yixuan Tang",
-    "Yuqin Yan",
-    "Zixu Zhou",
-    "Ilya Grishchenko",
-    "David Lie",
-    "Thomas Ristenpart",
-    "Gururaj Saileshwar",
-    "Nicolas Papernot"
-   ],
-   "categories": [
-    "arXiv:cs.CR"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-07",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.10171"
-   ],
-   "title": "AI Containment: A Systems Security Perspective",
-   "topics": [],
-   "updated_date": "2026-12-07",
-   "url": "https://arxiv.org/abs/2612.10171"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "systems-security",
-  "title": "AI Containment: A Systems Security Perspective",
-  "url": "https://arxiv.org/abs/2612.10171"
- },
- {
-  "added": "2026-12-09",
-  "arxiv": "2612.10182",
-  "candidates": [
-   [
-    "diffusion-models",
-    6.3
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.10182",
-   "title:temporallyrotatedcontrastguidancefortexttovideodiffusionmodels|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Text-to-video models can generate high-quality individual frames, yet the resulting videos can exhibit temporal inconsistencies or limited motion. Training-free contrast guidance compares the model's prediction with that of a weakened copy of the model and adds the difference on top of classifier-free guidance (CFG). However, the contrast term alters both the direction and the magnitude of the guidance across frames. The direction change carries useful temporal information, but the magnitude change moves the guidance away from the tuned CFG strength, which may cause flicker or near-static videos. Lowering the contrast weight does not solve this, since it weakens both changes together. We propose Temporally Rotated Contrast Guidance (TRCG), which keeps the direction change and removes the undesired magnitude change. At each denoising step, TRCG takes the direction of the guidance across frames from contrast guidance, rescales it to the magnitude of CFG, and keeps CFG's component shared by all frames. TRCG has a closed form and adds no new hyperparameters. On three text-to-video models (Wan 2.1, HunyuanVideo 1.5 and CogVideoX1.5), TRCG improves both temporal consistency and motion over CFG, and scores higher than additive contrast guidance on most metrics. These gains require only 7-9% extra generation time.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.10182",
-   "authors": [
-    "Dongze Wu",
-    "Litong Liu",
-    "Hongyu Xue",
-    "Jing Qi",
-    "Xuanzhou Chen"
-   ],
-   "categories": [
-    "arXiv:cs.CV"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-07",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.10182"
-   ],
-   "title": "Temporally Rotated Contrast Guidance for Text-to-Video Diffusion Models",
-   "topics": [],
-   "updated_date": "2026-12-07",
-   "url": "https://arxiv.org/abs/2612.10182"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "diffusion-models",
-  "title": "Temporally Rotated Contrast Guidance for Text-to-Video Diffusion Models",
-  "url": "https://arxiv.org/abs/2612.10182"
- },
- {
-  "added": "2026-12-09",
-  "arxiv": "2612.10204",
-  "candidates": [
-   [
-    "scaling-laws",
-    6.3
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.10204",
-   "title:ascalinglawforinjectedknowledgeoveroccurrencefrequencymodelsizeandtokenbudget|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "When constructing a training corpus, it is crucial to know in advance how many occurrences are needed for specific knowledge, such as model self-identity or developer metadata. We study this question for three atomic relations---city of birth, employer, and year of birth---using four-way forced-choice accuracy as a proxy task. We quantify the required number of occurrences, measuring knowledge acquisition accuracy as a function of three variables: the occurrence frequency $F$ of the target knowledge in the training corpus, the total number of training tokens $N$, and the model size $M$. We inject synthetic facts about pseudo-word entities, verified absent from the base corpus so that acquired knowledge can come only from the injections, into FineWeb-Edu across a wide range of occurrence frequencies, each occurrence written as a distinct paraphrase. We then pretrain Qwen3-style models from scratch across various model sizes and token budgets. The fitted law is a Gompertz sigmoid in $\\log_{10}F$, where the frequency at which accuracy rises from its fitted floor is set by the tokens-per-parameter ratio $N/M$ and grows with this ratio. Fitted only on runs of at most $500$B tokens and $8$B parameters, the frozen law predicts held-out runs on each axis: accuracy at $1$T tokens across three model sizes, the accuracy of a $14$B model, and acquisition at frequencies up to $F=2{,}000$. Across all test cases, predictions remain within an RMSE of $0.073$, a margin comparable to the seed-to-seed variation. If the law can be fitted and validated on a small-scale sweep in a given setup, inverting it gives the number of occurrences required for a target accuracy at a planned model size and token budget.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.10204",
-   "authors": [
-    "Teppei Suzuki"
-   ],
-   "categories": [
-    "arXiv:cs.CL",
-    "arXiv:cs.LG"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-07",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.10204"
-   ],
-   "title": "A Scaling Law for Injected Knowledge over Occurrence Frequency, Model Size, and Token Budget",
-   "topics": [],
-   "updated_date": "2026-12-07",
-   "url": "https://arxiv.org/abs/2612.10204"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "scaling-laws",
-  "title": "A Scaling Law for Injected Knowledge over Occurrence Frequency, Model Size, and Token Budget",
-  "url": "https://arxiv.org/abs/2612.10204"
- },
- {
-  "added": "2026-12-10",
-  "arxiv": "2612.12266",
-  "candidates": [
-   [
-    "adaptive-control",
-    6.3
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.12266",
-   "title:adaptivecontrolofaunicycletractortrailerwithunknownhitchlengthinpolarcoordinates|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "In a companion paper, we design control laws that establish exponential stabilization of a unicycle tractor-trailer with known hitch length. Here, we sacrifice the exponential convergence guarantee to handle an unknown hitch length. The controller uses adaptive backstepping with tuning functions in range-normalized polar coordinates. A single parameter estimate compensates for the unknown length in both the trailer heading and relative heading dynamics. An exponential parameterization preserves positivity of the length estimate. For every non-jackknifed initial configuration at nonzero distance from the target, a composite Lyapunov function establishes asymptotic convergence of the normalized parking errors and avoidance of jackknifing. These guarantees require neither known length bounds nor exact identification of the hitch length. The proposed design is validated via simulation.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.12266",
-   "authors": [
-    "Velimir Todorovski",
-    "Yebin Wang",
-    "Miroslav Krstic"
-   ],
-   "categories": [
-    "arXiv:eess.SY",
-    "arXiv:cs.RO",
-    "arXiv:math.OC"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.12266"
-   ],
-   "title": "Adaptive Control of a Unicycle Tractor-Trailer with Unknown Hitch Length in Polar Coordinates",
-   "topics": [],
-   "updated_date": "2026-12-08",
-   "url": "https://arxiv.org/abs/2612.12266"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "adaptive-control",
-  "title": "Adaptive Control of a Unicycle Tractor-Trailer with Unknown Hitch Length in Polar Coordinates",
-  "url": "https://arxiv.org/abs/2612.12266"
- },
- {
-  "added": "2026-12-10",
-  "arxiv": "2612.12269",
-  "candidates": [
-   [
-    "mobile-robots",
-    6.3
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.12269",
-   "title:particlenavigationsamplingbasedactiveinferenceforrangebasedmobilerobotnavigationonapriormap|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "This work presents a novel navigation framework that integrates active inference with large-scale sampling-based probabilistic inference for range-based robot navigation on a prior map. To the best of our knowledge, this is the first navigation framework to perform planning and control directly over a complex, multimodal posterior distribution of the robot pose represented by a large number of particles, rather than relying on a single pose estimate as in conventional navigation stacks. By accounting for the full pose uncertainty, the proposed framework enables robust navigation by simultaneously pursuing the navigation goal and information gathering actions that reduce pose uncertainty. Experimental results demonstrated the robustness of the proposed framework even in highly ambiguous conditions in real-world experiments, where no initial pose is given.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.12269",
-   "authors": [
-    "Takumi Nakao",
-    "Kenji Koide",
-    "Mizuho Aoki",
-    "Aoki Takanose",
-    "Shuji Oishi",
-    "Masashi Yokozuka",
-    "Hisashi Date"
-   ],
-   "categories": [
-    "arXiv:cs.RO"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.12269"
-   ],
-   "title": "ParticleNavigation: Sampling-based Active Inference for Range-based Mobile Robot Navigation on a Prior Map",
-   "topics": [],
-   "updated_date": "2026-12-08",
-   "url": "https://arxiv.org/abs/2612.12269"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "mobile-robots",
-  "title": "ParticleNavigation: Sampling-based Active Inference for Range-based Mobile Robot Navigation on a Prior Map",
-  "url": "https://arxiv.org/abs/2612.12269"
- },
- {
-  "added": "2026-12-10",
-  "arxiv": "2612.12284",
-  "candidates": [
-   [
-    "deep-learning",
-    6.3
-   ],
-   [
-    "optimization",
-    1.05
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.12284",
-   "title:thenatureofoptimizationindeeplearning|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Consider a setting that isolates optimization dynamics. The training data faithfully represent the true distribution, each input uniquely determines its target, and the model can fit that mapping. How far are we from zero training loss, and what stands in the way? Late in training, loss can settle near an apparent floor even while gradients remain large, creating the illusion of a local minimum. Strong motion can cancel across updates while weak motion in a hidden descent space continues to accumulate. Once stability limits step length, an optimizer must allocate each step before it knows which directions will sustain descent. We formulate this problem as output-space descent shaping. A shared descent template specifies the desired distribution, and the relative descent floor measures the least fraction realized on any identifiable output direction. Its maximizer yields YHO and recovers exact Muon for isotropic inputs at zero signal scale. On a nonconvex 64-layer chain plateau, one frozen direction lowers actual loss at all 500 subsequent probe states at the original step size. Net displacement leads the loss crossover in long matched continuations. Fast YHO lowers tail training loss at seven matched 1.34B checkpoints and leads Muon in every trailing 500-update window from step 2,216 onward in 4B training from initialization.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.12284",
-   "authors": [
-    "Yiheng Zhang",
-    "Kaiyan Zhao",
-    "Yiming Wang",
-    "Leong Hou U"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:cs.AI"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.12284"
-   ],
-   "title": "The Nature of Optimization in Deep Learning",
-   "topics": [],
-   "updated_date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.12284"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "deep-learning",
-  "title": "The Nature of Optimization in Deep Learning",
-  "url": "https://arxiv.org/abs/2612.12284"
- },
- {
-  "added": "2026-12-10",
-  "arxiv": "2612.12332",
-  "candidates": [
-   [
-    "object-detection",
-    6.3
-   ],
-   [
-    "uncertainty-estimation-in-deep-learning",
-    3.3
-   ],
-   [
-    "calibration",
-    0.33
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.12332",
-   "title:scenelevelconformalguaranteesforbirdseyeviewobjectdetectionwithperaxisuncertaintyscales|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Autonomous vehicles plan their motion around the bounding boxes predicted for surrounding objects' locations, and underestimated prediction can cause an unsafe maneuver. Thus, quantifying prediction uncertainty and providing statistical bounds on the errors are crucial. Conformal prediction (CP) provides such bounds by enlarging predicted boxes to contain the true boxes with a guaranteed probability. Under object-level calibration, however, this guarantee holds only on average over objects, not within each driving scene. Detections in a scene share weather, traffic, and sensor conditions, so coverage failures concentrate in difficult scenes. This paper shifts the guarantee from the object to the scene: The proposed post-hoc method guarantees that a prescribed fraction of the objects detected in a new scene lie entirely within their expanded bird's-eye-view boxes. To limit excessive conservativeness in conformal prediction region, the per-axis adaptive uncertainty scaling method is proposed, which adapts each object's expansion margins along the longitudinal and lateral directions. The proposed method is validated by applying four different detectors on nuScenes and Waymo datasets and compared to baseline methods including the object-level CP and hierarchical CP. The results show that our method increases percentage of scenes satisfying the required within-scene coverage by 15.6-34.8 percentage points compared to the baselines. Additionally, the per-axis adaptive uncertainty scaling lowers the median area ratio of the expanded boxes by 18.8-44% relative to unscaled calibration.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.12332",
-   "authors": [
-    "Mehak Saleem",
-    "Eunjeong Hyeon"
-   ],
-   "categories": [
-    "arXiv:cs.CV"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.12332"
-   ],
-   "title": "Scene-Level Conformal Guarantees for Bird's-Eye-View Object Detection with Per-Axis Uncertainty Scales",
-   "topics": [],
-   "updated_date": "2026-12-08",
-   "url": "https://arxiv.org/abs/2612.12332"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "object-detection",
-  "title": "Scene-Level Conformal Guarantees for Bird's-Eye-View Object Detection with Per-Axis Uncertainty Scales",
-  "url": "https://arxiv.org/abs/2612.12332"
- },
- {
-  "added": "2026-12-11",
-  "arxiv": "2612.14151",
-  "candidates": [
-   [
-    "reinforcement-learning",
-    6.3
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.14151",
-   "title:fromaridersmanualtoridinglikeaproskillretainingreinforcementlearningforahumanoidonaselfbalancingwheel|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Can a humanoid learn to ride a self-balancing wheel the way a person does: from a few vague rules in a manual, through supervised practice, to riding like a pro? The rider never commands the wheel; it leans to move and twists its hips to turn. We write the manual as goal and failure predicates, a safe set, and sign rules, and pose each new skill as a constrained problem: improve it while every earlier skill keeps its certificate. Earned-Authority Apprenticeship gives a residual policy more authority over a manual-based prior one tier at a time and keeps a checkpoint only when fresh episodes certify the earlier skills; we prove that kept checkpoints retain them with probability at least $1-δ$. In MuJoCo, practice turns a prior that completes no turn into a rider with at least 87% turn and 90% polygon success, a navigation layer added without retraining raises held-out maze and park success from 17% to 91%, and with an earned posture schedule the rider keeps a quarter of the pro crouch, finishing 9 of 10 polygons without a fall, but does not hold half of it. The retention filter has not yet been run, and all results are single-seed simulation. Videos and interactive demonstrations are at https://aliarb.github.io/humanoid-ride/.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.14151",
-   "authors": [
-    "Aliasghar Arab",
-    "Farshad Khorrami"
-   ],
-   "categories": [
-    "arXiv:cs.RO",
-    "arXiv:eess.SY"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.14151"
-   ],
-   "title": "From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel",
-   "topics": [],
-   "updated_date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.14151"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "reinforcement-learning",
-  "title": "From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel",
-  "url": "https://arxiv.org/abs/2612.14151"
- },
- {
-  "added": "2026-12-12",
-  "arxiv": "2612.15933",
-  "candidates": [
-   [
-    "quantum-simulation",
-    6.3
-   ],
-   [
-    "variational-quantum-eigensolver",
-    3.88
-   ],
-   [
-    "quantum-phase-estimation",
-    3.7
-   ],
-   [
-    "satisfiability",
-    0.45
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.15933",
-   "title:quantumbenchphaseaquantumsimulationandbenchmarkinglibraryforgeneratingphasediagrams|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Application-oriented quantum benchmarking increasingly centers on Hamiltonians rather than hardware metrics, but a Hamiltonian alone is not a benchmark: it must be mapped, swept across a parameter family, executed, and reduced to an observable. We argue that phase diagrams organize this workflow, asking whether a method reproduces the shape of an entire parameterized family, including any boundary where behavior changes, rather than a single circuit. We present QuantumBenchPhase (QBP), a modular open-source Python library that configures this workflow in one command. QBP provides built-in lattice models, the variational quantum eigensolver (VQE), iterative quantum phase estimation (IQPE), the density matrix renormalization group (DMRG), open and periodic boundaries, and parallel execution, and ingests any HamLib Hamiltonian. Its error mitigation (dynamical decoupling, zero-noise extrapolation, and M3 readout correction) shares a common interface, so new techniques plug in modularly. Because model, geometry, observable, method, backend, and mitigation are independent parameters of one specification, a single change isolates one variable, and quantum results are checked against classical or exact references. VQE reproduces the analytic Haldane energy landscape to a mean absolute error of 0.90 against DMRG's 0.011, and a noisy single-qubit band-structure run holds VQE's mean error to 0.013 against IQPE's 0.036. Hubbard spin structure factors recover paramagnetic, ferromagnetic, and antiferromagnetic phases, site densities separate hard-wall from soft-confinement boundaries, and on IQM Garnet our error mitigation cuts mean energy error from 2.08 to 0.79. HamLib's molecular hydrogen, transverse-field Ising, and 3-SAT Hamiltonians run through the same interface, resolving on hardware where a fixed 3-SAT instance family becomes unsatisfiable, to within 0.10 clauses.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.15933",
-   "authors": [
-    "Adam Godel",
-    "Adrian Acosta",
-    "Maggie Bao",
-    "Connor Howe",
-    "Sarah Chehade",
-    "Vardaan Sahgal",
-    "Joan Étude Arrow",
-    "Brian J. McDermott"
-   ],
-   "categories": [
-    "arXiv:quant-ph"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-10",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.15933"
-   ],
-   "title": "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams",
-   "topics": [],
-   "updated_date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.15933"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "quantum-simulation",
-  "title": "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams",
-  "url": "https://arxiv.org/abs/2612.15933"
- },
- {
-  "added": "2026-12-12",
-  "arxiv": "2612.15952",
-  "candidates": [
-   [
-    "pose-estimation",
-    6.3
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.15952",
-   "title:rfkeypointcontinuousdensityforefficientposeestimation|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "The most accurate keypoint estimators lean on choices tied to one domain: pretraining on a corpus curated for humans, extra pose datasets, anatomical priors built into the architecture, or hand-tuned heatmap bandwidths. Each must be redone for a new set of keypoints. We introduce RF-Keypoint, a top-down pose estimator that uses none of them. RF-Keypoint is a pure ViT on a foundation backbone pretrained on general web images. It accepts native-aspect-ratio crops and processes them in a dense batch with no distortion and minimal padding. It predicts a continuous (possibly multimodal) Gaussian-mixture density over each keypoint's location and reads out the pose with an efficient mode-seeking step. With 40x fewer FLOPs, our largest model edges out Sapiens-2B on COCO (82.4 vs. 82.2 AP) and surpasses it on COCO-WholeBody (75.9 vs. 74.5 AP), establishing new state-of-the-art results. Despite our high accuracy, all our models run in real time on a T4 GPU, and our smallest model reaches 61.0 AP on COCO-WholeBody in ~1ms per crop. Beyond humans, RF-Keypoint also sets a new state of the art of 84.1 AP on AP-10K. All results use no pose data beyond each benchmark's own training set, except that our COCO-WholeBody models are initialized from COCO.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.15952",
-   "authors": [
-    "Isaac Robinson",
-    "Sergii Bondariev",
-    "Jiří Borovec"
-   ],
-   "categories": [
-    "arXiv:cs.CV"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-10",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.15952"
-   ],
-   "title": "RF-Keypoint: Continuous Density for Efficient Pose Estimation",
-   "topics": [],
-   "updated_date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.15952"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "pose-estimation",
-  "title": "RF-Keypoint: Continuous Density for Efficient Pose Estimation",
-  "url": "https://arxiv.org/abs/2612.15952"
- },
- {
-  "added": "2026-12-12",
-  "arxiv": "2612.15950",
-  "candidates": [
-   [
-    "bayesian-optimization",
-    5.3
-   ],
-   [
-    "optimization",
-    1.25
-   ],
-   [
-    "gaussian-processes",
-    1.2
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.15950",
-   "title:boingoptimizingbayesianoptimizationwithinformationgeometry|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "As the dimensionality of Bayesian Optimization (BO) increases, maximizing the Acquisition Function (AF) becomes the dominant computational bottleneck, even outweighing the cost of updating the model with new evidence. Previous methods rely on iterative numerical optimization, such as gradient-based ADAM, L-BFGS, or trust-region optimization. We introduce BOING, a single-step AF optimizer that exploits the information geometry of the statistical manifold on which the AF is defined. It performs optimization on the manifold (2-dimensional for Gaussian Processes) instead of the high-dimensional input space. BOING achieves competitive or superior BO performance on a wide range of benchmark examples and acquisition functions. We report better AF optimization and multifold computation speedups compared to L-BFGS for high-dimensional BO while using similar GPU memory as other iterative methods like L-BFGS or Adam.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.15950",
-   "authors": [
-    "Saksham Kiroriwal",
-    "Julius Pfrommer",
-    "Jürgen Beyerer"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:cs.AI"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-10",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.15950"
-   ],
-   "title": "BOING: Optimizing Bayesian Optimization with Information Geometry",
-   "topics": [],
-   "updated_date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.15950"
-  },
-  "score": 5.3,
-  "seen": 1,
-  "suggested": "bayesian-optimization",
-  "title": "BOING: Optimizing Bayesian Optimization with Information Geometry",
-  "url": "https://arxiv.org/abs/2612.15950"
- },
- {
-  "added": "2026-12-11",
-  "arxiv": "2612.14128",
-  "candidates": [
-   [
-    "carbon-nanotubes",
-    4.94
-   ],
-   [
-    "crystallization",
-    2.1
-   ],
-   [
-    "molecular-dynamics-simulation",
-    1.65
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.14128",
-   "title:controllingtheroomtemperaturediffusionofwaterconfinedtocarbonnanotubeselectricfieldinducedcrystallizationversusdeformationinducedmelting|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Structural and dynamical properties of nanoconfined water differ markedly from those of bulk water and are a subject of intense research. In carbon nanotubes (CNTs), applied electric fields and mechanical deformation of the tube are two possible routes to control water transport, yet their combined effect is still unknown. We performed molecular dynamics simulations at 300 K of water confined to CNTs with diameters of 0.94-1.64 nm, under static electric fields of 0.34-1.36 V/nm parallel or perpendicular to the tube axis, considering straight, pristine tubes with circular cross sections and tubes that are wrinkled or kneaded (uniformly elliptical). In pristine tubes, axial fields arrest diffusive water motion above a threshold field that depends on tube geometry, ranging from 0.34 to 1.02 V/nm. In the (9,9) and (16,0) tubes, the diffusion coefficient then falls below 10^-9 cm^2/s and the confined water forms ice-like structures with up to 97% of the molecules fourfold hydrogen-bonded. Transverse fields polarize the water more weakly and can have the opposite effect on diffusion. CNT deformation suppresses the field-induced arrest: the dipoles align as strongly as in the pristine tubes, yet the hydrogen-bond network does not reorganize and the water remains mobile. This indicates a competition between field-induced water crystallization and deformation-induced melting. A neural network trained only on the field-on simulations recovers the zero-field diffusion with a mean relative error of 5.8%. Channel geometry therefore determines whether field-induced polarization results in structurally ordered water, making channel deformation and applied fields complementary tools for nanofluidic control.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.14128",
-   "authors": [
-    "Bruno H. S. Mendonça",
-    "Glauber W. Pereira",
-    "Hélio Chacham",
-    "Elizane E. de Moraes"
-   ],
-   "categories": [
-    "arXiv:cond-mat.soft"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.14128"
-   ],
-   "title": "Controlling the room-temperature diffusion of water confined to carbon nanotubes: electric field-induced crystallization versus deformation-induced melting",
-   "topics": [],
-   "updated_date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.14128"
-  },
-  "score": 4.94,
-  "seen": 1,
-  "suggested": "carbon-nanotubes",
-  "title": "Controlling the room-temperature diffusion of water confined to carbon nanotubes: electric field-induced crystallization versus deformation-induced melting",
-  "url": "https://arxiv.org/abs/2612.14128"
- },
- {
-  "added": "2026-12-12",
-  "arxiv": "2612.15930",
-  "candidates": [
-   [
-    "phylogenetics",
-    4.82
-   ],
-   [
-    "conservation-biology",
-    3.5
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.15930",
-   "title:phylogeneticdiversityunderestimatesthelossoffeaturediversityevenwhenextinctionsarecorrelated|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "In conservation biology, the potential loss of biodiversity due to rapid extinction events in the near future is a topical issue. Biodiversity can be measured in various ways, including phylogenetic diversity (how much of the `tree of life' will survive), feature diversity (what proportion of traits will be retained) and, more simply, species richness (what proportion of species will survive). Earlier work derived analytical results to describe the expected relationship between these three measures on fixed phylogenetic trees and random (birth--death) trees. However, these approaches assumed that the extinctions of the species are (stochastically) independent events (the `field-of-bullets' model). In this paper, we investigate the relationship between the proportions of surviving feature diversity and surviving phylogenetic diversity, both on fixed and random (birth--death) trees. For random trees, we {formally establish a suggested} inequality between these two proportions, and extend this result to models that allow correlation between extinction events. Specifically, we investigate the impact of `extinction cascades' where the extinction of any species $x$ can alter the extinction probabilities of other species according to how close they are to $x$ in an underlying phylogenetic tree. One consequence of our results for conservation biology is that the expected proportion of phylogenetic diversity lost in an extinction event is likely to underestimate the expected proportion of feature diversity lost, both in field-of-bullets models and in their extension to extinction cascades.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.15930",
-   "authors": [
-    "Carola Sophia Heinzel",
-    "Mike Steel"
-   ],
-   "categories": [
-    "arXiv:q-bio.PE",
-    "arXiv:math.PR"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-10",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.15930"
-   ],
-   "title": "Phylogenetic diversity underestimates the loss of feature diversity, even when extinctions are correlated",
-   "topics": [],
-   "updated_date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.15930"
-  },
-  "score": 4.82,
-  "seen": 1,
-  "suggested": "phylogenetics",
-  "title": "Phylogenetic diversity underestimates the loss of feature diversity, even when extinctions are correlated",
-  "url": "https://arxiv.org/abs/2612.15930"
- },
- {
-  "added": "2026-12-10",
-  "arxiv": "2612.12317",
-  "candidates": [
-   [
-    "system-identification",
-    4.8
-   ],
-   [
-    "calibration",
-    0.33
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.12317",
-   "title:calibrateduncertaintyforaiagentsonareimplementedqubitsystemidentificationbenchmarkaconformalstudy|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Agents that fit models to simulated quantum experiments give error bars that miss far more often than claimed, and the standard conformal fix restores the average while hiding large gaps between groups. We show this on QLB-mini, a single-qubit system-identification task in the style of Quantum Lab Bench. It is our own re-implementation, not the original benchmark. An agent sees noisy counts and predicts outcome probabilities, each with a 90% interval, at 12 held-out settings. Its own intervals cover 0.569 of the true values in-distribution and 0.163 on a harder card family. Split conformal calibration brings the average to 0.894, but coverage is 1.000 on one card family and 0.756 on another, and only 0.529 and 0.732 under two of our four shifts. Learned local scales and conformalized quantile regression give narrower intervals, then lose coverage under shift. Among the methods we tested, only labelled data from the shifted condition, used for matched recalibration or adaptive conformal inference, brings coverage back near 0.90, and it costs width. Language-model agents fare worse: with a prompt that does not name the hidden effects, their own intervals cover 0.28 to 0.71, and after calibration the intervals are almost as wide as a constant predictor's. Benchmarks for agents should report coverage by subgroup and under shift.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.12317",
-   "authors": [
-    "Vishwaksena V. Dingari",
-    "Nagendar Gouru",
-    "Sai Praveen Chettupalli",
-    "Narahara Chari Dingari"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:quant-ph",
-    "arXiv:stat.ML"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-08",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.12317"
-   ],
-   "title": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
-   "topics": [],
-   "updated_date": "2026-12-08",
-   "url": "https://arxiv.org/abs/2612.12317"
-  },
-  "score": 4.8,
-  "seen": 1,
-  "suggested": "system-identification",
-  "title": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
-  "url": "https://arxiv.org/abs/2612.12317"
  }
 ]

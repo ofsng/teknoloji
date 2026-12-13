@@ -26,6 +26,7 @@ collected_at: 2026-12-12
 last_checked_at: 2026-12-12
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-13
 ---
 
 # Delay-Aware Traffic Flow Optimization with Bumblebee-Inspired Repellent Footprints for Lifelong Multi-Robot Path Planning

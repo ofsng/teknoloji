@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **29**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **34**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -100,14 +100,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Dynamic Graph Indexing for Label-Filtered Approximate Nearest Neighbor Search](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Jiang-Dynamic-Graph-Indexing-for.md) — Jiang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [TITAN: A High-Throughput Distributed System for Approximate Nearest Neighbor Search on Large-scale Datasets](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Li-TITAN-High-Throughput-Distributed.md) — Li vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [Fast Label-Filtering Approximate Nearest Neighbor Search via Progressive Label Set Stratification](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Wang-Fast-Label-Filtering-Approximate.md) — Wang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [RaP: A Redirect-and-Patch Framework for Efficient Dynamic Updates in Graph-Based ANN Indexes](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Cizge-Tabanli-ANN-Indeksleri/Arastirmalar/2026-Tian-RaP-Redirect-and-Patch.md) — Tian vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [ConStruM: A Structure-Guided LLM Framework for Context-Aware Schema Matching](Veri-Entegrasyonu/Sema-Esleme/Arastirmalar/2026-Chen-ConStruM-Structure-Guided-LLM.md) — Chen vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli · atıf: 4
 - [Implementasi Vector Space Model dengan Pembobotan Metadata pada Mesin Pencari Materi Pembelajaran EduAISearch](Bilgi-Erisimi/Erisim-Modelleri/Vektor-Uzayi-Modeli/Arastirmalar/2026-Danti-Implementasi-Vector-Space-Model.md) — Danti vd. (2026) · *Journal of Engineering and Science Application* · hakemli
 - [An In-Storage Approximate Nearest Neighbor Search Accelerator with Product Quantization](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Yuan-Storage-Approximate-Nearest-Neighbor.md) — Yuan vd. (2026) · *ACM Transactions on Architecture and Code Optimization* · hakemli
 - [Sense-Query Uncertainty-Aware Semantic Reasoning for Natural-Language Querying of Heterogeneous IOT Time-Series Databases](Veritabani-Mimarileri/Zaman-Serisi-Veritabanlari/Arastirmalar/2026-Bani-Sense-Query-Uncertainty-Aware.md) — Bani (2026) · *International Journal of Informatics and Data Science Research* · hakemli
-- [Benchmarking Information Retrieval Models on Complex Retrieval Tasks](Bilgi-Erisimi/Erisim-Modelleri/Arastirmalar/2026-Killingback-Benchmarking-Information-Retrieval-M.md) — Killingback vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 17
-- [SOFTWARE ARCHITECTURE OF AN INTELLIGENT SYSTEM FOR LOAD ANALYSIS AND SUPPORT OF ADAPTIVE DESIGN OF DISTRIBUTED DATABASES](Veritabani-Mimarileri/Dagitik-Veritabanlari/Arastirmalar/2026-Pugach-SOFTWARE-ARCHITECTURE-INTELLIGENT-SYSTEM.md) — Pugach vd. (2026) · *Bulletin of the National Technical University «KhPI» Series New solutions in modern technologies* · hakemli
-- [Predictive Agent-Based Framework for Adaptive Lossless Compression and Tiered Storage of Neonatal EEG Data](Veri-Sikistirma/Kayipsiz-Sikistirma/Arastirmalar/2026-Sghir-Predictive-Agent-Based-Framework.md) — Sghir vd. (2026) · *Eng—Advances in Engineering* · hakemli
-- [Measuring Blocking Precision More Accurately in Entity Resolution](Veri-Entegrasyonu/Varlik-Cozumleme/Arastirmalar/2026-Nascimento-Measuring-Blocking-Precision-More.md) — Nascimento vd. (2026) · *Journal of Information and Data Management* · hakemli
-- [Rate–Distortion-Optimized Arithmetic Coding for Parallel JPEG](Veri-Sikistirma/Kayipsiz-Sikistirma/Entropi-Kodlama/Arastirmalar/2026-Stankowski-RateDistortion-Optimized-Arithmetic-C.md) — Stankowski vd. (2026) · *Applied Sciences* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

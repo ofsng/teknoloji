@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **18**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **22**.
 
 - [Characterizing Human and LLM Responses in Low-Resource Swahili Agricultural Information Retrieval](Arastirmalar/2026-Maginga-Characterizing-Human-and-LLM.md) — Maginga (2026) · *Information* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -93,14 +93,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Dynamic Graph Indexing for Label-Filtered Approximate Nearest Neighbor Search](Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Jiang-Dynamic-Graph-Indexing-for.md) — Jiang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [TITAN: A High-Throughput Distributed System for Approximate Nearest Neighbor Search on Large-scale Datasets](Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Li-TITAN-High-Throughput-Distributed.md) — Li vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [Fast Label-Filtering Approximate Nearest Neighbor Search via Progressive Label Set Stratification](Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Wang-Fast-Label-Filtering-Approximate.md) — Wang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [RaP: A Redirect-and-Patch Framework for Efficient Dynamic Updates in Graph-Based ANN Indexes](Yaklasik-En-Yakin-Komsu-Arama/Cizge-Tabanli-ANN-Indeksleri/Arastirmalar/2026-Tian-RaP-Redirect-and-Patch.md) — Tian vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
 - [Implementasi Vector Space Model dengan Pembobotan Metadata pada Mesin Pencari Materi Pembelajaran EduAISearch](Erisim-Modelleri/Vektor-Uzayi-Modeli/Arastirmalar/2026-Danti-Implementasi-Vector-Space-Model.md) — Danti vd. (2026) · *Journal of Engineering and Science Application* · hakemli
 - [An In-Storage Approximate Nearest Neighbor Search Accelerator with Product Quantization](Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Yuan-Storage-Approximate-Nearest-Neighbor.md) — Yuan vd. (2026) · *ACM Transactions on Architecture and Code Optimization* · hakemli
 - [Benchmarking Information Retrieval Models on Complex Retrieval Tasks](Erisim-Modelleri/Arastirmalar/2026-Killingback-Benchmarking-Information-Retrieval-M.md) — Killingback vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 17
 - [SJG: A Skyline Joint Graph for Multi-Component Approximate Nearest Neighbor Search](Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Ma-SJG-Skyline-Joint-Graph.md) — Ma vd. (2026) · *arXiv* · ön baskı / hakemsiz
-- [Faster and Memory-Efficient Training of Sequential Recommendation Models for Large Catalogs](Oneri-Sistemleri/Sirali-Oneri/Arastirmalar/2026-Zhelnin-Faster-and-Memory-Efficient.md) — Zhelnin vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 2
-- [A novel similarity metric to increase the number of rating predictions in recommender systems using hashing and node-embedding](Oneri-Sistemleri/Arastirmalar/2026-Muppana-novel-similarity-metric-increase.md) — Muppana vd. (2026) · *Web Intelligence* · hakemli
-- [Reinforcement Learning to Rank Using Coarse-grained Rewards](Siralamayi-Ogrenme/Arastirmalar/2026-Tu-Reinforcement-Learning-Rank-Using.md) — Tu vd. (2026) · *ACM Transactions on Information Systems* · hakemli · atıf: 7
-- [Rancang Bangun Sistem E-Commerce Koperasi Desa Merah Putih Silian Satu Berbasis Website dengan Fitur Rekomendasi Produk Menggunakan Algoritma Content-Based Filtering](Oneri-Sistemleri/Icerik-Tabanli-Filtreleme/Arastirmalar/2026-Meteng-Rancang-Bangun-Sistem-Commerce.md) — Meteng vd. (2026) · *Jurnal JTIK (Jurnal Teknologi Informasi dan Komunikasi)* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

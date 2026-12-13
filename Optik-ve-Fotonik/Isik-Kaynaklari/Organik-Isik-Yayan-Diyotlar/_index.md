@@ -76,10 +76,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **4**, alt teknolojiler dahil: **4**.
 
 - [Rational Selection of Hole Contacts with an Organic Light-Emitting Diode Industry p-Dopant for Fully Vacuum-Processed Perovskite/Silicon Tandems](Arastirmalar/2026-Moon-Rational-Selection-Hole-Contacts.md) — Moon vd. (2026) · *ACS Energy Letters* · hakemli
 - [Modular Designs of Iridium(III) Carbene Phosphors for Blue Organic Light Emitting Diodes](Arastirmalar/2026-Sang-Modular-Designs-Iridium-III.md) — Sang vd. (2026) · *Advanced Optical Materials* · hakemli
+- [Triphenylamine Derivatives in the Emissive Layer of Organic Light-Emitting Diodes: A Review](Arastirmalar/2026-Slobodinyuk-Triphenylamine-Derivatives-the-Emiss.md) — Slobodinyuk vd. (2026) · *Nanomaterials* · hakemli
 - [Small-molecule RGB emitters for organic light-emitting diodes: a focus on device operational lifetime](Arastirmalar/2026-Zhao-Small-molecule-RGB-emitters.md) — Zhao vd. (2026) · *Chemical Society Reviews* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -90,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Triphenylamine Derivatives in the Emissive Layer of Organic Light-Emitting Diodes: A Review](Arastirmalar/2026-Slobodinyuk-Triphenylamine-Derivatives-the-Emiss.md) — Slobodinyuk vd. (2026) · *Nanomaterials* · hakemli
 - [Modular Designs of Iridium(III) Carbene Phosphors for Blue Organic Light Emitting Diodes](Arastirmalar/2026-Sang-Modular-Designs-Iridium-III.md) — Sang vd. (2026) · *Advanced Optical Materials* · hakemli
 - [Small-molecule RGB emitters for organic light-emitting diodes: a focus on device operational lifetime](Arastirmalar/2026-Zhao-Small-molecule-RGB-emitters.md) — Zhao vd. (2026) · *Chemical Society Reviews* · hakemli
 - [Rational Selection of Hole Contacts with an Organic Light-Emitting Diode Industry p-Dopant for Fully Vacuum-Processed Perovskite/Silicon Tandems](Arastirmalar/2026-Moon-Rational-Selection-Hole-Contacts.md) — Moon vd. (2026) · *ACS Energy Letters* · hakemli

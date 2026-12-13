@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **564**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **577**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
-- [Graph Algorithms and Network Analysis: Classical Foundations, Computational Techniques and Emerging Applications](Algoritmalar-ve-Veri-Yapilari/Cizge-Algoritmalari/Arastirmalar/2026-Kaur-Graph-Algorithms-and-Network.md) — Kaur vd. (2026) · *Journal of basic and applied research international* · hakemli
-- [Implementasi Vector Space Model dengan Pembobotan Metadata pada Mesin Pencari Materi Pembelajaran EduAISearch](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Erisim-Modelleri/Vektor-Uzayi-Modeli/Arastirmalar/2026-Danti-Implementasi-Vector-Space-Model.md) — Danti vd. (2026) · *Journal of Engineering and Science Application* · hakemli
-- [Preprocessing of Sensory Data of the Models of Friction Coefficients of Automobile Tires Evolved via Genetic Programming](Yapay-Zeka/Evrimsel-Hesaplama/Genetik-Programlama/Arastirmalar/2026-Tanev-Preprocessing-Sensory-Data-the.md) — Tanev vd. (2026) · *Sensors* · hakemli
-- [A Survey on Personalized Large Language Models](Yapay-Zeka/Makine-Ogrenmesi/Temel-Modeller/Buyuk-Dil-Modelleri/Arastirmalar/2026-Liu-Survey-Personalized-Large-Language.md) — Liu vd. (2026) · *ACM Computing Surveys* · hakemli · atıf: 175
-- [Development of a multi-level software architecture for the human-machine interface of the radio navigation module of the flight guidance system](Yazilim-Muhendisligi/Yazilim-Mimarisi/Arastirmalar/2026-Lezin-Development-multi-level-software.md) — Lezin vd. (2026) · *Computational nanotechnology* · hakemli
-- [A Study of Software Testing Techniques and Automation Tools](Yazilim-Muhendisligi/Yazilim-Testi/Arastirmalar/2026-Bulkunde-Study-Software-Testing-Techniques.md) — Bulkunde (2026) · *International Journal of Creative and Open Research in Engineering and Management* · hakemli
-- [Congestion-Mobility Coupling in AODV-based Mobile Ad Hoc Networks: Traffic Load, False Link Failures and Routing Stability under Three Mobility Models](Bilgisayar-Aglari/Ad-Hoc-ve-Orgu-Aglar/Mobil-Ad-Hoc-Aglar/Arastirmalar/2026-Zaman-Congestion-Mobility-Coupling-AODV.md) — Zaman vd. (2026) · *International Journal of Electronics and Communication Engineering* · hakemli
+- [Should Your Database Systems Use Hardware-Assisted Memory Safety Extensions in Production?](Bilgisayar-Guvenligi/Yazilim-Guvenligi/Bellek-Guvenligi/Arastirmalar/2026-Meignan-Masson-Should-Your-Database-Systems.md) — Meignan--Masson vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [Denotational Semantics for Probabilistic and Concurrent Programs](Hesaplama-Kurami/Programlama-Dilleri-Anlambilimi/Gosterimsel-Anlambilim/Arastirmalar/2026-Zilberstein-Denotational-Semantics-for-Probabili.md) — Zilberstein vd. (2026) · *ACM Transactions on Programming Languages and Systems* · hakemli · atıf: 3
+- [COMPARATIVE EXPERIMENTAL EVALUATION OF REAL-TIME OPERATING SYSTEMS FOR AN INDOOR TEMPERATURE AND HUMIDITY MONITORING SYSTEM](Isletim-Sistemleri/Gercek-Zamanli-Isletim-Sistemleri/Arastirmalar/2026-Ivashko-COMPARATIVE-EXPERIMENTAL-EVALUATION-REAL.md) — Ivashko vd. (2026) · *Measuring and computing devices in technological processes* · hakemli
+- [Dynamic Graph Indexing for Label-Filtered Approximate Nearest Neighbor Search](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Jiang-Dynamic-Graph-Indexing-for.md) — Jiang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [TITAN: A High-Throughput Distributed System for Approximate Nearest Neighbor Search on Large-scale Datasets](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Li-TITAN-High-Throughput-Distributed.md) — Li vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [Fast Label-Filtering Approximate Nearest Neighbor Search via Progressive Label Set Stratification](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Wang-Fast-Label-Filtering-Approximate.md) — Wang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
+- [RaP: A Redirect-and-Patch Framework for Efficient Dynamic Updates in Graph-Based ANN Indexes](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Cizge-Tabanli-ANN-Indeksleri/Arastirmalar/2026-Tian-RaP-Redirect-and-Patch.md) — Tian vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

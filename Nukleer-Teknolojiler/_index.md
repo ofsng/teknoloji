@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **8**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Estimation and prediction of the burnable absorber rod locations effect in a dual-cooled accident-tolerant fuel (DC-ATF) assembly using the gene expression programming algorithm](Nukleer-Yakit-Cevrimi/Nukleer-Yakit-Uretimi/Kazaya-Dayanikli-Yakitlar/Arastirmalar/2026-Rishehri-Estimation-and-prediction-the.md) — Rishehri vd. (2026) · *Kerntechnik* · hakemli
 - [Physics-Based Reduced-Order Cross-Time-Scale Modeling of a High-Temperature Gas-Cooled Reactor Unit](Nukleer-Fisyon-Reaktorleri/Gaz-Sogutmali-Reaktorler/Yuksek-Sicaklik-Gaz-Sogutmali-Reaktorler/Arastirmalar/2026-Xiong-Physics-Based-Reduced-Order.md) — Xiong vd. (2026) · *Electronics* · hakemli
 - [A Surface Element Interface Current Method for Boiling Water Reactor Lattice Calculations in DRAGON5 in Support of Multiphysics Applications](Nukleer-Fisyon-Reaktorleri/Hafif-Su-Reaktorleri/Kaynar-Su-Reaktorleri/Arastirmalar/2026-Guasch-Surface-Element-Interface-Current.md) — Guasch vd. (2026) · *Nuclear Science and Engineering* · hakemli
 - [Advanced Fast Breeder Thorium Reactor (AFBTR): A Conceptual Sodium-Cooled Fast Spectrum Reactor Integrating Reactor Physics, Thermal-Hydraulic Engineering, Passive Safety, and Educational Simulation](Nukleer-Reaktor-Muhendisligi/Reaktor-Fizigi/Arastirmalar/2026-Gahandule-Advanced-Fast-Breeder-Thorium.md) — Gahandule (2026) · *International Scientific Journal of Engineering and Management* · hakemli

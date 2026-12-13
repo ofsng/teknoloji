@@ -26,6 +26,7 @@ collected_at: 2026-12-12
 last_checked_at: 2026-12-12
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-13
 ---
 
 # Auto-tuned Discrete GPI+ Observers based on a Bayesian Optimization Strategy for Robust Sensor Fusion in Noisy Environments

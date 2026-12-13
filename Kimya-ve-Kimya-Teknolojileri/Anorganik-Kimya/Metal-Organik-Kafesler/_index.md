@@ -76,8 +76,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
+- [Metal-organic frameworks: Intelligent nanoplatforms for sustainable plant bacterial disease management](Arastirmalar/2026-Ijaz-Metal-organic-frameworks-Intelligent.md) — Ijaz vd. (2026) · *Materials Today Sustainability* · hakemli
 - [Hexafluoroethane purification via molecular sieving in a molecule-trap metal-organic framework](Arastirmalar/2026-Ruan-Hexafluoroethane-purification-via-molecular.md) — Ruan vd. (2026) · *Nature Communications* · hakemli
 - [Silafluorene Metal-Organic Framework for the Photodetection of Nitroaromatic Compounds](Arastirmalar/2026-Xu-Silafluorene-Metal-Organic-Framework.md) — Xu vd. (2026) · *Inorganic Chemistry* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Metal-organic frameworks: Intelligent nanoplatforms for sustainable plant bacterial disease management](Arastirmalar/2026-Ijaz-Metal-organic-frameworks-Intelligent.md) — Ijaz vd. (2026) · *Materials Today Sustainability* · hakemli
 - [Silafluorene Metal-Organic Framework for the Photodetection of Nitroaromatic Compounds](Arastirmalar/2026-Xu-Silafluorene-Metal-Organic-Framework.md) — Xu vd. (2026) · *Inorganic Chemistry* · hakemli
 - [Hexafluoroethane purification via molecular sieving in a molecule-trap metal-organic framework](Arastirmalar/2026-Ruan-Hexafluoroethane-purification-via-molecular.md) — Ruan vd. (2026) · *Nature Communications* · hakemli
 <!-- AUTO:RECENT:END -->

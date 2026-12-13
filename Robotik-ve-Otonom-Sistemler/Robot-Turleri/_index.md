@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **9**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **10**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -94,6 +94,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Conceptual Design and Preliminary Field Test of an Inner Sea Test Site for Unmanned Surface Vehicles and Underwater Robots](Saha-Robotlari/Sualti-Robotlari/Arastirmalar/2026-Lee-Conceptual-Design-and-Preliminary.md) — Lee vd. (2026) · *Journal of Institute of Control Robotics and Systems* · hakemli
 - [The effect of material optical properties and illuminance on the performance of an ai system in a bin-picking task involving 3D-printed parts using a collaborative robot](Isbirlikci-Robotlar/Arastirmalar/2026-Dabrowski-The-effect-material-optical.md) — Dąbrowski vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli · atıf: 1
 - [Data-Driven Modeling and Force Control of a Fin-Ray Soft Robotic Gripper Using Deep Neural Networks and Metaheuristic PID Optimization](Yumusak-Robotik/Arastirmalar/2026-EL-Nour-Data-Driven-Modeling-and.md) — EL-Nour vd. (2026) · *Engineering Research Journal* · hakemli
 - [Taylor-free exact-trigonometric dynamic modeling and PSO-tuned adaptive super-twisting control of a two-section spatial continuum robot: a simulation study](Yumusak-Robotik/Sureklilik-Robotlari/Arastirmalar/2026-Djeffal-Taylor-free-exact-trigonometric.md) — Djeffal vd. (2026) · *Frontiers in Robotics and AI* · hakemli
@@ -101,7 +102,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Combining automated guided vehicles and autonomous mobile robots for flexible intralogistics](Mobil-Robotlar/Otonom-Mobil-Robotlar/Arastirmalar/2026-Siegl-Combining-automated-guided-vehicles.md) — Siegl vd. (2026) · *Discover Robotics* · hakemli
 - [MXene-PS-Based Soft Actuator with Deformation Reversal Capability through Time-Sequence Difference of Asymmetric Water Absorption Kinetics](Yumusak-Robotik/Yumusak-Eyleyiciler/Arastirmalar/2026-Chen-MXene-Based-Soft-Actuator.md) — Chen vd. (2026) · *ACS Nano* · hakemli
 - [Derivation and Verification of Minimum Design Requirements for an Evaluation Treadmill Based on Humanoid Robot Specifications Analysis](Insansi-Robotlar/Arastirmalar/2026-Lim-Derivation-and-Verification-Minimum.md) — Lim vd. (2026) · *The Transactions of The Korean Institute of Electrical Engineers* · hakemli
-- [A human-centric large language model interface for monitoring and control of autonomous mobile robots via digital twins in industry 5.0](Mobil-Robotlar/Otonom-Mobil-Robotlar/Arastirmalar/2026-Pitel-human-centric-large-language.md) — Piteľ vd. (2026) · *Production & Manufacturing Research* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar
