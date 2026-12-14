@@ -5,25 +5,25 @@ authors: ["Gonzalo Herrera", "Shunsaku Horiuchi", "Xiaolin Qi", "Ian M. Shoemake
 year: 2026
 published_date: 2026-01-14
 updated_date: 2026-06-09
-doi:
+doi: 10.1103/smzy-dwp5
 arxiv: 2601.09790
 url: https://arxiv.org/abs/2601.09790
-publication: arXiv
-publication_type: preprint
-peer_reviewed: false
+publication: "Physical review. D/Physical review. D."
+publication_type: article
+peer_reviewed: true
 primary_technology: neutrino-telescopes
 related_technologies: []
 classification_confidence: high
 classification_method: deterministic
 keywords: []
-source_ids: ["arxiv:2601.09790"]
-cited_by_count:
+source_ids: ["arxiv:2601.09790", "openalex:W7124467009"]
+cited_by_count: 8
 content_status: abstract_only
 abstract_license: "cc0-1.0 (arxiv metadata)"
 retraction_status: none_reported
-related_versions: []
+related_versions: [{"relation": "preprint", "arxiv": "2601.09790", "source": "merge"}]
 collected_at: 2026-11-14
-last_checked_at: 2026-11-14
+last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: arxiv
 ---
@@ -68,5 +68,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 
 ## 9. Kaynaklar
 
+- DOI: https://doi.org/10.1103/smzy-dwp5
 - arXiv: https://arxiv.org/abs/2601.09790
-- Metadata kaynakları: arxiv:2601.09790 (toplama: 2026-11-14)
+- OpenAlex: https://openalex.org/W7124467009
+- Ön baskı sürümü: https://arxiv.org/abs/2601.09790
+- Metadata kaynakları: arxiv:2601.09790, openalex:W7124467009 (toplama: 2026-11-14)
+

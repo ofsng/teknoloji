@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **16**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **17**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,7 +103,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Risk Field-Guided Adaptive Nonlinear Model Predictive Control for ROV Path Tracking](Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Dai-Risk-Field-Guided-Adaptive.md) — Dai vd. (2026) · *Journal of Marine Science and Engineering* · hakemli
 - [Nonlinear model predictive control for railway stabilization operation based on spatial-domain receding horizon optimization](Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Chen-Nonlinear-model-predictive-control.md) — Chen vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part F Journal of Rail and Rapid Transit* · hakemli
 - [Regularity and optimal control of nonlocal Cahn–Hilliard–Brinkman system with singular potential](Optimal-Kontrol/Arastirmalar/2026-Dharmatti-Regularity-and-optimal-control.md) — Dharmatti vd. (2026) · *Zeitschrift für Analysis und ihre Anwendungen* · hakemli · atıf: 1
-- [Stabilisation of super-linear hybrid stochastic differential equation by discrete-time trajectory-based event-triggered controls](Dagitik-ve-Ag-Tabanli-Kontrol/Olay-Tetiklemeli-Kontrol/Arastirmalar/2026-Zhang-Stabilisation-super-linear-hybrid.md) — Zhang vd. (2026) · *Systems & Control Letters* · hakemli
+- [Practical Fixed-Time Backstepping Control with an Extended Lumped Disturbance Observer for Electro-Hydraulic Servo Systems: Theory and Experiments](Dogrusal-Olmayan-Kontrol/Geri-Adimlamali-Kontrol/Arastirmalar/2026-Fang-Practical-Fixed-Time-Backstepping.md) — Fang vd. (2026) · *Actuators* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

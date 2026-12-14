@@ -83,7 +83,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **8**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -96,6 +96,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Preferential Adsorption of Trisodium Citrate at Step Edges of NaCl(001) under Various Humidities Observed by Frequency Modulation Atomic Force Microscopy](Taramali-Uc-Mikroskobisi/Atomik-Kuvvet-Mikroskobisi/Arastirmalar/2026-Fulitasari-Preferential-Adsorption-Trisodium-Cit.md) — Fulitasari vd. (2026) · *Crystal Growth & Design* · hakemli
 - [Updates to thermal analysis of pharmaceuticals](Termal-Analiz/Arastirmalar/2026-Marques-Updates-thermal-analysis-pharmaceuticals.md) — Marques vd. (2026) · *Journal of Thermal Analysis and Calorimetry* · hakemli
 - [A Comprehensive Training Course from the Production of Membrane Bound Proteins to Single Particle Cryo-Electron Microscopy 3D Reconstruction](Elektron-Mikroskobisi/Kriyo-Elektron-Mikroskobisi/Arastirmalar/2026-Valimehr-Comprehensive-Training-Course-from.md) — Valimehr vd. (2026) · *Journal of Chemical Education* · hakemli
+- [Investigation of De Gennes Narrowing in Star Polymers by Neutron Scattering](Notron-Sacilimi/Arastirmalar/2026-Bichler-Investigation-Gennes-Narrowing-Star.md) — Bichler vd. (2026) · *Macromolecules* · hakemli
 - [Unsupervised reward-driven image segmentation in automated scanning transmission electron microscopy experiments](Elektron-Mikroskobisi/Gecirimli-Elektron-Mikroskobisi/Arastirmalar/2026-Barakati-Unsupervised-reward-driven-image.md) — Barakati vd. (2026) · *Nanotechnology* · hakemli · atıf: 8
 - [Toward Nanoscale Chemical Clarity: THz-Pulsed Atom Probe Tomography for Hydrated Biological Materials](Atom-Probu-Tomografisi/Arastirmalar/2026-Exertier-Toward-Nanoscale-Chemical-Clarity.md) — Exertier vd. (2026) · *Nano Letters* · hakemli
 - [Redescription of the First Zoeal Stage of Shrimp Cinetorhynchus rigens (Gordon, 1936) (Decapoda: Rhynchocinetidae) and New Perspectives Including Scanning Electron Microscopy](Elektron-Mikroskobisi/Taramali-Elektron-Mikroskobisi/Arastirmalar/2026-Mendes-Redescription-the-First-Zoeal.md) — Mendes vd. (2026) · *Acta Zoologica* · hakemli

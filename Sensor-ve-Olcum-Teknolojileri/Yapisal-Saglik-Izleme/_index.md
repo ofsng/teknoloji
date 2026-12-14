@@ -77,8 +77,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Vibration-Based Structural Health Monitoring of Complex and Multiphysics Engineering Systems: A Review of Sensing, Signal Processing, and Damage Feature Extraction](Arastirmalar/2026-Alam-Vibration-Based-Structural-Health.md) — Alam vd. (2026) · *Journal of Complex and Multiphysics Engineering Systems* · hakemli
 - [Toward city-scale structural health monitoring: Architectural gaps, a modular plug-and-play framework, and research directions](Arastirmalar/2026-Okur-Toward-city-scale-structural.md) — Okur (2026) · *Advances in Structural Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Vibration-Based Structural Health Monitoring of Complex and Multiphysics Engineering Systems: A Review of Sensing, Signal Processing, and Damage Feature Extraction](Arastirmalar/2026-Alam-Vibration-Based-Structural-Health.md) — Alam vd. (2026) · *Journal of Complex and Multiphysics Engineering Systems* · hakemli
 - [Toward city-scale structural health monitoring: Architectural gaps, a modular plug-and-play framework, and research directions](Arastirmalar/2026-Okur-Toward-city-scale-structural.md) — Okur (2026) · *Advances in Structural Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 

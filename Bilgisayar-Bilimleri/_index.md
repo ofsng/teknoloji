@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **577**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **583**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [Load-Balanced MQTT Protocol for Anomaly Classification in Industrial Internet of Things (IIoT) using Groupers and Moray Eels Optimization](Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Sharmila-Load-Balanced-MQTT-Protocol.md) — Sharmila vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
+- [Enhancing online instruction of software security through web-based interactive software vulnerability puzzles](Bilgisayar-Guvenligi/Yazilim-Guvenligi/Arastirmalar/2026-Rother-Enhancing-online-instruction-software.md) — Rother vd. (2026) · *Frontiers in Education* · hakemli
+- [A Domain-Specific Language Framework for Contextual Data Modeling and Automated JSON Generation](Programlama-Dilleri/Alana-Ozgu-Diller/Arastirmalar/2026-Balaadich-Domain-Specific-Language-Framework.md) — Balaadich vd. (2026) · *Engineering Technology & Applied Science Research* · hakemli
+- [Selective Verification for Robust Communication in Cooperative Multi-Agent Reinforcement Learning: When Does Correcting Selection Bias Help?](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Tang-Selective-Verification-for-Robust.md) — Tang vd. (2026) · *Electronics* · hakemli
 - [Should Your Database Systems Use Hardware-Assisted Memory Safety Extensions in Production?](Bilgisayar-Guvenligi/Yazilim-Guvenligi/Bellek-Guvenligi/Arastirmalar/2026-Meignan-Masson-Should-Your-Database-Systems.md) — Meignan--Masson vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
 - [Denotational Semantics for Probabilistic and Concurrent Programs](Hesaplama-Kurami/Programlama-Dilleri-Anlambilimi/Gosterimsel-Anlambilim/Arastirmalar/2026-Zilberstein-Denotational-Semantics-for-Probabili.md) — Zilberstein vd. (2026) · *ACM Transactions on Programming Languages and Systems* · hakemli · atıf: 3
 - [COMPARATIVE EXPERIMENTAL EVALUATION OF REAL-TIME OPERATING SYSTEMS FOR AN INDOOR TEMPERATURE AND HUMIDITY MONITORING SYSTEM](Isletim-Sistemleri/Gercek-Zamanli-Isletim-Sistemleri/Arastirmalar/2026-Ivashko-COMPARATIVE-EXPERIMENTAL-EVALUATION-REAL.md) — Ivashko vd. (2026) · *Measuring and computing devices in technological processes* · hakemli
-- [Dynamic Graph Indexing for Label-Filtered Approximate Nearest Neighbor Search](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Jiang-Dynamic-Graph-Indexing-for.md) — Jiang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
-- [TITAN: A High-Throughput Distributed System for Approximate Nearest Neighbor Search on Large-scale Datasets](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Li-TITAN-High-Throughput-Distributed.md) — Li vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
-- [Fast Label-Filtering Approximate Nearest Neighbor Search via Progressive Label Set Stratification](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Wang-Fast-Label-Filtering-Approximate.md) — Wang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
-- [RaP: A Redirect-and-Patch Framework for Efficient Dynamic Updates in Graph-Based ANN Indexes](Veritabanlari-ve-Bilgi-Sistemleri/Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Cizge-Tabanli-ANN-Indeksleri/Arastirmalar/2026-Tian-RaP-Redirect-and-Patch.md) — Tian vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

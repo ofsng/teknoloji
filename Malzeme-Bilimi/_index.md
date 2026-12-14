@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **33**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **35**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -101,6 +101,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Durability Modeling Review of Thermal- and Environmental-Barrier-Coated Fiber-Reinforced Ceramic Matrix Composites Part II: Life Prediction Models and Recent Developments](Kompozit-Malzemeler/Seramik-Matrisli-Kompozitler/Arastirmalar/2026-AbdulAziz-Durability-Modeling-Review-Thermal.md) — Abdul‐Aziz (2026) · *Coatings* · hakemli
 - [Preferential Adsorption of Trisodium Citrate at Step Edges of NaCl(001) under Various Humidities Observed by Frequency Modulation Atomic Force Microscopy](Malzeme-Karakterizasyonu/Taramali-Uc-Mikroskobisi/Atomik-Kuvvet-Mikroskobisi/Arastirmalar/2026-Fulitasari-Preferential-Adsorption-Trisodium-Cit.md) — Fulitasari vd. (2026) · *Crystal Growth & Design* · hakemli
 - [Influence of design sensitivity and environmental exposure on the tensile behaviour of glass fiber reinforced polymer laminates using experimental investigation and Artificial Neural Network modeling](Kompozit-Malzemeler/Polimer-Matrisli-Kompozitler/Cam-Fiber-Takviyeli-Polimerler/Arastirmalar/2026-A-Influence-design-sensitivity-and.md) — A vd. (2026) · *Discover Applied Sciences* · hakemli
 - [Thermal Spray Coating Techniques Applied in Steel Structures and Construction Industries-Review articlel](Yuzey-Muhendisligi-ve-Kaplamalar/Termal-Sprey-Kaplamalar/Arastirmalar/2026-ALAMARA-Thermal-Spray-Coating-Techniques.md) — ALAMARA (2026) · *Dijlah Journal of Engineering Sciences* · hakemli
@@ -108,7 +109,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Updates to thermal analysis of pharmaceuticals](Malzeme-Karakterizasyonu/Termal-Analiz/Arastirmalar/2026-Marques-Updates-thermal-analysis-pharmaceuticals.md) — Marques vd. (2026) · *Journal of Thermal Analysis and Calorimetry* · hakemli
 - [Physics-Driven Machine Learning for Predicting Elastic Moduli and Revealing Mechanistic Insights into Second Phases in Aluminum Alloys](Metalik-Malzemeler/Hafif-Alasimlar/Aluminyum-Alasimlari/Arastirmalar/2026-Zhang-Physics-Driven-Machine-Learning.md) — Zhang vd. (2026) · *Materials* · hakemli
 - [Thermal Barrier Coatings (TBC) For Carbon Fiber-Reinforced Polymer (CFRP) Composites: A Review](Kompozit-Malzemeler/Polimer-Matrisli-Kompozitler/Karbon-Fiber-Takviyeli-Polimerler/Arastirmalar/2026-Mahardika-Thermal-Barrier-Coatings-TBC.md) — Mahardika vd. (2026) · *International Journal of Health Sciences* · hakemli
-- [Energy method for assessing the strength of textile materials taking into the scale account the scale factor](Tekstil-Malzemeleri/Arastirmalar/2026-Shustov-Energy-method-for-assessing.md) — Shustov vd. (2026) · *Technologies & Quality* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -26,6 +26,7 @@ collected_at: 2026-12-13
 last_checked_at: 2026-12-13
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-14
 ---
 
 # Superconducting nanowire single-photon detector array toward 10 Gcps

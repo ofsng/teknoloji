@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Practical Fixed-Time Backstepping Control with an Extended Lumped Disturbance Observer for Electro-Hydraulic Servo Systems: Theory and Experiments](Geri-Adimlamali-Kontrol/Arastirmalar/2026-Fang-Practical-Fixed-Time-Backstepping.md) — Fang vd. (2026) · *Actuators* · hakemli
 - [Research on a novel stability control method of distributed drive electric vehicles based on neural network adaptive terminal sliding mode control](Kayan-Kipli-Kontrol/Arastirmalar/2026-Liu-Research-novel-stability-control.md) — Liu vd. (2026) · *Engineering Research Express* · hakemli
 - [Integral Sliding Mode Control Enhanced by an Adaptive Double-Power Reaching Law for UAV Systems](Kayan-Kipli-Kontrol/Arastirmalar/2026-Jaisumroum-Integral-Sliding-Mode-Control.md) — Jaisumroum vd. (2026) · *Unmanned Systems* · hakemli
 - [Design, Modeling, and Experimental Validation of a Novel Flexible-Joint Robotic Manipulator using Adaptive Sliding Mode Control](Kayan-Kipli-Kontrol/Arastirmalar/2026-Abdalihkwa-Design-Modeling-and-Experimental.md) — Abdalihkwa vd. (2026) · *Revista Cultura Científica* · hakemli

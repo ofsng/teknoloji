@@ -89,7 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **29**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **32**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,6 +99,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Design and Evaluation Framework for a Compact Autonomous Mobile Robot for Obstacle-Aware Material Transport](Robot-Turleri/Mobil-Robotlar/Otonom-Mobil-Robotlar/Arastirmalar/2026-Navale-Design-and-Evaluation-Framework.md) — Navale vd. (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
 - [Conceptual Design and Preliminary Field Test of an Inner Sea Test Site for Unmanned Surface Vehicles and Underwater Robots](Robot-Turleri/Saha-Robotlari/Sualti-Robotlari/Arastirmalar/2026-Lee-Conceptual-Design-and-Preliminary.md) — Lee vd. (2026) · *Journal of Institute of Control Robotics and Systems* · hakemli
 - [An IoT-Based Autonomous Firefighting Robot Using Multi-Sensor Fusion for Early Fire Detection](Robot-Algilama/Sensor-Fuzyonu/Arastirmalar/2026-Intan-IoT-Based-Autonomous-Firefighting.md) — Intan vd. (2026) · *International Journal of Online and Biomedical Engineering (iJOE)* · hakemli
 - [Auto-tuned Discrete GPI+ Observers based on a Bayesian Optimization Strategy for Robust Sensor Fusion in Noisy Environments](Robot-Algilama/Sensor-Fuzyonu/Arastirmalar/2026-Sanchez-Ramirez-Auto-tuned-Discrete-GPI.md) — Sánchez-Ramírez vd. (2026) · *Journal of Intelligent & Robotic Systems* · hakemli
@@ -106,7 +107,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [GoDeform: A Comprehensive Benchmark for Goal-Conditioned Deformable Object Manipulation](Robot-Manipulasyonu/Sekil-Degistiren-Nesne-Manipulasyonu/Arastirmalar/2026-Sun-GoDeform-Comprehensive-Benchmark-for.md) — Sun vd. (2026) · *Guidance Navigation and Control* · hakemli
 - [Safe image-based visual servoing for nonholonomic mobile manipulators under velocity-level input constraints](Robot-Kontrolu/Gorsel-Servo-Kontrol/Arastirmalar/2026-Doroshenko-Safe-image-based-visual.md) — Doroshenko vd. (2026) · *Control Engineering Practice* · hakemli
 - [The effect of material optical properties and illuminance on the performance of an ai system in a bin-picking task involving 3D-printed parts using a collaborative robot](Robot-Turleri/Isbirlikci-Robotlar/Arastirmalar/2026-Dabrowski-The-effect-material-optical.md) — Dąbrowski vd. (2026) · *Advances in Science and Technology – Research Journal* · hakemli · atıf: 1
-- [Safe and Effective Physical Human-Robot Interaction via Directional Kinetic Energy Limitation](Insan-Robot-Etkilesimi/Fiziksel-Insan-Robot-Etkilesimi/Arastirmalar/2026-Zanella-Safe-and-Effective-Physical.md) — Zanella vd. (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

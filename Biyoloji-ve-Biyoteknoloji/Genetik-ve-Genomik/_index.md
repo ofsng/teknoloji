@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **29**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **30**.
 
 - [The Role of Molecular Genetics and Genomics to Fight Blast of Finger Millet](Arastirmalar/2026-Wambua-The-Role-Molecular-Genetics.md) — Wambua vd. (2026) · *Crops* · hakemli
 <!-- AUTO:RESEARCH:END -->

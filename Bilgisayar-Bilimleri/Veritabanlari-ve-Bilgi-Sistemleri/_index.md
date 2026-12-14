@@ -90,7 +90,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **34**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **35**.
+
+- [Semantic Digital Libraries in Public Administration: A Knowledge Graph and Linked Open Data Approach for Optimizing Certificate Request Management](Arastirmalar/2026-Carau-Semantic-Digital-Libraries-Public.md) — Carau vd. (2026) · *Data* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler

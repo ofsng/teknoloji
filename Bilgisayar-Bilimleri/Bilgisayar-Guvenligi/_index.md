@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **24**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **25**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,6 +95,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Enhancing online instruction of software security through web-based interactive software vulnerability puzzles](Yazilim-Guvenligi/Arastirmalar/2026-Rother-Enhancing-online-instruction-software.md) — Rother vd. (2026) · *Frontiers in Education* · hakemli
 - [Should Your Database Systems Use Hardware-Assisted Memory Safety Extensions in Production?](Yazilim-Guvenligi/Bellek-Guvenligi/Arastirmalar/2026-Meignan-Masson-Should-Your-Database-Systems.md) — Meignan--Masson vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
 - [Investigative study on information system security and audit processes at Windhoek Municipal Council](Sistem-Guvenligi/Arastirmalar/2026-Kapiya-Investigative-study-information-system.md) — Kapiya vd. (2026) · *Namibia Journal of Managerial Sciences* · hakemli
 - [SoTTEE: A SoC-Architecture Agnostic Trusted Execution Environment Leveraging Bi-Level Isolation for FPGA Platforms](Sistem-Guvenligi/Guvenilir-Yurutme-Ortamlari/Arastirmalar/2026-Baissat-Chavent-SoTTEE-SoC-Architecture-Agnostic.md) — Baissat-Chavent vd. (2026) · *ACM Transactions on Reconfigurable Technology and Systems* · hakemli
@@ -102,7 +103,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Security Framework for Detection of Denial of Service (DoS) Attack on Virtual Private Networks for Efficient Data Transmission](Ag-Guvenligi/Sanal-Ozel-Aglar/Arastirmalar/2026-Ede-Security-Framework-for-Detection.md) — Ede (2026) · *RESEARCH JOURNAL OF PURE SCIENCE AND TECHNOLOGY* · hakemli · atıf: 2
 - [Federated machine learning and differential privacy in big data processing: a curriculum module for pre-service informatics teacher education](Gizliligi-Artiran-Teknolojiler/Diferansiyel-Gizlilik/Arastirmalar/2026-Federated-machine-learning-and.md) — Нурбекова vd. (2026) · *Frontiers in Education* · hakemli · atıf: 1
 - [Privacy-Utility Tradeoffs with Quantum Local Differential Privacy](Gizliligi-Artiran-Teknolojiler/Diferansiyel-Gizlilik/Yerel-Diferansiyel-Gizlilik/Arastirmalar/2026-Nuradha-Privacy-Utility-Tradeoffs-with.md) — Nuradha vd. (2026) · *Quantum Science and Technology* · hakemli · atıf: 3
-- [Cyber Threat Detection Dashboard a Centralized Platform for Network Security Monitoring and Threat Analysis](Ag-Guvenligi/Arastirmalar/2026-Bembade-Cyber-Threat-Detection-Dashboard.md) — Bembade vd. (2026) · *International Journal of Scientific Research in Computer Science Engineering and Information Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

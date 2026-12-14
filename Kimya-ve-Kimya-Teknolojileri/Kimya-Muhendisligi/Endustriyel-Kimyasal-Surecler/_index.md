@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Co-modification with Fe and K promoters enhancing cobalt catalysts in Fischer-Tropsch synthesis](Fischer-Tropsch-Sentezi/Arastirmalar/2026-Ai-modification-with-and-promoters.md) — Ai vd. (2026) · *Arabian Journal of Chemistry* · hakemli
 - [Synergistic CNT‐Integrated Ni‐Phthalocyanine/g‐C 3 N 4 Heterojunctional Photocatalysts With Single Ni–N 4 (II) Sites for Efficient Ammonia Synthesis](Amonyak-Sentezi/Arastirmalar/2026-Khan-Synergistic-CNTIntegrated-NiPhthalocyanine.md) — Khan vd. (2026) · *Electron* · hakemli
 <!-- AUTO:RECENT:END -->
 

@@ -26,6 +26,7 @@ collected_at: 2026-12-12
 last_checked_at: 2026-12-12
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-14
 ---
 
 # Automated hippocampal sclerosis detection, using AID‐HS, shows robust performance across multicenter paired 7 T and 3 T magnetic resonance imaging

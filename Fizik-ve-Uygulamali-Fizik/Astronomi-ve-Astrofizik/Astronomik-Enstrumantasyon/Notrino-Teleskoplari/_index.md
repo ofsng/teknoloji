@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
 Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
 
-- [The Cosmic Neutrino Background is within Reach of Future Neutrino Telescopes](Arastirmalar/2026-Herrera-The-Cosmic-Neutrino-Background.md) — Herrera vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [The Cosmic Neutrino Background is within Reach of Future Neutrino Telescopes](Arastirmalar/2026-Herrera-The-Cosmic-Neutrino-Background.md) — Herrera vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 8
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
-- [The Cosmic Neutrino Background is within Reach of Future Neutrino Telescopes](Arastirmalar/2026-Herrera-The-Cosmic-Neutrino-Background.md) — Herrera vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [The Cosmic Neutrino Background is within Reach of Future Neutrino Telescopes](Arastirmalar/2026-Herrera-The-Cosmic-Neutrino-Background.md) — Herrera vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 8
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

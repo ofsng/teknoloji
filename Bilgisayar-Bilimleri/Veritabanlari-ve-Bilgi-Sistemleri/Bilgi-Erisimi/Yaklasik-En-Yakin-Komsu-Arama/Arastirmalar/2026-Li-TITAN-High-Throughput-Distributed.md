@@ -26,6 +26,7 @@ collected_at: 2026-12-13
 last_checked_at: 2026-12-13
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-14
 ---
 
 # TITAN: A High-Throughput Distributed System for Approximate Nearest Neighbor Search on Large-scale Datasets

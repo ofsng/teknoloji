@@ -75,10 +75,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **4**, alt teknolojiler dahil: **4**.
 
 - [Graphene nanoplatelets versus multi-walled carbon nanotubes in drum-wound carbon/epoxy prepreg laminates: Static strength and dynamic mechanical response at 0.5 wt% loading](Arastirmalar/2026-Guldas-Graphene-nanoplatelets-versus-multi.md) — Güldaş vd. (2026) · *Engineering Science and Technology an International Journal* · hakemli
 - [Influence of multi-walled carbon nanotubes on the properties of composite materials](Arastirmalar/2026-Influence-multi-walled-carbon.md) — Карачевцева vd. (2026) · *Himia Fizika ta Tehnologia Poverhni* · hakemli
+- [Relationship between the structure of multi-walled carbon nanotubes, the degree of their acid functionalization and the electrical conductivity of an ABS-based composite filament for 3D printing](Arastirmalar/2026-Khantimerov-Relationship-between-the-structure.md) — Khantimerov (2026) · *Materials Technologies Design* · hakemli
 - [Fabrication of a Cellulolytic Enzyme Cocktail Immobilised on Magnetic Multi-walled Carbon Nanotubes: Catalytic Kinetics and Reusability](Arastirmalar/2026-Low-Fabrication-Cellulolytic-Enzyme-Cocktail.md) — Low vd. (2026) · *Chemical and Biochemical Engineering Quarterly* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Relationship between the structure of multi-walled carbon nanotubes, the degree of their acid functionalization and the electrical conductivity of an ABS-based composite filament for 3D printing](Arastirmalar/2026-Khantimerov-Relationship-between-the-structure.md) — Khantimerov (2026) · *Materials Technologies Design* · hakemli
 - [Influence of multi-walled carbon nanotubes on the properties of composite materials](Arastirmalar/2026-Influence-multi-walled-carbon.md) — Карачевцева vd. (2026) · *Himia Fizika ta Tehnologia Poverhni* · hakemli
 - [Graphene nanoplatelets versus multi-walled carbon nanotubes in drum-wound carbon/epoxy prepreg laminates: Static strength and dynamic mechanical response at 0.5 wt% loading](Arastirmalar/2026-Guldas-Graphene-nanoplatelets-versus-multi.md) — Güldaş vd. (2026) · *Engineering Science and Technology an International Journal* · hakemli
 - [Fabrication of a Cellulolytic Enzyme Cocktail Immobilised on Magnetic Multi-walled Carbon Nanotubes: Catalytic Kinetics and Reusability](Arastirmalar/2026-Low-Fabrication-Cellulolytic-Enzyme-Cocktail.md) — Low vd. (2026) · *Chemical and Biochemical Engineering Quarterly* · hakemli

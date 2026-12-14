@@ -26,6 +26,7 @@ collected_at: 2026-12-13
 last_checked_at: 2026-12-13
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-14
 ---
 
 # Plasma α-Defensin 1 Concentrations Demonstrate a Transient Cytokine Release Syndrome-Associated Signal Following CAR T-Cell Therapy: A Pilot Biomarker Study

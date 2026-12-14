@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -94,6 +94,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Design Description for an Asynchronous Microelectronic System Using the Hardware Description Language (VHDL)](Sayisal-Entegre-Devre-Tasarimi/Donanim-Tanimlama-Dilleri/Arastirmalar/2026-Toure-Design-Description-for-Asynchronous.md) — Toure vd. (2026) · *Journal of Electrical and Electronic Engineering* · hakemli
 - [QFPGA: Unveiling Quaternary Field Programmable Gate Arrays Powered by Negative Differential Resistance Ferroelectric FETs](FPGA/Arastirmalar/2026-Amirany-QFPGA-Unveiling-Quaternary-Field.md) — Amirany vd. (2026) · *Advanced Materials Technologies* · hakemli
 - [A flexible language model-assisted electronic design automation framework](Elektronik-Tasarim-Otomasyonu/Arastirmalar/2026-Sestito-flexible-language-model-assisted.md) — Sestito vd. (2026) · *Scientific Reports* · hakemli · atıf: 4
 - [Phase-Locked Loop Bandwidth Design and Partial Compensation Strategy for PMSM Position Estimation Based on Embedded Linear Hall Sensors](Analog-Entegre-Devre-Tasarimi/Faz-Kilitlemeli-Donguler/Arastirmalar/2026-Zhao-Phase-Locked-Loop-Bandwidth.md) — Zhao vd. (2026) · *Sensors* · hakemli

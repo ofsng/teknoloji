@@ -1,48 +1,4 @@
 {
- "2026-12-06": {
-  "archived": 40,
-  "backfill": 0,
-  "by_source": {
-   "openalex": 40
-  },
-  "llm_calls": 0,
-  "llm_usd": 0.0,
-  "per_tech": {
-   "biomarker-discovery": 1,
-   "chemical-probes": 1,
-   "data-mining": 1,
-   "enzyme-engineering": 1,
-   "epigenome-editing": 1,
-   "fault-detection-and-diagnosis": 1,
-   "finite-automata": 1,
-   "fixed-wing-aircraft": 1,
-   "functional-genomics": 1,
-   "genome-wide-association-studies": 2,
-   "lean-manufacturing": 1,
-   "machine-learning": 1,
-   "machine-tools": 1,
-   "metal-oxide-gas-sensors": 1,
-   "metric-learning": 1,
-   "mineral-exploration": 1,
-   "mobile-ad-hoc-networks": 1,
-   "molecular-docking": 2,
-   "morphological-analysis": 1,
-   "multi-walled-carbon-nanotubes": 1,
-   "non-destructive-testing": 1,
-   "orthopedic-implants": 2,
-   "permanent-magnet-synchronous-machines": 1,
-   "population-genetics": 1,
-   "power-distribution": 2,
-   "qubit-technologies": 1,
-   "robot-control": 1,
-   "single-walled-carbon-nanotubes": 2,
-   "space-division-multiplexing": 1,
-   "stereotactic-radiosurgery": 2,
-   "synthetic-biology": 1,
-   "tactile-sensing": 1,
-   "vehicle-dynamics": 2
-  }
- },
  "2026-12-07": {
   "archived": 40,
   "backfill": 0,
@@ -356,6 +312,52 @@
    "superconducting-nanowire-single-photon-detectors": 1,
    "swarm-robotics": 1,
    "underwater-robots": 1
+  }
+ },
+ "2026-12-14": {
+  "archived": 40,
+  "backfill": 0,
+  "by_source": {
+   "openalex": 40
+  },
+  "llm_calls": 0,
+  "llm_usd": 0.0,
+  "per_tech": {
+   "3d-dram": 1,
+   "4g-lte": 1,
+   "antisense-oligonucleotides": 1,
+   "autonomous-mobile-robots": 1,
+   "backstepping-control": 1,
+   "car-t-cell-therapy": 3,
+   "ceramic-matrix-composites": 1,
+   "databases-and-information-systems": 1,
+   "domain-specific-languages": 1,
+   "fischer-tropsch-synthesis": 1,
+   "flight-control-systems": 1,
+   "hardware-description-languages": 1,
+   "histone-modification": 1,
+   "humidity-sensors": 1,
+   "industrial-internet-of-things": 1,
+   "industrial-robots": 2,
+   "inertial-sensors": 1,
+   "laser-powder-bed-fusion": 3,
+   "multi-agent-reinforcement-learning": 1,
+   "multi-walled-carbon-nanotubes": 1,
+   "multiphase-flow": 1,
+   "network-architecture": 1,
+   "neutron-scattering": 1,
+   "organic-synthesis": 1,
+   "power-transmission": 1,
+   "pressurized-water-reactors": 1,
+   "quantum-algorithms": 1,
+   "sequence-alignment": 1,
+   "software-security": 1,
+   "structural-health-monitoring": 1,
+   "superconducting-nanowire-single-photon-detectors": 1,
+   "tunnel-boring-machines": 1,
+   "turning-and-milling": 1,
+   "uv-visible-spectroscopy": 1,
+   "volatile-memory": 1
   }
  }
 }

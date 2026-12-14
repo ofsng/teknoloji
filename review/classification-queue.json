@@ -1496,6 +1496,87 @@
   "url": "https://doi.org/10.1145/3857757"
  },
  {
+  "added": "2026-12-14",
+  "arxiv": "2502.09081",
+  "candidates": [
+   [
+    "quantum-error-correction",
+    7.0
+   ],
+   [
+    "molecular-physics",
+    3.1
+   ],
+   [
+    "numerical-analysis",
+    1.2
+   ],
+   [
+    "analysis",
+    0.33
+   ],
+   [
+    "cryptography",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/js8q-jfmn",
+  "keys": [
+   "arxiv:2502.09081",
+   "doi:10.1103/js8q-jfmn",
+   "title:quantumspeedlimitandquantumkineticuncertaintyrelationunderfeedbackcontrol|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Fundamental trade-off relations, such as quantum speed limit and quantum kinetic uncertainty relation, describe the performance limits of quantum systems. These relations impose that improving the speed or precision of quantum systems necessitates larger intrinsic activity of the system, thereby defining the ultimate operational limits. In practice, quantum feedback control, which is a pivotal technique for manipulating quantum dynamics based on measurement outcomes, is widely employed to enhance the performance of quantum systems. Nevertheless, how such active control protocols affect these fundamental performance bounds remains an open question. To elucidate the influence of feedback on these intrinsic limits, this work establishes a theoretical framework for quantum speed limit and quantum kinetic uncertainty relation under Markovian feedback protocols, which is a paradigmatic quantum feedback control. We derive general inequalities that incorporate the effects of feedback control on both speed and precision. Through numerical simulations on a quantum battery, an entanglement generation process, and quantum error correction, key applications of quantum feedback control, we not only validate our derived bounds but also demonstrate that feedback control can indeed improve both speed and precision beyond those achievable limits in uncontrolled systems. Next, we conduct numerical analysis of the quantities that constrain speed and precision to examine the mechanism behind these improvements and the qualitative difference from uncontrolled dynamics, using a simple Rabi oscillation model. In particular, our analysis reveals that feedback can improve the time scaling order of these quantities. This modification of the dynamical scaling is the origin of the qualitative performance gain, signifying that the feedback-induced improvements in speed and precision are not merely quantitative but represent a fundamental shift in the system’s performance. Consequently, our work offers a comprehensive understanding of how feedback control impacts the fundamental limits on the speed and precision of quantum systems, providing crucial insights for the design of high-performance quantum technologies.",
+   "abstract_license": null,
+   "arxiv": "2502.09081",
+   "authors": [
+    "Hayato Yunoki",
+    "Yoshihiko Hasegawa"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 12,
+   "doi": "10.1103/js8q-jfmn",
+   "is_retracted": false,
+   "keywords": [
+    "quantum speed limit",
+    "quantum feedback control",
+    "quantum batteries",
+    "entanglement generation",
+    "quantum error correction",
+    "Rabi oscillations",
+    "dynamic scaling",
+    "measurement-based control"
+   ],
+   "language": "en",
+   "oa_created": "2025-02-15",
+   "peer_reviewed": true,
+   "publication": "Physical Review A",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4407571819"
+   ],
+   "title": "Quantum speed limit and quantum kinetic uncertainty relation under feedback control",
+   "topics": [
+    "Quantum Information and Cryptography",
+    "Atomic and Molecular Physics, and Optics"
+   ],
+   "updated_date": "2026-12-12",
+   "url": "https://doi.org/10.1103/js8q-jfmn"
+  },
+  "score": 7.0,
+  "seen": 1,
+  "suggested": "quantum-error-correction",
+  "title": "Quantum speed limit and quantum kinetic uncertainty relation under feedback control",
+  "url": "https://doi.org/10.1103/js8q-jfmn"
+ },
+ {
   "added": "2026-12-01",
   "arxiv": "2512.04562",
   "candidates": [
@@ -3596,6 +3677,80 @@
   "url": "https://doi.org/10.1177/02783649261495978"
  },
  {
+  "added": "2026-12-14",
+  "arxiv": "2307.15032",
+  "candidates": [
+   [
+    "graph-theory",
+    6.14
+   ],
+   [
+    "discrete-mathematics",
+    3.1
+   ],
+   [
+    "combinatorics",
+    2.84
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.19086/aic.2026.12",
+  "keys": [
+   "arxiv:2307.15032",
+   "doi:10.19086/aic.2026.12",
+   "title:inducedsubgraphdensityvallpathsapproacherdoshajnal|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Classical bounds on [Ramsey's theorem](https://en.wikipedia.org/wiki/Ramsey%27s_theorem) imply that every $n$-vertex graph contains a clique or stable set of size at least $\\frac12 \\log n$, and that almost every $n$-vertex graph has no clique or stable set of size at least $2 \\log n$. These examples are very unstructured, as for every fixed graph $H$, almost every $n$-vertex graph contains an induced copy of $H$. Erdős and Hajnal conjectured that on the other hand, every graph with no induced copy of a given graph $H$ has a clique or stable set of *polynomial* size, where the exponent depends only on $H$. In the case where $H$ is a tree, the Erdős-Hajnal conjecture is related to the [Gyárfás–Sumner conjecture](https://en.wikipedia.org/wiki/Gy%C3%A1rf%C3%A1s%E2%80%93Sumner_conjecture), which says that the chromatic number of a graph $G$ with no induced copy of some given tree $T$ is at most some function of the clique number of $G$. If this function is a polynomial, then the Erdős-Hajnal conjecture holds for $T$. However, even in the particular case of trees, the Erdős-Hajnal conjecture is only known to hold for a handful of small graphs. In this paper, it is proved that the Erdős-Hajnal conjecture is \"almost\" true for all paths, in the following sense: for every path $P$, graphs with no induced copy of $P$ have cliques or stable sets of size at least $2^{(\\log n)^{1-o(1)}}$. After this paper was accepted, the first author obtained a proof that the Erdős-Hajnal conjecture indeed holds for all paths. See [here](https://arxiv.org/pdf/2610.24887) for the proof and for more details about concurrent work on this problem.",
+   "abstract_license": "cc-by",
+   "arxiv": "2307.15032",
+   "authors": [
+    "Tung T. Nguyen",
+    "Alex Scott",
+    "Paul D. Seymour"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 12,
+   "doi": "10.19086/aic.2026.12",
+   "is_retracted": false,
+   "keywords": [
+    "Erdős-Hajnal conjecture",
+    "paths",
+    "Ramsey theory",
+    "clique number",
+    "chromatic number",
+    "trees",
+    "induced subgraphs",
+    "extremal graph theory"
+   ],
+   "language": "en",
+   "oa_created": "2023-07-29",
+   "peer_reviewed": true,
+   "publication": "Advances in Combinatorics",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4385374097"
+   ],
+   "title": "Induced subgraph density. V. All paths approach Erdős-Hajnal",
+   "topics": [
+    "Limits and Structures in Graph Theory",
+    "Discrete Mathematics and Combinatorics"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.19086/aic.2026.12"
+  },
+  "score": 6.14,
+  "seen": 1,
+  "suggested": "graph-theory",
+  "title": "Induced subgraph density. V. All paths approach Erdős-Hajnal",
+  "url": "https://doi.org/10.19086/aic.2026.12"
+ },
+ {
   "added": "2026-11-16",
   "arxiv": "2503.20646",
   "candidates": [
@@ -4670,6 +4825,83 @@
   "suggested": "condensed-matter-physics",
   "title": "Symmetry classification of hybrid- and unconstrained-parity magnets",
   "url": "https://doi.org/10.1103/8ygn-42jm"
+ },
+ {
+  "added": "2026-12-14",
+  "arxiv": "2408.09361",
+  "candidates": [
+   [
+    "markov-chains",
+    5.9
+   ],
+   [
+    "martingales",
+    4.65
+   ],
+   [
+    "analysis",
+    1.85
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1137/24m1719499",
+  "keys": [
+   "arxiv:2408.09361",
+   "doi:10.1137/24m1719499",
+   "title:entropicsemimartingaleoptimaltransport|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Entropic optimal transport (EOT), also known as the Schrödinger problem, aims to find random processes with given initial and final marginals, minimizing the relative entropy (RE) with respect to a reference measure. Both processes (the reference and the controlled one) necessarily share the same diffusion coefficients to ensure the finiteness of the RE. This initially suggests that controlled diffusion semi-martingale optimal transport (SMOT) problems may be incompatible with entropic regularization. However, when the process is observed at discrete times, thus forming a Markov chain, the RE remains finite even with variable diffusion coefficients; while the discrete version of the RE diverges as the time mesh of the Markov chain discretization vanishes, it can be controlled by a suitable scaling parameter to converge to a nontrivial quantity. In this case, discrete semi-martingales can emerge as solutions to multimarginal EOT problems. For smooth semi-martingales, the scaled limit of the relative entropy of their time discretizations converges to the “specific relative entropy,” a convex functional of the variance. This observation leads to an entropy regularized time discretization of the continuous SMOT problems, enabling the computation of discrete approximations via a multimarginal Sinkhorn algorithm. We prove convergence of the time-discrete entropic problem to the continuous case, provide an implementation, and present numerical experiments supporting the theoretical results.",
+   "abstract_license": null,
+   "arxiv": "2408.09361",
+   "authors": [
+    "Jean‐David Benamou",
+    "Guillaume Chazareix",
+    "Marc Hoffmann",
+    "Grégoire Loeper",
+    "François‐Xavier Vialard"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 12,
+   "doi": "10.1137/24m1719499",
+   "is_retracted": false,
+   "keywords": [
+    "entropic optimal transport",
+    "Schrödinger problem",
+    "Kullback-Leibler divergence",
+    "entropy regularization",
+    "controlled diffusion processes",
+    "variable diffusion coefficient",
+    "Markov chains",
+    "multi-marginal optimal transport",
+    "Sinkhorn algorithm"
+   ],
+   "language": "en",
+   "oa_created": "2024-08-21",
+   "peer_reviewed": true,
+   "publication": "SIAM Journal on Control and Optimization",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4401717079"
+   ],
+   "title": "Entropic Semi-Martingale Optimal Transport",
+   "topics": [
+    "Geometric Analysis and Curvature Flows",
+    "Applied Mathematics"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1137/24m1719499"
+  },
+  "score": 5.9,
+  "seen": 1,
+  "suggested": "markov-chains",
+  "title": "Entropic Semi-Martingale Optimal Transport",
+  "url": "https://doi.org/10.1137/24m1719499"
  },
  {
   "added": "2026-11-28",
@@ -5799,6 +6031,160 @@
   "url": "https://doi.org/10.1038/s41567-026-03481-3"
  },
  {
+  "added": "2026-12-14",
+  "arxiv": "2511.16739",
+  "candidates": [
+   [
+    "tensor-networks",
+    5.5
+   ],
+   [
+    "condensed-matter-physics",
+    3.7
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/xrfl-drcm",
+  "keys": [
+   "arxiv:2511.16739",
+   "doi:10.1103/xrfl-drcm",
+   "title:conservedquantitiesenablethequantummpembaeffectinweaklyopensystems|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Observation of the quantum Mpemba effect has spurred much interest in its enabling conditions and its relation to the classical counterpart. Here, we consider weakly open many-body quantum systems initialized in different thermal states and examine when the initially farther state relaxes to the (nonequilibrium) steady state faster. We claim that the number of conserved quantities in the unitary part plays a crucial role: the Mpemba effect is possible only when the Hamiltonian commutes with other extensive operators or is integrable. The reason lies in the dynamical evolution happening in spaces of different dimensions. When energy is the only approximately conserved quantity, dissipation pushes the dynamics within a single-parameter manifold of different thermal states. In contrast, for Hamiltonians with several conserved quantities, the dynamics drift in the multidimensional space of generalized Gibbs ensembles, whose distance to the steady state is less trivial. We provide numerical results for large system sizes using tensor networks and free-fermion techniques, thereby supporting our claim.",
+   "abstract_license": "cc-by",
+   "arxiv": "2511.16739",
+   "authors": [
+    "Iris Ulčakar",
+    "Rustem Sharipov",
+    "Gianluca Lagnese",
+    "Zala Lenarčič"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 13,
+   "doi": "10.1103/xrfl-drcm",
+   "is_retracted": false,
+   "keywords": [
+    "quantum Mpemba effect",
+    "first integrals",
+    "nonequilibrium steady states",
+    "generalized Gibbs ensemble",
+    "integrable Hamiltonians",
+    "thermalization",
+    "energy dissipation",
+    "quantum many-body systems",
+    "tensor networks",
+    "free fermion systems"
+   ],
+   "language": "en",
+   "oa_created": "2025-11-25",
+   "peer_reviewed": true,
+   "publication": "Physical Review Letters",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4416592714"
+   ],
+   "title": "Conserved Quantities Enable the Quantum Mpemba Effect in Weakly Open Systems",
+   "topics": [
+    "Quantum many-body systems",
+    "Condensed Matter Physics"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1103/xrfl-drcm"
+  },
+  "score": 5.5,
+  "seen": 1,
+  "suggested": "tensor-networks",
+  "title": "Conserved Quantities Enable the Quantum Mpemba Effect in Weakly Open Systems",
+  "url": "https://doi.org/10.1103/xrfl-drcm"
+ },
+ {
+  "added": "2026-12-14",
+  "arxiv": "2602.10091",
+  "candidates": [
+   [
+    "quantum-simulation",
+    5.5
+   ],
+   [
+    "superconductivity",
+    4.83
+   ],
+   [
+    "condensed-matter-physics",
+    3.7
+   ],
+   [
+    "magnetism",
+    2.73
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/2z9b-vl7w",
+  "keys": [
+   "arxiv:2602.10091",
+   "doi:10.1103/2z9b-vl7w",
+   "title:simulatingsuperconductivityinmixeddimensionaltjjbilayerswithneuralquantumstates|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Motivated by the recent discovery of superconductivity in the bilayer nickelate La 3 Ni 2 O 7 (LNO) under pressure, we study a mixed-dimensional (mixD) bilayer t ∥ - J ∥ - J ⊥ model, which has been proposed as an effective low-energy description of LNO. Using neural quantum states (NQS), and in particular Gutzwiller-projected Hidden Fermion Pfaffian State, we access the ground-state properties on large lattices up to 8 × 8 × 2 sites. We show that this model exhibits superconductivity across a wide range of dopings and couplings, and analyze the pairing behavior in detail. We identify a crossover from tightly bound, Bose-Einstein-condensed interlayer pairs at strong interlayer exchange to more spatially extended Bardeen-Cooper-Schrieffer-like pairs as the interlayer exchange is decreased. Furthermore, upon tuning the intralayer exchange, we observe a sharp transition from interlayer s -wave pairing to intralayer d -wave pairing, consistent with a first-order change in the pairing symmetry. Our results represent the first simulation of a fermionic multi-orbital lattice system with NQS. These findings provide insight into superconductivity in bilayer nickelates and cold atom quantum simulation platforms.",
+   "abstract_license": null,
+   "arxiv": "2602.10091",
+   "authors": [
+    "Hannah Lange",
+    "Ao Chen",
+    "Antoine Georges",
+    "Fabian Grusdt",
+    "Annabelle Bohrdt",
+    "Christopher Roth"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 13,
+   "doi": "10.1103/2z9b-vl7w",
+   "is_retracted": false,
+   "keywords": [
+    "superconductivity",
+    "t-J model",
+    "La3Ni2O7",
+    "bilayer nickelates",
+    "neural quantum states",
+    "interlayer pairing",
+    "Bose-Einstein condensation",
+    "cold-atom quantum simulation"
+   ],
+   "language": "en",
+   "oa_created": "2026-02-12",
+   "peer_reviewed": true,
+   "publication": "Physical review. B./Physical review. B",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7128642961"
+   ],
+   "title": "Simulating superconductivity in mixed-dimensional t | | − J | | − J ⊥ bilayers with neural quantum states",
+   "topics": [
+    "Physics of Superconductivity and Magnetism",
+    "Condensed Matter Physics"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1103/2z9b-vl7w"
+  },
+  "score": 5.5,
+  "seen": 1,
+  "suggested": "quantum-simulation",
+  "title": "Simulating superconductivity in mixed-dimensional t | | − J | | − J ⊥ bilayers with neural quantum states",
+  "url": "https://doi.org/10.1103/2z9b-vl7w"
+ },
+ {
   "added": "2026-11-14",
   "arxiv": "2511.17433",
   "candidates": [
@@ -5870,6 +6256,76 @@
   "suggested": "power-system-protection",
   "title": "The Iberian blackout: A black swan or a gray rhino? A protection-aware dynamic voltage security assessment",
   "url": "https://doi.org/10.1016/j.apenergy.2026.129216"
+ },
+ {
+  "added": "2026-12-14",
+  "arxiv": null,
+  "candidates": [
+   [
+    "causal-inference",
+    5.64
+   ],
+   [
+    "analysis",
+    2.55
+   ],
+   [
+    "statistics",
+    1.85
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1007/s10182-026-00575-4",
+  "keys": [
+   "doi:10.1007/s10182-026-00575-4",
+   "title:whatsamultiversegoodforanyway|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Multiverse analysis has become a fairly popular approach, as indicated by the present special issue on the matter. Here, we take one step back and ask why one would conduct a multiverse analysis in the first place. We discuss various ways in which a multiverse may be employed—as a tool for reflection and critique, as a persuasive tool, as a serious inferential tool—as well as potential problems that arise depending on the specific purpose. For example, it fails as a persuasive tool when researchers disagree about which variations should be included in the analysis, and it fails as a serious inferential tool when the included analyses do not target a coherent estimand. Then, we take yet another step back and ask what the multiverse discourse has been good for and whether any broader lessons can be drawn. Ultimately, we conclude that the multiverse does remain a valuable tool; however, we urge against taking it too seriously.",
+   "abstract_license": "cc-by",
+   "arxiv": null,
+   "authors": [
+    "Julia M. Rohrer",
+    "Jessica R. Hullman",
+    "Andrew Gelman"
+   ],
+   "categories": [
+    "OpenAlex-field:Mathematics"
+   ],
+   "cited_by_count": 9,
+   "doi": "10.1007/s10182-026-00575-4",
+   "is_retracted": false,
+   "keywords": [
+    "multiverse analysis",
+    "estimands",
+    "inferential validity",
+    "persuasion",
+    "causal inference"
+   ],
+   "language": "en",
+   "oa_created": "2026-02-06",
+   "peer_reviewed": true,
+   "publication": "AStA Advances in Statistical Analysis",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7127602784"
+   ],
+   "title": "What’s a multiverse good for anyway?",
+   "topics": [
+    "Advanced Causal Inference Techniques",
+    "Statistics and Probability"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1007/s10182-026-00575-4"
+  },
+  "score": 5.64,
+  "seen": 1,
+  "suggested": "causal-inference",
+  "title": "What’s a multiverse good for anyway?",
+  "url": "https://doi.org/10.1007/s10182-026-00575-4"
  },
  {
   "added": "2026-11-22",
@@ -7098,6 +7554,97 @@
   "url": "https://arxiv.org/abs/2506.21236"
  },
  {
+  "added": "2026-12-14",
+  "arxiv": "2601.15340",
+  "candidates": [
+   [
+    "silicon-on-insulator-devices",
+    5.42
+   ],
+   [
+    "electrical-and-electronic-engineering",
+    4.3
+   ],
+   [
+    "energy-efficient-computing",
+    2.48
+   ],
+   [
+    "lithium-ion-batteries",
+    1.65
+   ],
+   [
+    "silicon",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1126/sciadv.aej4830",
+  "keys": [
+   "arxiv:2601.15340",
+   "doi:10.1126/sciadv.aej4830",
+   "title:learningnonlinearheterogeneityinphysicalkolmogorovarnoldnetworks|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Physical neural networks typically train linear synaptic weights while leaving device nonlinearities fixed. We show the opposite-by training the synaptic nonlinearity itself, as in Kolmogorov-Arnold network (KAN) architectures, we yield markedly higher task performance per physical resource and improved performance-parameter scaling than conventional linear weight networks. We experimentally realize physical KANs in silicon-on-insulator devices we term \"synaptic nonlinear elements\" (SYNEs), operating at room temperature, microampere currents, 2-megahertz speeds, and ∼750 femtojoules per single-device nonlinear operation, with no observed degradation over months-long timescales. We implement physical KAN computation in a time-multiplexed scheme across nonlinear function regression, classification, and prediction of lithium-ion battery dynamics from noisy sensor data. Physical KANs outperform equivalently parameterized multilayer perceptrons across a range of tasks, with up to two orders of magnitude fewer parameters. These results establish learned physical nonlinearity as a hardware-native computational primitive for compact and efficient learning systems and SYNE devices as effective substrates for heterogeneous nonlinear computing.",
+   "abstract_license": "cc-by",
+   "arxiv": "2601.15340",
+   "authors": [
+    "Fabiana Taglietti",
+    "Andrea Pulici",
+    "Maxwell Roxburgh",
+    "Gabriele Seguini",
+    "Ian T. Vidamour",
+    "Francesca Urban",
+    "Xing Chen",
+    "Federico Balducci",
+    "Edoardo Franco",
+    "Michele Laus",
+    "Stephan Menzel",
+    "Eleni Vasilaki",
+    "Michele Perego",
+    "Thomas J. Hayward",
+    "Marco Fanciulli",
+    "Jack C. Gartside"
+   ],
+   "categories": [
+    "OpenAlex-field:Engineering"
+   ],
+   "cited_by_count": 7,
+   "doi": "10.1126/sciadv.aej4830",
+   "is_retracted": false,
+   "keywords": [
+    "Kolmogorov-Arnold networks",
+    "physical neural networks",
+    "energy-efficient computing",
+    "parameter efficiency"
+   ],
+   "language": "en",
+   "oa_created": "2026-01-22",
+   "peer_reviewed": true,
+   "publication": "Science Advances",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W7125160914"
+   ],
+   "title": "Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks",
+   "topics": [
+    "Advanced Memory and Neural Computing",
+    "Electrical and Electronic Engineering"
+   ],
+   "updated_date": "2026-12-14",
+   "url": "https://doi.org/10.1126/sciadv.aej4830"
+  },
+  "score": 5.42,
+  "seen": 1,
+  "suggested": "silicon-on-insulator-devices",
+  "title": "Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks",
+  "url": "https://doi.org/10.1126/sciadv.aej4830"
+ },
+ {
   "added": "2026-12-01",
   "arxiv": null,
   "candidates": [
@@ -7797,6 +8344,96 @@
   "url": "https://doi.org/10.1016/j.physa.2026.132293"
  },
  {
+  "added": "2026-12-14",
+  "arxiv": "2402.09920",
+  "candidates": [
+   [
+    "neutral-atom-qubits",
+    5.1
+   ],
+   [
+    "laser-cooling-and-trapping",
+    5.1
+   ],
+   [
+    "single-molecule-biophysics",
+    5.1
+   ],
+   [
+    "optical-manipulation",
+    5.1
+   ],
+   [
+    "quantum-hall-effects",
+    3.7
+   ],
+   [
+    "molecular-physics",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/4wpy-rq8d",
+  "keys": [
+   "arxiv:2402.09920",
+   "doi:10.1103/4wpy-rq8d",
+   "title:vortexmattersimulationoftheonecomponentplasma|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "The two-dimensional one-component plasma (OCP) is a foundational model of the statistical mechanics of interacting particles, describing phenomena common to astrophysics, turbulence, and the Fractional Quantum Hall Effect. Here we develop a “vortex matter” simulator to experimentally realize the logarithmic-interaction OCP by exploiting the topological character of quantized vortices in a thin Bose-Einstein condensate superfluid layer. Precision optical-tweezer control of the location of quantized vortices enables direct preparation of the vortex-analog OCP ground state with optional defects, and subsequent heating of the vortex matter from acoustic excitations results in the melting of the Wigner crystal to the liquid phase. Our theoretical analysis is in quantitative agreement with experimental observations and demonstrates how effective equilibrium states are achieved through the nonequilibrium dynamics. The vortex matter simulator provides a potential route towards probing a number of open problems in systems with long-range interactions.",
+   "abstract_license": null,
+   "arxiv": "2402.09920",
+   "authors": [
+    "Tyler W. Neely",
+    "Guillaume Gauthier",
+    "Charles Glasspool",
+    "Matthew J. Davis",
+    "Matthew T. Reeves"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 10,
+   "doi": "10.1103/4wpy-rq8d",
+   "is_retracted": false,
+   "keywords": [
+    "one-component plasma",
+    "vortex matter",
+    "quantized vortices",
+    "Bose-Einstein condensate",
+    "logarithmic interaction",
+    "optical tweezers",
+    "nonequilibrium dynamics",
+    "long-range interactions",
+    "ground state preparation",
+    "superfluid helium-4"
+   ],
+   "language": "en",
+   "oa_created": "2024-02-18",
+   "peer_reviewed": true,
+   "publication": "Physical Review A",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4391899837"
+   ],
+   "title": "Vortex-matter simulation of the one-component plasma",
+   "topics": [
+    "Cold Atom Physics and Bose-Einstein Condensates",
+    "Atomic and Molecular Physics, and Optics"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1103/4wpy-rq8d"
+  },
+  "score": 5.1,
+  "seen": 1,
+  "suggested": "neutral-atom-qubits",
+  "title": "Vortex-matter simulation of the one-component plasma",
+  "url": "https://doi.org/10.1103/4wpy-rq8d"
+ },
+ {
   "added": "2026-11-17",
   "arxiv": "2611.19049",
   "candidates": [
@@ -8232,62 +8869,6 @@
   "suggested": "qubit-technologies",
   "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions",
   "url": "https://arxiv.org/abs/2612.15947"
- },
- {
-  "added": "2026-11-13",
-  "arxiv": "2611.14926",
-  "candidates": [
-   [
-    "temporal-difference-learning",
-    7.23
-   ],
-   [
-    "analysis",
-    1.85
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2611.14926",
-   "title:understandingtheasymptotictransienceofqlearningviadistributionalexpansion|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Q-learning has been empirically observed to exhibit substantial transient error. This transient remains uncaptured by the leading Gaussian limit because the central-limit normalization removes the smaller-scale displacement generated by the initial nonlinear evolution. On the other hand, worst-case finite-sample guarantees, while accounting for transient effects, can obscure the mechanisms responsible for the error on a particular problem instance. We develop a finer asymptotic analysis that gives an asymptotically exact characterization of this transient for a fixed instance. Specifically, for synchronous Q-learning in finite discounted Markov decision processes, we separate the last-iterate error into an optimal-policy temporal-difference (TD) component and a nonnegative displacement caused by maximization. The centered TD component has Gaussian fluctuations at scale $n^{-1/2}$, whereas the maximization transient is of order $n^{-1}$ and converges almost surely, after rescaling by $n$, to a random limit. This limit represents the propagated effect of maximization errors generated before the greedy policy stabilizes. We combine this characterization with an Edgeworth expansion of the TD component to identify the corrections to its Gaussian approximation, separating the effects of initialization, non-Gaussian TD fluctuations, and maximization. The results reveal how transient errors arise for individual Q-learning instances and how their effects persist below the central-limit scale.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2611.14926",
-   "authors": [
-    "Shengbo Wang"
-   ],
-   "categories": [
-    "arXiv:math.OC",
-    "arXiv:cs.LG",
-    "arXiv:stat.ML"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-11-11",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2611.14926"
-   ],
-   "title": "Understanding the Asymptotic Transience of Q-Learning via Distributional Expansion",
-   "topics": [],
-   "updated_date": "2026-11-11",
-   "url": "https://arxiv.org/abs/2611.14926"
-  },
-  "score": 7.23,
-  "seen": 1,
-  "suggested": "temporal-difference-learning",
-  "title": "Understanding the Asymptotic Transience of Q-Learning via Distributional Expansion",
-  "url": "https://arxiv.org/abs/2611.14926"
  },
  {
   "added": "2026-11-14",
@@ -10291,6 +10872,80 @@
   "url": "https://doi.org/10.22323/416620260929101130"
  },
  {
+  "added": "2026-12-14",
+  "arxiv": "2501.00096",
+  "candidates": [
+   [
+    "condensed-matter-physics",
+    4.25
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1103/hsjd-z3qv",
+  "keys": [
+   "arxiv:2501.00096",
+   "doi:10.1103/hsjd-z3qv",
+   "title:evidenceforaz2diracspinliquidinthegeneralizedshastrysutherlandmodel|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "We present a multimethod investigation into the nature of the recently reported quantum spin liquid (QSL) phase in the spin- 1 / 2 Heisenberg antiferromagnet on the Shastry-Sutherland lattice. Using density-matrix renormalization group (DMRG) and exact diagonalization calculations, we find evidence that this QSL is continuously connected, without an intervening phase transition, to the QSL in the square-lattice J 1 – J 2 Heisenberg antiferromagnet. To identify this phase, we carry out a projective symmetry group classification of fermionic mean-field on the Shastry-Sutherland lattice, which yields 46 U(1) and 80 ℤ 2 classes, establish an explicit mapping of these to those on the square lattice, and identify the counterpart of the square-lattice ℤ 2 Dirac QSL (Z2A$zz$13). Employing state-of-the-art variational Monte Carlo calculations with Gutzwiller-projected wavefunctions, further improved by L'anczos steps, we find excellent agreement in both energies and correlation functions between a gapless (Dirac) ℤ 2 spin liquid with only a few variational parameters and results obtained from neural-network quantum states and DMRG. Working within a unified variational family that connects the spin liquid to the adjacent N'eel and plaquette valence-bond-crystal states, we locate the two phase boundaries from the finite-size scaling of the respective order parameters and from correlation-ratio crossings, and find that both order parameters vanish continuously. Finally, we apply the recently developed Keldysh formulation of the pseudo-fermion functional renormalization group to compute the dynamical spin structure factor. The resulting spectra exhibit a broad continuum of low-energy excitations around ( π , π ) instead of sharp magnon modes, consistent with a gapless spin liquid with fractionalized excitations. Our identification of a d -wave pairing ℤ 2 Dirac QSL is consistent with recently observed signatures of QSL behavior in Pr 2 Ga 2 BeO 7 and predictions for future experiments.",
+   "abstract_license": "cc-by",
+   "arxiv": "2501.00096",
+   "authors": [
+    "Atanu Maity",
+    "Francesco Ferrari",
+    "Sylvain Capponi",
+    "Karlo Penc",
+    "Janik Potten",
+    "Tobias Müller",
+    "Andreas Feuerpfeil",
+    "Ronny Thomale",
+    "Jong Yeon Lee",
+    "Rhine Samajdar",
+    "Yasir Iqbal"
+   ],
+   "categories": [
+    "OpenAlex-field:Physics and Astronomy"
+   ],
+   "cited_by_count": 20,
+   "doi": "10.1103/hsjd-z3qv",
+   "is_retracted": false,
+   "keywords": [
+    "quantum spin liquid",
+    "Shastry-Sutherland model",
+    "Heisenberg antiferromagnet",
+    "phase boundaries",
+    "dynamical spin structure factor",
+    "fractionalized excitations",
+    "d-wave pairing",
+    "gapless spin liquid"
+   ],
+   "language": "en",
+   "oa_created": "2025-01-04",
+   "peer_reviewed": true,
+   "publication": "Physical Review X",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4406052364"
+   ],
+   "title": "Evidence for a ℤ 2 Dirac spin liquid in the generalized Shastry-Sutherland model",
+   "topics": [
+    "Advanced Condensed Matter Physics",
+    "Condensed Matter Physics"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1103/hsjd-z3qv"
+  },
+  "score": 4.25,
+  "seen": 1,
+  "suggested": "condensed-matter-physics",
+  "title": "Evidence for a ℤ 2 Dirac spin liquid in the generalized Shastry-Sutherland model",
+  "url": "https://doi.org/10.1103/hsjd-z3qv"
+ },
+ {
   "added": "2026-11-16",
   "arxiv": null,
   "candidates": [
@@ -10888,6 +11543,102 @@
   "url": "https://doi.org/10.1051/0004-6361/202660929"
  },
  {
+  "added": "2026-12-14",
+  "arxiv": null,
+  "candidates": [
+   [
+    "targeted-protein-degradation",
+    4.12
+   ],
+   [
+    "molecular-biology",
+    3.1
+   ],
+   [
+    "pharmacology",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1038/s41467-026-80287-0",
+  "keys": [
+   "doi:10.1038/s41467-026-80287-0",
+   "title:catalyticdegradationofcirculatingtargetswithfcrnmediatedcyclinglytacs|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Circulating proteins are common targets for occupancy-based inhibitors, but blocking approaches can be limited by insufficient occupancy and/or incomplete pharmacology from single-site binding. Extracellular targeted protein degradation approaches, such as lysosomal targeting chimeras (LYTACs), address these limitations through an event-driven mechanism that selectively and irreversibly eliminates disease drivers. First-generation LYTACs show limited durability because the therapeutic is degraded with its target. Here we describe cataLYTAC™ degraders, which overcome this by combining stabilized asialoglycoprotein receptor (ASGPR) ligands, pH-sensitive target binding, and recycling via the neonatal Fc receptor (FcRn). CataLYTAC degraders eliminate superstoichiometric levels of IgE in vitro and drive deep, sustained clearance of human IgE and C2 in mice. In non-human primates, a ligelizumab-based cataLYTAC degrader clears >98% of endogenous IgE for two weeks, outperforming omalizumab (Xolair®) in free IgE elimination, duration, and functional effect. CataLYTAC degraders represent a differentiated therapeutic modality for diseases driven by circulating factors.",
+   "abstract_license": "cc-by-nc-nd",
+   "arxiv": null,
+   "authors": [
+    "Christos M. Kougentakis",
+    "Matthew J. Shurtleff",
+    "Rachel M. Lieser",
+    "Tao Chen",
+    "Rozhan Khaleghi",
+    "Christina L. Collins",
+    "Siyi Gu",
+    "Cyra K. Fung",
+    "Tara J. Aitken",
+    "Isabel E. Johnson",
+    "Taylor R. Rabara",
+    "Grace Limzerwala",
+    "Keith T. Akama",
+    "Kyle H. Doran",
+    "Darin J. Hildebrandt",
+    "Diana Li",
+    "Steve Rank",
+    "Thomas-Toan Tran",
+    "Richard G. Yau",
+    "Ryan W. Holly",
+    "Chris Langsdorf",
+    "Darrin A. Lindhout",
+    "Sarah M. McWhirter",
+    "Jeffrey S. Iwig",
+    "Jason G. Lewis",
+    "Eric D. Turtle",
+    "Steven T. Staben",
+    "Nicholas A. Lind"
+   ],
+   "categories": [
+    "OpenAlex-field:Biochemistry, Genetics and Molecular Biology"
+   ],
+   "cited_by_count": 19,
+   "doi": "10.1038/s41467-026-80287-0",
+   "is_retracted": false,
+   "keywords": [
+    "targeted protein degradation",
+    "asialoglycoprotein receptor",
+    "ligelizumab",
+    "omalizumab",
+    "neonatal Fc receptor",
+    "non-human primates"
+   ],
+   "language": "en",
+   "oa_created": "2025-01-13",
+   "peer_reviewed": true,
+   "publication": "Nature Communications",
+   "publication_type": "article",
+   "published_date": "2026-12-11",
+   "related_versions": [],
+   "source_ids": [
+    "openalex:W4406306699"
+   ],
+   "title": "Catalytic degradation of circulating targets with FcRn-mediated cycling LYTACs",
+   "topics": [
+    "Protein Degradation and Inhibitors",
+    "Molecular Biology"
+   ],
+   "updated_date": "2026-12-13",
+   "url": "https://doi.org/10.1038/s41467-026-80287-0"
+  },
+  "score": 4.12,
+  "seen": 1,
+  "suggested": "targeted-protein-degradation",
+  "title": "Catalytic degradation of circulating targets with FcRn-mediated cycling LYTACs",
+  "url": "https://doi.org/10.1038/s41467-026-80287-0"
+ },
+ {
   "added": "2026-11-14",
   "arxiv": "2504.07099",
   "candidates": [
@@ -11020,706 +11771,5 @@
   "suggested": "state-space-models",
   "title": "FM-Mamba: An Efficient Native 2D Selective State Space Model with Stability-Aware Discretization",
   "url": "https://arxiv.org/abs/2611.22061"
- },
- {
-  "added": "2026-12-09",
-  "arxiv": "2612.10153",
-  "candidates": [
-   [
-    "hexagonal-boron-nitride",
-    6.6
-   ],
-   [
-    "density-functional-theory",
-    3.7
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.10153",
-   "title:stackingdependentspintensorsofboronvacanciesinhexagonalboronnitridebilayers|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "The negatively charged boron vacancy ($V_{\\mathrm{B}}^-$) in hexagonal boron nitride (hBN) is a spin sensor. We use density-functional theory to map its zero-field-splitting and first-shell $^{14}$N hyperfine tensors across hBN bilayer registries. For four undomed registry pairs referenced to AA or AA', same-cell differences in the axial parameter $D$ retain their signs in $6\\times6$ and $8\\times8$ cells and in the available fixed-geometry hybrid tests. Their 13.8-28.6 MHz magnitudes exceed their own empirical margins but not the 29.49 MHz class-wide margin set by a domed endpoint. Doming, a displacement of the three vacancy-neighbor nitrogens toward the other layer, changes selected contrasts; the axial parameter at domed $8\\times8$ A'B is 30.8 MHz lower than at AA'. Mean first-shell nitrogen $A_{zz}$ shifts are about 0.7 MHz or less. Twisted-cell offsets differ from aligned estimates by up to 9.2 MHz in the comparison with $8\\times8$ cells. Registry mismatch prevents isolating a twist effect at fixed registry. At 300 K, 50 mT and $10^{11}$ cm$^{-2}$, the conditional moiré model predicts 5-16 MHz extra broadening and 1.3-1.6 times worse single-quantum sensitivity at fixed readout. Interpreting vacancy spectra requires joint control of stacking and local structural relaxation.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.10153",
-   "authors": [
-    "Theodore Scharlotta",
-    "Daniel Hashemi"
-   ],
-   "categories": [
-    "arXiv:cond-mat.mtrl-sci"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-07",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.10153"
-   ],
-   "title": "Stacking-dependent spin tensors of boron vacancies in hexagonal boron nitride bilayers",
-   "topics": [],
-   "updated_date": "2026-12-07",
-   "url": "https://arxiv.org/abs/2612.10153"
-  },
-  "score": 6.6,
-  "seen": 1,
-  "suggested": "hexagonal-boron-nitride",
-  "title": "Stacking-dependent spin tensors of boron vacancies in hexagonal boron nitride bilayers",
-  "url": "https://arxiv.org/abs/2612.10153"
- },
- {
-  "added": "2026-12-06",
-  "arxiv": "2603.20362",
-  "candidates": [
-   [
-    "astronomy-and-astrophysics",
-    3.7
-   ],
-   [
-    "spectroscopy",
-    0.66
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1093/mnras/stag2336",
-  "keys": [
-   "arxiv:2603.20362",
-   "doi:10.1093/mnras/stag2336",
-   "title:thesearchforpopulationiiiconfirmationofaheiiemitterwithnometallinesatz106|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We report the confirmation of a HeIIλ1640 emitter located at 3 pkpc from the galaxy GN-z11, at z=10.6. The detection, based on JWST NIRSpec-IFU high-resolution spectroscopy, confirms a previous claim based on medium-resolution spectroscopy. The HeIIλ1640 identification is further supported by the independent detection of Hγ obtained by Übler et al. (2026) at the same location. The HeII emission is spectrally resolved in two components separated by 120 km/s. The equivalent width of the HeII emission is extremely high (>20Å). No metal lines are detected. We argue that Population III stars are the most plausible explanation for the observed He II emission, with no satisfactory alternative from other classes of sources or mechanisms.",
-   "abstract_license": "cc-by",
-   "arxiv": "2603.20362",
-   "authors": [
-    "R. Maiolino",
-    "Hannah Übler",
-    "Michele Perna",
-    "J. Witstok",
-    "Gareth C. Jones",
-    "Pablo G. Perez-Gonzalez",
-    "Kimihiko Nakajima",
-    "Elka Rusta",
-    "Stefania Salvadori",
-    "Sandro Tacchella",
-    "Piero Madau",
-    "James Trussler",
-    "Francesco D'Eugenio",
-    "Xihan Ji",
-    "Jan Scholtz",
-    "Stefano Carniani",
-    "Yuki Isobe",
-    "Harley Katz",
-    "Santiago Arribas",
-    "William M. Baker",
-    "Torsten Böker",
-    "Volker Bromm",
-    "Andrew J. Bunker",
-    "S. Charlot",
-    "Jacopo Chevallard",
-    "G. Cresci",
-    "Mirko Curti",
-    "Emma Curtis-Lake",
-    "Daniel Eisenstein",
-    "Eiichi Egami",
-    "Andrea Ferrara",
-    "Luca Graziani",
-    "Kevin Hainline",
-    "Jakob M. Helton",
-    "Lucy R. Ivey",
-    "Bridgette Johnson",
-    "Ignas Juodžbalis",
-    "M. Koller",
-    "Nimisha Kumari",
-    "Nicolas Laporte",
-    "Mingyu Li",
-    "Alessandro Marconi",
-    "Giovanni Mazzolari",
-    "Eleonora Parlanti",
-    "Robert G. Pascalau",
-    "L. Pentericci",
-    "Pierluigi Rinaldi",
-    "Brant E. Robertson",
-    "Bruno Rodráguez Del Pino",
-    "Raffaella Schneider",
-    "Alessandra Venditti",
-    "Giacomo Venturi",
-    "Christopher N. A. Willmer",
-    "Callum Witten",
-    "Sandra Zamora"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 40,
-   "doi": "10.1093/mnras/stag2336",
-   "is_retracted": false,
-   "keywords": [
-    "Population III stars",
-    "He II 1640 emission",
-    "GN-z11",
-    "high-redshift galaxies",
-    "equivalent widths",
-    "high-redshift intergalactic medium"
-   ],
-   "language": "en",
-   "oa_created": "2026-03-25",
-   "peer_reviewed": true,
-   "publication": "Monthly Notices of the Royal Astronomical Society",
-   "publication_type": "article",
-   "published_date": "2026-12-03",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7140178528"
-   ],
-   "title": "The search for Population III: Confirmation of a HeII emitter with no metal lines at z=10.6",
-   "topics": [
-    "Galaxies: Formation, Evolution, Phenomena",
-    "Astronomy and Astrophysics"
-   ],
-   "updated_date": "2026-12-05",
-   "url": "https://doi.org/10.1093/mnras/stag2336"
-  },
-  "score": 3.7,
-  "seen": 1,
-  "suggested": "astronomy-and-astrophysics",
-  "title": "The search for Population III: Confirmation of a HeII emitter with no metal lines at z=10.6",
-  "url": "https://doi.org/10.1093/mnras/stag2336"
- },
- {
-  "added": "2026-11-14",
-  "arxiv": null,
-  "candidates": [
-   [
-    "electrical-and-electronic-engineering",
-    4.3
-   ],
-   [
-    "energy-storage",
-    3.0
-   ],
-   [
-    "flow-batteries",
-    2.4
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1038/s41586-026-11282-0",
-  "keys": [
-   "doi:10.1038/s41586-026-11282-0",
-   "title:nonhalogenaqueouselectrolytesforfourelectroniodineconversion|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Abstract Accessing reversible four-electron iodine redox chemistry in aqueous metal–iodine batteries offers a promising route towards high-energy aqueous energy storage, but has conventionally relied on highly concentrated, corrosive halogen-containing electrolytes to stabilize reactive hypervalent iodine cations through interhalogen complexation 1–9 . Here we show a kosmotropic anion–polar anion–nucleophilic species (Nuc) electrolyte framework that harnesses anionic chemistry to coordinate the interfacial microenvironment and molecular interactions, enabling reversible four-electron iodine conversion in halogen-free aqueous electrolytes. Polar anions establish a water-deficient, anion-enriched interfacial microenvironment, whereas kosmotropic anions regulate water–Nuc interactions to increase the availability of Nuc for stabilizing hypervalent iodine cations through Nuc–I + –Nuc halogen bonds. This electrolyte framework is validated across diverse Nuc and in both aqueous Zn–I 2 and Al–I 2 batteries. Moving beyond conventional interhalogen stabilization, these findings establish a distinct electrolyte chemistry framework and represent a mechanistic shift for reversible multi-electron iodine chemistry in aqueous environments.",
-   "abstract_license": "cc-by",
-   "arxiv": null,
-   "authors": [
-    "Guanjie He",
-    "Haobo Dong",
-    "Yuhang Dai",
-    "Jingyu Wang",
-    "Jie Chen",
-    "Jiyang Liu",
-    "Jianrui Feng",
-    "Yunpeng Zhong",
-    "Yunpeng Zhong",
-    "Wei Zhang",
-    "Hang Yang",
-    "Zhe Cui",
-    "Guanjie He"
-   ],
-   "categories": [
-    "OpenAlex-field:Engineering"
-   ],
-   "cited_by_count": 11,
-   "doi": "10.1038/s41586-026-11282-0",
-   "is_retracted": false,
-   "keywords": [
-    "kosmotropic anions",
-    "nucleophilic anions",
-    "halogen bonding",
-    "interfacial microenvironment",
-    "aqueous energy storage"
-   ],
-   "language": "en",
-   "oa_created": "2025-10-10",
-   "peer_reviewed": true,
-   "publication": "Nature",
-   "publication_type": "article",
-   "published_date": "2026-11-11",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4410835161"
-   ],
-   "title": "Non-halogen aqueous electrolytes for four-electron iodine conversion",
-   "topics": [
-    "Aqueous and Flow Batteries",
-    "Electrical and Electronic Engineering"
-   ],
-   "updated_date": "2026-11-13",
-   "url": "https://doi.org/10.1038/s41586-026-11282-0"
-  },
-  "score": 4.3,
-  "seen": 1,
-  "suggested": "electrical-and-electronic-engineering",
-  "title": "Non-halogen aqueous electrolytes for four-electron iodine conversion",
-  "url": "https://doi.org/10.1038/s41586-026-11282-0"
- },
- {
-  "added": "2026-12-07",
-  "arxiv": "2510.26860",
-  "candidates": [
-   [
-    "quantum-algorithms",
-    4.06
-   ],
-   [
-    "quantum-computing",
-    3.9
-   ],
-   [
-    "condensed-matter-physics",
-    3.7
-   ],
-   [
-    "quantum-networks",
-    3.1
-   ],
-   [
-    "transport-phenomena",
-    1.2
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1038/s41565-026-02319-6",
-  "keys": [
-   "arxiv:2510.26860",
-   "doi:10.1038/s41565-026-02319-6",
-   "title:distributingentanglementbetweensemiconductorqubitregistersusingasharedcontrolshuttlinglink|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Semiconductor quantum processors have potential to scale to modular quantum computers, in which qubit registers are coupled by quantum links, enabling high connectivity and space for control circuitry. Individual spin qubit registers have progressed to two-dimensional systems and enabled the execution of small quantum algorithms. Separately, high-fidelity spin shuttling has been demonstrated in linear channels defined by individual gate electrodes. Here we realize a shared-control shuttling link integrated between qubit registers to demonstrate quantum entanglement in an on-chip quantum network based on holes in germanium in a Si/Ge heterostructure. We develop a protocol to compensate for spin-orbit-induced rotations during qubit transfer, allowing for shuttling between qubit registers separated by more than 1 μm in approximately 100 ns. We combine local qubit operation with coherent shuttling and generate Bell states formed by spins residing in separate registers. These states are characterized using quantum state tomography, and we demonstrate genuine entanglement between spin qubits located in different registers.",
-   "abstract_license": "cc-by",
-   "arxiv": "2510.26860",
-   "authors": [
-    "Zarije Ademi",
-    "Marion Bassi",
-    "Cécile Xinqing Yu",
-    "Stefan D. Oosterhout",
-    "Yuta Matsumoto",
-    "Sander L. de Snoo",
-    "Amir Sammak",
-    "Lieven M. K. Vandersypen",
-    "Giordano Scappucci",
-    "Corentin Déprez",
-    "Menno Veldhorst"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 18,
-   "doi": "10.1038/s41565-026-02319-6",
-   "is_retracted": false,
-   "keywords": [
-    "quantum entanglement",
-    "Ge/Si heterostructures",
-    "Bell states",
-    "modular quantum computing"
-   ],
-   "language": "en",
-   "oa_created": "2025-11-05",
-   "peer_reviewed": true,
-   "publication": "Nature Nanotechnology",
-   "publication_type": "article",
-   "published_date": "2026-12-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4415910216"
-   ],
-   "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
-   "topics": [
-    "Quantum and electron transport phenomena",
-    "Condensed Matter Physics"
-   ],
-   "updated_date": "2026-12-06",
-   "url": "https://doi.org/10.1038/s41565-026-02319-6"
-  },
-  "score": 4.06,
-  "seen": 1,
-  "suggested": "quantum-algorithms",
-  "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
-  "url": "https://doi.org/10.1038/s41565-026-02319-6"
- },
- {
-  "added": "2026-12-07",
-  "arxiv": "2606.20403",
-  "candidates": [
-   [
-    "superconductivity",
-    3.96
-   ],
-   [
-    "condensed-matter-physics",
-    3.7
-   ],
-   [
-    "translation",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/q6b9-b43v",
-  "keys": [
-   "arxiv:2606.20403",
-   "doi:10.1103/q6b9-b43v",
-   "title:superconductivityandnonfermiliquidmetalsinacharge13anyonfluid|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We revisit the charge-1/3 anyon fluid obtained by doping the ν = 2/3 Jain fractional Chern insulator (FCI). In the standard composite fermion description, the doped anyons fractionalize into three translation-related flavors of secondary composite fermions, whose gauge-mediated interactions drive a robust inter-flavor pairing instability. In our previous work, we analyzed a flavor-asymmetric paired state and obtained a charge-ordered Fermi liquid. Inspired by a recent paper, we consider an alternative flavor-symmetric paired state and show that it is an SC* state: a charge-2e condensate that coexists with residual Z2 topological order. The weak and strong pairing regimes share the same intrinsic topological order but differ in chiral central charge, giving c− = 7/2 and c− = 2. We further show how other proposed effective field theories fit within the same composite fermion description, and argue that across the doping driven FCI-to-superconductor transition, localized anyons evolve into Bogoliubov quasiparticles rather than vortices. At low doping, we identify an approximate SU(3)-symmetric regime in which the system instead realizes a non-Fermi liquid Z3 Orthogonal Metal with three charge-1/3 fermion pockets and no sharp electron quasiparticle. Finally, we comment on the energetics of various possible ground states and discuss implications for experiments in moire materials.",
-   "abstract_license": null,
-   "arxiv": "2606.20403",
-   "authors": [
-    "Zhengyan Darius Shi",
-    "T. Senthil"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 21,
-   "doi": "10.1103/q6b9-b43v",
-   "is_retracted": false,
-   "keywords": [
-    "fractional Chern insulators",
-    "composite fermions",
-    "superconductivity",
-    "non-Fermi liquid",
-    "Z2 topological order",
-    "Bogoliubov quasiparticles",
-    "chiral central charge",
-    "SU(3) symmetry",
-    "moiré materials"
-   ],
-   "language": "en",
-   "oa_created": "2026-06-20",
-   "peer_reviewed": true,
-   "publication": "Physical review. B./Physical review. B",
-   "publication_type": "article",
-   "published_date": "2026-12-04",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7165397106"
-   ],
-   "title": "Superconductivity and non-Fermi liquid metals in a charge-1/3 anyon fluid",
-   "topics": [
-    "Topological Materials and Phenomena",
-    "Condensed Matter Physics"
-   ],
-   "updated_date": "2026-12-06",
-   "url": "https://doi.org/10.1103/q6b9-b43v"
-  },
-  "score": 3.96,
-  "seen": 1,
-  "suggested": "superconductivity",
-  "title": "Superconductivity and non-Fermi liquid metals in a charge-1/3 anyon fluid",
-  "url": "https://doi.org/10.1103/q6b9-b43v"
- },
- {
-  "added": "2026-12-11",
-  "arxiv": "2612.14118",
-  "candidates": [
-   [
-    "generative-models",
-    6.46
-   ],
-   [
-    "artificial-intelligence",
-    3.1
-   ],
-   [
-    "analysis",
-    0.79
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.14118",
-   "title:criticalsuccessfactorsingenerativeaiimplementationineducationamultivendorcasestudyanalysis|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Generative artificial intelligence (GenAI) is being implemented rapidly across education, yet the conditions supporting successful, responsible, and sustainable implementation remain fragmented. This study examines critical success factors (CSFs) in 78 educational GenAI implementation cases published by OpenAI, Anthropic, Microsoft, and Google Cloud. Using hybrid deductive-inductive qualitative coding, we evaluated 18 literature-derived CSFs and identified additional education-specific conditions. Impact Evaluation, User-Centric Design, and Customisation were the most frequently evidenced established factors. Three candidate education-specific CSFs were identified: Pedagogical Alignment, Change Management and AI Readiness, and Accessible and Equitable Deployment. Sensitivity analyses showed that the leading patterns remained broadly stable across evidence thresholds and vendor compositions, although responsible implementation factors were less consistently disclosed. The study integrates the 21 CSFs into a three-layer architecture comprising Educational Value and Fit, Operational Embedding and Capability, and Responsible and Adaptive Sustainment, providing guidance for institutions, vendors, and policymakers.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.14118",
-   "authors": [
-    "Anagi Gamachchi",
-    "Ruwan Nagahawatta",
-    "Chandima Wickramatunga",
-    "Chintha Kaluarachchi",
-    "Kaushalya Nallaperuma"
-   ],
-   "categories": [
-    "arXiv:cs.CY",
-    "arXiv:cs.ET"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-09",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.14118"
-   ],
-   "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
-   "topics": [],
-   "updated_date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.14118"
-  },
-  "score": 6.46,
-  "seen": 1,
-  "suggested": "generative-models",
-  "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
-  "url": "https://arxiv.org/abs/2612.14118"
- },
- {
-  "added": "2026-12-13",
-  "arxiv": "2501.13164",
-  "candidates": [
-   [
-    "random-matrix-theory",
-    4.12
-   ],
-   [
-    "condensed-matter-physics",
-    3.7
-   ],
-   [
-    "statistics",
-    0.39
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/6vcf-rz3w",
-  "keys": [
-   "arxiv:2501.13164",
-   "doi:10.1103/6vcf-rz3w",
-   "title:quantumchaosatfinitetemperatureinlocalspinhamiltonians|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Understanding the emergence of chaos in many-body quantum systems away from semi-classical limits has been a long-standing problem. In these intrinsically quantum regimes, quantum chaos has been primarily understood through the correspondence between the eigensystem statistics of {} eigenstates and the universal statistics described by random matrix theory (RMT). However, this correspondence no longer holds for finite-temperature eigenstates. Here we show that the statistical properties of finite-temperature eigenstates of quantum chaotic Hamiltonians can be accurately described by pure random states constrained by a local charge, with the average charge density of the constrained random state ensemble playing the same role as the average energy density of the eigenstates. Leveraging this correspondence, rooted in symmetry and spatial locality, we show that constrained random states quantitatively reproduce the entanglement-entropy statistics of finite-energy eigenstates within narrow microcanonical windows. Remarkably, in regions of Hamiltonian parameter space that we previously identified as `maximally chaotic’ [PRX {}, 031014~(2024)], we find excellent agreement not only for the mean entanglement entropy, including its O ( 1 ) corrections, but also for its statistical fluctuations. These results suggest that a notion of maximal quantum chaos—quantified through the randomness of eigenstates—can remain well defined at finite temperature in physical Hamiltonian systems, even away from semiclassical and large- N limits.",
-   "abstract_license": null,
-   "arxiv": "2501.13164",
-   "authors": [
-    "Christopher M. Langlett",
-    "Cheryne Jonay",
-    "Vedika Khemani",
-    "Joaquin F. Rodriguez-Nieva"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 13,
-   "doi": "10.1103/6vcf-rz3w",
-   "is_retracted": false,
-   "keywords": [
-    "quantum chaos",
-    "finite temperature",
-    "random matrix theory",
-    "entanglement entropy",
-    "microcanonical ensemble",
-    "quantum many-body systems",
-    "energy density"
-   ],
-   "language": "en",
-   "oa_created": "2025-01-25",
-   "peer_reviewed": true,
-   "publication": "Physical review. B./Physical review. B",
-   "publication_type": "article",
-   "published_date": "2026-12-10",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4406785194"
-   ],
-   "title": "Quantum chaos at finite temperature in local spin Hamiltonians",
-   "topics": [
-    "Quantum many-body systems",
-    "Condensed Matter Physics"
-   ],
-   "updated_date": "2026-12-12",
-   "url": "https://doi.org/10.1103/6vcf-rz3w"
-  },
-  "score": 4.12,
-  "seen": 1,
-  "suggested": "random-matrix-theory",
-  "title": "Quantum chaos at finite temperature in local spin Hamiltonians",
-  "url": "https://doi.org/10.1103/6vcf-rz3w"
- },
- {
-  "added": "2026-12-13",
-  "arxiv": "2602.08752",
-  "candidates": [
-   [
-    "spectroscopy",
-    4.12
-   ],
-   [
-    "nuclear-magnetic-resonance-spectroscopy",
-    4.05
-   ],
-   [
-    "machine-learning",
-    1.2
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1038/s41467-026-79806-w",
-  "keys": [
-   "arxiv:2602.08752",
-   "doi:10.1038/s41467-026-79806-w",
-   "title:nmrpeakacrossmodallearningsystemformolecularstructureelucidation|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "One-dimensional nuclear magnetic resonance (NMR) spectroscopy is widely used to determine organic molecular structures, but interpreting spectra requires expertise and is difficult to automate. Existing machine learning methods often address spectrum prediction, database searching and structure generation separately, and models trained on simulated spectra can perform poorly on experimental data. Here we present NMRPeak, a system that learns relationships between molecular structures and NMR spectra and integrates these three tasks to improve experimental structure elucidation. Using a benchmark of approximately 1.8 million experimental and simulated spectra, we develop an adaptive representation of spectral peaks and a method for comparing spectra without assigning peaks to individual atoms. NMRPeak overcomes the longstanding simulation-to-experiment gap in spectrum prediction while achieving over 95% top-1 accuracy in molecular retrieval and approximately 75% top-1 accuracy in stereochemistry-aware de novo structure generation with carbon and proton spectra and molecular formulas, substantially outperforming prior methods under experimental conditions. These results support the integration of complementary learning tasks as a practical approach to automated molecular structure elucidation.",
-   "abstract_license": "cc-by-nc-nd",
-   "arxiv": "2602.08752",
-   "authors": [
-    "Fanjie Xu",
-    "Jinyuan Hu",
-    "Jingxiang Zou",
-    "Junjie Wang",
-    "Boying Huang",
-    "Zhifeng Gao",
-    "Xiaohong Ji",
-    "Weinan E",
-    "Zhong-Qun Tian",
-    "Fujie Tang",
-    "Jun Cheng"
-   ],
-   "categories": [
-    "OpenAlex-field:Chemistry"
-   ],
-   "cited_by_count": 12,
-   "doi": "10.1038/s41467-026-79806-w",
-   "is_retracted": false,
-   "keywords": [
-    "NMR spectroscopy",
-    "chemical structure elucidation",
-    "NMR spectrum prediction",
-    "stereochemistry",
-    "simulated spectra",
-    "cross-modal learning"
-   ],
-   "language": "en",
-   "oa_created": "2026-02-11",
-   "peer_reviewed": true,
-   "publication": "Nature Communications",
-   "publication_type": "article",
-   "published_date": "2026-12-10",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7128510091"
-   ],
-   "title": "NMRPeak: a cross-modal learning system for molecular structure elucidation",
-   "topics": [
-    "Molecular spectroscopy and chirality",
-    "Spectroscopy"
-   ],
-   "updated_date": "2026-12-13",
-   "url": "https://doi.org/10.1038/s41467-026-79806-w"
-  },
-  "score": 4.12,
-  "seen": 1,
-  "suggested": "spectroscopy",
-  "title": "NMRPeak: a cross-modal learning system for molecular structure elucidation",
-  "url": "https://doi.org/10.1038/s41467-026-79806-w"
- },
- {
-  "added": "2026-12-09",
-  "arxiv": "2612.10136",
-  "candidates": [
-   [
-    "dexterous-manipulation",
-    6.3
-   ],
-   [
-    "teleoperation",
-    1.85
-   ],
-   [
-    "tactile-sensors",
-    1.5
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1109/iros61738.2026.11777583",
-  "keys": [
-   "arxiv:2612.10136",
-   "doi:10.1109/iros61738.2026.11777583",
-   "title:dexfitforceinformedtransferfordexterousmanipulationusingkinematicallyisomorphictactileglove|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Acquiring high-quality demonstration data for dexterous robotic hand manipulation remains challenging because conventional methods either lose critical force information during collection or require complex, error-prone retargeting processes. In this paper, we propose DexFIT (Dexterous Force-Informed Transfer), a system designed to transfer human contact forces to a robotic hand in real-time through a kinematically isomorphic wearable glove equipped with integrated fingertip tactile sensors. The glove's 16-degree-of-freedom (DoF) joint structure is mechanically identical to the target robot hand, thereby eliminating the need for retargeting entirely. During data collection, a Force Generation (FG) module converts tactile readings from the operator's fingertips into supplementary joint angle commands, enabling the robot hand to generate contact forces proportional to the human's applied pressure. For autonomous deployment, an Adaptive Force Control (AFC) module monitors task progress and dynamically adjusts the grasp force of contacting fingers, detected via the robot's onboard tactile sensors. We trained a vision-free Diffusion Policy on the collected proprioceptive data -- including joint positions, kinesthetic sensors, and tactile signals -- and evaluated the system on a light bulb-screwing task. Experimental results show that DexFIT achieves a 100% task completion rate in its optimal configuration, with a 36.8% reduction in task completion time and 16.7% reduction in energy consumption compared to position-only isomorphic control with AFC. In contrast, teleoperation without physical contact and position-only isomorphic control without AFC both failed to complete the task reliably. Our project page is at https://jaylee00.github.io/Dex-FIT/",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.10136",
-   "authors": [
-    "Jaesung Lee",
-    "Sungwoo Park",
-    "Donghyun Hwang"
-   ],
-   "categories": [
-    "arXiv:cs.RO",
-    "arXiv:cs.HC"
-   ],
-   "cited_by_count": null,
-   "doi": "10.1109/iros61738.2026.11777583",
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": null,
-   "publication": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-   "publication_type": "preprint",
-   "published_date": "2026-12-07",
-   "related_versions": [
-    {
-     "doi": "10.1109/iros61738.2026.11777583",
-     "journal_ref": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-     "relation": "published_version",
-     "source": "arxiv"
-    }
-   ],
-   "source_ids": [
-    "arxiv:2612.10136"
-   ],
-   "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
-   "topics": [],
-   "updated_date": "2026-12-07",
-   "url": "https://arxiv.org/abs/2612.10136"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "dexterous-manipulation",
-  "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
-  "url": "https://arxiv.org/abs/2612.10136"
  }
 ]

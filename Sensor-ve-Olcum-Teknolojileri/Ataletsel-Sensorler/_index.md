@@ -78,7 +78,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
+
+- [A vibration compensation method for atom interferometer inertial sensors based on power spectrum maximum ratio adaptive empirical Fourier decomposition](Arastirmalar/2026-Chen-vibration-compensation-method-for.md) — Chen vd. (2026) · *Physica Scripta* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A vibration compensation method for atom interferometer inertial sensors based on power spectrum maximum ratio adaptive empirical Fourier decomposition](Arastirmalar/2026-Chen-vibration-compensation-method-for.md) — Chen vd. (2026) · *Physica Scripta* · hakemli
 - [A tri-layer dual-mass MEMS gyroscope with fully movable mechanical differential architecture for enhanced environmental robustness](Jiroskoplar/MEMS-Jiroskoplar/Arastirmalar/2026-Ge-tri-layer-dual-mass.md) — Ge vd. (2026) · *Microsystems & Nanoengineering* · hakemli
 - [Gait analysis of healthy young urban Chinese and European citizens using inertial measurement units: a cross-sectional comparative study](Ataletsel-Olcum-Birimleri/Arastirmalar/2026-Li-Gait-analysis-healthy-young.md) — Li vd. (2026) · *BMC Musculoskeletal Disorders* · hakemli
 - [A two-position rotation alignment scheme for rotational fiber optic inertial navigation system](Ataletsel-Seyrusefer-Sistemleri/Arastirmalar/2026-Jia-two-position-rotation-alignment.md) — Jia vd. (2026) · *Measurement Science and Technology* · hakemli

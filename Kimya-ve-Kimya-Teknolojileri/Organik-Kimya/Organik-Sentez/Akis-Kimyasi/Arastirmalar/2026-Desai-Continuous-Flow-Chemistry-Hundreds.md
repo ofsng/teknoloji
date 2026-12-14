@@ -26,6 +26,7 @@ collected_at: 2026-12-13
 last_checked_at: 2026-12-13
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-14
 ---
 
 # Continuous-Flow Chemistry at Hundreds of Grams to Hundreds of Kilogram Scale: Recent Advances in Pharmaceutical Intermediates, APIs, and Selected Fine Chemicals

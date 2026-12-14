@@ -96,7 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **46**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **47**.
 
 - [Beyond the lossless idealization: disturbance, losses, and real-air detection limits of a topological photonic crystal gas sensor](Arastirmalar/2026-Elsayed-Beyond-the-lossless-idealization.md) — Elsayed vd. (2026) · *Modern Physics Letters B* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -108,6 +108,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Improved cryogenic photodiode optical biasing for low-noise and low-jitter superconducting nanowire single-photon detectors](Fotodedektorler/Superiletken-Nanotel-Tek-Foton-Dedektorleri/Arastirmalar/2026-Hu-Improved-cryogenic-photodiode-optical.md) — Hu vd. (2026) · *Superconductor Science and Technology* · hakemli
 - [Superconducting nanowire single-photon detector array toward 10 Gcps](Fotodedektorler/Superiletken-Nanotel-Tek-Foton-Dedektorleri/Arastirmalar/2026-You-Superconducting-nanowire-single-photon.md) — You vd. (2026) · *Optica* · hakemli
 - [Triphenylamine Derivatives in the Emissive Layer of Organic Light-Emitting Diodes: A Review](Isik-Kaynaklari/Organik-Isik-Yayan-Diyotlar/Arastirmalar/2026-Slobodinyuk-Triphenylamine-Derivatives-the-Emiss.md) — Slobodinyuk vd. (2026) · *Nanomaterials* · hakemli
 - [Extended single-atom tweezer arrays in high-cooperativity cavity QED](Kuantum-Optigi/Kavite-Kuantum-Elektrodinamigi/Arastirmalar/2026-Picot-Extended-single-atom-tweezer.md) — Picot vd. (2026) · *Physical Review Letters* · hakemli · atıf: 8
@@ -115,7 +116,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing](Fotonik-Hesaplama/Optik-Sinir-Aglari/Arastirmalar/2026-Yang-High-accuracy-Braille-interaction.md) — Yang vd. (2026) · *Nature Communications* · hakemli
 - [Modular Designs of Iridium(III) Carbene Phosphors for Blue Organic Light Emitting Diodes](Isik-Kaynaklari/Organik-Isik-Yayan-Diyotlar/Arastirmalar/2026-Sang-Modular-Designs-Iridium-III.md) — Sang vd. (2026) · *Advanced Optical Materials* · hakemli
 - [Research Progress of High-Speed 850nm1550 nm Vertical-Cavity Surface-Emitting Laser](Lazerler/Yari-Iletken-Lazerler/Dikey-Kavite-Yuzey-Yayinimli-Lazerler/Arastirmalar/2026-Hou-Research-Progress-High-Speed.md) — Hou vd. (2026) · *Current Science* · hakemli
-- [A Heterogeneous 200 mm Silicon Nitride Photonics Platform for Visible-to-Near-Infrared Applications via Micro-Transfer Printing](Tumlesik-Fotonik/Silisyum-Nitrur-Fotonigi/Arastirmalar/2026-Akritidis-Heterogeneous-200-Silicon-Nitride.md) — Akritidis vd. (2026) · *Optica* · hakemli · atıf: 2
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

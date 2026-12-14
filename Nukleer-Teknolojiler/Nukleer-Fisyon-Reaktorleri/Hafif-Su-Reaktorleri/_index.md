@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Numerical Simulation of Two‐Phase Choked Flow in Hydrostatic Seals of Primary Coolant Pumps During a Station Blackout Accident in a Pressurized Water Reactor](Basincli-Su-Reaktorleri/Arastirmalar/2026-Hassini-Numerical-Simulation-TwoPhase-Choked.md) — Hassini (2026) · *Journal of Engineering for Gas Turbines and Power* · hakemli
 - [A Surface Element Interface Current Method for Boiling Water Reactor Lattice Calculations in DRAGON5 in Support of Multiphysics Applications](Kaynar-Su-Reaktorleri/Arastirmalar/2026-Guasch-Surface-Element-Interface-Current.md) — Guasch vd. (2026) · *Nuclear Science and Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 

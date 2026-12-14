@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **8**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **9**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Numerical Simulation of Two‐Phase Choked Flow in Hydrostatic Seals of Primary Coolant Pumps During a Station Blackout Accident in a Pressurized Water Reactor](Nukleer-Fisyon-Reaktorleri/Hafif-Su-Reaktorleri/Basincli-Su-Reaktorleri/Arastirmalar/2026-Hassini-Numerical-Simulation-TwoPhase-Choked.md) — Hassini (2026) · *Journal of Engineering for Gas Turbines and Power* · hakemli
 - [Estimation and prediction of the burnable absorber rod locations effect in a dual-cooled accident-tolerant fuel (DC-ATF) assembly using the gene expression programming algorithm](Nukleer-Yakit-Cevrimi/Nukleer-Yakit-Uretimi/Kazaya-Dayanikli-Yakitlar/Arastirmalar/2026-Rishehri-Estimation-and-prediction-the.md) — Rishehri vd. (2026) · *Kerntechnik* · hakemli
 - [Physics-Based Reduced-Order Cross-Time-Scale Modeling of a High-Temperature Gas-Cooled Reactor Unit](Nukleer-Fisyon-Reaktorleri/Gaz-Sogutmali-Reaktorler/Yuksek-Sicaklik-Gaz-Sogutmali-Reaktorler/Arastirmalar/2026-Xiong-Physics-Based-Reduced-Order.md) — Xiong vd. (2026) · *Electronics* · hakemli
 - [A Surface Element Interface Current Method for Boiling Water Reactor Lattice Calculations in DRAGON5 in Support of Multiphysics Applications](Nukleer-Fisyon-Reaktorleri/Hafif-Su-Reaktorleri/Kaynar-Su-Reaktorleri/Arastirmalar/2026-Guasch-Surface-Element-Interface-Current.md) — Guasch vd. (2026) · *Nuclear Science and Engineering* · hakemli
@@ -99,7 +100,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Reactor physics and thermal hydraulics analysis of lead-cooled fast reactors](Nukleer-Fisyon-Reaktorleri/IV-Nesil-Reaktorler/Kursun-Sogutmali-Hizli-Reaktorler/Arastirmalar/2026-Espinosa-Paredes-Reactor-physics-and-thermal.md) — Espinosa-Paredes vd. (2026) · *Nuclear Engineering and Design* · hakemli
 - [Transient heat transfer characteristics and multi-objective optimization of HTGR thermal insulation cavity based on an iterative thermal network](Nukleer-Fisyon-Reaktorleri/Gaz-Sogutmali-Reaktorler/Yuksek-Sicaklik-Gaz-Sogutmali-Reaktorler/Arastirmalar/2026-Xu-Transient-heat-transfer-characteristics.md) — Xu vd. (2026) · *Case Studies in Thermal Engineering* · hakemli
 - [Burnup Analysis of a NuScale-Like Small Modular Reactor Core with a Modified Beryllium Oxide Reflector](Nukleer-Fisyon-Reaktorleri/Kucuk-Moduler-Reaktorler/Arastirmalar/2026-Hong-Burnup-Analysis-NuScale-Like.md) — Hong vd. (2026) · *Nuclear Science and Engineering* · hakemli
-- [A Perturbation Theory Based Analysis of Reactivity Feedbacks During Transients in Molten Salt Reactors](Nukleer-Fisyon-Reaktorleri/IV-Nesil-Reaktorler/Ergimis-Tuz-Reaktorleri/Arastirmalar/2026-Deanesi-Perturbation-Theory-Based-Analysis.md) — Deanesi vd. (2026) · *Nuclear Science and Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

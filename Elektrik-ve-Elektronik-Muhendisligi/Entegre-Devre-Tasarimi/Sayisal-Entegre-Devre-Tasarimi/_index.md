@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Design Description for an Asynchronous Microelectronic System Using the Hardware Description Language (VHDL)](Donanim-Tanimlama-Dilleri/Arastirmalar/2026-Toure-Design-Description-for-Asynchronous.md) — Toure vd. (2026) · *Journal of Electrical and Electronic Engineering* · hakemli
 - [LV-RM 3 : Logic Synthesis and Verification of Computing-in-Memory Systems Using 3-Input Resistive Majority Gates](Mantik-Sentezi/Arastirmalar/2026-Hu-Logic-Synthesis-and-Verification.md) — Hu vd. (2026) · *ACM Journal on Emerging Technologies in Computing Systems* · hakemli
 <!-- AUTO:RECENT:END -->
 

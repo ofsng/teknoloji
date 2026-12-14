@@ -88,7 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **16**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **19**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -98,14 +98,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A vibration compensation method for atom interferometer inertial sensors based on power spectrum maximum ratio adaptive empirical Fourier decomposition](Ataletsel-Sensorler/Arastirmalar/2026-Chen-vibration-compensation-method-for.md) — Chen vd. (2026) · *Physica Scripta* · hakemli
 - [A tri-layer dual-mass MEMS gyroscope with fully movable mechanical differential architecture for enhanced environmental robustness](Ataletsel-Sensorler/Jiroskoplar/MEMS-Jiroskoplar/Arastirmalar/2026-Ge-tri-layer-dual-mass.md) — Ge vd. (2026) · *Microsystems & Nanoengineering* · hakemli
+- [Vibration-Based Structural Health Monitoring of Complex and Multiphysics Engineering Systems: A Review of Sensing, Signal Processing, and Damage Feature Extraction](Yapisal-Saglik-Izleme/Arastirmalar/2026-Alam-Vibration-Based-Structural-Health.md) — Alam vd. (2026) · *Journal of Complex and Multiphysics Engineering Systems* · hakemli
 - [Cross‐Domain Coupling in Metal Oxide Gas Sensors: Bridging Material, Field, and Computation Toward Cognitive Chemosensation](Kimyasal-ve-Gaz-Sensorleri/Gaz-Sensorleri/Metal-Oksit-Gaz-Sensorleri/Arastirmalar/2026-Cao-CrossDomain-Coupling-Metal-Oxide.md) — Cao vd. (2026) · *Advanced Science* · hakemli
+- [Synthesis of a La-based metal–organic framework and its utilization as a humidity sensor exhibiting superior sensing capabilities](Fiziksel-Sensorler/Nem-Sensorleri/Arastirmalar/2026-Maryam-Synthesis-based-metalorganic-framework.md) — Maryam vd. (2026) · *RSC Advances* · hakemli
 - [Influence of the Electronic Structure of Nanostructured Metal Oxides on the Performance of Gas Sensors](Kimyasal-ve-Gaz-Sensorleri/Gaz-Sensorleri/Metal-Oksit-Gaz-Sensorleri/Arastirmalar/2026-Anatolevich-Influence-the-Electronic-Structure.md) — Anatolevich vd. (2026) · *International Journal of Molecular Sciences* · hakemli
 - [Bioinspired Mechanoluminescent Tactile Sensor with a Hierarchical Architecture for Integrated Visual-Pressure Perception in Intelligent Robotics](Fiziksel-Sensorler/Dokunsal-Sensorler/Arastirmalar/2026-Gao-Bioinspired-Mechanoluminescent-Tactile-Senso.md) — Gao vd. (2026) · *ACS Applied Materials & Interfaces* · hakemli
 - [Radar Systems and Applications: Principles, Technologies, and Emerging Trends](Radar-Sistemleri/Arastirmalar/2026-K-Radar-Systems-and-Applications.md) — K. (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
-- [Gait analysis of healthy young urban Chinese and European citizens using inertial measurement units: a cross-sectional comparative study](Ataletsel-Sensorler/Ataletsel-Olcum-Birimleri/Arastirmalar/2026-Li-Gait-analysis-healthy-young.md) — Li vd. (2026) · *BMC Musculoskeletal Disorders* · hakemli
-- [A state-of-the-Art review on side-polished fiber optic sensors: fabrication, principles, sensing performance, and applications](Optik-Sensorler/Fiber-Optik-Sensorler/Arastirmalar/2026-Yadav-state-the-Art-review.md) — Yadav vd. (2026) · *Frontiers in Physics* · hakemli
-- [Wireless Passive LC Pressure Sensor for Implantable Hemodynamic Pressure Monitoring with Long Detection Distance](Fiziksel-Sensorler/Basinc-Sensorleri/Arastirmalar/2026-Wang-Wireless-Passive-Pressure-Sensor.md) — Wang vd. (2026) · *Micromachines* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

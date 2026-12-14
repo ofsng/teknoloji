@@ -26,6 +26,7 @@ collected_at: 2026-12-13
 last_checked_at: 2026-12-13
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-14
 ---
 
 # Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity

@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Surface roughness in CNC turning and milling of C30 structural steel: comparative modeling and evaluation based on a full-factorial study](Tornalama-ve-Frezeleme/Arastirmalar/2026-Yusubov-Surface-roughness-CNC-turning.md) — Yusubov vd. (2026) · *Metal Working and Material Science* · hakemli
 - [Digital twin mapping model of CNC machining process based on sensor data stream sequence and graph neural network](CNC-Isleme/Arastirmalar/2026-Wang-Digital-twin-mapping-model.md) — Wang (2026) · *Frontiers in Mechanical Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 

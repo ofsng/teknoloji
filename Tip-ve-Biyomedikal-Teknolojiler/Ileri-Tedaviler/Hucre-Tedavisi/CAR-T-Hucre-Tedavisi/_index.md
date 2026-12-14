@@ -75,7 +75,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **51**, alt teknolojiler dahil: **51**.
+Arşivdeki kayıtlar — bu düğüm: **54**, alt teknolojiler dahil: **54**.
 
 - [Update on Phase 2 of KYSA-6, an Open-label, Single-arm, Multicenter Phase 2/3 Study of Miv-cel (Mivocabtagene Autoleucel; KYV-101), a Fully Human CD19 Chimeric Antigen Receptor (CAR) T-cell Therapy in Generalized Myasthenia Gravis (gMG)](Arastirmalar/2026-Dalakas-Update-Phase-KYSA-Open.md) — Dalakas vd. (2026) · *Neurology* · hakemli · atıf: 1
 - [Multicenter characterization of enterocolitis associated with BCMA-directed CAR T cell therapy](Arastirmalar/2026-Mikkilineni-Multicenter-characterization-enteroc.md) — Mikkilineni vd. (2026) · *Nature Medicine* · hakemli · atıf: 1
@@ -85,7 +85,7 @@ Arşivdeki kayıtlar — bu düğüm: **51**, alt teknolojiler dahil: **51**.
 - [Will In Vivo CAR T Cell Therapy Contribute to a More Effective Therapy for Solid Tumors?](Arastirmalar/2026-Agostini-Will-Vivo-CAR-Cell.md) — Agostini vd. (2026) · *Cells* · hakemli
 - [CAR-T cell therapy in hematology malignancies: breaking barriers, engineering the future](Arastirmalar/2026-Alvizo-Baez-CAR-cell-therapy-hematology.md) — Alvizo-Báez vd. (2026) · *Frontiers in Immunology* · hakemli
 - [PET/CT in CAR T-Cell Therapy for Hematologic Malignancies: A Bibliometric and Clinically Annotated Analysis](Arastirmalar/2026-Arslan-PET-CAR-Cell-Therapy.md) — Arslan vd. (2026) · *Hemato* · hakemli
-- … ve 43 kayıt daha: [Arastirmalar/](Arastirmalar/)
+- … ve 46 kayıt daha: [Arastirmalar/](Arastirmalar/)
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,14 +95,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Beyond remission: long-term hematopoietic toxicity and second malignancies after CAR-T cell therapy](Arastirmalar/2026-Paruzzo-Beyond-remission-long-term.md) — Paruzzo vd. (2026) · *Hematology* · hakemli
+- [Two decades of clinical progress in CAR T-cell therapy in neuroblastoma](Arastirmalar/2026-Pathania-Two-decades-clinical-progress.md) — Pathania vd. (2026) · *Frontiers in Immunology* · hakemli
+- [Comparison of neutropenia-driven versus prophylactic administration of granulocyte colony-stimulating factor after lymphodepletion in 4-1BB-costimulated CD19 CAR T-cell therapy for B-cell lymphoma](Arastirmalar/2026-Xiaoxia-Comparison-neutropenia-driven-versus.md) — Xiaoxia vd. (2026) · *Frontiers in Immunology* · hakemli
 - [Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity](Arastirmalar/2026-Flaherty-Cumulative-antibiotic-burden-before.md) — Flaherty vd. (2026) · *medRxiv* · ön baskı / hakemsiz
 - [Association Between Early ICANS and Subsequent Dementia-Related Diagnoses After CAR-T Cell Therapy: A Multicenter Retrospective Cohort Study](Arastirmalar/2026-Griffin-Association-Between-Early-ICANS.md) — Griffin vd. (2026) · *Pharmaceuticals* · hakemli
 - [Emerging Directions in CAR-T Cell Therapy: Neurology](Arastirmalar/2026-Magiera-Emerging-Directions-CAR-Cell.md) — Magiera vd. (2026) · *Journal of Education Health and Sport* · hakemli
 - [Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy](Arastirmalar/2026-Zhang-Early-Clinical-Manifestations-IEC.md) — Zhang vd. (2026) · *New England Journal of Medicine* · hakemli · atıf: 1
 - [Quantification of Real-World Hospital Resource Use: A Process-Based Micro-Costing Analysis of CAR-T Cell Therapy in Germany](Arastirmalar/2026-Hee-Quantification-Real-World-Hospital.md) — Heße vd. (2026) · *Oncology Research and Treatment* · hakemli
-- [Plasma α-Defensin 1 Concentrations Demonstrate a Transient Cytokine Release Syndrome-Associated Signal Following CAR T-Cell Therapy: A Pilot Biomarker Study](Arastirmalar/2026-Nebeluk-Plasma-Defensin-Concentrations-Demonstra.md) — Nebeluk vd. (2026) · *Biology* · hakemli
-- [Precise multiplex genome editing and master cell banking for the generation of allogeneic CAR T-cell therapies](Arastirmalar/2026-Hundal-Precise-multiplex-genome-editing.md) — Hundal vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
-- [Non-ICANS neurotoxicity in CAR-T cell therapy: Mechanisms, monitoring gaps, and implications for expanding indications](Arastirmalar/2026-Noor-Non-ICANS-neurotoxicity-CAR.md) — Noor vd. (2026) · *Journal of Oncology Pharmacy Practice* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

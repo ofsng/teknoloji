@@ -78,7 +78,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+
+- [Enhancing online instruction of software security through web-based interactive software vulnerability puzzles](Arastirmalar/2026-Rother-Enhancing-online-instruction-software.md) — Rother vd. (2026) · *Frontiers in Education* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Enhancing online instruction of software security through web-based interactive software vulnerability puzzles](Arastirmalar/2026-Rother-Enhancing-online-instruction-software.md) — Rother vd. (2026) · *Frontiers in Education* · hakemli
 - [Should Your Database Systems Use Hardware-Assisted Memory Safety Extensions in Production?](Bellek-Guvenligi/Arastirmalar/2026-Meignan-Masson-Should-Your-Database-Systems.md) — Meignan--Masson vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
 <!-- AUTO:RECENT:END -->
 

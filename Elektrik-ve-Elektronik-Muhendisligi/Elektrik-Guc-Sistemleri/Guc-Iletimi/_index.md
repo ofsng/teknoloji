@@ -78,7 +78,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+
+- [Fixing the power transmission crisis](Arastirmalar/2026-Yozwiak-Fixing-the-power-transmission.md) — Yozwiak vd. (2026) · *Science* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +92,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Effect of Placing High Voltage Direct Current on The Stability of Power System Generator Oscillation Damping Ratio](Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ajenikoko-Effect-Placing-High-Voltage.md) — Ajenikoko (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
 - [Principles and Prospects of Ultra-High Voltage Direct Current Transmission Technology](Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ye-Principles-and-Prospects-Ultra.md) — Ye (2026) · *International Journal of Mechanical and Electrical Engineering* · hakemli
+- [Fixing the power transmission crisis](Arastirmalar/2026-Yozwiak-Fixing-the-power-transmission.md) — Yozwiak vd. (2026) · *Science* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

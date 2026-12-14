@@ -26,6 +26,7 @@ collected_at: 2026-12-13
 last_checked_at: 2026-12-13
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-14
 ---
 
 # A Techno-Economic Decision Support Framework for Construction Swarm Robotics: An Analysis of Value-Blind vs. Value-Aware Control Algorithms

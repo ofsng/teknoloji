@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Sustainable One-Pot Multi-Component Organic Synthesis (Biginelli Synthesis) Mediated by Fruit Juices as Bio-catalysts](Organik-Sentez/Arastirmalar/2026-Logde-Sustainable-One-Pot-Multi.md) — Logde vd. (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
 - [Contemporary synthetic tools for the total synthesis of natural products](Organik-Sentez/Toplam-Sentez/Arastirmalar/2026-Blackwell-Contemporary-synthetic-tools-for.md) — Blackwell vd. (2026) · *Chemical Society Reviews* · hakemli
 - [Asymmetric Synthesis of a Small Molecule Inhibitor of TNFα via Enantioenriched 4-Substituted Tetrahydroisoquinolines](Organik-Sentez/Asimetrik-Sentez/Arastirmalar/2026-Greszler-Asymmetric-Synthesis-Small-Molecule.md) — Greszler vd. (2026) · *Organic Letters* · hakemli
 - [Open Microfluidic Probe Enabled Regional Surface Modification of Single Cells by Click Chemistry](Klik-Kimyasi/Arastirmalar/2026-Song-Open-Microfluidic-Probe-Enabled.md) — Song vd. (2026) · *Analytical Chemistry* · hakemli

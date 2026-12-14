@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Benchmarking open source and commercial germline SNV variant calling pipelines across multiple computational infrastructures](Varyant-Belirleme/Arastirmalar/2026-Baudet-Benchmarking-open-source-and.md) — Baudet vd. (2026) · *BMC Genomics* · hakemli
 - [HARICOT: De Novo Assembly of Raw Nanopore Signals using Fuzzy de Bruijn Graphs](Genom-Birlestirme/Arastirmalar/2026-McConnell-HARICOT-Novo-Assembly-Raw.md) — McConnell vd. (2026) · *bioRxiv (Cold Spring Harbor Laboratory)* · ön baskı / hakemsiz
+- [IDENTIFY AND SELECT NEW AI ALGORITHM FOR MULTIPLE SEQUENCE ALIGNMENT BASED ON SOME EVALUATION CHARACTERISTICS](Dizi-Hizalama/Arastirmalar/2026-Ghassan-IDENTIFY-AND-SELECT-NEW.md) — Ghassan vd. (2026) · *Kufa Journal of Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

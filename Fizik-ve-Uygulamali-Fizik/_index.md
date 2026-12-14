@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **71**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **72**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,6 +103,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Effect of 90-Degree Elbows on Orifice Flow Meter Performance and Upstream Restriction Proximity During Multiphase Flow](Akiskanlar-Dinamigi/Cok-Fazli-Akis/Arastirmalar/2026-Abdulkareem-Effect-Degree-Elbows-Orifice.md) — Abdulkareem vd. (2026) · *Engineering Technology & Applied Science Research* · hakemli
 - [Strong constraints on Higgsino dark matter from solar capture](Astronomi-ve-Astrofizik/Kozmoloji/Karanlik-Madde/Arastirmalar/2026-Pospelov-Strong-constraints-Higgsino-dark.md) — Pospelov vd. (2026) · *Physical Review Letters* · hakemli · atıf: 108
 - [End-to-end differentiable calibration and reconstruction for optical particle detectors](Parcacik-Fizigi/Parcacik-Dedektorleri/Arastirmalar/2026-Alterkait-End-end-differentiable-calibration.md) — Alterkait vd. (2026) · *Physical Review X* · hakemli · atıf: 4
 - [Specifics of laser-plasma interaction in submicron films at moderate intensity](Plazma-Fizigi/Lazer-Plazma-Etkilesimleri/Arastirmalar/2026-Bukharskii-Specifics-laser-plasma-interaction.md) — Bukharskii vd. (2026) · *Physical review. E* · hakemli
@@ -110,7 +111,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Crisostomi-Beyond-diagonal-approximations-Improv.md) — Crisostomi vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 38
 - [Pfaffian quantum Monte Carlo: Solution to Majorana sign ambiguity and applications](Hesaplamali-Fizik/Kuantum-Monte-Carlo/Arastirmalar/2026-Han-Pfaffian-quantum-Monte-Carlo.md) — Han vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 16
 - [Efficient construction of time-invariant process tensors for simulating high-dimensional non-Markovian open quantum systems](Kuantum-Mekanigi/Acik-Kuantum-Sistemleri/Arastirmalar/2026-Cochin-Efficient-construction-time-invariant.md) — Cochin vd. (2026) · *SciPost Physics* · hakemli · atıf: 9
-- [Are Pulsar Timing Array Measurements Sensitive to Gravitational Wave Non-Gaussianities?](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Cecchini-Are-Pulsar-Timing-Array.md) — Cecchini vd. (2026) · *Physical Review Letters* · hakemli · atıf: 3
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

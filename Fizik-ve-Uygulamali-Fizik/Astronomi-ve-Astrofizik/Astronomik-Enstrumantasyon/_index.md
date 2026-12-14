@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Numerical Modeling and Sensitivity Analysis of Optical Turbulenceand Adaptive Optics Parameters Over the Zaouiat Ahansal SiteUsing ERA5 Reanalysis](Uyarlanabilir-Optik/Arastirmalar/2026-Oujaoura-Numerical-Modeling-and-Sensitivity.md) — Oujaoura vd. (2026) · *Research in Astronomy and Astrophysics* · hakemli
-- [The Cosmic Neutrino Background is within Reach of Future Neutrino Telescopes](Notrino-Teleskoplari/Arastirmalar/2026-Herrera-The-Cosmic-Neutrino-Background.md) — Herrera vd. (2026) · *arXiv* · ön baskı / hakemsiz
+- [The Cosmic Neutrino Background is within Reach of Future Neutrino Telescopes](Notrino-Teleskoplari/Arastirmalar/2026-Herrera-The-Cosmic-Neutrino-Background.md) — Herrera vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 8
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar
