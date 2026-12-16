@@ -26,6 +26,7 @@ collected_at: 2026-12-10
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Comparative performance evaluation of P2 and P3 hybrid electric vehicle architectures under WLTC driving conditions

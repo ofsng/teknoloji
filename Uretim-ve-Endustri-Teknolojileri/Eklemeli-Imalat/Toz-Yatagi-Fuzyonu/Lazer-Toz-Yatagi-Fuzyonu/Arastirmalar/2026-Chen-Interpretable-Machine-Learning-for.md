@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Interpretable Machine Learning for Rapid Deformation Prediction in AlSi10Mg Laser Powder Bed Fusion Using Layer-Wise Cross-Sectional Feature Sequences

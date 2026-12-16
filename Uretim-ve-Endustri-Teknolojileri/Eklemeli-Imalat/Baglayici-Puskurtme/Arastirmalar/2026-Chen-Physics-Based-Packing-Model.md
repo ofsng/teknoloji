@@ -26,6 +26,7 @@ collected_at: 2026-12-05
 last_checked_at: 2026-12-05
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # A Physics-Based Packing Model Incorporating Cohesion Effects for Angular Micron-Sized SiC Powders in Binder Jetting

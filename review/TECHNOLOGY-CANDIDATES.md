@@ -220,7 +220,7 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 | `bioelectrochemical system` | Bioelectrochemical systems (BES, BESs) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 7/7/2 | 3937 |  benzer: `type-systems` (0.33), `systems-security` (0.33), `systems-neuroscience` (0.33) |
 | `competitive adaptive reweighted sampling` | competitive adaptive reweighted sampling (CARS) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 7/7/2 | 1721 |  benzer: `sampling-theory` (0.2), `sampling-based-planning` (0.2), `media-streaming` (0.2) |
 | `crested porcupine optimizer` | Crested Porcupine Optimizer (CPO) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 7/7/2 | 448 |  benzer: `optimizers-for-deep-learning` (0.2) · belirsiz kısaltma: CPO→`co-packaged-optics` |
-| `current transformer` | current transformers (CTs, CT) — *teknoloji* | `power-transformers` (name_overlap (0.5)) ⚠ üst belirsiz | 7/7/2 | None |  benzer: `power-transformers` (0.5), `vision-transformers` (0.33), `transformer-based-detectors` (0.33) · belirsiz kısaltma: CTs→`computed-tomography`, CT→`computed-tomography` |
+| `current transformer` | current transformers (CTs, CT) — *teknoloji* | `power-transformers` (name_overlap (0.5)) ⚠ üst belirsiz | 7/7/2 | 10126 |  benzer: `power-transformers` (0.5), `vision-transformers` (0.33), `transformer-based-detectors` (0.33) · belirsiz kısaltma: CTs→`computed-tomography`, CT→`computed-tomography` |
 | `digital terrain model` | digital terrain model (DTM, DTMs) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 7/7/2 | None |  benzer: `retrieval-models` (0.25), `relational-model` (0.25), `neuron-models` (0.25) |
 | `drug delivery system` | drug delivery systems (DDSs, DDS) — *teknoloji* | `nanoparticle-drug-delivery` (name_overlap (0.5)) ⚠ üst belirsiz | 7/7/2 | None |  ⚠ olası çakışma: `nanoparticle-drug-delivery` (0.5), `drug-delivery-devices` (0.5), `controlled-release-drug-delivery` (0.4) |
 | `ensemble kalman filter` | ensemble Kalman filter (EnKF) — *teknoloji* | `extended-and-unscented-kalman-filters` (name_overlap (0.4)) ⚠ üst belirsiz | 7/7/2 | 6987 |  ⚠ olası çakışma: `extended-and-unscented-kalman-filters` (0.4), `sequential-monte-carlo` (0.25), `multirate-signal-processing` (0.25) |
@@ -249,11 +249,13 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 | `sonodynamic therapy` | sonodynamic therapy (SDT) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 7/7/2 | None |  benzer: `radiation-therapy` (0.33), `phage-therapy` (0.33), `gene-therapy` (0.33) |
 | `unmanned aerial system` | unmanned aerial systems (UAS) — *teknoloji* | `unmanned-aerial-vehicles` (name_overlap (0.5)) ⚠ üst belirsiz | 7/7/2 | None |  ⚠ olası çakışma: `unmanned-aerial-vehicles` (0.5), `type-systems` (0.25), `systems-security` (0.25) |
 | `visual foundation model` | visual foundation models (VFMs, VFM) — *teknoloji* | `foundation-models` (variant_of_existing) | 7/7/2 | None |  ⚠ olası çakışma: `foundation-models` (0.67), `robot-foundation-models` (0.5), `multimodal-foundation-models` (0.5) |
+| `adaptive extended kalman filter` | adaptive extended Kalman filter (AEKF) — *teknoloji* | `lithium-ion-batteries` (co_classification (4/6)) | 6/6/2 | 1190 |  ⚠ olası çakışma: `extended-and-unscented-kalman-filters` (0.6), `sequential-monte-carlo` (0.2), `multirate-signal-processing` (0.2) |
 | `adaptive sliding mode control` | adaptive sliding-mode control (ASMC) — *teknoloji* | `sliding-mode-control` (variant_of_existing) | 6/6/2 | 3281 |  ⚠ olası çakışma: `sliding-mode-control` (0.75), `adaptive-control` (0.5), `traffic-signal-control` (0.4) |
 | `address resolution protocol` | Address Resolution Protocol (ARP) — *yöntem* | `None` (unknown) ⚠ üst belirsiz | 6/6/2 | 724 |  benzer: `tls-protocol` (0.25), `super-resolution` (0.25), `sigma-protocols` (0.25) |
 | `adomian decomposition method` | Adomian Decomposition Method (ADM) — *yöntem* | `None` (unknown) ⚠ üst belirsiz | 6/6/2 | 5039 |  benzer: `value-based-methods` (0.25), `spectral-methods` (0.25), `simplex-method` (0.25) |
 | `agent based model` | Agent-based models (ABM, ABMs) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 6/6/2 | 36532 |  benzer: `retrieval-models` (0.33), `relational-model` (0.33), `neuron-models` (0.33) · belirsiz kısaltma: ABM→`agent-based-modeling`, ABMs→`agent-based-modeling` |
 | `aluminium matrix composite` | aluminium matrix composites (AMCs) — *teknoloji* | `polymer-matrix-composites` (name_overlap (0.5)) ⚠ üst belirsiz | 6/6/2 | 2406 |  ⚠ olası çakışma: `polymer-matrix-composites` (0.5), `metal-matrix-composites` (0.5), `ceramic-matrix-composites` (0.5) |
+| `automated driving system` | automated driving system (ADS, ADSs) — *teknoloji* | `automated-driving` (variant_of_existing) | 6/6/2 | 3157 |  benzer: `automated-driving` (0.67), `type-systems` (0.25), `systems-security` (0.25) · belirsiz kısaltma: ADS→`accelerator-driven-systems`, ADSs→`accelerator-driven-systems` |
 | `back propagation neural network` | back propagation neural network (BPNN) — *teknoloji* | `optical-neural-networks` (name_overlap (0.4)) ⚠ üst belirsiz | 6/6/2 | 17917 |  ⚠ olası çakışma: `spiking-neural-networks` (0.4), `recurrent-neural-networks` (0.4), `quantum-neural-networks` (0.4) |
 | `bandpass filter` | bandpass filter (BPF, BPFs) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 6/6/2 | 33805 |  benzer: `sequential-monte-carlo` (0.33), `multirate-signal-processing` (0.33), `filter-design` (0.33) |
 | `bidirectional feature pyramid network` | bidirectional feature pyramid network (BiFPN) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 6/6/2 | 1190 |  benzer: `tensor-networks` (0.2), `residual-networks` (0.2), `quantum-networks` (0.2) |
@@ -266,7 +268,7 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 | `class incremental learning` | Class-Incremental Learning (CIL, Class-IL) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 6/6/2 | 2146 |  benzer: `unsupervised-learning` (0.25), `transfer-learning` (0.25), `temporal-difference-learning` (0.25) |
 | `comparative toxicogenomic database` | Comparative Toxicogenomics Database (CTD) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 6/6/2 | 1243 |  benzer: `vector-databases` (0.25), `in-memory-databases` (0.25), `distributed-databases` (0.25) |
 | `composite solid electrolyte` | composite solid electrolyte (CSE, CSEs) — *teknoloji* | `solid-electrolytes` (variant_of_existing) | 6/5/2 | 1472 |  benzer: `solid-electrolytes` (0.67), `solid-mechanics` (0.25), `composite-structures` (0.25) |
-| `data driven predictive control` | Data-driven predictive control (DPC, DDPC) — *teknoloji* | `model-predictive-control` (co_classification (3/6)) | 6/6/2 | None |  benzer: `model-predictive-control` (0.4), `nonlinear-model-predictive-control` (0.33), `stochastic-control` (0.2) |
+| `data driven predictive control` | Data-driven predictive control (DPC, DDPC) — *teknoloji* | `model-predictive-control` (co_classification (3/6)) | 6/6/2 | 457 |  benzer: `model-predictive-control` (0.4), `nonlinear-model-predictive-control` (0.33), `stochastic-control` (0.2) |
 | `deep belief network` | deep belief network (DBN, DBNs) — *teknoloji* | `deep-q-networks` (name_overlap (0.5)) ⚠ üst belirsiz | 6/6/2 | None |  ⚠ olası çakışma: `deep-q-networks` (0.5), `tensor-networks` (0.25), `residual-networks` (0.25) |
 | `deep convolutional generative adversarial network` | Deep Convolutional Generative Adversarial Network (DCGAN) — *teknoloji* | `generative-adversarial-networks` (variant_of_existing) | 6/6/2 | None |  benzer: `generative-adversarial-networks` (0.6), `graph-convolutional-networks` (0.33), `deep-q-networks` (0.33) |
 | `deep operator network` | deep operator network (DeepONet) — *teknoloji* | `deep-q-networks` (name_overlap (0.5)) ⚠ üst belirsiz | 6/6/2 | None |  ⚠ olası çakışma: `deep-q-networks` (0.5), `tensor-networks` (0.25), `residual-networks` (0.25) |
@@ -313,8 +315,6 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 | `uncrewed aerial system` | uncrewed aerial system (UAS, UASs) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 6/6/2 | None |  benzer: `type-systems` (0.25), `systems-security` (0.25), `systems-neuroscience` (0.25) |
 | `underwater wireless sensor network` | Underwater wireless sensor networks (UWSNs) — *teknoloji* | `wireless-sensor-networks` (variant_of_existing) | 6/6/2 | None |  ⚠ olası çakışma: `wireless-sensor-networks` (0.75), `smart-sensors-and-sensor-networks` (0.4), `wireless-local-and-personal-area-networks` (0.29) |
 | `uniform linear array` | uniform linear array (ULAs, ULA) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 6/6/2 | None |  benzer: `systolic-arrays` (0.25), `suffix-structures` (0.25), `single-photon-imaging-sensors` (0.25) |
-| `adaptive extended kalman filter` | adaptive extended Kalman filter (AEKF) — *teknoloji* | `lithium-ion-batteries` (co_classification (4/6)) | 6/6/2 | 1190 |  ⚠ olası çakışma: `extended-and-unscented-kalman-filters` (0.6), `sequential-monte-carlo` (0.2), `multirate-signal-processing` (0.2) |
-| `automated driving system` | automated driving system (ADS, ADSs) — *teknoloji* | `automated-driving` (variant_of_existing) | 6/6/2 | 3157 |  benzer: `automated-driving` (0.67), `type-systems` (0.25), `systems-security` (0.25) · belirsiz kısaltma: ADS→`accelerator-driven-systems`, ADSs→`accelerator-driven-systems` |
 | `video diffusion model` | Video diffusion models (VDMs, VDM) — *teknoloji* | `diffusion-models` (variant_of_existing) | 6/6/2 | None |  ⚠ olası çakışma: `diffusion-models` (0.67), `latent-diffusion-models` (0.5), `denoising-diffusion-probabilistic-models` (0.4) |
 | `acid sensing ion channel` | Acid-sensing ion channels (ASICs) — *teknoloji* | `ion-channels` (variant_of_existing) | 5/5/2 | 2611 |  benzer: `ion-channels` (0.5), `tactile-sensing` (0.2), `spectrum-sensing` (0.2) |
 | `active distribution network` | Active Distribution Networks (ADN, ADNs) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | 6276 |  benzer: `tensor-networks` (0.25), `residual-networks` (0.25), `quantum-networks` (0.25) |
@@ -324,25 +324,31 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 | `bat algorithm` | bat algorithm (BAT, BA) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | 5015 |  benzer: `string-algorithms` (0.33), `streaming-algorithms` (0.33), `randomized-algorithms` (0.33) |
 | `bayesian belief network` | Bayesian Belief Network (BBN) — *teknoloji* | `bayesian-networks` (name_overlap (0.67)) ⚠ üst belirsiz | 5/5/2 | 3779 |  ⚠ olası çakışma: `bayesian-networks` (0.67), `bayesian-neural-networks` (0.5), `tensor-networks` (0.25) |
 | `charge coupled device` | charge-coupled device (CCDs, CCD) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | 17548 |  benzer: `spintronic-devices` (0.25), `optoelectronic-devices` (0.25), `medical-devices` (0.25) |
+| `chromatin immunoprecipitation sequencing` | chromatin immunoprecipitation sequencing (ChIP-Seq, ChIP-seq, ChIPseq) — *yöntem* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | 2756 |  benzer: `sanger-sequencing` (0.25), `nanopore-sequencing` (0.25), `dna-sequencing` (0.25) |
 | `circumstellar material` | circumstellar material (CSM) — *teknoloji* | `astronomy-and-astrophysics` (co_classification (5/5)) | 5/4/2 | 2016 |  benzer: `two-dimensional-materials` (0.33), `thermoelectric-materials` (0.33), `textile-materials` (0.33) · belirsiz kısaltma: CSM→`computational-solid-mechanics` |
 | `coded aperture snapshot spectral imaging` | Coded aperture snapshot spectral imaging (CASSI) — *teknoloji* | `spectral-imaging` (variant_of_existing) | 5/5/2 | 334 |  ⚠ olası çakışma: `coded-aperture-imaging` (0.6), `spectral-imaging` (0.4), `voltage-imaging` (0.17) |
+| `column generation` | Column generation (CG) — *teknoloji* | `machine-learning` (co_classification (3/5)) | 5/4/2 | 5524 |  benzer: `supercontinuum-generation` (0.33), `mesh-generation` (0.33), `harmonic-generation` (0.33) |
 | `composite phase change material` | composite phase change material (CPCMs, CPCM) — *teknoloji* | `phase-change-materials-for-memory` (name_overlap (0.6)) ⚠ üst belirsiz | 5/5/2 | 3644 |  ⚠ olası çakışma: `phase-change-materials-for-memory` (0.6), `composite-materials` (0.5), `phase-change-memory` (0.4) |
 | `conditional tabular generative adversarial network` | Conditional Tabular Generative Adversarial Network (CTGAN) — *teknoloji* | `generative-adversarial-networks` (variant_of_existing) | 5/5/2 | 590 |  benzer: `generative-adversarial-networks` (0.6), `tensor-networks` (0.17), `residual-networks` (0.17) |
 | `control flow graph` | Control Flow Graph (CFG, CFGs) — *teknoloji* | `flow-control` (name_overlap (0.67)) ⚠ üst belirsiz | 5/5/2 | 3479 |  ⚠ olası çakışma: `flow-control` (0.67), `control-flow-integrity` (0.5), `stochastic-control` (0.25) · belirsiz kısaltma: CFG→`context-free-grammars`, CFGs→`context-free-grammars` |
-| `dark energy camera` | Dark Energy Camera (DECam) — *teknoloji* | `dark-energy` (variant_of_existing) | 5/5/2 | None |  benzer: `dark-energy` (0.67), `wind-energy` (0.25), `wave-energy` (0.25) |
-| `data efficient image transformer` | Data-efficient Image Transformer (DeiT) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `power-transformers` (0.25), `vision-transformers` (0.2), `transformer-based-detectors` (0.2) |
-| `database management system` | Database Management Systems (DBMS, DBMSs) — *teknoloji* | `databases-and-information-systems` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `databases-and-information-systems` (0.5), `battery-management-systems` (0.5), `vector-databases` (0.25) |
+| `dark energy camera` | Dark Energy Camera (DECam) — *teknoloji* | `dark-energy` (variant_of_existing) | 5/5/2 | 503 |  benzer: `dark-energy` (0.67), `wind-energy` (0.25), `wave-energy` (0.25) |
+| `data efficient image transformer` | Data-efficient Image Transformer (DeiT) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | 315 |  benzer: `power-transformers` (0.25), `vision-transformers` (0.2), `transformer-based-detectors` (0.2) |
+| `database management system` | Database Management Systems (DBMS, DBMSs) — *teknoloji* | `databases-and-information-systems` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | 21800 |  ⚠ olası çakışma: `databases-and-information-systems` (0.5), `battery-management-systems` (0.5), `vector-databases` (0.25) |
 | `digital micromirror device` | digital micromirror device (DMD, DMDs) — *teknoloji* | `optical-mems` (variant_of_existing) | 5/5/2 | None |  benzer: `optical-mems` (0.33), `spintronic-devices` (0.25), `optoelectronic-devices` (0.25) |
 | `direct rna sequencing` | direct RNA sequencing (DRS) — *yöntem* | `None` (unknown) ⚠ üst belirsiz | 5/4/2 | None |  benzer: `transcriptomics` (0.25), `sanger-sequencing` (0.25), `rna-therapeutics` (0.25) |
 | `discrete fracture network` | Discrete Fracture Network (DFN, DFNs) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `tensor-networks` (0.25), `residual-networks` (0.25), `quantum-networks` (0.25) |
 | `dna affinity purification sequencing` | DNA affinity purification sequencing (DAP-seq) — *yöntem* | `downstream-processing` (variant_of_existing) | 5/5/2 | None |  ⚠ olası çakışma: `dna-sequencing` (0.5), `downstream-processing` (0.25), `sanger-sequencing` (0.2) |
 | `echo state network` | Echo State Networks (ESNs, ESN) — *teknoloji* | `echo-state-networks-and-reservoir-computing` (name_overlap (0.6)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `echo-state-networks-and-reservoir-computing` (0.6), `tensor-networks` (0.25), `state-observers` (0.25) |
 | `electronic portal imaging device` | electronic portal imaging device (EPIDs, EPID) — *teknoloji* | `electronic-devices` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `electronic-devices` (0.5), `vacuum-electronic-devices` (0.4), `voltage-imaging` (0.2) |
+| `fda adverse event reporting system` | FDA Adverse Event Reporting System (FAERS) — *teknoloji* | `cancer-immunotherapy` (co_classification (3/5)) | 5/5/2 | None |  benzer: `type-systems` (0.17), `systems-security` (0.17), `systems-neuroscience` (0.17) |
+| `fiber reinforced composite` | fiber-reinforced composite (FRCs, FRC, FC) — *teknoloji* | `natural-fiber-composites` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `natural-fiber-composites` (0.5), `glass-fiber-reinforced-polymers` (0.4), `carbon-fiber-reinforced-polymers` (0.4) · belirsiz kısaltma: FRCs→`field-reversed-configurations`, FRC→`field-reversed-configurations` |
 | `firefly algorithm` | Firefly Algorithm (FFA, FA) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `string-algorithms` (0.33), `streaming-algorithms` (0.33), `randomized-algorithms` (0.33) |
 | `generative flow network` | Generative Flow Networks (GFlowNet, GFNs, GFlowNets) — *teknoloji* | `network-flow-algorithms` (name_overlap (0.5)) ⚠ üst belirsiz | 5/4/2 | None |  ⚠ olası çakışma: `network-flow-algorithms` (0.5), `generative-adversarial-networks` (0.5), `tensor-networks` (0.25) |
 | `gravitational search algorithm` | gravitational search algorithm (GSA) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/4/2 | None |  benzer: `web-search` (0.25), `tabu-search` (0.25), `string-algorithms` (0.25) |
 | `heterogeneous graph neural network` | heterogeneous graph neural network (HGNN, HGNNs) — *teknoloji* | `graph-neural-networks` (variant_of_existing) | 5/5/2 | None |  ⚠ olası çakışma: `graph-neural-networks` (0.75), `spiking-neural-networks` (0.4), `recurrent-neural-networks` (0.4) |
+| `home energy management system` | Home Energy Management Systems (HEMS, HEMSs) — *teknoloji* | `energy-systems-modeling` (name_overlap (0.4)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `energy-systems-modeling` (0.4), `battery-management-systems` (0.4), `wind-energy` (0.2) |
 | `hospital information system` | Hospital Information System (HIS) — *teknoloji* | `electronic-health-records` (co_classification (3/5)) | 5/5/2 | None |  ⚠ olası çakışma: `geographic-information-systems` (0.5), `databases-and-information-systems` (0.5), `type-systems` (0.25) |
+| `human pose estimation` | human pose estimation (HPE) — *teknoloji* | `pose-estimation` (variant_of_existing) | 5/5/2 | None |  benzer: `pose-estimation` (0.67), `spectral-estimation` (0.25), `resource-estimation` (0.25) |
 | `hyperbaric oxygen therapy` | hyperbaric oxygen therapy (HBOT) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `radiation-therapy` (0.25), `phage-therapy` (0.25), `gene-therapy` (0.25) |
 | `immunofluorescence assay` | immunofluorescence assay (IFA) — *yöntem* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  · belirsiz kısaltma: IFA→`integer-factorization-algorithms` |
 | `improved particle swarm optimization` | improved particle swarm optimization (IPSO) — *teknoloji* | `particle-swarm-optimization` (variant_of_existing) | 5/5/2 | None |  benzer: `particle-swarm-optimization` (0.75), `optimization` (0.25), `uav-swarms` (0.2) |
@@ -350,13 +356,17 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 | `internet control message protocol` | Internet Control Message Protocol (ICMP) — *yöntem* | `internet-protocol` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `internet-protocol` (0.5), `medium-access-control-protocols` (0.33), `tls-protocol` (0.2) |
 | `interpenetrating polymer network` | interpenetrating polymer network (IPNs, IPN) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `tensor-networks` (0.25), `residual-networks` (0.25), `quantum-networks` (0.25) |
 | `ion selective electrode` | ion-selective electrodes (ISEs, ISE) — *teknoloji* | `analytical-chemistry` (co_classification (3/5)) | 5/5/2 | None |  ⚠ olası çakışma: `ph-and-ion-selective-sensors` (0.4), `ion-chromatography` (0.25), `ion-channels` (0.25) |
+| `joint source channel coding` | joint source-channel coding (JSCC) — *teknoloji* | `channel-coding` (variant_of_existing) | 5/4/2 | None |  ⚠ olası çakışma: `source-coding` (0.5), `channel-coding` (0.5), `video-coding` (0.2) |
 | `latent action model` | Latent action models (LAMs) — *teknoloji* | `latent-diffusion-models` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `latent-diffusion-models` (0.5), `vision-language-action-models` (0.4), `retrieval-models` (0.25) |
 | `learning health system` | Learning Health System (LHS, LHSs) — *teknoloji* | `artificial-intelligence` (co_classification (4/5)) | 5/5/2 | None |  ⚠ olası çakışma: `machine-learning-systems` (0.5), `unsupervised-learning` (0.25), `type-systems` (0.25) |
 | `medium entropy alloy` | medium entropy alloy (MEA, MEAs) — *teknoloji* | `high-entropy-alloys` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `high-entropy-alloys` (0.5), `titanium-alloys` (0.25), `magnesium-alloys` (0.25) |
 | `membrane distillation` | membrane distillation (MD, MemD) — *teknoloji* | `distillation` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `distillation` (0.5), `membrane-separation` (0.33), `membrane-bioreactors` (0.33) |
 | `methylated rna immunoprecipitation sequencing` | methylated RNA immunoprecipitation sequencing (MeRIP-seq) — *yöntem* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `transcriptomics` (0.2), `sanger-sequencing` (0.2), `rna-therapeutics` (0.2) |
+| `micro electromechanical system` | micro-electromechanical systems (MEMS) — *teknoloji* | `mems` (name_overlap (0.4)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `mems` (0.4), `type-systems` (0.25), `systems-security` (0.25) · belirsiz kısaltma: MEMS→`molecular-evolution-modeling` |
+| `model reference adaptive system` | model reference adaptive system (MRAS) — *teknoloji* | `earth-system-models` (name_overlap (0.4)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `earth-system-models` (0.4), `osi-and-tcp-ip-reference-models` (0.29), `type-systems` (0.2) |
 | `mountain gazelle optimizer` | Mountain Gazelle Optimizer (MGO) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `optimizers-for-deep-learning` (0.2) |
 | `multi epitope vaccine` | multi-epitope vaccine (MEV, MEVs) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `veterinary-vaccines` (0.25), `vaccine-technology` (0.25), `vaccine-adjuvants` (0.25) |
+| `multi objective genetic algorithm` | Multi-Objective Genetic Algorithm (MOGA) — *teknoloji* | `genetic-algorithms` (variant_of_existing) | 5/5/2 | None |  ⚠ olası çakışma: `genetic-algorithms` (0.5), `multi-objective-optimization` (0.4), `string-algorithms` (0.2) |
 | `networked control system` | networked control system (NCS, NCSs) — *teknoloji* | `event-triggered-control` (co_classification (3/5)) | 5/5/2 | None |  ⚠ olası çakışma: `version-control-systems` (0.5), `motion-control-systems` (0.5), `mechatronics-and-control` (0.5) |
 | `outer hair cell` | outer hair cells (OHCs) — *teknoloji* | `sensory-systems` (co_classification (4/5)) | 5/5/2 | None |  benzer: `strain-and-force-sensors` (0.25), `fuel-cells` (0.25), `cultivated-meat` (0.25) |
 | `patient reported outcome measurement information system` | Patient-Reported Outcomes Measurement Information System (PROMIS) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `patient-monitoring-systems` (0.29), `geographic-information-systems` (0.29), `databases-and-information-systems` (0.29) |
@@ -366,33 +376,23 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 | `quantitative precipitation estimation` | quantitative precipitation estimation (QPE) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `spectral-estimation` (0.25), `resource-estimation` (0.25), `quantitative-pcr` (0.25) · belirsiz kısaltma: QPE→`quantum-phase-estimation` |
 | `quantum linear system algorithm` | quantum linear system algorithms (QLSAs) — *teknoloji* | `quantum-linear-algebra-algorithms` (name_overlap (0.6)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `quantum-linear-algebra-algorithms` (0.6), `quantum-algorithms` (0.5), `variational-quantum-algorithms` (0.4) |
 | `reciprocal rank fusion` | Reciprocal Rank Fusion (RRF) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `sensor-fusion` (0.25), `nuclear-fusion` (0.25), `learning-to-rank` (0.25) |
+| `recurrent state space model` | recurrent state-space model (RSSM) — *teknoloji* | `state-space-models` (variant_of_existing) | 5/5/2 | None |  ⚠ olası çakışma: `state-space-models` (0.75), `state-space-sequence-models` (0.6), `vector-space-model` (0.4) |
 | `response surface method` | response surface method (RSM) — *yöntem* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `value-based-methods` (0.25), `surface-physics` (0.25), `surface-mining` (0.25) |
 | `seed amplification assay` | seed amplification assay (SAA, SAAs) — *yöntem* | `precision-medicine` (co_classification (3/5)) | 5/5/2 | None |  benzer: `isothermal-amplification` (0.25), `amplitude-amplification` (0.25), `hybrid-seed-technology` (0.2) |
 | `solid oxide cell` | solid oxide cell (SOC, SOCs) — *teknoloji* | `solid-oxide-fuel-cells` (name_overlap (0.75)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `solid-oxide-fuel-cells` (0.75), `solid-oxide-electrolysis` (0.5), `strain-and-force-sensors` (0.25) · belirsiz kısaltma: SOC→`system-on-chip-design`, SOCs→`system-on-chip-design` |
 | `space vector pulse width modulation` | Space Vector Pulse Width Modulation (SVPWM) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `vector-space-model` (0.33), `modulation` (0.2), `vector-databases` (0.17) |
 | `sterile insect technique` | Sterile Insect Technique (SIT) — *yöntem* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `normalization-techniques` (0.25), `ionization-techniques` (0.25), `interaction-techniques` (0.25) |
+| `super twisting algorithm` | super-twisting algorithm (STA) — *teknoloji* | `sliding-mode-control` (co_classification (4/5)) | 5/5/2 | None |  benzer: `super-resolution` (0.25), `string-algorithms` (0.25), `streaming-algorithms` (0.25) · belirsiz kısaltma: STA→`static-timing-analysis` |
 | `tabular in context learning` | Tabular In-Context Learning (TabICL) — *teknoloji* | `in-context-learning` (variant_of_existing) | 5/5/2 | None |  ⚠ olası çakışma: `in-context-learning` (0.67), `tabular-deep-learning` (0.5), `unsupervised-learning` (0.25) |
 | `targeted radionuclide therapy` | Targeted radionuclide therapy (TRT, TRNT) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `radiation-therapy` (0.25), `phage-therapy` (0.25), `gene-therapy` (0.25) |
 | `theoretical domain framework` | Theoretical Domains Framework (TDF) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `sim-to-real-transfer` (0.25), `domain-adaptation` (0.25), `argumentation-frameworks` (0.25) |
 | `transforaminal lumbar interbody fusion` | transforaminal lumbar interbody fusion (TLIF) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `sensor-fusion` (0.2), `nuclear-fusion` (0.2), `z-pinch-fusion` (0.17) |
 | `vector quantization` | vector quantization (VQ) — *teknoloji* | `quantization` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `quantization` (0.5), `vector-databases` (0.33), `product-quantization` (0.33) |
+| `vertical federated learning` | vertical federated learning (VFL) — *teknoloji* | `federated-learning` (variant_of_existing) | 5/4/2 | None |  benzer: `federated-learning` (0.67), `vertical-farming` (0.25), `unsupervised-learning` (0.25) |
+| `whole slide imaging` | whole-slide imaging (WSI) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `voltage-imaging` (0.25), `ultrasound-imaging` (0.25), `spectral-imaging` (0.25) |
 | `wide area network` | Wide Area Network (WAN) — *teknoloji* | `low-power-wide-area-networks` (name_overlap (0.6)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `low-power-wide-area-networks` (0.6), `storage-area-networks` (0.5), `wireless-local-and-personal-area-networks` (0.33) · belirsiz kısaltma: WAN→`wired-access-networks` |
 | `zinc air battery` | zinc-air batteries (ZABs, ZAB) — *teknoloji* | `arithmetic-circuit-design-for-zk` (variant_of_existing) | 5/5/2 | None |  ⚠ olası çakışma: `metal-air-batteries` (0.5), `arithmetic-circuit-design-for-zk` (0.33), `nickel-based-batteries` (0.25) |
 | `zinc ion battery` | zinc-ion batteries (ZIBs) — *teknoloji* | `sodium-ion-batteries` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `sodium-ion-batteries` (0.5), `lithium-ion-batteries` (0.5), `nickel-based-batteries` (0.25) |
-| `chromatin immunoprecipitation sequencing` | chromatin immunoprecipitation sequencing (ChIP-Seq, ChIP-seq, ChIPseq) — *yöntem* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | 2756 |  benzer: `sanger-sequencing` (0.25), `nanopore-sequencing` (0.25), `dna-sequencing` (0.25) |
-| `column generation` | Column generation (CG) — *teknoloji* | `machine-learning` (co_classification (3/5)) | 5/4/2 | 5524 |  benzer: `supercontinuum-generation` (0.33), `mesh-generation` (0.33), `harmonic-generation` (0.33) |
-| `fda adverse event reporting system` | FDA Adverse Event Reporting System (FAERS) — *teknoloji* | `cancer-immunotherapy` (co_classification (3/5)) | 5/5/2 | None |  benzer: `type-systems` (0.17), `systems-security` (0.17), `systems-neuroscience` (0.17) |
-| `fiber reinforced composite` | fiber-reinforced composite (FRCs, FRC, FC) — *teknoloji* | `natural-fiber-composites` (name_overlap (0.5)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `natural-fiber-composites` (0.5), `glass-fiber-reinforced-polymers` (0.4), `carbon-fiber-reinforced-polymers` (0.4) · belirsiz kısaltma: FRCs→`field-reversed-configurations`, FRC→`field-reversed-configurations` |
-| `home energy management system` | Home Energy Management Systems (HEMS, HEMSs) — *teknoloji* | `energy-systems-modeling` (name_overlap (0.4)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `energy-systems-modeling` (0.4), `battery-management-systems` (0.4), `wind-energy` (0.2) |
-| `human pose estimation` | human pose estimation (HPE) — *teknoloji* | `pose-estimation` (variant_of_existing) | 5/5/2 | None |  benzer: `pose-estimation` (0.67), `spectral-estimation` (0.25), `resource-estimation` (0.25) |
-| `joint source channel coding` | joint source-channel coding (JSCC) — *teknoloji* | `channel-coding` (variant_of_existing) | 5/4/2 | None |  ⚠ olası çakışma: `source-coding` (0.5), `channel-coding` (0.5), `video-coding` (0.2) |
-| `micro electromechanical system` | micro-electromechanical systems (MEMS) — *teknoloji* | `mems` (name_overlap (0.4)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `mems` (0.4), `type-systems` (0.25), `systems-security` (0.25) · belirsiz kısaltma: MEMS→`molecular-evolution-modeling` |
-| `model reference adaptive system` | model reference adaptive system (MRAS) — *teknoloji* | `earth-system-models` (name_overlap (0.4)) ⚠ üst belirsiz | 5/5/2 | None |  ⚠ olası çakışma: `earth-system-models` (0.4), `osi-and-tcp-ip-reference-models` (0.29), `type-systems` (0.2) |
-| `multi objective genetic algorithm` | Multi-Objective Genetic Algorithm (MOGA) — *teknoloji* | `genetic-algorithms` (variant_of_existing) | 5/5/2 | None |  ⚠ olası çakışma: `genetic-algorithms` (0.5), `multi-objective-optimization` (0.4), `string-algorithms` (0.2) |
-| `recurrent state space model` | recurrent state-space model (RSSM) — *teknoloji* | `state-space-models` (variant_of_existing) | 5/5/2 | None |  ⚠ olası çakışma: `state-space-models` (0.75), `state-space-sequence-models` (0.6), `vector-space-model` (0.4) |
-| `super twisting algorithm` | super-twisting algorithm (STA) — *teknoloji* | `sliding-mode-control` (co_classification (4/5)) | 5/5/2 | None |  benzer: `super-resolution` (0.25), `string-algorithms` (0.25), `streaming-algorithms` (0.25) · belirsiz kısaltma: STA→`static-timing-analysis` |
-| `vertical federated learning` | vertical federated learning (VFL) — *teknoloji* | `federated-learning` (variant_of_existing) | 5/4/2 | None |  benzer: `federated-learning` (0.67), `vertical-farming` (0.25), `unsupervised-learning` (0.25) |
-| `whole slide imaging` | whole-slide imaging (WSI) — *teknoloji* | `None` (unknown) ⚠ üst belirsiz | 5/5/2 | None |  benzer: `voltage-imaging` (0.25), `ultrasound-imaging` (0.25), `spectral-imaging` (0.25) |
 
 ## Onaylananlar
 
@@ -434,11 +434,13 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 - `controller area network` — covered_by_alias:in-vehicle-networks
 - `convolutional long short term memory` — duplicate_of:long-short-term-memory
 - `critical success index` — category:measurement
+- `crop water stress index` — category:measurement
 - `davy bouldin index` — category:measurement
 - `decision support system` — covered_by_alias:spread-spectrum
 - `deep neural network` — category:generic
 - `dendritic cell` — category:biological_entity
 - `dental pulp stem cell` — category:biological_entity
+- `dermatology life quality index` — category:measurement
 - `detection transformer` — covered_by_alias:transformer-based-detectors
 - `diffusion tensor imaging` — covered_by_alias:diffusion-mri-and-tractography
 - `digital signal processor` — synonym_of:digital-signal-processing
@@ -502,11 +504,13 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 - `metal oxide semiconductor field effect transistor` — covered_by_alias:mosfet
 - `microphysiological system` — covered_by_alias:tensor-networks
 - `mitochondrial quality control` — category:population
+- `model agnostic meta learning` — synonym_of:meta-learning
 - `model predictive controller` — covered_by_alias:secure-multi-party-computation
 - `model reference adaptive control` — synonym_of:adaptive-control
 - `modified normalized difference water index` — category:measurement
 - `monte carlo simulation` — covered_by_alias:conductive-fast-charging
 - `multi agent deep reinforcement learning` — synonym_of:multi-agent-reinforcement-learning
+- `muscle satellite cell` — category:biological_entity
 - `muscle stem cell` — category:biological_entity
 - `nasa task load index` — category:measurement
 - `national comprehensive cancer network` — category:disease
@@ -533,12 +537,15 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 - `phase change material` — covered_by_alias:thermal-energy-storage-materials
 - `pittsburgh sleep quality index` — category:measurement
 - `plasma enhanced chemical vapor deposition` — synonym_of:chemical-vapor-deposition
+- `plasticity index` — category:measurement
 - `pluripotent stem cell` — category:biological_entity
 - `policy optimization` — covered_by_alias:trust-region-policy-methods
 - `polydispersity index` — category:measurement
 - `positive control` — category:population
 - `pre trained language model` — synonym_of:protein-language-models
+- `prescribed performance control` — category:population
 - `process reward model` — covered_by_alias:sampling-based-planning
+- `protein quality control` — category:population
 - `psoriasis area and severity index` — category:measurement
 - `pulsatility index` — category:measurement
 - `quality control` — category:population
@@ -577,6 +584,7 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 - `total neoadjuvant therapy` — category:clinical
 - `transmission control protocol` — covered_by_alias:tcp
 - `treatment planning system` — covered_by_alias:atmospheric-entry-systems
+- `universal thermal climate index` — category:measurement
 - `unscented kalman filter` — synonym_of:extended-and-unscented-kalman-filters
 - `user datagram protocol` — covered_by_alias:udp
 - `vascular smooth muscle cell` — category:biological_entity
@@ -588,11 +596,3 @@ Bekleyen aday: **385** · Onaylanan: **0** · Reddedilen: **197**
 - `wireless local area network` — duplicate_of:wireless-local-and-personal-area-networks
 - `x ray free electron laser` — synonym_of:free-electron-lasers
 - `x ray photoelectron spectroscopy` — covered_by_alias:surface-analysis-techniques
-- `crop water stress index` — category:measurement
-- `dermatology life quality index` — category:measurement
-- `model agnostic meta learning` — synonym_of:meta-learning
-- `muscle satellite cell` — category:biological_entity
-- `plasticity index` — category:measurement
-- `prescribed performance control` — category:population
-- `protein quality control` — category:population
-- `universal thermal climate index` — category:measurement

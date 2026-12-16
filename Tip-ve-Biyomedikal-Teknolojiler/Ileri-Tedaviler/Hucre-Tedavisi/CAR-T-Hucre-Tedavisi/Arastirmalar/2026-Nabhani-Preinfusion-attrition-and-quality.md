@@ -26,6 +26,7 @@ collected_at: 2026-12-16
 last_checked_at: 2026-12-16
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Preinfusion attrition and quality controls for academic autologous CD19 CAR T cell therapy in resource constrained settings

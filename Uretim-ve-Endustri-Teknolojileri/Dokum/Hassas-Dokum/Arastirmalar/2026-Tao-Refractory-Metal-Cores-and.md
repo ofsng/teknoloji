@@ -26,6 +26,7 @@ collected_at: 2026-11-30
 last_checked_at: 2026-11-30
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Refractory Metal Cores and Their Diffusion Protective Coatings for Investment Casting of Superalloy Blades: A Review

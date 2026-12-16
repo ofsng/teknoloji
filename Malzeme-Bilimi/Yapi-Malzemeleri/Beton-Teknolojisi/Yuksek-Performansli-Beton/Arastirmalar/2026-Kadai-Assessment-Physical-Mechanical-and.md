@@ -26,6 +26,7 @@ collected_at: 2026-12-16
 last_checked_at: 2026-12-16
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Assessment of Physical, Mechanical, and Durability Characteristics of High-Performance Concrete (HPC) Incorporating Sugarcane Bagasse Ash as a Partial Cement Replacement and Local Aggregates
