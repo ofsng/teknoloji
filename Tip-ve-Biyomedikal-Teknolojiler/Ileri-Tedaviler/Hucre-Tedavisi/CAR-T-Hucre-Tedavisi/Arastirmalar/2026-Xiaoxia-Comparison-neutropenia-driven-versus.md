@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Comparison of neutropenia-driven versus prophylactic administration of granulocyte colony-stimulating factor after lymphodepletion in 4-1BB-costimulated CD19 CAR T-cell therapy for B-cell lymphoma

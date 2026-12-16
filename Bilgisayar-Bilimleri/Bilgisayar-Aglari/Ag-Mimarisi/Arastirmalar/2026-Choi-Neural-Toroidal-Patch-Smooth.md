@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Neural Toroidal Patch: On Smooth Meshes, the Presence of a Local Analytic Base Matters More Than Its Form or the Network Architecture

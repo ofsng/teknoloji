@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Syrian-English Neural Machine Translation Using Attention Mechanism and Ontology Enrichment](Arastirmalar/2026-Al-Rakkad-Syrian-English-Neural-Machine.md) — Al-Rakkad vd. (2026) · *Journal of Computer-Assisted Linguistic Research* · hakemli
+- [Neural machine translation in an emerging data landscape for Zimbabwe’s indigenous languages](Arastirmalar/2026-Chinyowa-Neural-machine-translation-emerging.md) — Chinyowa vd. (2026) · *Educational Role of Language Journal* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Neural machine translation in an emerging data landscape for Zimbabwe’s indigenous languages](Arastirmalar/2026-Chinyowa-Neural-machine-translation-emerging.md) — Chinyowa vd. (2026) · *Educational Role of Language Journal* · hakemli
 - [Syrian-English Neural Machine Translation Using Attention Mechanism and Ontology Enrichment](Arastirmalar/2026-Al-Rakkad-Syrian-English-Neural-Machine.md) — Al-Rakkad vd. (2026) · *Journal of Computer-Assisted Linguistic Research* · hakemli
 <!-- AUTO:RECENT:END -->
 

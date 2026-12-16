@@ -85,7 +85,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **8**.
+
+- [Climate-Resilient Structural Engineering and Sustainable Infrastructure Development Strategies for Saudi Arabia under Vision 2030](Arastirmalar/2026-Mohammed-Climate-Resilient-Structural-Engineerin.md) — Mohammed (2026) · *Iconic Research and Engineering Journals* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,6 +97,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Climate-Resilient Structural Engineering and Sustainable Infrastructure Development Strategies for Saudi Arabia under Vision 2030](Arastirmalar/2026-Mohammed-Climate-Resilient-Structural-Engineerin.md) — Mohammed (2026) · *Iconic Research and Engineering Journals* · hakemli
 - [Evaluation Of Progressive Collapse Due to Fire in High-Rise Steel Structures with Eccentrically Bracing](Celik-Yapilar/Arastirmalar/2026-Sabti-Evaluation-Progressive-Collapse-Due.md) — Sabti (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
 - [Comparative Analysis of RCC, Steel and Steel-Concrete Composite Structures for G+10 Multi-Storey Building: A Seismic and Wind Load Performance Study](Kompozit-Yapilar/Arastirmalar/2026-Tushar-Comparative-Analysis-RCC-Steel.md) — Tushar (2026) · *Dandao Xuebao/Journal of Ballistics* · hakemli
 - [Structural Integrity in Tall Buildings: A Review](Yuksek-Binalar/Arastirmalar/2026-Agwu-Structural-Integrity-Tall-Buildings.md) — Agwu (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli

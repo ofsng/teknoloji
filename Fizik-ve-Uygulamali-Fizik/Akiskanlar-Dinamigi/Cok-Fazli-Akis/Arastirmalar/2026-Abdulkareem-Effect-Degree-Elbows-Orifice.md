@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Effect of 90-Degree Elbows on Orifice Flow Meter Performance and Upstream Restriction Proximity During Multiphase Flow

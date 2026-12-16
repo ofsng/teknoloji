@@ -78,7 +78,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
+
+- [Technological System and Scale-up Pathways for Carbon Capture and Storage in China](Arastirmalar/2026-Ma-Technological-System-and-Scale.md) — Ma (2026) · *Environment, Social and Governance* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Technological System and Scale-up Pathways for Carbon Capture and Storage in China](Arastirmalar/2026-Ma-Technological-System-and-Scale.md) — Ma (2026) · *Environment, Social and Governance* · hakemli
 - [Biomass as a transportable biogenic carbon carrier for e-methanol production: Techno-economic comparison with CO2 transport and direct air capture](Dogrudan-Hava-Yakalama/Arastirmalar/2026-Naghani-Biomass-transportable-biogenic-carbon.md) — Naghani vd. (2026) · *Biomass and Bioenergy* · hakemli
 <!-- AUTO:RECENT:END -->
 

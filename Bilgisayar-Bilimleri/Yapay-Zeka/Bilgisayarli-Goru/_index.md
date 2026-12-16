@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **29**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **30**.
 
 - [Transformers in computer vision: a PRISMA-based systematic review, taxonomy and future perspectives](Arastirmalar/2026-Rony-Transformers-computer-vision-PRISMA.md) — Rony vd. (2026) · *Artificial Intelligence Review* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -102,6 +102,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [UMVS: Unsupervised Multi-View Stereo for Large-Scale Scenes with Heavy Occlusions](3B-Bilgisayarli-Goru/Cok-Goruslu-Stereo/Arastirmalar/2026-Cao-UMVS-Unsupervised-Multi-View.md) — Cao vd. (2026) · *ACM Transactions on Multimedia Computing Communications and Applications* · hakemli · atıf: 1
 - [A Parallel Stereo Vision System Design Using Anisotropic Geodesic Diffusion](3B-Bilgisayarli-Goru/Stereo-Goru/Arastirmalar/2026-Kang-Parallel-Stereo-Vision-System.md) — Kang vd. (2026) · *The Transactions of The Korean Institute of Electrical Engineers* · hakemli
 - [Event-based vision for online inference of fine-grained manipulation actions](Olay-Tabanli-Goru/Arastirmalar/2026-Novo-Event-based-vision-for.md) — Novo vd. (2026) · *Engineering Applications of Artificial Intelligence* · hakemli
 - [Neuro-symbolic Scene Understanding: Bridging Computer Vision and Logical Reasoning for Autonomous Robots](Sahne-Anlama/Arastirmalar/2026-Rastogi-Neuro-symbolic-Scene-Understanding.md) — Rastogi vd. (2026) · *Current Computer Science* · hakemli
@@ -109,7 +110,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [EXTENDING DEEPSORT FOR 3D OBJECT TRACKING USING RGB-D INPUTS](Nesne-Takibi/Arastirmalar/2026-Nguyen-EXTENDING-DEEPSORT-FOR-OBJECT.md) — Nguyen vd. (2026) · *Tạp chí Khoa học Đại học Công Thương.* · hakemli
 - [Research on U-Net Ground-Penetrating Radar Image Denoising based on Feature-Pixel Two-Level Fusion Loss](Goruntu-Onarimi/Goruntu-Gurultu-Giderme/Arastirmalar/2026-Ji-Research-Net-Ground-Penetrating.md) — Ji vd. (2026) · *Frontiers in Computing and Intelligent Systems* · hakemli
 - [GSAlign: Optical Alignment for Photorealistic Dynamic 3D Reconstruction from UGC in Web3](3B-Bilgisayarli-Goru/3B-Yeniden-Yapilandirma/Arastirmalar/2026-Ding-GSAlign-Optical-Alignment-for.md) — Ding vd. (2026) · *ACM Transactions on Multimedia Computing Communications and Applications* · hakemli · atıf: 1
-- [FuseSR+: Spatial-Temporal Fusion for High-Scale Super-Resolution](Goruntu-Onarimi/Super-Cozunurluk/Arastirmalar/2026-Huo-FuseSR-Spatial-Temporal-Fusion.md) — Huo vd. (2026) · *ACM Transactions on Graphics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Durability Modeling Review of Thermal- and Environmental-Barrier-Coated Fiber-Reinforced Ceramic Matrix Composites Part II: Life Prediction Models and Recent Developments

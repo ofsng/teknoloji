@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,8 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Secure IoT Data Transmission using Direct Sequence Spread Spectrum under Different Wireless Channel Conditions](Modulasyon/Yayili-Spektrum/Arastirmalar/2026-Prakash-Secure-IoT-Data-Transmission.md) — Prakash vd. (2026) · *CVR Journal of Science & Technology* · hakemli
+- [Time-Division Dual-Frequency Ionospheric Delay Correction Method Based on Pseudorange Extrapolation for DS/FH Hybrid Spread Spectrum Navigation Signals](Modulasyon/Yayili-Spektrum/Arastirmalar/2026-Zhang-Time-Division-Dual-Frequency.md) — Zhang vd. (2026) · *Sensors* · hakemli
 - [On the effects of Jakes correlation on the secrecy multicast capacity of MIMO fading channels: a comparative study](Kanal-Modelleme/Sonumlemeli-Kanallar/Arastirmalar/2026-Sultana-the-effects-Jakes-correlation.md) — Sultana vd. (2026) · *Wireless Networks* · hakemli
 - [Sensing-Assisted Cross-Domain Channel Estimation for UAV-OFDM Systems Under Impulsive Noise](Haberlesmede-Sezim-ve-Kestirim/Kanal-Kestirimi/Arastirmalar/2026-Luo-Sensing-Assisted-Cross-Domain.md) — Luo vd. (2026) · *Sensors* · hakemli
 - [Noncoherent polarization optical code division multiple access system using 2-D Aopatric codes with two-code keying](Coklu-Erisim-Teknikleri/Kod-Bolmeli-Coklu-Erisim/Arastirmalar/2026-Yeh-Noncoherent-polarization-optical-code.md) — Yeh (2026) · *Engineering Research Express* · hakemli

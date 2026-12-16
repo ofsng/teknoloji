@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **583**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **592**.
 
 - [METHODOLOGY FOR USING INTERACTIVE AND INNOVATIVE METHODS IN TEACHING COMPUTER SCIENCE](Arastirmalar/2026-Ozatovna-METHODOLOGY-FOR-USING-INTERACTIVE.md) — Ozatovna vd. (2026) · *HSR (London)* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -103,13 +103,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Gamal-Enhancing-throughput-and-Fairness.md) — Gamal vd. (2026) · *International journal of intelligent engineering and systems* · hakemli
+- [UMVS: Unsupervised Multi-View Stereo for Large-Scale Scenes with Heavy Occlusions](Yapay-Zeka/Bilgisayarli-Goru/3B-Bilgisayarli-Goru/Cok-Goruslu-Stereo/Arastirmalar/2026-Cao-UMVS-Unsupervised-Multi-View.md) — Cao vd. (2026) · *ACM Transactions on Multimedia Computing Communications and Applications* · hakemli · atıf: 1
+- [Perceived Contributions of Natural Language Processing Technologies to Somali-Language Artificial Intelligence Development](Yapay-Zeka/Dogal-Dil-Isleme/Arastirmalar/2026-Jarras-Perceived-Contributions-Natural-Language.md) — Jarras vd. (2026) · *Nusantara Journal of Artificial Intelligence and Information Systems* · hakemli
+- [Neural machine translation in an emerging data landscape for Zimbabwe’s indigenous languages](Yapay-Zeka/Dogal-Dil-Isleme/Makine-Cevirisi/Sinirsel-Makine-Cevirisi/Arastirmalar/2026-Chinyowa-Neural-machine-translation-emerging.md) — Chinyowa vd. (2026) · *Educational Role of Language Journal* · hakemli
 - [Load-Balanced MQTT Protocol for Anomaly Classification in Industrial Internet of Things (IIoT) using Groupers and Moray Eels Optimization](Bilgisayar-Aglari/Nesnelerin-Interneti/Endustriyel-Nesnelerin-Interneti/Arastirmalar/2026-Sharmila-Load-Balanced-MQTT-Protocol.md) — Sharmila vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
 - [Enhancing online instruction of software security through web-based interactive software vulnerability puzzles](Bilgisayar-Guvenligi/Yazilim-Guvenligi/Arastirmalar/2026-Rother-Enhancing-online-instruction-software.md) — Rother vd. (2026) · *Frontiers in Education* · hakemli
 - [A Domain-Specific Language Framework for Contextual Data Modeling and Automated JSON Generation](Programlama-Dilleri/Alana-Ozgu-Diller/Arastirmalar/2026-Balaadich-Domain-Specific-Language-Framework.md) — Balaadich vd. (2026) · *Engineering Technology & Applied Science Research* · hakemli
-- [Selective Verification for Robust Communication in Cooperative Multi-Agent Reinforcement Learning: When Does Correcting Selection Bias Help?](Yapay-Zeka/Makine-Ogrenmesi/Pekistirmeli-Ogrenme/Cok-Etmenli-Pekistirmeli-Ogrenme/Arastirmalar/2026-Tang-Selective-Verification-for-Robust.md) — Tang vd. (2026) · *Electronics* · hakemli
-- [Should Your Database Systems Use Hardware-Assisted Memory Safety Extensions in Production?](Bilgisayar-Guvenligi/Yazilim-Guvenligi/Bellek-Guvenligi/Arastirmalar/2026-Meignan-Masson-Should-Your-Database-Systems.md) — Meignan--Masson vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
-- [Denotational Semantics for Probabilistic and Concurrent Programs](Hesaplama-Kurami/Programlama-Dilleri-Anlambilimi/Gosterimsel-Anlambilim/Arastirmalar/2026-Zilberstein-Denotational-Semantics-for-Probabili.md) — Zilberstein vd. (2026) · *ACM Transactions on Programming Languages and Systems* · hakemli · atıf: 3
-- [COMPARATIVE EXPERIMENTAL EVALUATION OF REAL-TIME OPERATING SYSTEMS FOR AN INDOOR TEMPERATURE AND HUMIDITY MONITORING SYSTEM](Isletim-Sistemleri/Gercek-Zamanli-Isletim-Sistemleri/Arastirmalar/2026-Ivashko-COMPARATIVE-EXPERIMENTAL-EVALUATION-REAL.md) — Ivashko vd. (2026) · *Measuring and computing devices in technological processes* · hakemli
+- [A Privacy-Preserving Methodology for Healthcare Process Mining Aligned with Security and Data Governance Frameworks](Veritabanlari-ve-Bilgi-Sistemleri/Veri-Madenciligi/Surec-Madenciligi/Arastirmalar/2026-Armas-Aguirre-Privacy-Preserving-Methodology-for.md) — Armas-Aguirre vd. (2026) · *Engineering Technology & Applied Science Research* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Application of geophysical well logging to delineate fractured limestone zones under the dam and reservoir, Višegrad Hydropower Dam, Bosnia and Herzegovina](Kuyu-Logu/Arastirmalar/2026-Vasiljevic-Application-geophysical-well-logging.md) — Vasiljević vd. (2026) · *Review of the Bulgarian Geological Society* · hakemli
 - [Screening study of CO2-based hybrid chemical enhanced oil recovery methods for Iranian petroleum reservoirs](Rezervuar-Muhendisligi/Gelistirilmis-Petrol-Kurtarimi/Arastirmalar/2026-Ghorbanpour-Screening-study-CO2-based.md) — Ghorbanpour vd. (2026) · *Journal of Petroleum Exploration and Production Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 

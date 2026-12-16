@@ -88,7 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **19**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **22**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -104,8 +104,8 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Cross‐Domain Coupling in Metal Oxide Gas Sensors: Bridging Material, Field, and Computation Toward Cognitive Chemosensation](Kimyasal-ve-Gaz-Sensorleri/Gaz-Sensorleri/Metal-Oksit-Gaz-Sensorleri/Arastirmalar/2026-Cao-CrossDomain-Coupling-Metal-Oxide.md) — Cao vd. (2026) · *Advanced Science* · hakemli
 - [Synthesis of a La-based metal–organic framework and its utilization as a humidity sensor exhibiting superior sensing capabilities](Fiziksel-Sensorler/Nem-Sensorleri/Arastirmalar/2026-Maryam-Synthesis-based-metalorganic-framework.md) — Maryam vd. (2026) · *RSC Advances* · hakemli
 - [Influence of the Electronic Structure of Nanostructured Metal Oxides on the Performance of Gas Sensors](Kimyasal-ve-Gaz-Sensorleri/Gaz-Sensorleri/Metal-Oksit-Gaz-Sensorleri/Arastirmalar/2026-Anatolevich-Influence-the-Electronic-Structure.md) — Anatolevich vd. (2026) · *International Journal of Molecular Sciences* · hakemli
+- [A Sub-1-V 890 nW Single-BJT-Based Temperature Sensor and Voltage Monitoring ADC for SoC Applications in 180 nm CMOS](Fiziksel-Sensorler/Sicaklik-Sensorleri/Arastirmalar/2026-Zeng-Sub-890-Single-BJT.md) — Zeng vd. (2026) · *Tsinghua Science & Technology* · hakemli
 - [Bioinspired Mechanoluminescent Tactile Sensor with a Hierarchical Architecture for Integrated Visual-Pressure Perception in Intelligent Robotics](Fiziksel-Sensorler/Dokunsal-Sensorler/Arastirmalar/2026-Gao-Bioinspired-Mechanoluminescent-Tactile-Senso.md) — Gao vd. (2026) · *ACS Applied Materials & Interfaces* · hakemli
-- [Radar Systems and Applications: Principles, Technologies, and Emerging Trends](Radar-Sistemleri/Arastirmalar/2026-K-Radar-Systems-and-Applications.md) — K. (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

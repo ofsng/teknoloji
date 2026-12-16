@@ -26,6 +26,7 @@ collected_at: 2026-11-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: arxiv
+retraction_checked: 2026-12-16
 ---
 
 # The Cosmic Neutrino Background is within Reach of Future Neutrino Telescopes

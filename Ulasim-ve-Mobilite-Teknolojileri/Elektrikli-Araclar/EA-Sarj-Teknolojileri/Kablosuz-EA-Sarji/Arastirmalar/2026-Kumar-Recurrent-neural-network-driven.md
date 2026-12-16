@@ -26,6 +26,7 @@ collected_at: 2026-12-03
 last_checked_at: 2026-12-03
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Recurrent neural network-driven power management for bidirectional wireless EV charging in DC microgrids

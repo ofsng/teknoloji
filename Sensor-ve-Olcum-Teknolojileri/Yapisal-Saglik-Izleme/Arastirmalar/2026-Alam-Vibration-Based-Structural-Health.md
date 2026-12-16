@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Vibration-Based Structural Health Monitoring of Complex and Multiphysics Engineering Systems: A Review of Sensing, Signal Processing, and Damage Feature Extraction

@@ -84,7 +84,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **7**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **8**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,6 +95,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Numerical Simulation of Two‐Phase Choked Flow in Hydrostatic Seals of Primary Coolant Pumps During a Station Blackout Accident in a Pressurized Water Reactor](Hafif-Su-Reaktorleri/Basincli-Su-Reaktorleri/Arastirmalar/2026-Hassini-Numerical-Simulation-TwoPhase-Choked.md) — Hassini (2026) · *Journal of Engineering for Gas Turbines and Power* · hakemli
+- [Feasibility assessment of production of sodium-22 positron source in Tehran Research Reactor: a threshold-reaction analysis with methodological comparison of MCNP and GEANT4](Arastirma-Reaktorleri/Arastirmalar/2026-Khorshidi-Feasibility-assessment-production-sodi.md) — Khorshidi (2026) · *Kerntechnik* · hakemli
 - [Physics-Based Reduced-Order Cross-Time-Scale Modeling of a High-Temperature Gas-Cooled Reactor Unit](Gaz-Sogutmali-Reaktorler/Yuksek-Sicaklik-Gaz-Sogutmali-Reaktorler/Arastirmalar/2026-Xiong-Physics-Based-Reduced-Order.md) — Xiong vd. (2026) · *Electronics* · hakemli
 - [A Surface Element Interface Current Method for Boiling Water Reactor Lattice Calculations in DRAGON5 in Support of Multiphysics Applications](Hafif-Su-Reaktorleri/Kaynar-Su-Reaktorleri/Arastirmalar/2026-Guasch-Surface-Element-Interface-Current.md) — Guasch vd. (2026) · *Nuclear Science and Engineering* · hakemli
 - [Reactor physics and thermal hydraulics analysis of lead-cooled fast reactors](IV-Nesil-Reaktorler/Kursun-Sogutmali-Hizli-Reaktorler/Arastirmalar/2026-Espinosa-Paredes-Reactor-physics-and-thermal.md) — Espinosa-Paredes vd. (2026) · *Nuclear Engineering and Design* · hakemli

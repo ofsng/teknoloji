@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **91**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **92**.
 
 - [Research Group Introduction: Electric System Design Laboratory, Department of Electrical and Electronic Engineering, Faculty of Science and Engineering, Hosei University](Arastirmalar/2026-Sasaki-Research-Group-Introduction-Electric.md) — Sasaki (2026) · *IEEJ Transactions on Industry Applications* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -101,12 +101,12 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Design Description for an Asynchronous Microelectronic System Using the Hardware Description Language (VHDL)](Entegre-Devre-Tasarimi/Sayisal-Entegre-Devre-Tasarimi/Donanim-Tanimlama-Dilleri/Arastirmalar/2026-Toure-Design-Description-for-Asynchronous.md) — Toure vd. (2026) · *Journal of Electrical and Electronic Engineering* · hakemli
 - [QFPGA: Unveiling Quaternary Field Programmable Gate Arrays Powered by Negative Differential Resistance Ferroelectric FETs](Entegre-Devre-Tasarimi/FPGA/Arastirmalar/2026-Amirany-QFPGA-Unveiling-Quaternary-Field.md) — Amirany vd. (2026) · *Advanced Materials Technologies* · hakemli
+- [Scheduling in front-end semiconductor manufacturing systems: A machine-learning aided systematic literature review](Yari-Iletken-Uretimi/Arastirmalar/2026-Corsini-Scheduling-front-end-semiconductor.md) — Corsini vd. (2026) · *Computers & Industrial Engineering* · hakemli
 - [Research on the Anisotropy in Wet Etching Rates of Sapphire Through Exposed Atomic Arrangements of Lattice Planes](Yari-Iletken-Uretimi/Asindirma/Islak-Asindirma/Arastirmalar/2026-Feng-Research-the-Anisotropy-Wet.md) — Feng vd. (2026) · *Materials* · hakemli
 - [Permanent Magnet and Hybrid-Excited Wound Rotor Synchronous Machines for a Traction Application with a Wide Constant Power Speed Range: A Comparative Evaluation](Elektrik-Makineleri/Senkron-Makineler/Arastirmalar/2026-Dmitrievskii-Permanent-Magnet-and-Hybrid.md) — Dmitrievskii vd. (2026) · *World Electric Vehicle Journal* · hakemli
 - [Review and challenge of superconducting machine technology for aviation electric propulsion](Elektrik-Makineleri/Superiletken-Makineler/Arastirmalar/2026-Yan-Review-and-challenge-superconducting.md) — Yan vd. (2026) · *Propulsion and Energy* · hakemli
 - [Analysis of Energy Losses in Electric Power Distribution Systems of Benin Electricity Distribution Company (BEDC), Asaba Business Unit, Nigeria](Elektrik-Guc-Sistemleri/Guc-Dagitimi/Arastirmalar/2026-Owuama-Analysis-Energy-Losses-Electric.md) — Owuama vd. (2026) · *IPS Journal of Engineering and Technology* · hakemli
 - [DEADBEAT PREDICTIVE CURRENT CONTROLLED PERMANENT MAGNET SYNCHRONOUS MACHINE DRIVE WITH OPTIMIZED PERFORMANCE IN FLUX WEAKENING REGION](Elektrik-Makineleri/Senkron-Makineler/Kalici-Miknatisli-Senkron-Makineler/Arastirmalar/2026-Ozciflikci-DEADBEAT-PREDICTIVE-CURRENT-CONTROLLE.md) — Özçiflikçi (2026) · *Konya Journal of Engineering Sciences* · hakemli
-- [Effect of Placing High Voltage Direct Current on The Stability of Power System Generator Oscillation Damping Ratio](Elektrik-Guc-Sistemleri/Guc-Iletimi/Yuksek-Gerilim-Dogru-Akim/Arastirmalar/2026-Ajenikoko-Effect-Placing-High-Voltage.md) — Ajenikoko (2026) · *INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

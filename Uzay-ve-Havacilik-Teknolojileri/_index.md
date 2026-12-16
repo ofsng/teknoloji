@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **19**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **21**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -101,13 +101,13 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Modeling and Closed-Loop Autotuning of a Cascade PID Flight Control System for a Rocket-Type FPV UAV](Ucus-Mekanigi/Ucus-Kontrol-Sistemleri/Arastirmalar/2026-Mammadov-Modeling-and-Closed-Loop.md) — Mammadov vd. (2026) · *International Journal of Aviation Science and Technology* · hakemli
+- [DIGITAL MODELING AND PERFORMANCE ANALYSIS OF A STAR TRACKER FOR SMALL SPACECRAFT](Uzay-Araci-Muhendisligi/Yonelim-Kontrolu/Yildiz-Izleyiciler/Arastirmalar/2026-Saurova-DIGITAL-MODELING-AND-PERFORMANCE.md) — Saurova vd. (2026) · *NEWS OF THE NATIONAL ACADEMY OF SCIENCES OF THE REPUBLIC OF KAZAKHSTAN* · hakemli
 - [Teaching Aero‐Engine Performance: Cycle and Performance Analysis of Turbofan Engines](Hava-Araci-Itkisi/Turbofan-Motorlar/Arastirmalar/2026-Klumpp-Teaching-AeroEngine-Performance-Cycle.md) — Klumpp vd. (2026) · *Journal of Engineering for Gas Turbines and Power* · hakemli
 - [Performance trade-off study at conceptual stage via operation-aware aircraft design optimization](Ucak-Tasarimi/Arastirmalar/2026-Liu-Performance-trade-off-study.md) — Liu vd. (2026) · *Aerospace Science and Technology* · hakemli
 - [A theoretical foundation for cubic wing loading based on Froude similarity in fixed-wing aircraft](Ucak-Tasarimi/Sabit-Kanatli-Hava-Araclari/Arastirmalar/2026-DURMUS-theoretical-foundation-for-cubic.md) — DURMUŞ (2026) · *Aircraft Engineering and Aerospace Technology* · hakemli
 - [A trajectory-based route charge modulation framework for CO2 emissions reduction in European air traffic management](Hava-Trafik-Yonetimi/Arastirmalar/2026-Gasparin-trajectory-based-route-charge.md) — Gasparin vd. (2026) · *Transportation Research Part A Policy and Practice* · hakemli
 - [Monitoring precipitable water vapor and temporary vertical responses during the 2025 regional extreme rainfall in Sumatra using global navigation satellite system precise point positioning and satellite precipitation product](Uydu-Teknolojisi/Kuresel-Uydu-Seyrusefer-Sistemleri/Hassas-Nokta-Konumlama/Arastirmalar/2026-Bawasir-Monitoring-precipitable-water-vapor.md) — Bawasir vd. (2026) · *Ecological Engineering & Environmental Technology* · hakemli
-- [Mode locking and resonance selection in rotating detonation engines under inlet-pressure forcing](Hava-Araci-Itkisi/Doner-Detonasyon-Motorlari/Arastirmalar/2026-Chai-Mode-locking-and-resonance.md) — Chai vd. (2026) · *Journal of Fluid Mechanics* · hakemli
-- [Design-Metric Bias Assessment of Atmospheric Representations for Mars Entry, Descent, and Landing](Uzay-Kesif-Teknolojileri/Giris-Inis-ve-Konma/Arastirmalar/2026-Park-Design-Metric-Bias-Assessment.md) — Park (2026) · *Journal of Spacecraft and Rockets* · hakemli
+- [Optimal Solar Sail Trajectories Using an Approximate Small-Pitch-Angle Control Law](Uzay-Itkisi/Gunes-Yelkenleri/Arastirmalar/2026-Quarta-Optimal-Solar-Sail-Trajectories.md) — Quarta (2026) · *Mathematics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

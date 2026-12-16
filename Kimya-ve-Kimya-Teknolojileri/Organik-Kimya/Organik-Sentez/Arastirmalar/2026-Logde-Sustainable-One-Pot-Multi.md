@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Sustainable One-Pot Multi-Component Organic Synthesis (Biginelli Synthesis) Mediated by Fruit Juices as Bio-catalysts

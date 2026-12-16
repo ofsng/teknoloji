@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Practical Fixed-Time Backstepping Control with an Extended Lumped Disturbance Observer for Electro-Hydraulic Servo Systems: Theory and Experiments

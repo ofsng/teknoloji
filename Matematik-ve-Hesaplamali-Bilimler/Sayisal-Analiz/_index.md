@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **6**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [Numerical integration formulas with odd-order derivatives](Sayisal-Integrasyon/Arastirmalar/2026-Nuraliev-Numerical-integration-formulas-with.md) — Nuraliev vd. (2026) · *Uzbek Mathematical Journal* · hakemli
+- [Bayesian inversion and uncertainty quantification for muon tomography](Belirsizlik-Nicelemesi/Arastirmalar/2026-Yazdi-Bayesian-inversion-and-uncertainty.md) — Yazdi vd. (2026) · *Journal of Applied Geophysics* · hakemli
 - [Uncertainty quantification of engineering structures by polynomial chaos expansion and multivariate active learning](Belirsizlik-Nicelemesi/Polinom-Kaos-Acilimi/Arastirmalar/2026-Lu-Uncertainty-quantification-engineering-struct.md) — Lu vd. (2026) · *Computers & Structures* · hakemli
 - [Generalized Multiscale Finite Element Method for Multicontinuum Time-Fractional Diffusion Model](KDD-Sayisal-Yontemleri/Sonlu-Elemanlar-Yontemi/Arastirmalar/2026-Kalachikova-Generalized-Multiscale-Finite-Elemen.md) — Kalachikova vd. (2026) · *Advances in Applied Mathematics and Mechanics* · hakemli
 - [A stability order barrier and SSP bound for Runge--Kutta methods with non-negative coefficients: AI-assisted proofs](ADD-Sayisal-Yontemleri/Runge-Kutta-Yontemleri/Arastirmalar/2026-Gottlieb-stability-order-barrier-and.md) — Gottlieb vd. (2026) · *arXiv* · ön baskı / hakemsiz

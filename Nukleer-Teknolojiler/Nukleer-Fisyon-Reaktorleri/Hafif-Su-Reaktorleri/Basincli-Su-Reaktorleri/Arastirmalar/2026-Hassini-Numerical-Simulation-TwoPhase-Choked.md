@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Numerical Simulation of Two‐Phase Choked Flow in Hydrostatic Seals of Primary Coolant Pumps During a Station Blackout Accident in a Pressurized Water Reactor

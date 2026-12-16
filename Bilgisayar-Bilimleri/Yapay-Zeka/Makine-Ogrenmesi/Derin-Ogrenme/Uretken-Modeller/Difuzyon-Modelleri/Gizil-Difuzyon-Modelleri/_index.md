@@ -92,7 +92,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Lossless Latent Diffusion Models](Arastirmalar/2026-Xu-Lossless-Latent-Diffusion-Models.md) — Xu vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Latent Diffusion Model for Social Recommendation](Arastirmalar/2026-He-Latent-Diffusion-Model-for.md) — He vd. (2026) · *IEEE Transactions on Systems Man and Cybernetics Systems* · hakemli · atıf: 35
-- [Latent Diffusion Model Assisted Image Deblurring](Arastirmalar/2025-Wu-Latent-Diffusion-Model-Assisted.md) — Wu vd. (2025) · *IEEE Transactions on Consumer Electronics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

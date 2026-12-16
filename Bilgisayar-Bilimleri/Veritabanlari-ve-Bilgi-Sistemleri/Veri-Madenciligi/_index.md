@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
 
 - [Privacy-Preserving Data Mining Through Federated Clustering for Distributed Healthcare Data](Arastirmalar/2026-Abadi-Privacy-Preserving-Data-Mining.md) — Abadi vd. (2026) · *Journal of Data Sciences* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Privacy-Preserving Methodology for Healthcare Process Mining Aligned with Security and Data Governance Frameworks](Surec-Madenciligi/Arastirmalar/2026-Armas-Aguirre-Privacy-Preserving-Methodology-for.md) — Armas-Aguirre vd. (2026) · *Engineering Technology & Applied Science Research* · hakemli
 - [Privacy-Preserving Data Mining Through Federated Clustering for Distributed Healthcare Data](Arastirmalar/2026-Abadi-Privacy-Preserving-Data-Mining.md) — Abadi vd. (2026) · *Journal of Data Sciences* · hakemli
 - [Pyramidal inhibitory lightweight autoassociative reconstruction for cost-constrained visual anomaly detection](Anomali-Tespiti/Arastirmalar/2026-Fernandes-Pyramidal-inhibitory-lightweight-autoa.md) — Fernandes (2026) · *Discover Artificial Intelligence* · hakemli
 - [A Leakage-Controlled Prefix-Based Association Rule Mining and Ranking Framework for Predictive Process Monitoring](Birliktelik-Kurali-Madenciligi/Arastirmalar/2026-Algazairi-Leakage-Controlled-Prefix-Based.md) — Algazairi vd. (2026) · *Al-Farooq Journal of Sciences* · hakemli

@@ -96,7 +96,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **47**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **48**.
 
 - [Beyond the lossless idealization: disturbance, losses, and real-air detection limits of a topological photonic crystal gas sensor](Arastirmalar/2026-Elsayed-Beyond-the-lossless-idealization.md) — Elsayed vd. (2026) · *Modern Physics Letters B* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -112,10 +112,10 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Superconducting nanowire single-photon detector array toward 10 Gcps](Fotodedektorler/Superiletken-Nanotel-Tek-Foton-Dedektorleri/Arastirmalar/2026-You-Superconducting-nanowire-single-photon.md) — You vd. (2026) · *Optica* · hakemli
 - [Triphenylamine Derivatives in the Emissive Layer of Organic Light-Emitting Diodes: A Review](Isik-Kaynaklari/Organik-Isik-Yayan-Diyotlar/Arastirmalar/2026-Slobodinyuk-Triphenylamine-Derivatives-the-Emiss.md) — Slobodinyuk vd. (2026) · *Nanomaterials* · hakemli
 - [Extended single-atom tweezer arrays in high-cooperativity cavity QED](Kuantum-Optigi/Kavite-Kuantum-Elektrodinamigi/Arastirmalar/2026-Picot-Extended-single-atom-tweezer.md) — Picot vd. (2026) · *Physical Review Letters* · hakemli · atıf: 8
+- [Fluorescence microscopy spherical aberration correction with machine learning models trained on synthetic focus-diverse datasets](Optik-Mikroskopi/Floresan-Mikroskopisi/Arastirmalar/2026-Turner-Fluorescence-microscopy-spherical-aberrat.md) — Turner vd. (2026) · *Journal of Biomedical Optics* · hakemli
 - [Non-line-of-sight imaging using a multimode-fiber-coupled fractal superconducting nanowire single-photon detector](Fotodedektorler/Superiletken-Nanotel-Tek-Foton-Dedektorleri/Arastirmalar/2026-Li-Non-line-sight-imaging.md) — Li vd. (2026) · *Optics Express* · hakemli
 - [High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing](Fotonik-Hesaplama/Optik-Sinir-Aglari/Arastirmalar/2026-Yang-High-accuracy-Braille-interaction.md) — Yang vd. (2026) · *Nature Communications* · hakemli
 - [Modular Designs of Iridium(III) Carbene Phosphors for Blue Organic Light Emitting Diodes](Isik-Kaynaklari/Organik-Isik-Yayan-Diyotlar/Arastirmalar/2026-Sang-Modular-Designs-Iridium-III.md) — Sang vd. (2026) · *Advanced Optical Materials* · hakemli
-- [Research Progress of High-Speed 850nm1550 nm Vertical-Cavity Surface-Emitting Laser](Lazerler/Yari-Iletken-Lazerler/Dikey-Kavite-Yuzey-Yayinimli-Lazerler/Arastirmalar/2026-Hou-Research-Progress-High-Speed.md) — Hou vd. (2026) · *Current Science* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

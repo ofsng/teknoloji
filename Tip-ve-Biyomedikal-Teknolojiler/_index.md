@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **134**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **137**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,14 +97,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [CAR-T cell therapy for thyroid cancers: current progress and challenges](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Feng-CAR-cell-therapy-for.md) — Feng vd. (2026) · *Journal of Translational Medicine* · hakemli
+- [Immune determinants of infections after CAR T-cell therapy: a framework for prevention and management](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Goel-Immune-determinants-infections-after.md) — Goel vd. (2026) · *Hematology* · hakemli
+- [Preinfusion attrition and quality controls for academic autologous CD19 CAR T cell therapy in resource constrained settings](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Nabhani-Preinfusion-attrition-and-quality.md) — Nabhani vd. (2026) · *Frontiers in Immunology* · hakemli
 - [Beyond remission: long-term hematopoietic toxicity and second malignancies after CAR-T cell therapy](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Paruzzo-Beyond-remission-long-term.md) — Paruzzo vd. (2026) · *Hematology* · hakemli
 - [Two decades of clinical progress in CAR T-cell therapy in neuroblastoma](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Pathania-Two-decades-clinical-progress.md) — Pathania vd. (2026) · *Frontiers in Immunology* · hakemli
 - [Comparison of neutropenia-driven versus prophylactic administration of granulocyte colony-stimulating factor after lymphodepletion in 4-1BB-costimulated CD19 CAR T-cell therapy for B-cell lymphoma](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Xiaoxia-Comparison-neutropenia-driven-versus.md) — Xiaoxia vd. (2026) · *Frontiers in Immunology* · hakemli
 - [Knowledge, Attitudes, Perceptions, and Career Intentions Toward Prosthetics and Orthotics Among Undergraduate Medical Students: A Cross-Sectional Mixed-Methods Study](Biyomedikal-Muhendisligi/Rehabilitasyon-Muhendisligi/Protez-ve-Ortezler/Arastirmalar/2026-Gurav-Knowledge-Attitudes-Perceptions-and.md) — Gurav vd. (2026) · *International Journal of Science and Healthcare Research* · hakemli
 - [Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Flaherty-Cumulative-antibiotic-burden-before.md) — Flaherty vd. (2026) · *medRxiv* · ön baskı / hakemsiz
-- [Association Between Early ICANS and Subsequent Dementia-Related Diagnoses After CAR-T Cell Therapy: A Multicenter Retrospective Cohort Study](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Griffin-Association-Between-Early-ICANS.md) — Griffin vd. (2026) · *Pharmaceuticals* · hakemli
-- [Emerging Directions in CAR-T Cell Therapy: Neurology](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Magiera-Emerging-Directions-CAR-Cell.md) — Magiera vd. (2026) · *Journal of Education Health and Sport* · hakemli
-- [Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Zhang-Early-Clinical-Manifestations-IEC.md) — Zhang vd. (2026) · *New England Journal of Medicine* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

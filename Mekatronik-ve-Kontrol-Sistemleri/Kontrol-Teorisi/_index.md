@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **17**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **19**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -98,12 +98,12 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Velocity-obstacle risk-driven nonlinear model predictive control for autonomous ship collision avoidance in constrained waters](Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Li-Velocity-obstacle-risk-driven.md) — Li vd. (2026) · *Ocean Engineering* · hakemli
 - [Model predictive path integral PID control for learning-based path following](Klasik-Kontrol/PID-Kontrol/Arastirmalar/2026-Kato-Model-predictive-path-integral.md) — Kato vd. (2026) · *IFAC Journal of Systems and Control* · hakemli · atıf: 1
+- [Progressive interior shaping of barrier Lyapunov functions for output-constrained nonlinear control](Dogrusal-Olmayan-Kontrol/Arastirmalar/2026-Nohooji-Progressive-interior-shaping-barrier.md) — Nohooji vd. (2026) · *International Journal of Systems Science* · hakemli
 - [Vision-based UAV Navigation via QR-encoded Setpoints with Fractional-order Control Strategies in GPS-denied Environments](Kesirli-Mertebe-Kontrol/Arastirmalar/2026-Waheed-Vision-based-UAV-Navigation.md) — Waheed vd. (2026) · *Transactions of the Institute of Measurement and Control* · hakemli
+- [A less conservative data-driven ℋ ∞ controller design with regional pole placement for structural vibration control](Durum-Uzayi-Kontrolu/Kutup-Yerlestirme/Arastirmalar/2026-Gormus-less-conservative-data-driven.md) — Gormus vd. (2026) · *International Journal of Systems Science* · hakemli
 - [Mirror descent for constrained stochastic control problems](Stokastik-Kontrol/Arastirmalar/2026-Sethi-Mirror-descent-for-constrained.md) — Sethi vd. (2026) · *ESAIM Control Optimisation and Calculus of Variations* · hakemli · atıf: 2
 - [Risk Field-Guided Adaptive Nonlinear Model Predictive Control for ROV Path Tracking](Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Dai-Risk-Field-Guided-Adaptive.md) — Dai vd. (2026) · *Journal of Marine Science and Engineering* · hakemli
 - [Nonlinear model predictive control for railway stabilization operation based on spatial-domain receding horizon optimization](Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Chen-Nonlinear-model-predictive-control.md) — Chen vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part F Journal of Rail and Rapid Transit* · hakemli
-- [Regularity and optimal control of nonlocal Cahn–Hilliard–Brinkman system with singular potential](Optimal-Kontrol/Arastirmalar/2026-Dharmatti-Regularity-and-optimal-control.md) — Dharmatti vd. (2026) · *Zeitschrift für Analysis und ihre Anwendungen* · hakemli · atıf: 1
-- [Practical Fixed-Time Backstepping Control with an Extended Lumped Disturbance Observer for Electro-Hydraulic Servo Systems: Theory and Experiments](Dogrusal-Olmayan-Kontrol/Geri-Adimlamali-Kontrol/Arastirmalar/2026-Fang-Practical-Fixed-Time-Backstepping.md) — Fang vd. (2026) · *Actuators* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

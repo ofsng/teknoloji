@@ -26,6 +26,7 @@ collected_at: 2026-12-10
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # A Review of Intelligent Hybrid Vehicle Control Unit and a Proposed ESP32-Based ECU Framework for an Educational Hybrid Electric Vehicle Trainer

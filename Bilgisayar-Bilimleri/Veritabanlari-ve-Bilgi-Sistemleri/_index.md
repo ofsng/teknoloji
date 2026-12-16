@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **35**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **36**.
 
 - [Semantic Digital Libraries in Public Administration: A Knowledge Graph and Linked Open Data Approach for Optimizing Certificate Request Management](Arastirmalar/2026-Carau-Semantic-Digital-Libraries-Public.md) — Carau vd. (2026) · *Data* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -102,6 +102,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A Privacy-Preserving Methodology for Healthcare Process Mining Aligned with Security and Data Governance Frameworks](Veri-Madenciligi/Surec-Madenciligi/Arastirmalar/2026-Armas-Aguirre-Privacy-Preserving-Methodology-for.md) — Armas-Aguirre vd. (2026) · *Engineering Technology & Applied Science Research* · hakemli
 - [Dynamic Graph Indexing for Label-Filtered Approximate Nearest Neighbor Search](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Jiang-Dynamic-Graph-Indexing-for.md) — Jiang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
 - [TITAN: A High-Throughput Distributed System for Approximate Nearest Neighbor Search on Large-scale Datasets](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Li-TITAN-High-Throughput-Distributed.md) — Li vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
 - [Fast Label-Filtering Approximate Nearest Neighbor Search via Progressive Label Set Stratification](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Wang-Fast-Label-Filtering-Approximate.md) — Wang vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli
@@ -109,7 +110,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [ConStruM: A Structure-Guided LLM Framework for Context-Aware Schema Matching](Veri-Entegrasyonu/Sema-Esleme/Arastirmalar/2026-Chen-ConStruM-Structure-Guided-LLM.md) — Chen vd. (2026) · *Proceedings of the ACM on Management of Data* · hakemli · atıf: 4
 - [Implementasi Vector Space Model dengan Pembobotan Metadata pada Mesin Pencari Materi Pembelajaran EduAISearch](Bilgi-Erisimi/Erisim-Modelleri/Vektor-Uzayi-Modeli/Arastirmalar/2026-Danti-Implementasi-Vector-Space-Model.md) — Danti vd. (2026) · *Journal of Engineering and Science Application* · hakemli
 - [An In-Storage Approximate Nearest Neighbor Search Accelerator with Product Quantization](Bilgi-Erisimi/Yaklasik-En-Yakin-Komsu-Arama/Arastirmalar/2026-Yuan-Storage-Approximate-Nearest-Neighbor.md) — Yuan vd. (2026) · *ACM Transactions on Architecture and Code Optimization* · hakemli
-- [Sense-Query Uncertainty-Aware Semantic Reasoning for Natural-Language Querying of Heterogeneous IOT Time-Series Databases](Veritabani-Mimarileri/Zaman-Serisi-Veritabanlari/Arastirmalar/2026-Bani-Sense-Query-Uncertainty-Aware.md) — Bani (2026) · *International Journal of Informatics and Data Science Research* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

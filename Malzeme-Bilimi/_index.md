@@ -91,7 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **35**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **38**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -105,10 +105,10 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Preferential Adsorption of Trisodium Citrate at Step Edges of NaCl(001) under Various Humidities Observed by Frequency Modulation Atomic Force Microscopy](Malzeme-Karakterizasyonu/Taramali-Uc-Mikroskobisi/Atomik-Kuvvet-Mikroskobisi/Arastirmalar/2026-Fulitasari-Preferential-Adsorption-Trisodium-Cit.md) — Fulitasari vd. (2026) · *Crystal Growth & Design* · hakemli
 - [Influence of design sensitivity and environmental exposure on the tensile behaviour of glass fiber reinforced polymer laminates using experimental investigation and Artificial Neural Network modeling](Kompozit-Malzemeler/Polimer-Matrisli-Kompozitler/Cam-Fiber-Takviyeli-Polimerler/Arastirmalar/2026-A-Influence-design-sensitivity-and.md) — A vd. (2026) · *Discover Applied Sciences* · hakemli
 - [Thermal Spray Coating Techniques Applied in Steel Structures and Construction Industries-Review articlel](Yuzey-Muhendisligi-ve-Kaplamalar/Termal-Sprey-Kaplamalar/Arastirmalar/2026-ALAMARA-Thermal-Spray-Coating-Techniques.md) — ALAMARA (2026) · *Dijlah Journal of Engineering Sciences* · hakemli
+- [ADVANTAGES AND PROSPECTS OF USING COMPOSITE MATERIALS IN AIRCRAFT STRUCTURES](Kompozit-Malzemeler/Arastirmalar/2026-Khamroyevich-ADVANTAGES-AND-PROSPECTS-USING.md) — Khamroyevich (2026) · *International journal of technology and academic research* · hakemli
 - [Al Effect on Liquid Metal Embrittlement in Spot Welded Advanced High Strength Steels](Metalik-Malzemeler/Celikler/Ileri-Yuksek-Mukavemetli-Celikler/Arastirmalar/2026-Society-Effect-Liquid-Metal-Embrittlement.md) — Society vd. (2026) · *Welding Journal* · hakemli
 - [Updates to thermal analysis of pharmaceuticals](Malzeme-Karakterizasyonu/Termal-Analiz/Arastirmalar/2026-Marques-Updates-thermal-analysis-pharmaceuticals.md) — Marques vd. (2026) · *Journal of Thermal Analysis and Calorimetry* · hakemli
 - [Physics-Driven Machine Learning for Predicting Elastic Moduli and Revealing Mechanistic Insights into Second Phases in Aluminum Alloys](Metalik-Malzemeler/Hafif-Alasimlar/Aluminyum-Alasimlari/Arastirmalar/2026-Zhang-Physics-Driven-Machine-Learning.md) — Zhang vd. (2026) · *Materials* · hakemli
-- [Thermal Barrier Coatings (TBC) For Carbon Fiber-Reinforced Polymer (CFRP) Composites: A Review](Kompozit-Malzemeler/Polimer-Matrisli-Kompozitler/Karbon-Fiber-Takviyeli-Polimerler/Arastirmalar/2026-Mahardika-Thermal-Barrier-Coatings-TBC.md) — Mahardika vd. (2026) · *International Journal of Health Sciences* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Fluorescence microscopy spherical aberration correction with machine learning models trained on synthetic focus-diverse datasets](Floresan-Mikroskopisi/Arastirmalar/2026-Turner-Fluorescence-microscopy-spherical-aberrat.md) — Turner vd. (2026) · *Journal of Biomedical Optics* · hakemli
 - [Microbial cell-adaptive segmentation in quantitative phase imaging](Nicel-Faz-Goruntuleme/Arastirmalar/2026-Tuson-Microbial-cell-adaptive-segmentation.md) — Tuson vd. (2026) · *PLoS Computational Biology* · hakemli · atıf: 1
 <!-- AUTO:RECENT:END -->
 

@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Optimal Solar Sail Trajectories Using an Approximate Small-Pitch-Angle Control Law](Gunes-Yelkenleri/Arastirmalar/2026-Quarta-Optimal-Solar-Sail-Trajectories.md) — Quarta (2026) · *Mathematics* · hakemli
 - [Graded-Compliance Metal-Packaged FBG Strain Sensor for Cryogenic Strain Measurement of Reusable Launch Vehicles](Yeniden-Kullanilabilir-Firlatma-Araclari/Arastirmalar/2026-Sun-Graded-Compliance-Metal-Packaged.md) — Sun vd. (2026) · *Aerospace* · hakemli
 - [In-Flight Performance of Psyche’s Integrated Solar Power and Electric Propulsion Systems](Elektrikli-Itki/Arastirmalar/2026-Oh-Flight-Performance-Psyches-Integrated.md) — Oh vd. (2026) · *Journal of Propulsion and Power* · hakemli
 <!-- AUTO:RECENT:END -->

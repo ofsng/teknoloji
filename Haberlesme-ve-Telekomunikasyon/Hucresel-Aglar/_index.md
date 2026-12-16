@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [CT Applications in Transportation and Mobility Management](Mobilite-Yonetimi/Arastirmalar/2026-Grover-Applications-Transportation-and-Mobility.md) — Grover (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
 - [A 6 G-Oriented simulation framework for ultra-reliable low-latency communication in real-time skeletal tissue injury detection](5G-Yeni-Radyo/Ultra-Guvenilir-Dusuk-Gecikmeli-Haberlesme/Arastirmalar/2026-Nagappan-Oriented-simulation-framework-for.md) — Nagappan vd. (2026) · *Discover Computing* · hakemli
 - [Resource-efficient PDCCH scheduling for massive IoT in next-generation cellular networks](5G-Yeni-Radyo/Masif-Makine-Tipi-Haberlesme/Arastirmalar/2026-Andrade-Resource-efficient-PDCCH-scheduling.md) — Andrade vd. (2026) · *Annals of Telecommunications* · hakemli
 - [ANALISA QOS JARINGAN 4G LTE OPERATOR TELKOMSEL DI NAGARI PADANG GANTIANG, KABUPATEN TANAH DATAR](4G-LTE/Arastirmalar/2026-Farhan-ANALISA-QOS-JARINGAN-LTE.md) — Farhan vd. (2026) · *JURNAL ILMIAH PENELITIAN MAHASISWA* · hakemli

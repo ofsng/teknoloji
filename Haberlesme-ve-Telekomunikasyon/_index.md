@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **34**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **38**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,14 +95,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Secure IoT Data Transmission using Direct Sequence Spread Spectrum under Different Wireless Channel Conditions](Haberlesme-Kurami/Modulasyon/Yayili-Spektrum/Arastirmalar/2026-Prakash-Secure-IoT-Data-Transmission.md) — Prakash vd. (2026) · *CVR Journal of Science & Technology* · hakemli
+- [Spectrum‐Aware Stacked Dielectric Resonator MIMO Antenna With Integrated Reconfigurable Multipurpose Filtering for Cognitive Radio Front Ends](Kablosuz-Haberlesme/Bilissel-Radyo/Arastirmalar/2026-Namdev-SpectrumAware-Stacked-Dielectric-Resonato.md) — Namdev vd. (2026) · *International Journal of Communication Systems* · hakemli
+- [Time-Division Dual-Frequency Ionospheric Delay Correction Method Based on Pseudorange Extrapolation for DS/FH Hybrid Spread Spectrum Navigation Signals](Haberlesme-Kurami/Modulasyon/Yayili-Spektrum/Arastirmalar/2026-Zhang-Time-Division-Dual-Frequency.md) — Zhang vd. (2026) · *Sensors* · hakemli
 - [On the effects of Jakes correlation on the secrecy multicast capacity of MIMO fading channels: a comparative study](Haberlesme-Kurami/Kanal-Modelleme/Sonumlemeli-Kanallar/Arastirmalar/2026-Sultana-the-effects-Jakes-correlation.md) — Sultana vd. (2026) · *Wireless Networks* · hakemli
 - [Analysis of satellite communication systems for building a domestic automated data processing system](Uydu-Haberlesmesi/Arastirmalar/2026-Belikov-Analysis-satellite-communication-systems.md) — Belikov vd. (2026) · *Computational nanotechnology* · hakemli
 - [mmWave Massive MIMO Hybrid Beamforming: Architectures, Design Methods, and Deployment Constraints](Kablosuz-Haberlesme/MIMO-Sistemleri/Arastirmalar/2026-Yin-mmWave-Massive-MIMO-Hybrid.md) — Yin vd. (2026) · *Mathematics* · hakemli
 - [High-rate long-range 256QAM underwater acoustic communication via cascaded soft-information-guided Turbo equalization](Sualti-Haberlesmesi/Sualti-Akustik-Haberlesmesi/Arastirmalar/2026-Zheng-High-rate-long-range.md) — Zheng vd. (2026) · *National Science Review* · hakemli
 - [Adaptive Satisficing Thompson Sampling for Dynamic Spectrum Access Under Information Asymmetry in Non-Stationary Environments](Kablosuz-Haberlesme/Bilissel-Radyo/Dinamik-Spektrum-Erisimi/Arastirmalar/2026-He-Adaptive-Satisficing-Thompson-Sampling.md) — He vd. (2026) · *Symmetry* · hakemli
-- [Performance analysis of secure multi-backscatter communications with short and long-packet transmissions](Kablosuz-Haberlesme/Geri-Sacilim-Haberlesmesi/Arastirmalar/2026-Tran-Performance-analysis-secure-multi.md) — Tran vd. (2026) · *Journal of Information and Telecommunication* · hakemli
-- [Reinforcement learning assisted utility optimization for adaptive cross domain rf visible light and underwater acoustic communications in 6G networks](Sualti-Haberlesmesi/Sualti-Akustik-Haberlesmesi/Arastirmalar/2026-Sathishkumar-Reinforcement-learning-assisted-uti.md) — Sathishkumar vd. (2026) · *Discover Applied Sciences* · hakemli
-- [Narrowband Internet of Thing Signal Filtering for Enhanced Software Defined Radio Receiver Performance](Kablosuz-Haberlesme/Yazilim-Tanimli-Radyo/Arastirmalar/2026-Kumar-Narrowband-Internet-Thing-Signal.md) — Kumar vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

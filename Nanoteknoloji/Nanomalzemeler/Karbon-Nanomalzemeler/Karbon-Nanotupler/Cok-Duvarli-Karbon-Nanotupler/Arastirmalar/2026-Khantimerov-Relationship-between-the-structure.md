@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Relationship between the structure of multi-walled carbon nanotubes, the degree of their acid functionalization and the electrical conductivity of an ABS-based composite filament for 3D printing

@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # Load-Balanced MQTT Protocol for Anomaly Classification in Industrial Internet of Things (IIoT) using Groupers and Moray Eels Optimization

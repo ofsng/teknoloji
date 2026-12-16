@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **30**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **33**.
 
 - [Comprehensive Review on Additive Manufacturing of Plastic and Composite Parts for Aerospace by Powder Bed Fusion](Arastirmalar/2026-Patrizii-Comprehensive-Review-Additive-Manufactu.md) — Patrizii vd. (2026) · *Powders* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -89,14 +89,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Analyzing overheating mechanisms towards prevention of local overheating in laser powder bed fusion of magnesium](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Koenis-Analyzing-overheating-mechanisms-towards.md) — Koenis vd. (2026) · *npj Advanced Manufacturing* · hakemli · atıf: 1
 - [Laser powder bed fusion production and featuring of boron carbide and titanium diboride on functional properties of aluminium alloy composites](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Madhu-Laser-powder-bed-fusion.md) — Madhu vd. (2026) · *Materialwissenschaft und Werkstofftechnik* · hakemli
 - [Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Linde-Microstructure-engineering-6Al-laser.md) — Linde vd. (2026) · *Progress in Additive Manufacturing* · hakemli · atıf: 1
+- [Interface formation and evolution in a multimaterial structure of commercial Cu-based metallic glass and Ti6Al4V fabricated by laser powder bed fusion](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Filimonov-Interface-formation-and-evolution.md) — Filimonov vd. (2026) · *Journal of Alloys and Compounds* · hakemli
+- [Influence of scanning speed and wall thickness on defects and mechanical properties of AlSi10Mg fabricated by laser powder bed fusion](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Ni-Influence-scanning-speed-and.md) — Ni vd. (2026) · *Rapid Prototyping Journal* · hakemli
 - [A critical review of waste powder types and regeneration in aluminum alloy laser powder bed fusion](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Wu-critical-review-waste-powder.md) — Wu vd. (2026) · *Discover Materials* · hakemli
 - [Laser powder bed fusion of functionally graded Ti–Nb alloys using a hybrid pre-alloyed and in-situ alloying approach: local structure–property relationships with potential biomedical relevance](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Leao-Laser-powder-bed-fusion.md) — Leão vd. (2026) · *Progress in Additive Manufacturing* · hakemli
 - [Classification indicators of laser powder bed fusion process quality based on different 316L stainless steel powder conditions](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Vasilevskyi-Classification-indicators-laser-powd.md) — Vasilevskyi vd. (2026) · *Progress in Additive Manufacturing* · hakemli
-- [Spatiotemporal variations and control strategies for buckling deformation during laser powder bed fusion of thin-walled structures](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Yin-Spatiotemporal-variations-and-control.md) — Yin vd. (2026) · *International Journal of Extreme Manufacturing* · hakemli
-- [Process Optimization for Sustainable Laser Powder Bed Fusion of Stainless Steel](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Markatos-Process-Optimization-for-Sustainable.md) — Markatos vd. (2026) · *Sustainability* · hakemli
-- [Mechanical Anisotropy of Metal Alloys Fabricated by Laser Powder Bed Fusion: Effects of Build Orientation, Loading Conditions, and Post-Processing](Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Mechanical-Anisotropy-Metal-Alloys.md) — 白明宽 (2026) · *International Journal of Mechanical and Electrical Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -87,7 +87,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **11**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **12**.
+
+- [Scheduling in front-end semiconductor manufacturing systems: A machine-learning aided systematic literature review](Arastirmalar/2026-Corsini-Scheduling-front-end-semiconductor.md) — Corsini vd. (2026) · *Computers & Industrial Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,6 +99,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Scheduling in front-end semiconductor manufacturing systems: A machine-learning aided systematic literature review](Arastirmalar/2026-Corsini-Scheduling-front-end-semiconductor.md) — Corsini vd. (2026) · *Computers & Industrial Engineering* · hakemli
 - [Research on the Anisotropy in Wet Etching Rates of Sapphire Through Exposed Atomic Arrangements of Lattice Planes](Asindirma/Islak-Asindirma/Arastirmalar/2026-Feng-Research-the-Anisotropy-Wet.md) — Feng vd. (2026) · *Materials* · hakemli
 - [Self‐Limited Formation of 2D Tin Halide Perovskite Layers by Sequential Physical Vapor Deposition](Ince-Film-Biriktirme/Fiziksel-Buhar-Biriktirme/Arastirmalar/2026-Antoniou-SelfLimited-Formation-Tin-Halide.md) — Antoniou vd. (2026) · *Advanced Materials Interfaces* · hakemli
 - [Effect of thermomechanical properties of epoxy molding compound on the reliability of fan-out wafer-level packaging](Ileri-Paketleme/Fan-Out-Pul-Duzeyinde-Paketleme/Arastirmalar/2026-Kang-Effect-thermomechanical-properties-epoxy.md) — Kang vd. (2026) · *Journal of Adhesion Science and Technology* · hakemli
@@ -104,7 +107,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Novel Interconnect Materials for Advanced Packaging Assembly Processes](Ileri-Paketleme/Arastirmalar/2026-Lim-Novel-Interconnect-Materials-for.md) — Lim vd. (2026) · *IMAPSource Proceedings* · hakemli
 - [Aerosol‐Assisted Chemical Vapor Deposition of Mixed Phase Tin Phosphide Thin Films and Their Anode Performance for Sodium‐Ion Batteries](Ince-Film-Biriktirme/Kimyasal-Buhar-Biriktirme/Arastirmalar/2026-Fan-AerosolAssisted-Chemical-Vapor-Deposition.md) — Fan vd. (2026) · *ChemSusChem* · hakemli
 - [Mechanistic Origins of Atomic-Scale Control in Plasma-Thermal Atomic-Layer Etching of Nickel](Asindirma/Atomik-Katman-Asindirma/Arastirmalar/2026-Dinari-Mechanistic-Origins-Atomic-Scale.md) — Dinari vd. (2026) · *The Journal of Physical Chemistry C* · hakemli
-- [Composition-Dependent Atomic Layer Etching of Multicomponent Oxide Semiconductors with Preserved Electrical Performance](Asindirma/Atomik-Katman-Asindirma/Arastirmalar/2026-Kim-Composition-Dependent-Atomic-Layer.md) — Kim vd. (2026) · *ACS Applied Materials & Interfaces* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

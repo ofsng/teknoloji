@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **72**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **73**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -110,7 +110,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Data analysis methods for powder x-ray diffraction intensity under laser-driven dynamic compression at Omega and NIF laser facilities](Yogun-Madde-Fizigi/Kati-Hal-Fizigi/Kristalografi/Arastirmalar/2026-Millot-Data-analysis-methods-for.md) — Millot vd. (2026) · *APS Open Science* · hakemli · atıf: 3
 - [Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Crisostomi-Beyond-diagonal-approximations-Improv.md) — Crisostomi vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 38
 - [Pfaffian quantum Monte Carlo: Solution to Majorana sign ambiguity and applications](Hesaplamali-Fizik/Kuantum-Monte-Carlo/Arastirmalar/2026-Han-Pfaffian-quantum-Monte-Carlo.md) — Han vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 16
-- [Efficient construction of time-invariant process tensors for simulating high-dimensional non-Markovian open quantum systems](Kuantum-Mekanigi/Acik-Kuantum-Sistemleri/Arastirmalar/2026-Cochin-Efficient-construction-time-invariant.md) — Cochin vd. (2026) · *SciPost Physics* · hakemli · atıf: 9
+- [RF System of the Linear Accelerator of the SKIF Injector](Hizlandirici-Fizigi/Dogrusal-Hizlandiricilar/Arastirmalar/2026-Nikiforov-System-the-Linear-Accelerator.md) — Nikiforov vd. (2026) · *Physics of Particles and Nuclei Letters* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

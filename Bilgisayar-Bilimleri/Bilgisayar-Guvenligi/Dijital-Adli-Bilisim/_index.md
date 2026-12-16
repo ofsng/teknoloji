@@ -75,7 +75,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
+
+- [A Digital Forensic Investigation Framework for Autonomous Drone Incidents Affecting Civilian Populations](Arastirmalar/2026-Githinji-Digital-Forensic-Investigation-Framewor.md) — Githinji (2026) · *National Security Journal of National Defence University-Kenya* · hakemli
+- [Evaluating the Effectiveness of Maturity Models in Digital Forensics](Arastirmalar/2026-Pandey-Evaluating-the-Effectiveness-Maturity.md) — Pandey vd. (2026) · *International Journal of Science and Research (IJSR)* · hakemli
+- [Digital Forensic Analysis of YouTube Live Streaming Services using National Institute of Standards and Technology Method](Arastirmalar/2026-Wildan-Digital-Forensic-Analysis-YouTube.md) — Wildan vd. (2026) · *International Journal of Computer Applications* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -83,7 +87,11 @@ Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **0**.
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
-_Son 365 günde arşive eklenmiş kayıt yok. Bu liste kanıt düzeyini göstermez; ön baskılar hakemli değildir._
+Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
+
+- [A Digital Forensic Investigation Framework for Autonomous Drone Incidents Affecting Civilian Populations](Arastirmalar/2026-Githinji-Digital-Forensic-Investigation-Framewor.md) — Githinji (2026) · *National Security Journal of National Defence University-Kenya* · hakemli
+- [Evaluating the Effectiveness of Maturity Models in Digital Forensics](Arastirmalar/2026-Pandey-Evaluating-the-Effectiveness-Maturity.md) — Pandey vd. (2026) · *International Journal of Science and Research (IJSR)* · hakemli
+- [Digital Forensic Analysis of YouTube Live Streaming Services using National Institute of Standards and Technology Method](Arastirmalar/2026-Wildan-Digital-Forensic-Analysis-YouTube.md) — Wildan vd. (2026) · *International Journal of Computer Applications* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

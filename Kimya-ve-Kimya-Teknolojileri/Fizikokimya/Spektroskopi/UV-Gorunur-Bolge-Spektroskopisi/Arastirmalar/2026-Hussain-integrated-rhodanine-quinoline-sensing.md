@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # An AI integrated rhodanine -quinoline sensing platform for selective detection and environmental monitoring of Pb²⁺ ions in arid and semi-arid regions: UV-visible spectroscopy, machine learning classification and electrochemical characterisation

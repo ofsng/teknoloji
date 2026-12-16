@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-16
 ---
 
 # A vibration compensation method for atom interferometer inertial sensors based on power spectrum maximum ratio adaptive empirical Fourier decomposition

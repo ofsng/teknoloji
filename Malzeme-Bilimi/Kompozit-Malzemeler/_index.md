@@ -80,7 +80,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **6**.
+
+- [ADVANTAGES AND PROSPECTS OF USING COMPOSITE MATERIALS IN AIRCRAFT STRUCTURES](Arastirmalar/2026-Khamroyevich-ADVANTAGES-AND-PROSPECTS-USING.md) — Khamroyevich (2026) · *International journal of technology and academic research* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +94,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Durability Modeling Review of Thermal- and Environmental-Barrier-Coated Fiber-Reinforced Ceramic Matrix Composites Part II: Life Prediction Models and Recent Developments](Seramik-Matrisli-Kompozitler/Arastirmalar/2026-AbdulAziz-Durability-Modeling-Review-Thermal.md) — Abdul‐Aziz (2026) · *Coatings* · hakemli
 - [Influence of design sensitivity and environmental exposure on the tensile behaviour of glass fiber reinforced polymer laminates using experimental investigation and Artificial Neural Network modeling](Polimer-Matrisli-Kompozitler/Cam-Fiber-Takviyeli-Polimerler/Arastirmalar/2026-A-Influence-design-sensitivity-and.md) — A vd. (2026) · *Discover Applied Sciences* · hakemli
+- [ADVANTAGES AND PROSPECTS OF USING COMPOSITE MATERIALS IN AIRCRAFT STRUCTURES](Arastirmalar/2026-Khamroyevich-ADVANTAGES-AND-PROSPECTS-USING.md) — Khamroyevich (2026) · *International journal of technology and academic research* · hakemli
 - [Thermal Barrier Coatings (TBC) For Carbon Fiber-Reinforced Polymer (CFRP) Composites: A Review](Polimer-Matrisli-Kompozitler/Karbon-Fiber-Takviyeli-Polimerler/Arastirmalar/2026-Mahardika-Thermal-Barrier-Coatings-TBC.md) — Mahardika vd. (2026) · *International Journal of Health Sciences* · hakemli
 - [Effect of deformation and subsequent annealing on the microstructure and mechanical properties of a metal-matrix composite based on the Ti18Nb8Zr alloy reinforced with borides](Metal-Matrisli-Kompozitler/Arastirmalar/2026-Ozerov-Effect-deformation-and-subsequent.md) — Ozerov vd. (2026) · *Powder Metallurgy аnd Functional Coatings* · hakemli
 - [Distribution-Aware Estimation of A-/B-Basis Characteristic Values for Natural-Fiber Composite Laminates from Single-Source Tensile Data](Dogal-Lif-Kompozitleri/Arastirmalar/2026-Tiwari-Distribution-Aware-Estimation-Basis.md) — Tiwari vd. (2026) · *Polymers* · hakemli

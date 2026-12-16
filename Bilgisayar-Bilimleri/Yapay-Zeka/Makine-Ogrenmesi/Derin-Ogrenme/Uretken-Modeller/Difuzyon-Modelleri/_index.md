@@ -100,7 +100,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Latent Diffusion Model for Social Recommendation](Gizil-Difuzyon-Modelleri/Arastirmalar/2026-He-Latent-Diffusion-Model-for.md) — He vd. (2026) · *IEEE Transactions on Systems Man and Cybernetics Systems* · hakemli · atıf: 35
 - [Flow-Matching Posterior Sampling: A Training-Free Conditional Generation for Flow Matching](Akis-Esleme/Arastirmalar/2026-Song-Flow-Matching-Posterior-Sampling.md) — Song vd. (2026) · *IEEE Transactions on Image Processing* · hakemli · atıf: 3
 - [Riemannian denoising diffusion probabilistic models](DDPM/Arastirmalar/2026-Liu-Riemannian-denoising-diffusion-probabilistic.md) — Liu vd. (2026) · *Communications in Mathematical Sciences* · hakemli · atıf: 14
-- [Latent Diffusion Model Assisted Image Deblurring](Gizil-Difuzyon-Modelleri/Arastirmalar/2025-Wu-Latent-Diffusion-Model-Assisted.md) — Wu vd. (2025) · *IEEE Transactions on Consumer Electronics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

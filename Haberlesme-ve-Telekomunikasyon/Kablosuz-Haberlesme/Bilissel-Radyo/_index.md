@@ -76,7 +76,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **3**.
+
+- [Spectrum‐Aware Stacked Dielectric Resonator MIMO Antenna With Integrated Reconfigurable Multipurpose Filtering for Cognitive Radio Front Ends](Arastirmalar/2026-Namdev-SpectrumAware-Stacked-Dielectric-Resonato.md) — Namdev vd. (2026) · *International Journal of Communication Systems* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Spectrum‐Aware Stacked Dielectric Resonator MIMO Antenna With Integrated Reconfigurable Multipurpose Filtering for Cognitive Radio Front Ends](Arastirmalar/2026-Namdev-SpectrumAware-Stacked-Dielectric-Resonato.md) — Namdev vd. (2026) · *International Journal of Communication Systems* · hakemli
 - [Adaptive Satisficing Thompson Sampling for Dynamic Spectrum Access Under Information Asymmetry in Non-Stationary Environments](Dinamik-Spektrum-Erisimi/Arastirmalar/2026-He-Adaptive-Satisficing-Thompson-Sampling.md) — He vd. (2026) · *Symmetry* · hakemli
 - [TS-WED: A Blockchain-Enhanced Trust Score Weighted Energy Detection Scheme for Reliable Spectrum Sensing in Cognitive Radio Networks](Spektrum-Algilama/Arastirmalar/2026-Hussain-WED-Blockchain-Enhanced-Trust.md) — Hussain vd. (2026) · *VFAST Transactions on Software Engineering* · hakemli
 <!-- AUTO:RECENT:END -->

@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **4**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **5**.
 
 - [Smart Manufacturing of Industrial Fire Detection and Suppression Equipment: An Industry 4.0 Transformation Framework for Saudi Arabia](Arastirmalar/2026-Jilani-Smart-Manufacturing-Industrial-Fire.md) — Jilani vd. (2026) · *Global Academic Journal of Economics and Business* · hakemli
 - [A Composite Mechanical Sustainability Index for Evaluating Smart Manufacturing Performance under Industry 4.0 Environments](Arastirmalar/2026-Mazari-Composite-Mechanical-Sustainability-Index.md) — Mazari (2026) · *Advances in Mechanical Engineering and Applications* · hakemli
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Meta-learning-enhanced column generation heuristic and variable neighbourhood descent methods for serial-batch scheduling in cloud manufacturing](Bulut-Uretim/Arastirmalar/2026-Zhang-Meta-learning-enhanced-column.md) — Zhang vd. (2026) · *International Journal of Production Research* · hakemli
 - [Strategies for Development of Smart Manufacturing Systems in India: An Industry 4.0 Perspective](Arastirmalar/2026-Pasi-Strategies-for-Development-Smart.md) — Pasi vd. (2026) · *Adarsh Journal of Management Research* · hakemli
 - [A Composite Mechanical Sustainability Index for Evaluating Smart Manufacturing Performance under Industry 4.0 Environments](Arastirmalar/2026-Mazari-Composite-Mechanical-Sustainability-Index.md) — Mazari (2026) · *Advances in Mechanical Engineering and Applications* · hakemli
 - [Smart Manufacturing of Industrial Fire Detection and Suppression Equipment: An Industry 4.0 Transformation Framework for Saudi Arabia](Arastirmalar/2026-Jilani-Smart-Manufacturing-Industrial-Fire.md) — Jilani vd. (2026) · *Global Academic Journal of Economics and Business* · hakemli
