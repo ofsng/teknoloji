@@ -26,6 +26,7 @@ collected_at: 2026-12-07
 last_checked_at: 2026-12-07
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments

@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **73**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **74**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -103,6 +103,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A universality theorem for the quantum thermodynamics of near-extremal black holes](Termodinamik-ve-Istatistiksel-Fizik/Kuantum-Termodinamigi/Arastirmalar/2026-Zayas-universality-theorem-for-the.md) — Zayas vd. (2026) · *Journal of High Energy Physics* · hakemli · atıf: 13
 - [Effect of 90-Degree Elbows on Orifice Flow Meter Performance and Upstream Restriction Proximity During Multiphase Flow](Akiskanlar-Dinamigi/Cok-Fazli-Akis/Arastirmalar/2026-Abdulkareem-Effect-Degree-Elbows-Orifice.md) — Abdulkareem vd. (2026) · *Engineering Technology & Applied Science Research* · hakemli
 - [Strong constraints on Higgsino dark matter from solar capture](Astronomi-ve-Astrofizik/Kozmoloji/Karanlik-Madde/Arastirmalar/2026-Pospelov-Strong-constraints-Higgsino-dark.md) — Pospelov vd. (2026) · *Physical Review Letters* · hakemli · atıf: 108
 - [End-to-end differentiable calibration and reconstruction for optical particle detectors](Parcacik-Fizigi/Parcacik-Dedektorleri/Arastirmalar/2026-Alterkait-End-end-differentiable-calibration.md) — Alterkait vd. (2026) · *Physical Review X* · hakemli · atıf: 4
@@ -110,7 +111,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Data analysis methods for powder x-ray diffraction intensity under laser-driven dynamic compression at Omega and NIF laser facilities](Yogun-Madde-Fizigi/Kati-Hal-Fizigi/Kristalografi/Arastirmalar/2026-Millot-Data-analysis-methods-for.md) — Millot vd. (2026) · *APS Open Science* · hakemli · atıf: 3
 - [Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis](Genel-Gorelilik-ve-Kutlecekim/Kutlecekim-Dalgalari/Pulsar-Zamanlama-Dizileri/Arastirmalar/2026-Crisostomi-Beyond-diagonal-approximations-Improv.md) — Crisostomi vd. (2026) · *Physical review. D/Physical review. D.* · hakemli · atıf: 38
 - [Pfaffian quantum Monte Carlo: Solution to Majorana sign ambiguity and applications](Hesaplamali-Fizik/Kuantum-Monte-Carlo/Arastirmalar/2026-Han-Pfaffian-quantum-Monte-Carlo.md) — Han vd. (2026) · *Physical review. B./Physical review. B* · hakemli · atıf: 16
-- [RF System of the Linear Accelerator of the SKIF Injector](Hizlandirici-Fizigi/Dogrusal-Hizlandiricilar/Arastirmalar/2026-Nikiforov-System-the-Linear-Accelerator.md) — Nikiforov vd. (2026) · *Physics of Particles and Nuclei Letters* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -2087,73 +2087,6 @@
   "url": "https://doi.org/10.1126/sciadv.aej6790"
  },
  {
-  "added": "2026-11-16",
-  "arxiv": "2604.11897",
-  "candidates": [
-   [
-    "particle-detectors",
-    7.09
-   ],
-   [
-    "particle-physics",
-    3.48
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/x6fp-ph3x",
-  "keys": [
-   "arxiv:2604.11897",
-   "doi:10.1103/x6fp-ph3x",
-   "title:particledetectorinapositionsuperposedblackholespacetime|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "We calculate the response of an Unruh--DeWitt detector in a 2+1d spacetime that contains a BTZ black hole in a superposition of locations as viewed in a reference system associated with the detector. Upon performing a Quantum Reference Frame (QRF) transformation, this can also be seen as a detector in a superposition of locations in a single classical black hole spacetime. We use this to derive the form of the interaction of the detector and scalar field in such a superposition of spacetimes, ignoring backreaction. We define a measurement whose outcome probabilities contain a nonclassical contribution that would be absent for a black hole described by a classical mixture of positions. Finally, we compare our results with a previously studied setup involving a mass-superposed black hole by Foo et al. [Phys. Rev. Lett. 129, 181301 (2022)], and highlight a key difference. We show analytically how this difference arises and find singularities in the mass-superposed spectrum probed by the detector.",
-   "abstract_license": null,
-   "arxiv": "2604.11897",
-   "authors": [
-    "Laurens Walleghem",
-    "Carlo Cepollaro"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 4,
-   "doi": "10.1103/x6fp-ph3x",
-   "is_retracted": false,
-   "keywords": [
-    "Unruh-DeWitt detector",
-    "BTZ black hole",
-    "quantum reference frames",
-    "quantum measurement",
-    "three-dimensional gravity",
-    "black hole information"
-   ],
-   "language": "en",
-   "oa_created": "2026-04-16",
-   "peer_reviewed": true,
-   "publication": "Physical review. D/Physical review. D.",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7154487018"
-   ],
-   "title": "Particle detector in a position-superposed black hole spacetime",
-   "topics": [
-    "Black Holes and Theoretical Physics",
-    "Nuclear and High Energy Physics"
-   ],
-   "updated_date": "2026-11-14",
-   "url": "https://doi.org/10.1103/x6fp-ph3x"
-  },
-  "score": 7.09,
-  "seen": 1,
-  "suggested": "particle-detectors",
-  "title": "Particle detector in a position-superposed black hole spacetime",
-  "url": "https://doi.org/10.1103/x6fp-ph3x"
- },
- {
   "added": "2026-12-13",
   "arxiv": "2506.08201",
   "candidates": [
@@ -3025,172 +2958,6 @@
   "url": "https://doi.org/10.1103/b884-4h1s"
  },
  {
-  "added": "2026-11-16",
-  "arxiv": null,
-  "candidates": [
-   [
-    "explainable-ai",
-    6.32
-   ],
-   [
-    "intrusion-detection-systems",
-    4.52
-   ],
-   [
-    "deep-learning",
-    4.38
-   ],
-   [
-    "machine-learning",
-    3.74
-   ],
-   [
-    "network-security",
-    3.1
-   ],
-   [
-    "computer-networks",
-    3.1
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.56201/wjimt.v8.no6.2024.pg197.227",
-  "keys": [
-   "doi:10.56201/wjimt.v8.no6.2024.pg197.227",
-   "title:conceptualframeworkforaiaugmentedthreatdetectionininstitutionalnetworksusinglayereddataaggregationandpatternrecognition|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "As cyber threats grow in complexity and frequency, institutions face increasing challenges in safeguarding sensitive data and ensuring the integrity of their network infrastructures. Traditional security mechanisms often struggle to keep pace with rapidly evolving attack vectors. This paper presents a conceptual framework for AI-augmented threat detection in institutional networks, leveraging layered data aggregation and pattern recognition techniques to enhance the accuracy and speed of threat identification. The proposed model integrates artificial intelligence (AI) with multi-layered network monitoring systems to collect, analyze, and interpret real-time data from various sources including firewalls, endpoints, and intrusion detection systems (IDS). The framework is designed around three core components: data aggregation, feature extraction, and intelligent pattern recognition. Data aggregation collects and consolidates log files and event streams from disparate network components into a centralized repository. Feature extraction applies preprocessing algorithms to identify critical attributes such as access anomalies, packet irregularities, and login behavior deviations. The pattern recognition layer utilizes machine learning and deep learning models to detect deviations from established behavioral baselines and predict potential threats, including zeroday attacks and insider threats. A key innovation of this framework is the use of contextual layering, where data is categorized and analyzed at different abstraction levels—user, application, and system—allowing for a more nuanced understanding of threat dynamics. This layered approach supports adaptive learning, enabling the AI models to refine detection capabilities over time through continuous feedback. Furthermore, the system can generate alerts and automated responses in real time, improving the institution’s resilience against cyber intrusions. The paper discusses implementation considerations, challenges in training AI models with diverse datasets, and the importance of explainable AI (XAI) for transparency in threat detection decisions. By offering a scalable and intelligent approach, the framework aims to strengthen cybersecurity in academic and enterprise environments. Future work will explore integration with existing Security Information and Event Management (SIEM) systems for enhanced operational value.",
-   "abstract_license": null,
-   "arxiv": null,
-   "authors": [
-    "Olabode Michael Soneye"
-   ],
-   "categories": [
-    "OpenAlex-field:Computer Science"
-   ],
-   "cited_by_count": 14,
-   "doi": "10.56201/wjimt.v8.no6.2024.pg197.227",
-   "is_retracted": false,
-   "keywords": [
-    "institutional networks",
-    "pattern recognition",
-    "network monitoring",
-    "log aggregation",
-    "feature extraction",
-    "behavioral baseline",
-    "zero-day attacks",
-    "insider threats",
-    "adaptive learning",
-    "automated incident response",
-    "explainable AI",
-    "SIEM integration",
-    "cybersecurity"
-   ],
-   "language": "en",
-   "oa_created": "2026-11-14",
-   "peer_reviewed": true,
-   "publication": "WORLD JOURNAL OF INNOVATION AND MODERN TECHNOLOGY",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7226021601"
-   ],
-   "title": "Conceptual Framework for AI-Augmented Threat Detection in Institutional Networks Using Layered Data Aggregation and Pattern Recognition",
-   "topics": [
-    "Network Security and Intrusion Detection",
-    "Computer Networks and Communications"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.56201/wjimt.v8.no6.2024.pg197.227"
-  },
-  "score": 6.32,
-  "seen": 1,
-  "suggested": "explainable-ai",
-  "title": "Conceptual Framework for AI-Augmented Threat Detection in Institutional Networks Using Layered Data Aggregation and Pattern Recognition",
-  "url": "https://doi.org/10.56201/wjimt.v8.no6.2024.pg197.227"
- },
- {
-  "added": "2026-11-16",
-  "arxiv": null,
-  "candidates": [
-   [
-    "data-assimilation",
-    6.6
-   ],
-   [
-    "atmospheric-sciences",
-    3.1
-   ],
-   [
-    "analysis",
-    0.66
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.5194/nhess-26-5769-2026",
-  "keys": [
-   "doi:10.5194/nhess-26-5769-2026",
-   "title:theoperational3denvardataassimilationschemeforthemeteofranceconvectivescalemodelaromefrance|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Since October 2024 the Météo-France operational convective scale model AROME-France has been using a 3DEnVar data assimilation (DA) scheme in order to improve the performance of severe weather prediction. This paper describes the configuration and evaluation of this 3DEnVar scheme. It summarizes the work carried out to configure this scheme in an operational context, with the inherent constraints of numerical robustness, compatible execution times, and of course correct performance of the forecasts produced. The adjustment of horizontal and vertical localization, inflation, hybridization, and the use of Incremental Analysis Updates (IAU) are studied in sensitivity experiments, and the impact on the spin-up is investigated. A configuration and its variation with IAU are thus defined and evaluated using different scores over a long period and on different severe meteorological situations (winter storms, fog, and High Precipitating Events): they largely outperform the operational 3D-Var. The version with IAU was implemented in the new operational version of the AROME-France assimilation system.",
-   "abstract_license": "cc-by",
-   "arxiv": null,
-   "authors": [
-    "Pierre Brousseau",
-    "Valérie Vogt",
-    "Étienne Arbogast",
-    "Maud Martet",
-    "Guillaume Thomas",
-    "Loïk Berre"
-   ],
-   "categories": [
-    "OpenAlex-field:Earth and Planetary Sciences"
-   ],
-   "cited_by_count": 6,
-   "doi": "10.5194/nhess-26-5769-2026",
-   "is_retracted": false,
-   "keywords": [
-    "ensemble data assimilation",
-    "incremental analysis update",
-    "localization",
-    "inflation",
-    "hybrid ensemble model",
-    "spin-up",
-    "severe weather forecasting",
-    "winter storms",
-    "fog",
-    "operational forecasting"
-   ],
-   "language": "en",
-   "oa_created": "2025-10-10",
-   "peer_reviewed": true,
-   "publication": "Natural hazards and earth system sciences",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4412094214"
-   ],
-   "title": "The operational 3DEnVar data assimilation scheme for the Météo-France convective scale model AROME-France",
-   "topics": [
-    "Meteorological Phenomena and Simulations",
-    "Atmospheric Science"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.5194/nhess-26-5769-2026"
-  },
-  "score": 6.6,
-  "seen": 1,
-  "suggested": "data-assimilation",
-  "title": "The operational 3DEnVar data assimilation scheme for the Météo-France convective scale model AROME-France",
-  "url": "https://doi.org/10.5194/nhess-26-5769-2026"
- },
- {
   "added": "2026-11-23",
   "arxiv": "2506.22087",
   "candidates": [
@@ -3345,77 +3112,6 @@
   "suggested": "graph-theory",
   "title": "Induced subgraph density. V. All paths approach Erdős-Hajnal",
   "url": "https://doi.org/10.19086/aic.2026.12"
- },
- {
-  "added": "2026-11-16",
-  "arxiv": "2503.20646",
-  "candidates": [
-   [
-    "augmented-reality",
-    6.6
-   ],
-   [
-    "cognitive-neuroscience",
-    3.1
-   ],
-   [
-    "rendering",
-    0.79
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1038/s44172-026-00817-y",
-  "keys": [
-   "arxiv:2503.20646",
-   "doi:10.1038/s44172-026-00817-y",
-   "title:immersiveandwearablebidirectionalthermalrenderingforphysicalandvirtualinteractioninaugmentedreality|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Augmented reality blends virtual content with the physical world, creating a challenge for thermal feedback: users must feel virtual temperature cues without losing dexterity or access to real-world thermal information. Here we show that a palm-mounted warm/cool thermal feedback prototype can address this challenge through three design considerations: indirect feedback that leaves the fingertips unobstructed, active thermal passthrough that senses and reproduces the temperature of contacted physical surfaces, and spatially and temporally varying thermal stimulation. Human-subject experiments show that indirect feedback preserves immersion and comfort despite reduced realism when visual contact occurs at the fingertips; thermal passthrough supports discrimination between real and rendered temperatures; and moving thermal patterns increase immersion and realism compared with static stimulation. These findings suggest that our design considerations are viable design strategies for AR thermal haptics, while also clarifying tradeoffs for applications that require precise realism versus broader immersive thermal experience.",
-   "abstract_license": "cc-by-nc-nd",
-   "arxiv": "2503.20646",
-   "authors": [
-    "Alexandra Watkins",
-    "Ritam Ghosh",
-    "Evan Chow",
-    "Nilanjan Sarkar"
-   ],
-   "categories": [
-    "OpenAlex-field:Neuroscience"
-   ],
-   "cited_by_count": 4,
-   "doi": "10.1038/s44172-026-00817-y",
-   "is_retracted": false,
-   "keywords": [
-    "augmented reality",
-    "thermal feedback",
-    "wearable devices",
-    "immersion"
-   ],
-   "language": "en",
-   "oa_created": "2025-10-11",
-   "peer_reviewed": true,
-   "publication": "Communications Engineering",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4415060594"
-   ],
-   "title": "Immersive and wearable bi-directional thermal rendering for physical and virtual interaction in augmented reality",
-   "topics": [
-    "Tactile and Sensory Interactions",
-    "Cognitive Neuroscience"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.1038/s44172-026-00817-y"
-  },
-  "score": 6.6,
-  "seen": 1,
-  "suggested": "augmented-reality",
-  "title": "Immersive and wearable bi-directional thermal rendering for physical and virtual interaction in augmented reality",
-  "url": "https://doi.org/10.1038/s44172-026-00817-y"
  },
  {
   "added": "2026-11-29",
@@ -3665,84 +3361,6 @@
   "suggested": "nonlinear-optics",
   "title": "Twisting Harmonics: Transfer of Orbital Angular Momentum in Solid‐State High‐Harmonic Generation",
   "url": "https://doi.org/10.1002/lpor.72251"
- },
- {
-  "added": "2026-11-16",
-  "arxiv": "2607.15279",
-  "candidates": [
-   [
-    "dark-matter",
-    6.52
-   ],
-   [
-    "gravitational-waves",
-    5.5
-   ],
-   [
-    "astronomy-and-astrophysics",
-    3.7
-   ],
-   [
-    "cosmology",
-    2.73
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1007/jhep11(2026)142",
-  "keys": [
-   "arxiv:2607.15279",
-   "doi:10.1007/jhep11(2026)142",
-   "title:particleproductionfrombubblecollisions|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "A bstract Collisions of ultra-relativistic bubbles during cosmological phase transitions can produce particles much heavier than the transition scale. Previous analyses modelled this process as the off-shell decay of the scalar background. We show that its results parametrically overestimate hard particle production and depend on the gauge choice and the coordinate choice in field space. We propose an alternative formalism, analogous to the partonic description of high-energy collisions. In the ultra-relativistic limit, the colliding bubbles undergo nearly free passage and hard production arises from on-shell scatterings among the quanta constituting the Lorentz-contracted walls. We apply this approach to heavy scalar, fermion, and vector particle production, and study the implications for dark matter, leptogenesis, graviton production and primordial gravitational waves.",
-   "abstract_license": "cc-by",
-   "arxiv": "2607.15279",
-   "authors": [
-    "Anish Ghoshal",
-    "Pratyay Pal",
-    "Алессандро Струмиа"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 4,
-   "doi": "10.1007/jhep11(2026)142",
-   "is_retracted": false,
-   "keywords": [
-    "bubble collisions",
-    "cosmological phase transitions",
-    "fermion production",
-    "vector boson production",
-    "dark matter",
-    "leptogenesis",
-    "graviton production",
-    "primordial gravitational waves"
-   ],
-   "language": "en",
-   "oa_created": "2026-07-18",
-   "peer_reviewed": true,
-   "publication": "Journal of High Energy Physics",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7169515007"
-   ],
-   "title": "Particle production from bubble collisions",
-   "topics": [
-    "Cosmology and Gravitation Theories",
-    "Astronomy and Astrophysics"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.1007/jhep11(2026)142"
-  },
-  "score": 6.52,
-  "seen": 1,
-  "suggested": "dark-matter",
-  "title": "Particle production from bubble collisions",
-  "url": "https://doi.org/10.1007/jhep11(2026)142"
  },
  {
   "added": "2026-12-01",
@@ -4584,84 +4202,6 @@
   "suggested": "optical-coherence-tomography",
   "title": "Phase-stability characterization of MEMS-VCSEL swept sources and acquisition techniques for high-speed OCT",
   "url": "https://doi.org/10.1364/optcon.604832"
- },
- {
-  "added": "2026-11-16",
-  "arxiv": "2507.15588",
-  "candidates": [
-   [
-    "quantum-memories",
-    6.3
-   ],
-   [
-    "quantum-gravity",
-    3.9
-   ],
-   [
-    "molecular-physics",
-    3.1
-   ],
-   [
-    "oscillators",
-    0.26
-   ],
-   [
-    "cryptography",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/zbxp-fp54",
-  "keys": [
-   "arxiv:2507.15588",
-   "doi:10.1103/zbxp-fp54",
-   "title:onesidedwitnessesforthequantumnessofgravitationaldynamics|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Quantum information concepts and quantum technologies have opened the prospect of probing the quantum nature of gravity in table-top experiments. Most proposals rely on detecting gravitationally mediated entanglement, which requires measurements on both interacting systems. Here we propose an alternative test based on witnessing quantum memory effects in the dynamics of a single system. We show how the quantum memory concept allows the non-classicality of the interaction between two systems to be certified through local measurements on only one of them. We then develop a novel quantum memory witness, making the approach applicable to gravitationally coupled harmonic oscillators. This witness requires no assumptions about the dynamics, such as Gaussianity. Our results show that the quantumness of gravitational dynamics can be certified with access to only one subsystem, opening the door to asymmetric implementations that can offer conceptual and experimental advantages to probing the quantum nature of the gravitational interaction.",
-   "abstract_license": "cc-by",
-   "arxiv": "2507.15588",
-   "authors": [
-    "Konstantin Beyer",
-    "M. S. Kim",
-    "Igor Pikovski"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 4,
-   "doi": "10.1103/zbxp-fp54",
-   "is_retracted": false,
-   "keywords": [
-    "quantum gravity",
-    "quantum memory",
-    "local measurements",
-    "quantum entanglement"
-   ],
-   "language": "en",
-   "oa_created": "2025-10-10",
-   "peer_reviewed": true,
-   "publication": "Physical Review Research",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4416841406"
-   ],
-   "title": "One-sided witnesses for the quantumness of gravitational dynamics",
-   "topics": [
-    "Quantum Information and Cryptography",
-    "Atomic and Molecular Physics, and Optics"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.1103/zbxp-fp54"
-  },
-  "score": 6.3,
-  "seen": 1,
-  "suggested": "quantum-memories",
-  "title": "One-sided witnesses for the quantumness of gravitational dynamics",
-  "url": "https://doi.org/10.1103/zbxp-fp54"
  },
  {
   "added": "2026-11-21",
@@ -6837,83 +6377,6 @@
   "url": "https://doi.org/10.1016/j.celrep.2026.118397"
  },
  {
-  "added": "2026-11-16",
-  "arxiv": "2605.26056",
-  "candidates": [
-   [
-    "particle-physics",
-    5.46
-   ],
-   [
-    "nuclear-physics",
-    3.1
-   ],
-   [
-    "data-models",
-    1.2
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1140/epjc/s10052-026-16630-y",
-  "keys": [
-   "arxiv:2605.26056",
-   "doi:10.1140/epjc/s10052-026-16630-y",
-   "title:particlespeciesdependenceoffemtoscopicsourceparametersinhighenergynuclearcollisions|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Abstract High-energy nuclear physics explores the properties of strongly interacting matter created in relativistic collisions of nuclei. Femtoscopy, a subfield of high-energy physics, utilizes quantum-statistical correlations of particles to characterize the space-time geometry of the particle-emitting source. Recent measurements and phenomenological investigations indicated that the shape of the source for identical pions can be well-described by Lévy-stable distributions. The significant power-law tail of the pion source observed both in experiment and in simulations has been shown to originate from the process of Lévy walk during the hadronic scattering phase of the collisions. To better understand the physical processes behind the formation of such power laws, an important next step is to investigate particle species dependence, especially the source shape of identical kaon and proton pairs. As a direct continuation of our previous studies, in this paper, we present a detailed three-dimensional investigation of the two-particle source shape in simulations of Au + Au collisions at 200 GeV per nucleon pair collision energy using the EPOS3 model. We show the dependence of the extracted femtoscopic source parameters on particle species, centrality and average transverse mass. We find that the scale parameters do not show a clear transverse mass scaling between particle species, as there are systematic differences in the overlapping regions. The power-law exponents of pion and kaon pairs are compatible, while for protons it is higher, closer to the Gaussian limit. When new experimental measurements of kaon and proton correlations become available, these results will provide the basis of a data-model comparison.",
-   "abstract_license": "cc-by",
-   "arxiv": "2605.26056",
-   "authors": [
-    "D. Kincses",
-    "László Kovács",
-    "M. Csanád"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 6,
-   "doi": "10.1140/epjc/s10052-026-16630-y",
-   "is_retracted": false,
-   "keywords": [
-    "femtoscopy",
-    "source shape",
-    "particle species dependence",
-    "stable distributions",
-    "Lévy walk",
-    "power-law tails",
-    "proton correlations",
-    "pion correlations",
-    "Au+Au collisions",
-    "centrality dependence",
-    "hadron scattering"
-   ],
-   "language": "en",
-   "oa_created": "2026-05-27",
-   "peer_reviewed": true,
-   "publication": "The European Physical Journal C",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7162395152"
-   ],
-   "title": "Particle species dependence of femtoscopic source parameters in high-energy nuclear collisions",
-   "topics": [
-    "High-Energy Particle Collisions Research",
-    "Nuclear and High Energy Physics"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.1140/epjc/s10052-026-16630-y"
-  },
-  "score": 5.46,
-  "seen": 1,
-  "suggested": "particle-physics",
-  "title": "Particle species dependence of femtoscopic source parameters in high-energy nuclear collisions",
-  "url": "https://doi.org/10.1140/epjc/s10052-026-16630-y"
- },
- {
   "added": "2026-11-18",
   "arxiv": "2510.07050",
   "candidates": [
@@ -6982,89 +6445,6 @@
   "suggested": "explainable-ai",
   "title": "The Feature Understandability Scale for Human-Centred Explainable AI: Assessing Tabular Feature Importance",
   "url": "https://arxiv.org/abs/2510.07050"
- },
- {
-  "added": "2026-11-16",
-  "arxiv": "2410.18497",
-  "candidates": [
-   [
-    "josephson-junctions",
-    5.5
-   ],
-   [
-    "superconducting-qubits",
-    5.5
-   ],
-   [
-    "molecular-physics",
-    3.1
-   ],
-   [
-    "nonlinear-circuits",
-    1.8
-   ],
-   [
-    "amplifiers",
-    0.26
-   ],
-   [
-    "cryptography",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/658l-x6gx",
-  "keys": [
-   "arxiv:2410.18497",
-   "doi:10.1103/658l-x6gx",
-   "title:enumerationofallsuperconductingcircuitsupto5nodes|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Nonlinear superconducting circuits can be used as amplifiers, transducers, and qubits. Only a handful have been analyzed or built, so useful configurations likely remain undiscovered. In this paper, we enumerate all unique nonlinear superconducting circuits, up to five nodes in size, built of capacitors, inductors, and Josephson junctions. We catalog the resulting design space by sorting circuits into \"Hamiltonian classes\" using a set of reference coordinates. Finally, we search for novel superconducting qubits by explicitly considering all three-node circuits, showing how the results of our enumeration can be used as a starting point for circuit design tasks.",
-   "abstract_license": "cc-by",
-   "arxiv": "2410.18497",
-   "authors": [
-    "Eli J. Weissler",
-    "Mohit Bhat",
-    "Zhenxing Liu",
-    "Joshua Combes"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 5,
-   "doi": "10.1103/658l-x6gx",
-   "is_retracted": false,
-   "keywords": [
-    "superconducting circuits",
-    "nonlinear circuits",
-    "Josephson junctions",
-    "superconducting qubits"
-   ],
-   "language": "en",
-   "oa_created": "2024-11-13",
-   "peer_reviewed": true,
-   "publication": "Physical Review Research",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4404306861"
-   ],
-   "title": "Enumeration of all superconducting circuits up to 5 nodes",
-   "topics": [
-    "Quantum Information and Cryptography",
-    "Atomic and Molecular Physics, and Optics"
-   ],
-   "updated_date": "2026-11-14",
-   "url": "https://doi.org/10.1103/658l-x6gx"
-  },
-  "score": 5.5,
-  "seen": 1,
-  "suggested": "josephson-junctions",
-  "title": "Enumeration of all superconducting circuits up to 5 nodes",
-  "url": "https://doi.org/10.1103/658l-x6gx"
  },
  {
   "added": "2026-12-10",
@@ -9145,83 +8525,6 @@
   "url": "https://doi.org/10.1177/01956574261498629"
  },
  {
-  "added": "2026-11-16",
-  "arxiv": null,
-  "candidates": [
-   [
-    "genome-wide-association-studies",
-    5.02
-   ],
-   [
-    "molecular-biology",
-    3.1
-   ],
-   [
-    "phylogenetics",
-    2.2
-   ],
-   [
-    "analysis",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1093/genetics/iyag327",
-  "keys": [
-   "doi:10.1093/genetics/iyag327",
-   "title:gfa2binenablesgraphbasedgwasbyconvertinggenomegraphstopangenomicgenotypes|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Variation graphs offer superior representation of genomic diversity compared to traditional linear reference genomes, capturing complex features, especially structural variants, that are otherwise inaccessible to analysis. Given the known role of structural variants in functional allelic variation, it seems self-evident that exploiting variation graphs for genome-wide association studies (GWAS) should enable more comprehensive knowledge of associations between genetic variants and phenotypic traits. We present a tool, gfa2bin, that offers multiple methods to (i) use variation graphs for genotyping, and (ii) convert the genotypes into well-established data formats for use in GWAS. In a case study where we apply gfa2bin to Arabidopsis thaliana, we demonstrate with 1,695 traits that variation graphs can detect genotype-phenotype associations not found with linear reference genomes. Our approach complements SNP-based methods; not only does graph-based GWAS produce additional associations, but associations also found with SNPs have on average higher significance in graph-based GWAS. gfa2bin is implemented in Rust, and commented source code is available under an MIT license at https://github.com/MoinSebi/gfa2bin. Examples of how to run gfa2bin are provided in the documentation. We provide several Python scripts and a Snakemake pipeline for easy use of the tool with larger data sets. The packing tool (https://github.com/MoinSebi/packing) is recommended for reduced storage and preprocessing (normalization) of sequence-to-graph alignments.",
-   "abstract_license": "cc-by",
-   "arxiv": null,
-   "authors": [
-    "Sebastian Vorbrugg",
-    "Ilja Bezrukov",
-    "Zhigui Bao",
-    "Wenfei Xian",
-    "Detlef Weigel"
-   ],
-   "categories": [
-    "OpenAlex-field:Biochemistry, Genetics and Molecular Biology"
-   ],
-   "cited_by_count": 5,
-   "doi": "10.1093/genetics/iyag327",
-   "is_retracted": false,
-   "keywords": [
-    "variation graphs",
-    "genome graphs",
-    "structural variants",
-    "genotype-phenotype correlation",
-    "Arabidopsis thaliana",
-    "genotype calling"
-   ],
-   "language": "en",
-   "oa_created": "2024-12-10",
-   "peer_reviewed": true,
-   "publication": "Genetics",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4405177727"
-   ],
-   "title": "Gfa2bin enables graph-based GWAS by converting genome graphs to pan-genomic genotypes",
-   "topics": [
-    "Genomics and Phylogenetic Studies",
-    "Molecular Biology"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.1093/genetics/iyag327"
-  },
-  "score": 5.02,
-  "seen": 1,
-  "suggested": "genome-wide-association-studies",
-  "title": "Gfa2bin enables graph-based GWAS by converting genome graphs to pan-genomic genotypes",
-  "url": "https://doi.org/10.1093/genetics/iyag327"
- },
- {
   "added": "2026-12-13",
   "arxiv": "2103.00460",
   "candidates": [
@@ -9672,73 +8975,6 @@
   "url": "https://doi.org/10.1103/5z4r-npxy"
  },
  {
-  "added": "2026-11-16",
-  "arxiv": "2604.20965",
-  "candidates": [
-   [
-    "anomaly-detection",
-    5.1
-   ],
-   [
-    "particle-physics",
-    3.96
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1103/x9zb-n892",
-  "keys": [
-   "arxiv:2604.20965",
-   "doi:10.1103/x9zb-n892",
-   "title:morefeaturesformoremodelagnosticanomalydetection|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "An enormous amount of R&D effort has resulted in many new resonant anomaly detection methods being proposed in recent years. However, the vast majority of previous R&D studies have suffered from two limitations: they have focused on a very small set of simulated signal benchmark models; and they have either used small sets of carefully crafted high-level jet substructure observables, which can be highly performant but are prone to model dependence, or the full collider event phase space, which is more agnostic but suffers from reduced sensitivity. In this work, we address both limitations: we formulate a number of new simulated signal benchmarks, which we make publicly available in a format fully compatible with the LHCO R&D benchmark; and we explore a high-level, yet highly agnostic, observable set consisting of Energy Flow Polynomials in addition to the usual subjettiness variables. We evaluate this \"kitchen sink\" observable set for both an idealized anomaly detector and the CWoLa hunting task, along with three baseline observable sets (the Baseline LHC Olympics set, subjettiness observables, and Energy Flow Polynomials). We find that our kitchen sink approach is the most sensitive to a broad range of signal types. Furthermore, we show that an attribute bagging variant, in which each ensemble member is trained on a random subset of substructure observables, yields comparable anomaly detection performance while significantly reducing training cost.",
-   "abstract_license": null,
-   "arxiv": "2604.20965",
-   "authors": [
-    "Ranit Das",
-    "Marie Hein",
-    "Gregor Kasieczka",
-    "Michael Krämer",
-    "Lukas Lang",
-    "Radha Mastandrea",
-    "Louis Moureaux",
-    "Alexander Mück",
-    "David Shih"
-   ],
-   "categories": [
-    "OpenAlex-field:Physics and Astronomy"
-   ],
-   "cited_by_count": 3,
-   "doi": "10.1103/x9zb-n892",
-   "is_retracted": false,
-   "keywords": [],
-   "language": "en",
-   "oa_created": "2026-04-25",
-   "peer_reviewed": true,
-   "publication": "Physical review. D/Physical review. D.",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W7155552287"
-   ],
-   "title": "More features for more model agnostic anomaly detection",
-   "topics": [
-    "Particle physics theoretical and experimental studies",
-    "Nuclear and High Energy Physics"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.1103/x9zb-n892"
-  },
-  "score": 5.1,
-  "seen": 1,
-  "suggested": "anomaly-detection",
-  "title": "More features for more model agnostic anomaly detection",
-  "url": "https://doi.org/10.1103/x9zb-n892"
- },
- {
   "added": "2026-11-20",
   "arxiv": "2611.23698",
   "candidates": [
@@ -9952,87 +9188,6 @@
   "suggested": "condensed-matter-physics",
   "title": "Evidence for a ℤ 2 Dirac spin liquid in the generalized Shastry-Sutherland model",
   "url": "https://doi.org/10.1103/hsjd-z3qv"
- },
- {
-  "added": "2026-11-16",
-  "arxiv": null,
-  "candidates": [
-   [
-    "organoids",
-    4.47
-   ],
-   [
-    "molecular-biology",
-    3.1
-   ],
-   [
-    "physiology",
-    1.85
-   ]
-  ],
-  "confidence": "medium",
-  "doi": "10.1038/s41593-026-02504-9",
-  "keys": [
-   "doi:10.1038/s41593-026-02504-9",
-   "title:enhancertargetedcrisprarescueshaploinsufficiencyandmutantphenotypesinorganoidmodelsofautism|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Autism spectrum disorder (ASD) is a highly heritable condition with diverse clinical presentations. Approximately 15% of the genetic susceptibility of ASD is imparted by de novo haploinsufficient mutations of major effect. We mapped enhancers of two high-confidence autism genes, CHD8 and SCN2A, and used CRISPR-based gene activation targeting enhancers (eCRISPR-A) in human pluripotent stem cell (hPSC)-derived excitatory neurons and cerebral forebrain organoids to correct the effects of haploinsufficiency, taking advantage of the presence of a wild-type allele of each gene and endogenous gene regulation. Here we show that eCRISPR-A induced a sustained increase in CHD8 and SCN2A expression specifically in mutant neurons and cortical organoids, with rescue of gene expression levels and mutation-associated phenotypes, including gene expression and physiology. These data support gene activation via targeting enhancers of haploinsufficient genes as a therapeutic intervention in ASD and other neurodevelopmental disorders.",
-   "abstract_license": "cc-by",
-   "arxiv": null,
-   "authors": [
-    "George T Chen",
-    "Gayatri Nair",
-    "Aubrey J. Osorio",
-    "Sandra M. Holley",
-    "Kimiya Ghassemzadeh",
-    "Yixuan Zhou",
-    "Jose Gonzalez",
-    "Jacqueline M. Martin",
-    "Congyi Lu",
-    "Neville E. Sanjana",
-    "Carlos Cepeda",
-    "Daniel H. Geschwind"
-   ],
-   "categories": [
-    "OpenAlex-field:Biochemistry, Genetics and Molecular Biology"
-   ],
-   "cited_by_count": 12,
-   "doi": "10.1038/s41593-026-02504-9",
-   "is_retracted": false,
-   "keywords": [
-    "autism spectrum disorder",
-    "haploinsufficiency",
-    "CHD8",
-    "SCN2A",
-    "enhancer mapping",
-    "human pluripotent stem cell-derived neurons",
-    "neurodevelopmental disorders"
-   ],
-   "language": "en",
-   "oa_created": "2024-03-22",
-   "peer_reviewed": true,
-   "publication": "Nature Neuroscience",
-   "publication_type": "article",
-   "published_date": "2026-11-13",
-   "related_versions": [],
-   "source_ids": [
-    "openalex:W4393063950"
-   ],
-   "title": "Enhancer-targeted CRISPR-A rescues haploinsufficiency and mutant phenotypes in organoid models of autism",
-   "topics": [
-    "CRISPR and Genetic Engineering",
-    "Molecular Biology"
-   ],
-   "updated_date": "2026-11-15",
-   "url": "https://doi.org/10.1038/s41593-026-02504-9"
-  },
-  "score": 4.47,
-  "seen": 1,
-  "suggested": "organoids",
-  "title": "Enhancer-targeted CRISPR-A rescues haploinsufficiency and mutant phenotypes in organoid models of autism",
-  "url": "https://doi.org/10.1038/s41593-026-02504-9"
  },
  {
   "added": "2026-11-30",
@@ -10686,6 +9841,62 @@
   "url": "https://arxiv.org/abs/2612.20381"
  },
  {
+  "added": "2026-12-17",
+  "arxiv": "2612.23474",
+  "candidates": [
+   [
+    "llm-based-agents",
+    5.82
+   ],
+   [
+    "large-language-models",
+    3.3
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23474",
+   "title:llmtooluseovermcptoollevelexperienceandcrossserverinteroperabilityinengineeringdesign|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer and openEMS) through the Model Context Protocol, and tested two ideas. The first is experience kept with each tool: rules and write-ups that the agent records after each run and reads before the next. After the agent built 15 training boards, it built 15 unseen boards twice each, with and without this experience. With experience, 16 of 30 runs passed every required check, against 8 of 30 without (paired two-sided exact Wilcoxon test, p = 0.035). Experience removed most design rule violations, but not the unconnected pads that the agent's own check could not see. The second idea is passing design files directly between the programs. One request took a regulator board through all five programs with no person between the steps; 12 of 16 tasks passed once four defects in the environment were fixed. Experience helps where the tool reports the problem, and automated chains carry numerical errors as faithfully as files.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23474",
+   "authors": [
+    "Amir Behbahanian",
+    "Kyungjin Moon"
+   ],
+   "categories": [
+    "arXiv:cs.SE",
+    "arXiv:cs.AI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23474"
+   ],
+   "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23474"
+  },
+  "score": 5.82,
+  "seen": 1,
+  "suggested": "llm-based-agents",
+  "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+  "url": "https://arxiv.org/abs/2612.23474"
+ },
+ {
   "added": "2026-12-16",
   "arxiv": "2612.20366",
   "candidates": [
@@ -10758,6 +9969,265 @@
   "suggested": "carbon-nanotubes",
   "title": "Observation of terahertz emission due to interband transitions in narrow-gap carbon nanotubes",
   "url": "https://arxiv.org/abs/2612.20366"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23530",
+  "candidates": [
+   [
+    "prepare-and-measure-qkd",
+    5.42
+   ],
+   [
+    "quantum-key-distribution",
+    4.34
+   ],
+   [
+    "quantum-networks",
+    3.74
+   ],
+   [
+    "quantum-communication",
+    3.1
+   ],
+   [
+    "statistics",
+    1.05
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23530",
+   "title:tighterphaseerrorboundfromjointfinitestatisticsindecoystatebb84|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Finite statistical fluctuations limit the performance of quantum key distribution, particularly in free-space and mobile links where channel loss and short communication windows restrict data collection. In conventional phase-error estimation for decoy-state BB84, combining separate worst-case estimates of single-photon detection and error counts can introduce additional conservatism. Here, we develop a joint finite-statistics approach that obtains a tighter phase-error bound by consistently accounting for these counts within the constraints imposed by decoy-state estimation. We prove that the method preserves the original parameter-estimation failure budget and composable-security guarantee, without modifying the underlying quantum communication protocol. Simulations using both analytical and numerical statistical tools show higher secret-key rates and reduced sifted-data requirements for positive key generation in the investigated finite-block regime, with the largest relative gains near the positive-key threshold. By reducing finite-data requirements, this approach may facilitate secure key generation during short communication windows in satellite-to-ground and mobile-platform links, supporting the development of more flexible quantum networks.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23530",
+   "authors": [
+    "Xiang Wang",
+    "Jia-Xuan Li",
+    "Feng-Yu Lu",
+    "Zhen-Qiang Yin",
+    "Shuang Wang",
+    "Wei Chen",
+    "De-Yong He",
+    "Guang-Can Guo",
+    "Zheng-Fu Han"
+   ],
+   "categories": [
+    "arXiv:quant-ph"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23530"
+   ],
+   "title": "Tighter phase-error bound from joint finite statistics in decoy-state BB84",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23530"
+  },
+  "score": 5.42,
+  "seen": 1,
+  "suggested": "prepare-and-measure-qkd",
+  "title": "Tighter phase-error bound from joint finite statistics in decoy-state BB84",
+  "url": "https://arxiv.org/abs/2612.23530"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23521",
+  "candidates": [
+   [
+    "magnetic-materials",
+    5.4
+   ],
+   [
+    "dark-matter",
+    3.5
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23521",
+   "title:highpermeabilitymagneticmaterialsastransducersofexoticfields|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Exotic fields associated with ultralight dark matter and spin-dependent fifth forces can couple to electron spins and drive magnetization in magnetic materials. We investigate high-permeability magnetic materials as transducers that convert such fields into physical Maxwell magnetic fields. Within a quasistatic linear-response model for spin-dominated materials, we retain the spatial divergence of the effective spin-coupling field and derive the exact magnetic response at the center of a spherical shell driven by a finite-range monopole--dipole interaction. In the high-permeability limit, the signal amplification factor scales as $(3/2)(λ_{\\rm C}/r_a)^2e^{r_a/λ_{\\rm C}}$ for a cavity radius $r_a$ much larger than the interaction range $λ_{\\rm C}$. In this limit, the dominant Yukawa attenuation is governed by the shorter source-to-inner-surface distance rather than the full source--detector separation, with magnetostatic transmission conveying the signal to the detector. At a fixed source-to-inner-surface distance no larger than the interaction range, the absolute signal gain relative to the direct interaction at the same source--detector separation is maximized at $r_a\\simeq4λ_{\\rm C}$. We further establish a general high-permeability boundary condition for closed shells and recover the exact correspondence with conventional magnetic shielding in the spatially uniform limit relevant to ultralight axion dark matter. These results reveal the crucial role of the spatial structure of exotic fields in magnetic transduction and establish a theoretical framework for exploiting magnetic materials as signal transducers in searches for new physics.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23521",
+   "authors": [
+    "Yiwei Huang",
+    "Chunlong Li",
+    "Yu Zhang",
+    "Fei Xue"
+   ],
+   "categories": [
+    "arXiv:hep-ph",
+    "arXiv:astro-ph.CO",
+    "arXiv:hep-ex",
+    "arXiv:physics.atom-ph",
+    "arXiv:physics.ins-det"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23521"
+   ],
+   "title": "High-Permeability Magnetic Materials as Transducers of Exotic Fields",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23521"
+  },
+  "score": 5.4,
+  "seen": 1,
+  "suggested": "magnetic-materials",
+  "title": "High-Permeability Magnetic Materials as Transducers of Exotic Fields",
+  "url": "https://arxiv.org/abs/2612.23521"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23529",
+  "candidates": [
+   [
+    "transfer-learning",
+    5.1
+   ],
+   [
+    "calibration",
+    0.33
+   ],
+   [
+    "analysis",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1016/j.measurement.2025.117206",
+  "keys": [
+   "arxiv:2612.23529",
+   "doi:10.1016/j.measurement.2025.117206",
+   "title:anovelsixdimensionalmicrovibrationmeasurementplatformcalibratedbytransferlearningdnn|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "In this paper, we developed a micro-vibration measurement platform using five piezoelectric sensors. Compared to the traditional four-sensor measurement configuration, this design offers enhanced stiffness and expands the measurable frequency bandwidth. Through finite element analysis and optimized design, we determined the structural parameters of the platform and maximized its fundamental frequency. Additionally, a novel transfer learning algorithm was implemented for dynamic calibration. Within the calibration frequency band, this transfer learning approach utilizes the optimized parameters of the deep neural network (DNN) from the previous frequency as the initialization parameters for the next frequency. This process enables the reuse of structural information across the entire frequency band, thereby improving the network's convergence rate and reducing the workload required for tuning training parameters.The calibrated platform can accurately measure generalized forces within the frequency range of 10 to 600 Hz.These results indicate that the calibrated measurement platform meets the requirements for precise measurements.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23529",
+   "authors": [
+    "Haodong Cui",
+    "Mingming Xu",
+    "Jiangpei Dou"
+   ],
+   "categories": [
+    "arXiv:astro-ph.IM"
+   ],
+   "cited_by_count": null,
+   "doi": "10.1016/j.measurement.2025.117206",
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": null,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [
+    {
+     "doi": "10.1016/j.measurement.2025.117206",
+     "relation": "published_version",
+     "source": "arxiv"
+    }
+   ],
+   "source_ids": [
+    "arxiv:2612.23529"
+   ],
+   "title": "A novel six-dimensional micro-vibration measurement platform calibrated by transfer learning DNN",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23529"
+  },
+  "score": 5.1,
+  "seen": 1,
+  "suggested": "transfer-learning",
+  "title": "A novel six-dimensional micro-vibration measurement platform calibrated by transfer learning DNN",
+  "url": "https://arxiv.org/abs/2612.23529"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23492",
+  "candidates": [
+   [
+    "text-to-image-generation",
+    5.0
+   ],
+   [
+    "power-transformers",
+    1.25
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23492",
+   "title:cloopedditscompressedloopeddiffusiontransformersforefficienttexttoimagesynthesis|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Looped Diffusion Transformers (Looped-DiTs) have shown considerable potential in text-to-image generation tasks. By iteratively applying the same transformer blocks in a recurrent manner, a looped diffusion transformer can generate higher-quality images than vanilla diffusion transformers by progressively refining its own internal representations before making a final prediction. Despite their strong performance, Looped-DiTs are inefficient, as each extra loop adds new compute overheads. To address this challenge, we propose Compressed Looped Diffusion Transformers (C-Looped-DiTs). Instead of looping all tokens directly, C-Looped-DiTs compress the image tokens before the loop operation and decompress them after the loop operation, greatly reducing the computational overhead of each additional loop. The compression modules employ an entropy-based region grouping policy that prioritizes compressing low-complexity regions that benefit little from extra looped refinement passes. Using Looped-DiT-B/16 as the base model, C-Looped-DiT-B/16 achieves comparable performance on text-to-image generation benchmarks such as GenEval, DPG and SpatialGenEval while reducing the total compute by 40% during sampling. These results establish C-Looped-DiT as an effective and efficient method for building image generation models.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23492",
+   "authors": [
+    "Shufan Li",
+    "Akash Gokul",
+    "Konstantinos Kallidromitis",
+    "Aditya Grover"
+   ],
+   "categories": [
+    "arXiv:cs.CV"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23492"
+   ],
+   "title": "C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23492"
+  },
+  "score": 5.0,
+  "seen": 1,
+  "suggested": "text-to-image-generation",
+  "title": "C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis",
+  "url": "https://arxiv.org/abs/2612.23492"
  },
  {
   "added": "2026-12-16",
@@ -10881,6 +10351,68 @@
   "url": "https://arxiv.org/abs/2612.20380"
  },
  {
+  "added": "2026-12-17",
+  "arxiv": "2612.23545",
+  "candidates": [
+   [
+    "operating-systems",
+    4.8
+   ],
+   [
+    "artificial-intelligence",
+    1.2
+   ],
+   [
+    "statistics",
+    0.39
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23545",
+   "title:waveformsasanoperatingsystemasignalchannelabstractionforairan|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Artificial intelligence-radio access network (AI-RAN) systems operating directly on in-phase/quadrature (I/Q) symbols are typically trained under fixed statistical assumptions, most notably under additive white Gaussian noise (AWGN). In practical deployments, however, wireless channels and radio frequency (RF) hardware exhibit diverse, environment-dependent distortion statistics that cannot be captured by a single training distribution. AI-generated symbols are also model-dependent and opaque, introducing uncertainty in RF front-end design. This article argues that AI-RAN requires an abstraction layer, analogous to an operating system in computing, that mediates between black-box AI models and heterogeneous wireless channels. We propose a waveform-level abstraction framework that regularizes both signal and error statistics at the AI-RF interface. Specifically, we identify distinct waveform-design requirements for AI-native systems and develop corresponding principles for regularizing model-dependent signal statistics and deployment-dependent errors. This framework suggests a path toward train-once, deploy-broadly operation through a standardized statistical interface, supported by over-the-air experiments, and positions waveform design as an architectural tool for robust, portable, and scalable AI-native wireless systems.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23545",
+   "authors": [
+    "Hanju Yoo",
+    "Minjae Ko",
+    "Songkuk Kim",
+    "Chan-Byoung Chae",
+    "Robert W. Heath"
+   ],
+   "categories": [
+    "arXiv:eess.SP"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23545"
+   ],
+   "title": "Waveforms as an Operating System: A Signal-Channel Abstraction for AI-RAN",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23545"
+  },
+  "score": 4.8,
+  "seen": 1,
+  "suggested": "operating-systems",
+  "title": "Waveforms as an Operating System: A Signal-Channel Abstraction for AI-RAN",
+  "url": "https://arxiv.org/abs/2612.23545"
+ },
+ {
   "added": "2026-12-16",
   "arxiv": "2612.20329",
   "candidates": [
@@ -10990,6 +10522,387 @@
   "url": "https://arxiv.org/abs/2612.20370"
  },
  {
+  "added": "2026-12-17",
+  "arxiv": "2612.23516",
+  "candidates": [
+   [
+    "vision-language-models",
+    4.34
+   ],
+   [
+    "deep-learning",
+    3.74
+   ],
+   [
+    "machine-learning",
+    3.1
+   ],
+   [
+    "multimodal-interaction",
+    1.8
+   ],
+   [
+    "analysis",
+    0.33
+   ]
+  ],
+  "confidence": "medium",
+  "doi": "10.1145/3776574.3831226",
+  "keys": [
+   "arxiv:2612.23516",
+   "doi:10.1145/3776574.3831226",
+   "title:humanasasensorinferringindividualstatesfromteammatesalonevialatentgroupstatemodeling|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Can an individual's internal state be inferred in the absence of direct observation? This question is increasingly critical in multimodal interaction settings where privacy constraints, occlusion, or sensor failure render self-centric sensing unreliable or unavailable. In this paper, we introduce a novel task formulation for multimodal interaction analysis, termed human-as-a-sensor, in which the state of a target individual is inferred exclusively from the multimodal behavior of their teammates. We investigate this problem in the context of group collaboration, focusing on the estimation of individual engagement and emergent leadership. To address the inherent challenges of this setting, we propose a Latent Group State Model (LGSM), a structured framework that first encodes teammates' multimodal signals into a shared latent representation capturing group interaction dynamics, and subsequently performs target-conditioned inference. We evaluate the proposed formulation and model on a multimodal dataset of three-person teams. Our results demonstrate that LGSM significantly outperforms conventional machine learning, deep learning, and vision-language model baselines in the others-only setting. Analyses indicate that performance gains are most pronounced in interaction-dense segments, that multimodal fusion plays a critical role in improvements. Rather than substituting direct sensing, the proposed formulation offers a complementary paradigm for privacy-aware and robust multimodal interaction analysis in scenarios where direct observation is infeasible or intentionally restricted.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23516",
+   "authors": [
+    "Zhaobo Zheng",
+    "Navid Salami Pargoo",
+    "Kumar Akash",
+    "Teruhisa Misu"
+   ],
+   "categories": [
+    "arXiv:cs.LG"
+   ],
+   "cited_by_count": null,
+   "doi": "10.1145/3776574.3831226",
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": null,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [
+    {
+     "doi": "10.1145/3776574.3831226",
+     "relation": "published_version",
+     "source": "arxiv"
+    }
+   ],
+   "source_ids": [
+    "arxiv:2612.23516"
+   ],
+   "title": "Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23516"
+  },
+  "score": 4.34,
+  "seen": 1,
+  "suggested": "vision-language-models",
+  "title": "Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling",
+  "url": "https://arxiv.org/abs/2612.23516"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2604.10888",
+  "candidates": [
+   [
+    "algebraic-number-theory",
+    4.34
+   ],
+   [
+    "number-theory",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2604.10888",
+   "title:charactervaluesandconductorsoflowrankgroupsoflietype|2026"
+  ],
+  "reason": "backlog'dan: güven düştü (taksonomi değişmiş olabilir)",
+  "record": {
+   "abstract": "Let $χ$ be a complex irreducible character of a finite group $G$. The conductor of $χ$, denoted $c(χ)$, is the smallest positive integer $n$ such that $χ(x)\\in \\mathbb{Q}(\\exp({2πi/n}))$ for all $x\\in G$. We show that for certain rank $1$ finite groups of Lie type, the conductor $c(χ)$ is realized at a single group element; that is, there exists $g\\in G$ such that $c(χ)=c(χ(g))$. In some quasisimple cases, we further prove that the field of values \\(\\mathbb{Q}(χ)\\) is generated by a single value. This phenomenon, which is related to a well-known conjecture of W.~Feit, was recently observed by Boltje \\emph{et al.} in their reduction of the conjecture to finite simple groups. Our approach uses techniques from algebraic number theory together with the known character tables of these groups.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2604.10888",
+   "authors": [
+    "Christopher Herbig",
+    "Nguyen N. Hung"
+   ],
+   "categories": [
+    "arXiv:math.RT",
+    "arXiv:math.GR",
+    "arXiv:math.NT"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-04-13",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2604.10888"
+   ],
+   "title": "Character values and conductors of low-rank groups of Lie type",
+   "topics": [],
+   "updated_date": "2026-04-15",
+   "url": "https://arxiv.org/abs/2604.10888"
+  },
+  "score": 4.34,
+  "seen": 1,
+  "suggested": "algebraic-number-theory",
+  "title": "Character values and conductors of low-rank groups of Lie type",
+  "url": "https://arxiv.org/abs/2604.10888"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23479",
+  "candidates": [
+   [
+    "vision-language-action-models",
+    4.3
+   ],
+   [
+    "reinforcement-learning",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23479",
+   "title:gazesafeamultiarmsimulationbenchmarkforgazeguidedheavyloadassistance|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Helping a person hold a heavy load changes standard robot safety. Unlike tabletop tasks where idling is safe, pausing under a suspended battery tray or engine shield drops the part onto the human worker, while early motion pinches hands. Because people look at a fastener before reaching, wearable eye gaze signals when to brace and which arms must wait. We introduce GazeSafe, a physics-based benchmark for gaze-guided multi-arm safety across seven industrial workspaces (two to four arms, 5 to 34 kilogram loads) with 7,000 training demonstrations, 700 unseen trials, perturbations, and camera controls. Across eleven learned policies, wearable eye gaze improves Safe Success on every policy with little speed cost, while fixed head cameras match gaze-free baselines and task-only Success Rate misses many safety failures. Even with 1,000 demonstrations, multi-stage Safe Success stays low, larger vision-language-action models and online reinforcement learning trail top action-chunking and multi-arm policies, three- and four-arm scaling fails from lost load support and wrong arm choice, and most policies remain too slow for real-time closed-loop control.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23479",
+   "authors": [
+    "Trong-Thang Pham",
+    "Phu Loc Nguyen",
+    "Hao Vo",
+    "Ngo Xuan Cuong",
+    "Anh Nguyen",
+    "Hien Van Nguyen",
+    "Ngan Le"
+   ],
+   "categories": [
+    "arXiv:cs.RO"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23479"
+   ],
+   "title": "GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23479"
+  },
+  "score": 4.3,
+  "seen": 1,
+  "suggested": "vision-language-action-models",
+  "title": "GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance",
+  "url": "https://arxiv.org/abs/2612.23479"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23531",
+  "candidates": [
+   [
+    "particle-in-cell-simulation",
+    4.3
+   ],
+   [
+    "turbulence",
+    1.85
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23531",
+   "title:magneticenergyconversionduringturbulentreconnectionintheearthsmagnetotail|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Mechanisms for the release of magnetic energy are explored with Magnetospheric Multiscale (\\textit{MMS}) mission data taken during turbulent reconnection in the Earth's magnetotail and the results contrasted with data taken during periods of magnetosheath turbulence. Magnetic energy conversion can be decomposed into contributions from parallel electric fields, compressions or expansions, and magnetic tension. A key energization channel is field-line contraction, whose guiding-center proxy, Fermi acceleration, is proportional to $\\mathbf{v}_{E} \\cdot \\mathbfκ$, where $\\mathbf{v}_{E} = \\mathbf{E} \\times \\mathbf{B}/B^2$ and $\\mathbfκ = (\\hat{\\mathbf{b}}\\cdot\\nabla)\\hat{\\mathbf{b}}$ is the magnetic curvature. The magnetotail events exhibit positive skewnesses in flow-curvature distributions, indicating energy conversion due to field-line contraction. The magnetosheath events do not exhibit a consistent positive skewness across intervals and diagnostics. The parallel electric-field term is consistently smaller implying that energy conversion is primarily due to the other terms, a result consistent with the dominance of the ion bulk flow and enthalpy flux during reconnection. The compressional contribution is comparable to, and sometimes larger than, the tension contribution. However, the compression terms have both positive and negative skews in the magnetotail events, so their overall role remains unclear. A complementary particle-in-cell simulation demonstrates how these contributions are organized spatially. Reconnection outflows feature large tension-driven energy release while parallel electric field work remains highly localized near the x-lines. Thus, both observations and simulation results support field-line contraction as a robust signature of reconnection-driven energy release while revealing that compressional energy exchange can also play an important role.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23531",
+   "authors": [
+    "Yanwen Wang",
+    "M. Swisdak",
+    "J. F. Drake",
+    "Michael A. Shay",
+    "Alexandros Chasapis",
+    "Giulia Cozzani"
+   ],
+   "categories": [
+    "arXiv:physics.space-ph"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23531"
+   ],
+   "title": "Magnetic Energy Conversion during Turbulent Reconnection in the Earth's Magnetotail",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23531"
+  },
+  "score": 4.3,
+  "seen": 1,
+  "suggested": "particle-in-cell-simulation",
+  "title": "Magnetic Energy Conversion during Turbulent Reconnection in the Earth's Magnetotail",
+  "url": "https://arxiv.org/abs/2612.23531"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23503",
+  "candidates": [
+   [
+    "cosmic-microwave-background",
+    4.24
+   ],
+   [
+    "importance-sampling",
+    1.5
+   ],
+   [
+    "statistics",
+    0.33
+   ],
+   [
+    "modulation",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23503",
+   "title:fieldlevelnongaussianinferencefromgaussianconstrainedrealizationsapplicationtothesqueezedcmbbispectrum|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Field-level inference can preserve information lost in summary statistics, but direct non-Gaussian sampling is costly. By contrast, Gibbs samplers efficiently generate Gaussian constrained realizations (GCRs). Where observations are masked or noisy, however, the Gaussian prior dominates, suppressing non-Gaussian couplings such as large-scale modulation of small-scale variance. We introduce a field-level importance sampling framework that reuses existing posterior draws, including GCRs, to infer non-Gaussian statistics and marginal likelihood ratios without running a new sampler. When the reference and target posteriors overlap well, direct prior-ratio reweighting suffices. When larger masks, higher noise, or stronger non-Gaussianity reduce the effective sample size, invertible field transports reshape poorly constrained modes to improve overlap, and multiple importance sampling combines the transported draws. We apply the method to the squeezed bispectrum of simulated, masked cosmic microwave background temperature maps. At $\\ell_{\\max}=512$, direct reweighting of $64$ existing draws costs under $20\\,\\mathrm{CPU\\text{-}s}$, while adaptive transport and reweighting average about $440\\,\\mathrm{CPU\\text{-}s}$ per map. The framework yields credible intervals directly from the posterior, reconstructs scale-dependent bispectra, and supports Bayesian model selection. It also jointly infers the power spectrum and bispectrum amplitude, eliminating the bias that arises when conventional cubic estimators are normalized using incorrect large-scale power.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23503",
+   "authors": [
+    "Zheng Zhang",
+    "Philip Bull"
+   ],
+   "categories": [
+    "arXiv:astro-ph.CO"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23503"
+   ],
+   "title": "Field-Level Non-Gaussian Inference from Gaussian Constrained Realizations: Application to the Squeezed CMB Bispectrum",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23503"
+  },
+  "score": 4.24,
+  "seen": 1,
+  "suggested": "cosmic-microwave-background",
+  "title": "Field-Level Non-Gaussian Inference from Gaussian Constrained Realizations: Application to the Squeezed CMB Bispectrum",
+  "url": "https://arxiv.org/abs/2612.23503"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23508",
+  "candidates": [
+   [
+    "large-language-models",
+    4.24
+   ],
+   [
+    "llm-based-agents",
+    4.02
+   ],
+   [
+    "reinforcement-learning",
+    3.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23508",
+   "title:trainingllmagentstorecoverfromtoolresponseinterruptions|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from such interruptions underexplored. To address this gap, we introduce an operational taxonomy of tool-response interruptions comprising runtime execution, response integrity, and content consistency. Building on this taxonomy, we propose TRIAL, an interruption-aware reinforcement learning (RL) framework that jointly learns recovery from controlled tool-response interruptions and tool use from clean trajectories. Experiments across three model scales on five benchmarks spanning general tool use and recovery from tool-side perturbations show that TRIAL achieves higher average performance than the corresponding base and GRPO baselines. In the recovery-focused evaluation, TRIAL also recovers more often from perturbations and incurs lower additional interaction costs than both baselines. Across seven out-of-domain benchmarks, the TRIAL-trained models also retain general-task performance.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23508",
+   "authors": [
+    "Sirui Chen",
+    "Yutian Chen",
+    "Yuting Luo",
+    "Yu Wang",
+    "Beier Zhu",
+    "Hanwang Zhang",
+    "Shengjie Zhao",
+    "Chaochao Lu"
+   ],
+   "categories": [
+    "arXiv:cs.CL",
+    "arXiv:cs.AI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23508"
+   ],
+   "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23508"
+  },
+  "score": 4.24,
+  "seen": 1,
+  "suggested": "large-language-models",
+  "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+  "url": "https://arxiv.org/abs/2612.23508"
+ },
+ {
   "added": "2026-12-16",
   "arxiv": "2612.20397",
   "candidates": [
@@ -11041,6 +10954,246 @@
   "suggested": "large-language-models",
   "title": "How Much Can Stealthy Insiders Degrade a Team of LLM Agents?",
   "url": "https://arxiv.org/abs/2612.20397"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23471",
+  "candidates": [
+   [
+    "automatic-speech-recognition",
+    3.9
+   ],
+   [
+    "large-language-models",
+    2.1
+   ],
+   [
+    "bootstrap",
+    0.52
+   ],
+   [
+    "acoustics",
+    0.26
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23471",
+   "title:notetoselfgroundedentitymemoryforconversationalasr|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Human listeners adapt to a conversation's recurring vocabulary as a call unfolds; ASR systems do not. Conversational ASR is open-world: useful entities are unknown in advance and new ones emerge mid-call. Existing text biasing assumes a pre-specified vocabulary or trusted history within a bounded window, while feeding back a recognizer's own transcripts propagates errors and degrades recognition. We introduce open-vocabulary hypothesis-written memory (HWM), a grounded entity store in the shared text-audio embedding space of a frozen speech-LLM recognizer. HWM writes entities from its own ASR hypotheses as soft tokens; a lightweight retrieval head queries the store with projected audio and injects matching entries to guide decoding. No preknown vocabulary or ground truth is needed, and one mechanism serves both batch and chunk-streaming inference. Because retrieval is keyed by sound, memory adapts the frozen recognizer to the call's vocabulary, with acoustic queries offering suggestive tolerance to spoken variation. On TRADE, HWM achieves lower WER point estimates than the no-context floor in every evaluated cell (p < 0.001 under conversation- or recording-level paired bootstrap across Fisher, AgentCalls, and 15 unseen TEDLIUM talks), yielding 13.1-14.6% relative WER reduction (WERR) in batch and 27.0-29.0% WERR over the streaming floor (recovering 76-84% of the chunking penalty vs. the offline floor) on Fisher, 4.3-6.0% WERR on AgentCalls, and 12.7% batch / 14.6% streaming WERR on clean TEDLIUM. On public frozen Canary-Qwen-2.5B, HWM achieves lower point-estimate WER in all eight evaluated cells (significant in six), retaining roughly half of the read gain on AgentCalls. When one side of a conversation is known, as with a voice agent's turns, a co-trained text adaptor adds further gains.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23471",
+   "authors": [
+    "Shanil Puri",
+    "Woojeong Jin",
+    "Yashish M. Siriwardena",
+    "Cindy Tseng",
+    "Jayadev Billa",
+    "Tanmay Laud",
+    "Mufan Sang",
+    "Shinji Watanabe",
+    "Subhabrata Mukherjee"
+   ],
+   "categories": [
+    "arXiv:cs.CL",
+    "arXiv:cs.SD"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23471"
+   ],
+   "title": "Note to Self: Grounded Entity Memory for Conversational ASR",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23471"
+  },
+  "score": 3.9,
+  "seen": 1,
+  "suggested": "automatic-speech-recognition",
+  "title": "Note to Self: Grounded Entity Memory for Conversational ASR",
+  "url": "https://arxiv.org/abs/2612.23471"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23524",
+  "candidates": [
+   [
+    "vision-language-action-models",
+    3.9
+   ],
+   [
+    "grasping",
+    1.94
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23524",
+   "title:afewminutesofrobotmotionmakelocationwordsusableforavla|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Vision-language-action (VLA) policies fine-tuned on LIBERO-Object clear nearly every benchmark episode, yet each target item starts at almost the same table coordinate across its demonstrations, so a policy can memorize where to go without locating what to pick. When object positions swap, the released SimVLA and VLA-Adapter-Pro solve none of 400 test episodes, and SimVLA drives back to the target's training spot in 90.8% of trials (route replay). We address this shortcut without new human demonstrations by pairing two low-cost remedies. First, our location inputs give the policy gripper-relative direction words, which SAM 2 and depth compute from a single operator mark drawn at the beginning of the task, together with a camera crop that moves with the gripper to hide global table coordinates. Second, a scripted robot records 18 minutes of contact-free approaches and carries with no grasps. Neither remedy works alone. On SimVLA, motion data alone reach 0.4% swap success and location inputs reach 12.0%, whereas combining them reaches 67.8% (and pointing the words at a distractor redirects the hand in 81.2% of trials). When a motion planner brings the hand within 6 cm of the target, untouched SimVLA already grasps 78.2% (so the shortcut sits mainly in the reach), while our recipe further raises near-target grasping to 93.5%. Applied without new human grasps, the combined recipe lifts VLA-Adapter-Pro to 48.5% and fine-tuned $π_{0.5}$ to 83.2% on the swap (97.0% in domain on $π_{0.5}$), and location inputs lift physical hover grasping from 0.0% to 40.0% on a Franka arm.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23524",
+   "authors": [
+    "Zhengcheng Shen",
+    "Florian Fleckner",
+    "Volodymyr Shcherbyna",
+    "Jiaming Wang",
+    "Jens Lambrecht",
+    "Linh Kästner"
+   ],
+   "categories": [
+    "arXiv:cs.RO",
+    "arXiv:cs.CV"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23524"
+   ],
+   "title": "A Few Minutes of Robot Motion Make Location Words Usable for a VLA",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23524"
+  },
+  "score": 3.9,
+  "seen": 1,
+  "suggested": "vision-language-action-models",
+  "title": "A Few Minutes of Robot Motion Make Location Words Usable for a VLA",
+  "url": "https://arxiv.org/abs/2612.23524"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23517",
+  "candidates": [
+   [
+    "large-language-models",
+    3.88
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23517",
+   "title:coreanagenticframeworkforrelationalschemaevolution|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "When a new table arrives at a relational database (RDB), the system must determine whether to insert its rows into an existing relation, extend that relation with new attributes, or create a new relation. Schema correspondences can suggest related columns, but do not determine the role of the incoming rows or the structural changes needed to accommodate them. We formulate this task as incoming-table-driven RDB evolution and present CoRE, a hybrid agentic framework combining semantic profiling and relational candidate selection with joint database-level evolution reasoning. CoRE compiles the inferred transformation into an explicit proposal and assesses a before-and-after preview through deterministic structural checks and large language model (LLM)-based semantic plausibility assessment. Across 1,100 controlled cases spanning four database benchmarks, CoRE achieves the highest decision macro-F1, target-table accuracy, and proposal F1 among the evaluated methods, exceeding a single-shot LLM baseline by up to 27.9 percentage points in decision macro-F1. The source code and accompanying artifacts are available at https://github.com/RazeenLI/CoRE.git.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23517",
+   "authors": [
+    "Runze Li",
+    "Hanchen Wang",
+    "Ying Zhang",
+    "Wenjie Zhang"
+   ],
+   "categories": [
+    "arXiv:cs.DB",
+    "arXiv:cs.AI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23517"
+   ],
+   "title": "CoRE: An Agentic Framework for Relational Schema Evolution",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23517"
+  },
+  "score": 3.88,
+  "seen": 1,
+  "suggested": "large-language-models",
+  "title": "CoRE: An Agentic Framework for Relational Schema Evolution",
+  "url": "https://arxiv.org/abs/2612.23517"
+ },
+ {
+  "added": "2026-12-17",
+  "arxiv": "2612.23547",
+  "candidates": [
+   [
+    "large-language-models",
+    3.88
+   ],
+   [
+    "feedforward-neural-networks",
+    2.1
+   ]
+  ],
+  "confidence": "medium",
+  "doi": null,
+  "keys": [
+   "arxiv:2612.23547",
+   "title:howfarcanassociativelearningtakeapretrainedlanguagemodel|2026"
+  ],
+  "reason": "orta güven: kesin konum için inceleme gerekli",
+  "record": {
+   "abstract": "Recent in-place inference-time training methods on Large Language Models (LLMs) have demonstrated improved long-context reading comprehension and basic fact recall. These inference-time training methods update the MLP's incoming weights as soon as its activations are computed, learning by strengthening associations between concepts in the text, rather than through prediction error. This raises the question: how far can associative learning take an LLM? In this work, we introduce the Hebbian Update, and investigate the extent of new capabilities LLMs can acquire by learning through it. We ran 3 experiments on Qwen2.5-1.5B to investigate this. 1) We invented 512 facts. Qwen performed associative updates as it read each complete fact. Compared to the frozen Qwen accuracy of 0%, the updated model recalled 98.4% of newly assigned facts (504 of 512), storing 32 facts at a time. But can it teach LLMs more complex, generalized behaviors beyond fact memorization? 2) We test this by inventing new math operators, then we attempt to teach it to the LLM. Across nine rule-symbol combinations, accuracy on held-out expressions rose from 3.0% to 66.5% after training on solved examples and to 81.0% after rule-guided training. This shows that LLMs are capable of learning complex, generalized concepts, using inference-time associative updates. 3) Lastly we investigate whether LLMs can recall large bodies of text through only associative learning. Compared to the baseline frozen model which only recalled 1.1% of tokens across the stories, the updated model could perfectly recite 100% of stories starting from their titles. These experiments extend prior work by showing that associative updates can support learning beyond factual recall, achieving performance comparable to AdamW at substantially lower update costs.",
+   "abstract_license": "cc0-1.0 (arxiv metadata)",
+   "arxiv": "2612.23547",
+   "authors": [
+    "Maxwell Fung",
+    "Arman Omidvar"
+   ],
+   "categories": [
+    "arXiv:cs.AI"
+   ],
+   "cited_by_count": null,
+   "doi": null,
+   "is_retracted": null,
+   "keywords": [],
+   "language": "en",
+   "peer_reviewed": false,
+   "publication": "arXiv",
+   "publication_type": "preprint",
+   "published_date": "2026-12-15",
+   "related_versions": [],
+   "source_ids": [
+    "arxiv:2612.23547"
+   ],
+   "title": "How Far Can Associative Learning Take a Pretrained Language Model?",
+   "topics": [],
+   "updated_date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23547"
+  },
+  "score": 3.88,
+  "seen": 1,
+  "suggested": "large-language-models",
+  "title": "How Far Can Associative Learning Take a Pretrained Language Model?",
+  "url": "https://arxiv.org/abs/2612.23547"
  },
  {
   "added": "2026-12-16",
@@ -11104,290 +11257,5 @@
   "suggested": "large-language-models",
   "title": "Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse",
   "url": "https://arxiv.org/abs/2612.20324"
- },
- {
-  "added": "2026-12-16",
-  "arxiv": "2612.20371",
-  "candidates": [
-   [
-    "vision-language-models",
-    3.7
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.20371",
-   "title:rightnamewrongaddressvlmslookupknowledgebywhattheyseenotwhattheysay|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Fine-tuned to give an image a new name, vision-language models (VLMs) say it every time, yet Qwen3-VL-4B answers only 16.7% of follow-up questions about the entity, and 72.7% once that name is placed at the start of its answer. Standard metrics score the name, not the knowledge. VLMs look up knowledge by what they see, not what they say: retrieval runs through the address, a mid-layer representation of the perceived entity, while the name is read out downstream. In unedited models, transplanting another entity's mid-layer image states transfers its facts, while silencing the name does not remove them. Existing editors rewrite the name, leaving the image at its old address, and standard locality on unrelated inputs misses name spillover onto look-alikes. ReAddress moves the address without name supervision, then reads the name out of it, reaching 55.9% on Qwen3-VL-4B follow-up questions and beating every weight-editing baseline there and on Gemma-3-4B.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.20371",
-   "authors": [
-    "Zhiyun Shi"
-   ],
-   "categories": [
-    "arXiv:cs.CL",
-    "arXiv:cs.CV",
-    "arXiv:cs.LG"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-13",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.20371"
-   ],
-   "title": "Right Name, Wrong Address: VLMs Look Up Knowledge by What They See, Not What They Say",
-   "topics": [],
-   "updated_date": "2026-12-13",
-   "url": "https://arxiv.org/abs/2612.20371"
-  },
-  "score": 3.7,
-  "seen": 1,
-  "suggested": "vision-language-models",
-  "title": "Right Name, Wrong Address: VLMs Look Up Knowledge by What They See, Not What They Say",
-  "url": "https://arxiv.org/abs/2612.20371"
- },
- {
-  "added": "2026-12-16",
-  "arxiv": "2612.20394",
-  "candidates": [
-   [
-    "large-language-models",
-    3.7
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.20394",
-   "title:shoreparalleldecodingofmaskeddiffusionllmsunderspatialuncertainty|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Masked diffusion large language models (dLLMs) generate tokens in parallel by iteratively unmasking a response canvas within a fixed forward-pass budget. Abandoning left-to-right order introduces spatial uncertainty over where a response ends and which masked slots can be committed together. Ranking slots independently can cause premature truncation and same-pass repetition, whereas fixed blocks restrict lookahead and static positional schedules remain sensitive to canvas length. We propose SHORE, a training-free decoder that addresses both global boundary and local positional uncertainty without extra forward passes. Globally, change-point horizon pacing separates active content from tail padding, scales per-pass quotas by entropy, and reopens premature stops within budget. Locally, readout-aligned footprint repulsion spaces out uncertain near-duplicates without delaying confident adjacent tokens. At 64 passes, SHORE improves mean accuracy over the strongest baseline across four math and code benchmarks by 14.77 percentage points on LLaDA-8B and 17.54 on Dream-7B. It remains robust across the tested canvas lengths, transfers directly to Chinese math, and adapts to base models through a structural stopping rule. On a matched timing panel, 32-pass SHORE with horizon-guided dual KV caching achieves lower latency and higher pooled accuracy than 64-pass cached semi-autoregressive decoding. Our code is available at https://github.com/sugarblock233/SHORE.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.20394",
-   "authors": [
-    "Junzhao Huang",
-    "Tai Yu",
-    "Yiming Zhou",
-    "Ziyi Guo",
-    "Zhenhua Xu",
-    "Fengqi Yu",
-    "Yunyang Lu",
-    "Ziqian Gao",
-    "Changchun Zhou",
-    "Liang Xie"
-   ],
-   "categories": [
-    "arXiv:cs.LG"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-13",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.20394"
-   ],
-   "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty",
-   "topics": [],
-   "updated_date": "2026-12-13",
-   "url": "https://arxiv.org/abs/2612.20394"
-  },
-  "score": 3.7,
-  "seen": 1,
-  "suggested": "large-language-models",
-  "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty",
-  "url": "https://arxiv.org/abs/2612.20394"
- },
- {
-  "added": "2026-12-16",
-  "arxiv": "2612.20396",
-  "candidates": [
-   [
-    "mixture-of-experts",
-    3.7
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.20396",
-   "title:whenfewerexpertsgeneratemoretokensroutinggainandstoppinginreasoningmoes|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Reducing the number of active experts in a reasoning mixture-of-experts model can make decoding faster but answering slower. On Qwen3-30B-A3B, switching from eight experts to four increases fixed-length throughput by 6% at batch size 32 with 512-token prompts. Yet the model generates 15% more tokens per MATH-500 problem and takes longer to finish the batch. Across 3,168 sampled GPQA responses, the fraction that have ended their thinking segment by token 8,192 falls from 56.4% to 41.0%. At two experts, renormalizing the surviving weights also suppresses the closing delimiter at positions where the full model emitted it. Restoring either the magnitude or the direction of the expert output partially reverses this effect. When continuing unfinished GPQA traces, restoring direction alone yields a completion rate close to that of full routing but 26.3 percentage points lower accuracy. Keeping the original weights at four experts yields speedups of 1.26 to 1.32 on MATH-500, GPQA and multilingual reading comprehension, though the data do not establish that accuracy is preserved. In two MATH-500 replay experiments, shorter outputs account for 55-66% of the log speedup. Evaluating expert reduction therefore requires measuring both the workload a model generates and the correct answers it delivers.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.20396",
-   "authors": [
-    "Yongqin Zeng",
-    "Sicheng Pan",
-    "Jiale Wang",
-    "Hai-tao Zheng",
-    "Peng Liu"
-   ],
-   "categories": [
-    "arXiv:cs.CL"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-13",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.20396"
-   ],
-   "title": "When Fewer Experts Generate More Tokens: Routing Gain and Stopping in Reasoning MoEs",
-   "topics": [],
-   "updated_date": "2026-12-13",
-   "url": "https://arxiv.org/abs/2612.20396"
-  },
-  "score": 3.7,
-  "seen": 1,
-  "suggested": "mixture-of-experts",
-  "title": "When Fewer Experts Generate More Tokens: Routing Gain and Stopping in Reasoning MoEs",
-  "url": "https://arxiv.org/abs/2612.20396"
- },
- {
-  "added": "2026-12-16",
-  "arxiv": "2612.20402",
-  "candidates": [
-   [
-    "mixture-of-experts",
-    3.7
-   ],
-   [
-    "vision-transformers",
-    3.1
-   ],
-   [
-    "mechanistic-interpretability",
-    3.1
-   ],
-   [
-    "large-language-models",
-    2.1
-   ],
-   [
-    "power-transformers",
-    0.26
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.20402",
-   "title:circuitperturbcertifyingcircuitclaimsinllmsbeyondtheirpromptset|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Mechanistic interpretability explains LLM behavior through circuit claims, such as ``attention head 9.9 matters more than head 10.0''. Existing techniques give each component one importance score, measured on one prompt set. Yet on an LLM's real traffic, a different component can matter more. CircuitPERTURB checks a claim on every traffic mix the request logs allow. It certifies the claim, or abstains and names what to log next. With perturbation theory from quantum physics, it predicts how the pairing of clean and corrupted prompts changes a component's importance. At 7 billion parameters, its median error is 0.2--3%. We run 19 studies on dense and mixture-of-experts LLMs and vision transformers, with random, adversarial and real ChatGPT task mixes. On random and single-task mixes, activation and attribution patching name the wrong component in 16--75% of cases. Overall, CircuitPERTURB answers 87% of checkable cases, and only 0.3% are wrong.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.20402",
-   "authors": [
-    "Lang Liu",
-    "Minghui Lu",
-    "Xin Heng"
-   ],
-   "categories": [
-    "arXiv:cs.AI",
-    "arXiv:cs.LG"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-13",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.20402"
-   ],
-   "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
-   "topics": [],
-   "updated_date": "2026-12-13",
-   "url": "https://arxiv.org/abs/2612.20402"
-  },
-  "score": 3.7,
-  "seen": 1,
-  "suggested": "mixture-of-experts",
-  "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
-  "url": "https://arxiv.org/abs/2612.20402"
- },
- {
-  "added": "2026-12-16",
-  "arxiv": "2612.20321",
-  "candidates": [
-   [
-    "generative-models",
-    3.53
-   ]
-  ],
-  "confidence": "medium",
-  "doi": null,
-  "keys": [
-   "arxiv:2612.20321",
-   "title:generationinthelimitasacriterionofscientificsuccess|2026"
-  ],
-  "reason": "orta güven: kesin konum için inceleme gerekli",
-  "record": {
-   "abstract": "Generative models are judged to be learning, rather than reproducing their training data, when their outputs are valid and novel; Kleinberg and Mullainathan's generation in the limit idealizes this standard for the task of learning a formal language. We ask what it amounts to as a criterion of success for generative AI in science. In the topological framework of formal learning theory, generation is dual to the well-studied criterion of identification in the limit: identification seeks conjectures at least as strong as the true answer, generation seeks verifiable predictions at least as weak. Novelty in generation admits two readings: a prediction may be merely unobserved, or not entailed by the evidence. Only the second, logical novelty, commits a generator to predictions the evidence does not guarantee, and unlike the first it is insensitive to how evidence is labeled. Logical generation and identification are independent in general; however, on binary (yes/no) questions the former implies the latter.",
-   "abstract_license": "cc0-1.0 (arxiv metadata)",
-   "arxiv": "2612.20321",
-   "authors": [
-    "Brett Mullins"
-   ],
-   "categories": [
-    "arXiv:cs.LG",
-    "arXiv:cs.AI"
-   ],
-   "cited_by_count": null,
-   "doi": null,
-   "is_retracted": null,
-   "keywords": [],
-   "language": "en",
-   "peer_reviewed": false,
-   "publication": "arXiv",
-   "publication_type": "preprint",
-   "published_date": "2026-12-13",
-   "related_versions": [],
-   "source_ids": [
-    "arxiv:2612.20321"
-   ],
-   "title": "Generation in the Limit as a Criterion of Scientific Success",
-   "topics": [],
-   "updated_date": "2026-12-13",
-   "url": "https://arxiv.org/abs/2612.20321"
-  },
-  "score": 3.53,
-  "seen": 1,
-  "suggested": "generative-models",
-  "title": "Generation in the Limit as a Criterion of Scientific Success",
-  "url": "https://arxiv.org/abs/2612.20321"
  }
 ]

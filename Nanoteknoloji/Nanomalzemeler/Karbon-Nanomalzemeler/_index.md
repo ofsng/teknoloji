@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **18**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **19**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Structure of sulfur chains in single-walled carbon nanotubes from DFT calculations and X-ray absorption spectroscopy](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Islam-Structure-sulfur-chains-single.md) — Islam vd. (2026) · *Journal of Physics Condensed Matter* · hakemli
 - [Relationship between the structure of multi-walled carbon nanotubes, the degree of their acid functionalization and the electrical conductivity of an ABS-based composite filament for 3D printing](Karbon-Nanotupler/Cok-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Khantimerov-Relationship-between-the-structure.md) — Khantimerov (2026) · *Materials Technologies Design* · hakemli
 - [Opposite Charge Compensation and Interfacial Scattering Suppression Break the Thermoelectric Trade-Off in Pyrene/EDTA-2Na Co-Engineered Single-Walled Carbon Nanotubes](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Li-Opposite-Charge-Compensation-and.md) — Li vd. (2026) · *ACS Applied Materials & Interfaces* · hakemli
 - [Liquid-phase sorting of semiconducting single-walled carbon nanotubes for carbon-based integrated circuits: A material-quality perspective](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Chang-Liquid-phase-sorting-semiconducting.md) — Chang vd. (2026) · *Nano Research* · hakemli
@@ -96,7 +97,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Graphene nanoplatelets versus multi-walled carbon nanotubes in drum-wound carbon/epoxy prepreg laminates: Static strength and dynamic mechanical response at 0.5 wt% loading](Karbon-Nanotupler/Cok-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Guldas-Graphene-nanoplatelets-versus-multi.md) — Güldaş vd. (2026) · *Engineering Science and Technology an International Journal* · hakemli
 - [Joule Heating Meets Single-Walled Carbon Nanotubes: An Emerging Paradigm for Ultrafast 1D Nanomanufacturing](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Zhu-Joule-Heating-Meets-Single.md) — Zhu (2026) · *ACS Nano* · hakemli
 - [Paint-Selectable Polarity of Photothermoelectric Output in Half-Coated Single-Walled Carbon Nanotube Films](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Nakayama-Paint-Selectable-Polarity-Photothermoel.md) — Nakayama vd. (2026) · *Nanomaterials* · hakemli
-- [Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes](Karbon-Nanotupler/Tek-Duvarli-Karbon-Nanotupler/Arastirmalar/2026-Liu-Floating-catalyst-CVD-synthesis.md) — Liu vd. (2026) · *Fullerenes Nanotubes and Carbon Nanostructures* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

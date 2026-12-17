@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **20**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **21**.
 
 - [Direct immersion cooling for thermal management of power electronics](Arastirmalar/2026-Jadhav-Direct-immersion-cooling-for.md) — Jadhav vd. (2026) · *International Journal of Heat and Mass Transfer* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Inductive power transfer system for telemetric complexes measuring vibrations of ship shaft lines](Kablosuz-Guc-Aktarimi/Enduktif-Guc-Aktarimi/Arastirmalar/2026-Kushner-Inductive-power-transfer-system.md) — Kushner vd. (2026) · *Vestnik Gosudarstvennogo universiteta morskogo i rechnogo flota imeni admirala S O Makarova* · hakemli
 - [AI-assisted design and control of a landsman converter for electric vehicle charging applications with advanced power factor correction](Dogrultucular/Guc-Faktoru-Duzeltme/Arastirmalar/2026-Kollati-assisted-design-and-control.md) — Kollati vd. (2026) · *International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering* · hakemli
 - [Quasi-three-phase phasor shielding via receiver–shield tuning in LCC-S wireless power transfer](Kablosuz-Guc-Aktarimi/Arastirmalar/2026-Woo-Quasi-three-phase-phasor.md) — Woo vd. (2026) · *Scientific Reports* · hakemli
 - [Comprehensive design, modeling and performance benchmarking of front-end power factor correction converter architectures for level-2 electric vehicle charger](Dogrultucular/Guc-Faktoru-Duzeltme/Arastirmalar/2026-Tiruneh-Comprehensive-design-modeling-and.md) — Tiruneh vd. (2026) · *Scientific Reports* · hakemli
@@ -100,7 +101,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Design and implementation of a High-Gain Push-Pull DC-DC Converter with two internal medium-frequency transformers for photovoltaic systems](DA-DA-Donusturuculer/Arastirmalar/2026-Franco-Design-and-implementation-High.md) — Franco vd. (2026) · *Engineering Research Express* · hakemli
 - [Experimental research on characteristics of magnetic coupling resonance wireless power transfer system based on non-uniform low-frequency electromagnetic metamaterials](Kablosuz-Guc-Aktarimi/Arastirmalar/2026-Hu-Experimental-research-characteristics-magneti.md) — Hu vd. (2026) · *Physica Scripta* · hakemli
 - [Direct immersion cooling for thermal management of power electronics](Arastirmalar/2026-Jadhav-Direct-immersion-cooling-for.md) — Jadhav vd. (2026) · *International Journal of Heat and Mass Transfer* · hakemli
-- [Efficiency Optimization of LLC Resonant Converters via Combined Analytical Modeling and Data-Assisted Visualization](DA-DA-Donusturuculer/Rezonansli-Donusturuculer/Arastirmalar/2026-Athar-Efficiency-Optimization-LLC-Resonant.md) — Athar vd. (2026) · *Electronics* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Effectiveness of Nutritional Intervention in Reduction of Gastrointestinal Toxicity during External Beam Radiotherapy in Women with Gynecological Tumors](Arastirmalar/2026-Soto-Lugo-Effectiveness-Nutritional-Intervention.md) — Soto-Lugo vd. (2026) · *Gaceta Mexicana de Oncología* · hakemli · atıf: 4
 - [Safety and efficacy of transurethral resection of the prostate before external beam radiotherapy in patients with prostate cancer and lower urinary tract symptoms.](Arastirmalar/2026-Vrij-Safety-and-efficacy-transurethral.md) — Vrij vd. (2026) · *The Journal of Urology* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Effectiveness of Nutritional Intervention in Reduction of Gastrointestinal Toxicity during External Beam Radiotherapy in Women with Gynecological Tumors](Arastirmalar/2026-Soto-Lugo-Effectiveness-Nutritional-Intervention.md) — Soto-Lugo vd. (2026) · *Gaceta Mexicana de Oncología* · hakemli · atıf: 4
 - [Safety and efficacy of transurethral resection of the prostate before external beam radiotherapy in patients with prostate cancer and lower urinary tract symptoms.](Arastirmalar/2026-Vrij-Safety-and-efficacy-transurethral.md) — Vrij vd. (2026) · *The Journal of Urology* · hakemli
 <!-- AUTO:RECENT:END -->
 

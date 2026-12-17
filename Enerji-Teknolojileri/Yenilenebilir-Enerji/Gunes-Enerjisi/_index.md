@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **16**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **17**.
 
 - [Solar Energy Transition in a Pilgrimage City: A Document-Based Assessment of Renewable Energy Planning and Tourism Growth in Ayodhya, India](Arastirmalar/2026-Kumar-Solar-Energy-Transition-Pilgrimage.md) — Kumar vd. (2026) · *Physical Science International Journal* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Operational Characteristics and Day-Ahead Optimization of a Solar Power Tower Plant Under Typical Meteorological Scenarios](Yogunlastirilmis-Gunes-Enerjisi/Gunes-Kuleleri/Arastirmalar/2026-Zhen-Operational-Characteristics-and-Day.md) — Zhen vd. (2026) · *Energies* · hakemli
 - [Fabrication and machine learning-predicted configuration for efficient CdTe solar cell](Fotovoltaik/Ince-Film-Gunes-Hucreleri/CdTe-Gunes-Hucreleri/Arastirmalar/2026-Abir-Fabrication-and-machine-learning.md) — Abir vd. (2026) · *Next Energy* · hakemli · atıf: 1
 - [The Role of Solar Thermal Collectors and Heat Storage in a Hybrid Geothermal Heat Pump System with Auxiliary Electric Heater](Gunes-Termal-Kolektorleri/Arastirmalar/2026-Dragusha-The-Role-Solar-Thermal.md) — Dragusha vd. (2026) · *International Journal of Thermodynamics* · hakemli
 - [Systemic model of photocatalytic CO 2 reduction: from photo-induced carriers to solar fuels](Gunes-Yakitlari/Arastirmalar/2026-Chen-Systemic-model-photocatalytic-reduction.md) — Chen vd. (2026) · *Physical Chemistry Chemical Physics* · hakemli
@@ -97,7 +98,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Comparison of Symmetric and Asymmetric Non-Fullerene Acceptors Based on a Benzotriazole Heterocycle DA′D Core for High-Efficiency Organic Solar Cells](Fotovoltaik/Organik-Gunes-Hucreleri/Arastirmalar/2026-Keshtov-Comparison-Symmetric-and-Asymmetric.md) — Keshtov vd. (2026) · *ACS Applied Energy Materials* · hakemli
 - [Optimizing the Performance of Perovskite Solar Cells through Triple-Diode Model: Achieving Maximum Power Conversion Efficiency and Minimizing Statistical Errors](Fotovoltaik/Perovskit-Gunes-Hucreleri/Arastirmalar/2026-Subash-Optimizing-the-Performance-Perovskite.md) — Subash vd. (2026) · *Journal of Circuits Systems and Computers* · hakemli
 - [Modelling annual wave-induced loss for floating photovoltaics under realistic weather conditions](Fotovoltaik/Yuzer-Fotovoltaik/Arastirmalar/2026-Nysted-Modelling-annual-wave-induced.md) — Nysted vd. (2026) · *Solar Energy* · hakemli
-- [Breaking the 35% Efficiency Milestone: Material Innovations and Interface Mechanisms in Monolithic Perovskite/Silicon Tandem Solar Cells](Fotovoltaik/Tandem-Gunes-Hucreleri/Arastirmalar/2026-Xue-Breaking-the-Efficiency-Milestone.md) — Xue vd. (2026) · *Advanced Functional Materials* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

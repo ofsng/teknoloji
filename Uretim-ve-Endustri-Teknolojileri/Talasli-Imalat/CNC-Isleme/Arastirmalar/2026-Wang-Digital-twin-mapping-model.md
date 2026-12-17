@@ -26,6 +26,7 @@ collected_at: 2026-11-29
 last_checked_at: 2026-11-29
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Digital twin mapping model of CNC machining process based on sensor data stream sequence and graph neural network

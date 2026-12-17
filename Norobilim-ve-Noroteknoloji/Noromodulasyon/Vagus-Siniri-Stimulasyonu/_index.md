@@ -75,9 +75,11 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **4**, alt teknolojiler dahil: **4**.
 
 - [Vagus nerve stimulation in obesity: a systematic review and meta-analysis](Arastirmalar/2026-Bradfield-Vagus-nerve-stimulation-obesity.md) — Bradfield vd. (2026) · *Frontiers in Neuroscience* · hakemli
+- [Heart Rate Variability During Stimulation and Recovery Following Cognitive Stress: A Randomized Sham-Controlled Pilot Study of Transcutaneous Auricular Vagus Nerve Stimulation](Arastirmalar/2026-Fujita-Heart-Rate-Variability-During.md) — Fujita vd. (2026) · *Cureus* · hakemli
+- [Transcutaneous Auricular Vagus Nerve Stimulation Modulates PVN‐Projecting NTS Glutamatergic Neurons in Ameliorating Chronic Stress‐Induced Gastric Dysfunction and Depressive‐Like Behaviors](Arastirmalar/2026-Huang-Transcutaneous-Auricular-Vagus-Nerve.md) — Huang vd. (2026) · *CNS Neuroscience & Therapeutics* · hakemli
 - [Current Concept of Therapeutic Vagus Nerve Stimulation for Post-Stroke Impairments](Arastirmalar/2026-Sekine-Current-Concept-Therapeutic-Vagus.md) — Sekine vd. (2026) · *Neurology International* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -88,7 +90,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Heart Rate Variability During Stimulation and Recovery Following Cognitive Stress: A Randomized Sham-Controlled Pilot Study of Transcutaneous Auricular Vagus Nerve Stimulation](Arastirmalar/2026-Fujita-Heart-Rate-Variability-During.md) — Fujita vd. (2026) · *Cureus* · hakemli
 - [Current Concept of Therapeutic Vagus Nerve Stimulation for Post-Stroke Impairments](Arastirmalar/2026-Sekine-Current-Concept-Therapeutic-Vagus.md) — Sekine vd. (2026) · *Neurology International* · hakemli
+- [Transcutaneous Auricular Vagus Nerve Stimulation Modulates PVN‐Projecting NTS Glutamatergic Neurons in Ameliorating Chronic Stress‐Induced Gastric Dysfunction and Depressive‐Like Behaviors](Arastirmalar/2026-Huang-Transcutaneous-Auricular-Vagus-Nerve.md) — Huang vd. (2026) · *CNS Neuroscience & Therapeutics* · hakemli
 - [Vagus nerve stimulation in obesity: a systematic review and meta-analysis](Arastirmalar/2026-Bradfield-Vagus-nerve-stimulation-obesity.md) — Bradfield vd. (2026) · *Frontiers in Neuroscience* · hakemli
 <!-- AUTO:RECENT:END -->
 

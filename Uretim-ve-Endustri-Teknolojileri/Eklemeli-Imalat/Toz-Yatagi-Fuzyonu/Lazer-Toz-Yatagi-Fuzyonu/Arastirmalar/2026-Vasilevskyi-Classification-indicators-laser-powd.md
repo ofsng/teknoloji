@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Classification indicators of laser powder bed fusion process quality based on different 316L stainless steel powder conditions

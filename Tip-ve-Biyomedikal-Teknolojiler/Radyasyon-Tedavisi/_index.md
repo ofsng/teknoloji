@@ -81,7 +81,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **4**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
 - [The Role of One-Month Surveillance MRI After Stereotactic Radiosurgery for Brain Metastases](Stereotaktik-Radyocerrahi/Arastirmalar/2026-Hughes-The-Role-One-Month.md) — Hughes vd. (2026) · *American Journal of Clinical Oncology* · hakemli
+- [Effectiveness of Nutritional Intervention in Reduction of Gastrointestinal Toxicity during External Beam Radiotherapy in Women with Gynecological Tumors](Dis-Isin-Radyoterapisi/Arastirmalar/2026-Soto-Lugo-Effectiveness-Nutritional-Intervention.md) — Soto-Lugo vd. (2026) · *Gaceta Mexicana de Oncología* · hakemli · atıf: 4
 - [Safety and efficacy of transurethral resection of the prostate before external beam radiotherapy in patients with prostate cancer and lower urinary tract symptoms.](Dis-Isin-Radyoterapisi/Arastirmalar/2026-Vrij-Safety-and-efficacy-transurethral.md) — Vrij vd. (2026) · *The Journal of Urology* · hakemli
 - [Safety and Efficacy of 2-Fraction Stereotactic Radiosurgery for Brain Metastases](Stereotaktik-Radyocerrahi/Arastirmalar/2026-McClelland-Safety-and-Efficacy-Fraction.md) — McClelland (2026) · *American Journal of Clinical Oncology* · hakemli
 <!-- AUTO:RECENT:END -->

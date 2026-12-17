@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **9**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **10**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Benchtop Visualization of Carbon Dioxide Trapping Mechanisms: Creating Experiential Insight into Geological Carbon Storage](Jeolojik-Karbon-Depolama/Arastirmalar/2026-Nuntaprayoon-Benchtop-Visualization-Carbon-Dioxi.md) — Nuntaprayoon vd. (2026) · *InterPore Journal* · hakemli · atıf: 1
 - [Evaluating ocean alkalinity enhancement for carbon dioxide removal: evidence from a one-year saltmarsh field experiment](Karbondioksit-Giderimi/Okyanus-Alkalinite-Artirimi/Arastirmalar/2026-Mendes-Evaluating-ocean-alkalinity-enhancement.md) — Mendes vd. (2026) · *Biogeosciences* · hakemli · atıf: 1
 - [Technological System and Scale-up Pathways for Carbon Capture and Storage in China](Karbon-Yakalama/Arastirmalar/2026-Ma-Technological-System-and-Scale.md) — Ma (2026) · *Environment, Social and Governance* · hakemli
 - [Swapping Carbonate for Silicate in Agricultural Enhanced Rock Weathering](Karbondioksit-Giderimi/Hizlandirilmis-Kaya-Ayrismasi/Arastirmalar/2026-Kukla-Swapping-Carbonate-for-Silicate.md) — Kukla vd. (2026) · *Earth s Future* · hakemli · atıf: 1
@@ -96,7 +97,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [From waste management to carbon removal: Assessing municipal solid waste-based BECCS options in the UAE](Karbondioksit-Giderimi/BECCS/Arastirmalar/2026-Shbeeb-From-waste-management-carbon.md) — Shbeeb vd. (2026) · *Sustainable Energy Technologies and Assessments* · hakemli
 - [Trace-metal responses to enhanced rock weathering with basalt in agricultural and riparian soils](Karbondioksit-Giderimi/Hizlandirilmis-Kaya-Ayrismasi/Arastirmalar/2026-Zacharias-Trace-metal-responses-enhanced.md) — Zacharias vd. (2026) · *Nutrient Cycling in Agroecosystems* · hakemli · atıf: 1
 - [Biomass as a transportable biogenic carbon carrier for e-methanol production: Techno-economic comparison with CO2 transport and direct air capture](Karbon-Yakalama/Dogrudan-Hava-Yakalama/Arastirmalar/2026-Naghani-Biomass-transportable-biogenic-carbon.md) — Naghani vd. (2026) · *Biomass and Bioenergy* · hakemli
-- [Regional seawater-chemistry controls on ocean alkalinity enhancement efficiency: Carbonate precipitation risk under pH-equilibrated OAE](Karbondioksit-Giderimi/Okyanus-Alkalinite-Artirimi/Arastirmalar/2026-Alamooti-Regional-seawater-chemistry-controls.md) — Alamooti vd. (2026) · *Marine Pollution Bulletin* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -87,7 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **137**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **145**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,14 +97,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Development of a Biomimetic Hydrogel from Decellularized Bovine Ovary for Tissue Engineering and Regenerative Medicine](Biyomedikal-Muhendisligi/Arastirmalar/2026-Oliveira-Development-Biomimetic-Hydrogel-from.md) — Oliveira vd. (2026) · *CIPEEX* · hakemli
+- [The Role of Pulse Oximetry Screening in The Early Diagnosis of Critical Congenital Heart Disease in Asymptomatic Neonates](Biyomedikal-Muhendisligi/Biyomedikal-Enstrumantasyon/Nabiz-Oksimetrisi/Arastirmalar/2026-Shafiei-The-Role-Pulse-Oximetry.md) — Shafiei vd. (2026) · *ACTA MEDICA IRANICA* · hakemli
+- [Evolution of Surgical Robotic Technology in Southeast Asia with Particular Reference to Bangladesh: Current Status, Challenges and Future Perspectives](Cerrahi-Teknolojiler/Cerrahi-Robotik/Arastirmalar/2026-Salam-Evolution-Surgical-Robotic-Technology.md) — Salam (2026) · *Bangladesh Journal of Urology* · hakemli
+- [REFER Early and Often: A Framework for CAR T-Cell Therapy Referral and Collaborative Care in Multiple Myeloma](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Porter-REFER-Early-and-Often.md) — Porter vd. (2026) · *Oncology Issues* · hakemli
 - [CAR-T cell therapy for thyroid cancers: current progress and challenges](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Feng-CAR-cell-therapy-for.md) — Feng vd. (2026) · *Journal of Translational Medicine* · hakemli
 - [Immune determinants of infections after CAR T-cell therapy: a framework for prevention and management](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Goel-Immune-determinants-infections-after.md) — Goel vd. (2026) · *Hematology* · hakemli
-- [Preinfusion attrition and quality controls for academic autologous CD19 CAR T cell therapy in resource constrained settings](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Nabhani-Preinfusion-attrition-and-quality.md) — Nabhani vd. (2026) · *Frontiers in Immunology* · hakemli
-- [Beyond remission: long-term hematopoietic toxicity and second malignancies after CAR-T cell therapy](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Paruzzo-Beyond-remission-long-term.md) — Paruzzo vd. (2026) · *Hematology* · hakemli
-- [Two decades of clinical progress in CAR T-cell therapy in neuroblastoma](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Pathania-Two-decades-clinical-progress.md) — Pathania vd. (2026) · *Frontiers in Immunology* · hakemli
-- [Comparison of neutropenia-driven versus prophylactic administration of granulocyte colony-stimulating factor after lymphodepletion in 4-1BB-costimulated CD19 CAR T-cell therapy for B-cell lymphoma](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Xiaoxia-Comparison-neutropenia-driven-versus.md) — Xiaoxia vd. (2026) · *Frontiers in Immunology* · hakemli
-- [Knowledge, Attitudes, Perceptions, and Career Intentions Toward Prosthetics and Orthotics Among Undergraduate Medical Students: A Cross-Sectional Mixed-Methods Study](Biyomedikal-Muhendisligi/Rehabilitasyon-Muhendisligi/Protez-ve-Ortezler/Arastirmalar/2026-Gurav-Knowledge-Attitudes-Perceptions-and.md) — Gurav vd. (2026) · *International Journal of Science and Healthcare Research* · hakemli
-- [Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Flaherty-Cumulative-antibiotic-burden-before.md) — Flaherty vd. (2026) · *medRxiv* · ön baskı / hakemsiz
+- [Managing autologous bone marrow transplantation, CAR T-cell therapy, and leukemia without blood transfusion](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-Locantore-Ford-Managing-autologous-bone-marrow.md) — Locantore-Ford vd. (2026) · *Hematology* · hakemli
+- [The role of CAR T-cell therapy, novel targeted agents and emerging therapies in CNS lymphomas](Ileri-Tedaviler/Hucre-Tedavisi/CAR-T-Hucre-Tedavisi/Arastirmalar/2026-McFaline-Figueroa-The-role-CAR-cell.md) — McFaline-Figueroa vd. (2026) · *Hematology* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

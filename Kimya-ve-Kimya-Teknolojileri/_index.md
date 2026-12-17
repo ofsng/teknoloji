@@ -89,7 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **37**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **38**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,6 +99,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Silanols in zeolite catalysis: from defects to designable functionality](Kataliz/Heterojen-Kataliz/Zeolit-Katalizi/Arastirmalar/2026-Ding-Silanols-zeolite-catalysis-from.md) — Ding vd. (2026) · *Chemical Society Reviews* · hakemli
 - [An AI integrated rhodanine -quinoline sensing platform for selective detection and environmental monitoring of Pb²⁺ ions in arid and semi-arid regions: UV-visible spectroscopy, machine learning classification and electrochemical characterisation](Fizikokimya/Spektroskopi/UV-Gorunur-Bolge-Spektroskopisi/Arastirmalar/2026-Hussain-integrated-rhodanine-quinoline-sensing.md) — Hussain vd. (2026) · *Journal of Aridland Agriculture* · hakemli
 - [Co-modification with Fe and K promoters enhancing cobalt catalysts in Fischer-Tropsch synthesis](Kimya-Muhendisligi/Endustriyel-Kimyasal-Surecler/Fischer-Tropsch-Sentezi/Arastirmalar/2026-Ai-modification-with-and-promoters.md) — Ai vd. (2026) · *Arabian Journal of Chemistry* · hakemli
 - [Sustainable One-Pot Multi-Component Organic Synthesis (Biginelli Synthesis) Mediated by Fruit Juices as Bio-catalysts](Organik-Kimya/Organik-Sentez/Arastirmalar/2026-Logde-Sustainable-One-Pot-Multi.md) — Logde vd. (2026) · *International Journal of Advanced Research in Science Communication and Technology* · hakemli
@@ -106,7 +107,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Neural spectral prediction for structure annotation with tandem mass spectrometry](Analitik-Kimya/Kutle-Spektrometrisi/Tandem-Kutle-Spektrometrisi/Arastirmalar/2026-Wang-Neural-spectral-prediction-for.md) — Wang vd. (2026) · *Nature Methods* · hakemli · atıf: 28
 - [False Metallization in Short-Ranged Machine Learned Interatomic Potentials](Hesaplamali-Kimya/Kuvvet-Alanlari/Makine-Ogrenmeli-Atomlar-Arasi-Potansiyeller/Arastirmalar/2026-Parker-False-Metallization-Short-Ranged.md) — Parker vd. (2026) · *PRX Intelligence* · hakemli · atıf: 14
 - [Understanding the Sources and Mechanisms of Enantiomeric Bias Induced by pretreatment Procedures in Chiral Capillary Electrophoresis Analysis of β-Blockers](Analitik-Kimya/Kilcal-Elektroforez/Arastirmalar/2026-Hosseinzadegan-Understanding-the-Sources-and.md) — Hosseinzadegan vd. (2026) · *Critical Reviews in Analytical Chemistry* · hakemli
-- [Capillary Electrophoresis for Chiral Analysis of Central Nervous System Drugs: Assessment of Therapeutic Class Coverage and Analytical Application Gaps](Analitik-Kimya/Kilcal-Elektroforez/Arastirmalar/2026-Mandrioli-Capillary-Electrophoresis-for-Chiral.md) — Mandrioli vd. (2026) · *Electrophoresis* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images](Arastirmalar/2026-Li-SegEarth-OV3-Exploring-SAM.md) — Li vd. (2026) · *IEEE Transactions on Image Processing* · hakemli · atıf: 56
 - [ACMNet: An attention-convolution mixed neural network for semantic segmentation of high-resolution remote sensing images](Arastirmalar/2026-Yu-ACMNet-attention-convolution-mixed.md) — Yu vd. (2026) · *PLoS ONE* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images](Arastirmalar/2026-Li-SegEarth-OV3-Exploring-SAM.md) — Li vd. (2026) · *IEEE Transactions on Image Processing* · hakemli · atıf: 56
 - [ACMNet: An attention-convolution mixed neural network for semantic segmentation of high-resolution remote sensing images](Arastirmalar/2026-Yu-ACMNet-attention-convolution-mixed.md) — Yu vd. (2026) · *PLoS ONE* · hakemli
 <!-- AUTO:RECENT:END -->
 

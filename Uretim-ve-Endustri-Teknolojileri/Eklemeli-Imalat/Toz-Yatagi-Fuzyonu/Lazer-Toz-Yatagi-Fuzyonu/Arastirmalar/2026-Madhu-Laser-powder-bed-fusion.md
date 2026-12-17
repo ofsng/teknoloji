@@ -26,6 +26,7 @@ collected_at: 2026-12-12
 last_checked_at: 2026-12-12
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Laser powder bed fusion production and featuring of boron carbide and titanium diboride on functional properties of aluminium alloy composites

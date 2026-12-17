@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -86,6 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [High-performance analogue-to-digital system based on sigma-delta converters with oversampling](Analog-Sayisal-Donusturuculer/Arastirmalar/2026-Azarov-High-performance-analogue-digital.md) — Azarov vd. (2026) · *Information Technology and Computer Engineering* · hakemli
 - [Implementation of Radio Frequency Digital to Analog Converter Design for Satellite Telecommunication System](Sayisal-Analog-Donusturuculer/Arastirmalar/2026-Khaing-Implementation-Radio-Frequency-Digital.md) — Khaing vd. (2026) · *International Journal For Multidisciplinary Research* · hakemli
 <!-- AUTO:RECENT:END -->
 

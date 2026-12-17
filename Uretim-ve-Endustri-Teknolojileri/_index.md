@@ -90,7 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **76**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **79**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -107,7 +107,7 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Laser powder bed fusion production and featuring of boron carbide and titanium diboride on functional properties of aluminium alloy composites](Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Madhu-Laser-powder-bed-fusion.md) — Madhu vd. (2026) · *Materialwissenschaft und Werkstofftechnik* · hakemli
 - [Strategies for Development of Smart Manufacturing Systems in India: An Industry 4.0 Perspective](Endustri-4-0/Arastirmalar/2026-Pasi-Strategies-for-Development-Smart.md) — Pasi vd. (2026) · *Adarsh Journal of Management Research* · hakemli
 - [Machine learning, digital twins and their integration in directed energy deposition: a systematic literature review](Eklemeli-Imalat/Yonlendirilmis-Enerji-Biriktirme/Arastirmalar/2026-Shafin-Machine-learning-digital-twins.md) — Shafin vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
-- [Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments](Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Linde-Microstructure-engineering-6Al-laser.md) — Linde vd. (2026) · *Progress in Additive Manufacturing* · hakemli · atıf: 1
+- [New Spherical Yttrium-Microalloyed Ti–6Al–7Nb Powder as a Feedstock for Laser Powder Bed Fusion: Ultrasonic Atomization and Material Characterization](Eklemeli-Imalat/Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Anokhin-New-Spherical-Yttrium-Microalloyed.md) — Anokhin vd. (2026) · *Materials* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

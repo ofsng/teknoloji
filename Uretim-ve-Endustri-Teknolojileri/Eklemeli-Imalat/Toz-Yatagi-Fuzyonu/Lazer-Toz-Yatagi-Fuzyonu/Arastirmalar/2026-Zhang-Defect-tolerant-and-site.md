@@ -26,6 +26,7 @@ collected_at: 2026-12-10
 last_checked_at: 2026-12-10
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Defect-tolerant and site-specific heterogeneity engineering in laser powder bed fusion metallic alloys

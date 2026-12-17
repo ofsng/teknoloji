@@ -93,7 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **55**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **58**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -109,8 +109,8 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Numerical integration formulas with odd-order derivatives](Sayisal-Analiz/Sayisal-Integrasyon/Arastirmalar/2026-Nuraliev-Numerical-integration-formulas-with.md) — Nuraliev vd. (2026) · *Uzbek Mathematical Journal* · hakemli
 - [A Comparative Study of Lattice Boltzmann Methods for Elastodynamics](Bilimsel-Hesaplama/Hesaplamali-Akiskanlar-Dinamigi/Kafes-Boltzmann-Yontemleri/Arastirmalar/2026-Kaiser-Comparative-Study-Lattice-Boltzmann.md) — Kaiser vd. (2026) · *arXiv* · ön baskı / hakemsiz
 - [Computational analysis of a fractional typhoid fever model via physics-informed neural networks](Bilimsel-Hesaplama/Bilimsel-Makine-Ogrenmesi/Fizik-Bilgili-Sinir-Aglari/Arastirmalar/2026-Ahmed-Computational-analysis-fractional-typhoid.md) — Ahmed vd. (2026) · *Scientific Reports* · hakemli
+- [Advanced Mathematical Analysis in Group Theory: Foundations, Structures, Applications and Modern Developments](Cebir/Grup-Teorisi/Arastirmalar/2026-Choudhury-Advanced-Mathematical-Analysis-Group.md) — Choudhury (2026) · *International Journal on Science and Technology* · hakemli
 - [The Survival-Power Gamma Distribution: Properties, Maximum Likelihood Estimation and Identifiability](Istatistik/Istatistiksel-Cikarim/Frekansci-Cikarim/En-Cok-Olabilirlik-Kestirimi/Arastirmalar/2026-Ajewole-The-Survival-Power-Gamma.md) — Ajewole vd. (2026) · *African Journal of Mathematics and Statistics Studies* · hakemli
-- [APPLICATIONS OF MEASURES OF CENTRAL TENDENCY IN GRAPH THEORY](Ayrik-Matematik/Cizge-Teorisi/Arastirmalar/2026-Kaur-APPLICATIONS-MEASURES-CENTRAL-TENDENCY.md) — Kaur vd. (2026) · *International Journal of Computer Science and Artificial Intelligence* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

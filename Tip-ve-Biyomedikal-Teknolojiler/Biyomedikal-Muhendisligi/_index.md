@@ -82,7 +82,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **8**.
+
+- [Development of a Biomimetic Hydrogel from Decellularized Bovine Ovary for Tissue Engineering and Regenerative Medicine](Arastirmalar/2026-Oliveira-Development-Biomimetic-Hydrogel-from.md) — Oliveira vd. (2026) · *CIPEEX* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,7 +94,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Development of a Biomimetic Hydrogel from Decellularized Bovine Ovary for Tissue Engineering and Regenerative Medicine](Arastirmalar/2026-Oliveira-Development-Biomimetic-Hydrogel-from.md) — Oliveira vd. (2026) · *CIPEEX* · hakemli
+- [The Role of Pulse Oximetry Screening in The Early Diagnosis of Critical Congenital Heart Disease in Asymptomatic Neonates](Biyomedikal-Enstrumantasyon/Nabiz-Oksimetrisi/Arastirmalar/2026-Shafiei-The-Role-Pulse-Oximetry.md) — Shafiei vd. (2026) · *ACTA MEDICA IRANICA* · hakemli
 - [Knowledge, Attitudes, Perceptions, and Career Intentions Toward Prosthetics and Orthotics Among Undergraduate Medical Students: A Cross-Sectional Mixed-Methods Study](Rehabilitasyon-Muhendisligi/Protez-ve-Ortezler/Arastirmalar/2026-Gurav-Knowledge-Attitudes-Perceptions-and.md) — Gurav vd. (2026) · *International Journal of Science and Healthcare Research* · hakemli
+- [Right ventricular assist device support during left ventricular assist device implantation: indications, timing, device selection, and perioperative management](Yapay-Organlar/Ventrikul-Destek-Cihazlari/Arastirmalar/2026-Wang-Right-ventricular-assist-device.md) — Wang vd. (2026) · *Frontiers in Cardiovascular Medicine* · hakemli
 - [Advanced Hybrid Closed-Loop Insulin Delivery System in Asian Patients With Type 1 Diabetes: Exploratory Study](Yapay-Organlar/Yapay-Pankreas/Arastirmalar/2026-Zeng-Advanced-Hybrid-Closed-Loop.md) — Zeng vd. (2026) · *JMIR Formative Research* · hakemli
 - [Blue biomaterials: a comprehensive review of marine-derived decellularized extracellular matrices (dECM) for regenerative medicine](Rejeneratif-Tip/Arastirmalar/2026-Ye-Blue-biomaterials-comprehensive-review.md) — Ye vd. (2026) · *Blue Biotechnology* · hakemli
 - [Aligned Basement Membrane-Modified Collagen Scaffolds for Skeletal Muscle Tissue Engineering](Doku-Muhendisligi/Arastirmalar/2026-Boudreau-Aligned-Basement-Membrane-Modified.md) — Boudreau vd. (2026) · *ACS Biomaterials Science & Engineering* · hakemli

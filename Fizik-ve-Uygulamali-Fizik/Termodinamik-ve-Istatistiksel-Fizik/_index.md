@@ -78,7 +78,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **3**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [A universality theorem for the quantum thermodynamics of near-extremal black holes](Kuantum-Termodinamigi/Arastirmalar/2026-Zayas-universality-theorem-for-the.md) — Zayas vd. (2026) · *Journal of High Energy Physics* · hakemli · atıf: 13
 - [A Study on Comparison of Three Different Statistical Mechanics Theory](Istatistiksel-Mekanik/Arastirmalar/2026-Jha-Study-Comparison-Three-Different.md) — Jha vd. (2026) · *Amrit Journal* · hakemli
 - [Stochastic Thermodynamics for Autoregressive Generative Models: A Non-Markovian Perspective](Stokastik-Termodinamik/Arastirmalar/2026-Sagawa-Stochastic-Thermodynamics-for-Autoregress.md) — Sagawa (2026) · *PRX Intelligence 1, 023013 (2026)* · hakemli
 <!-- AUTO:RECENT:END -->

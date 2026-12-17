@@ -26,6 +26,7 @@ collected_at: 2026-12-06
 last_checked_at: 2026-12-06
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Analysis of the results of non-destructive testing of austenitic welded joints of power unit 3 of the Chornobyl NPP

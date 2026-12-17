@@ -26,6 +26,7 @@ collected_at: 2026-12-16
 last_checked_at: 2026-12-16
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Interface formation and evolution in a multimaterial structure of commercial Cu-based metallic glass and Ti6Al4V fabricated by laser powder bed fusion

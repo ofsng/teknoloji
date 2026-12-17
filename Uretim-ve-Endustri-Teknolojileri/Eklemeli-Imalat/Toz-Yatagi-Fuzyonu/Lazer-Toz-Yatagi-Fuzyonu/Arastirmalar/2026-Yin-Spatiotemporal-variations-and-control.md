@@ -26,6 +26,7 @@ collected_at: 2026-12-08
 last_checked_at: 2026-12-08
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Spatiotemporal variations and control strategies for buckling deformation during laser powder bed fusion of thin-walled structures

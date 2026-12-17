@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
 
 - [Comparison of a touch surgery–based flipped classroom with a conventional flipped classroom on knowledge, cognitive performance, and motivation in surgical technology students: a randomized controlled trial](Arastirmalar/2026-Totonchilar-Comparison-touch-surgerybased-flippe.md) — Totonchilar vd. (2026) · *BMC Medical Education* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -91,6 +91,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Evolution of Surgical Robotic Technology in Southeast Asia with Particular Reference to Bangladesh: Current Status, Challenges and Future Perspectives](Cerrahi-Robotik/Arastirmalar/2026-Salam-Evolution-Surgical-Robotic-Technology.md) — Salam (2026) · *Bangladesh Journal of Urology* · hakemli
 - [Comparison of a touch surgery–based flipped classroom with a conventional flipped classroom on knowledge, cognitive performance, and motivation in surgical technology students: a randomized controlled trial](Arastirmalar/2026-Totonchilar-Comparison-touch-surgerybased-flippe.md) — Totonchilar vd. (2026) · *BMC Medical Education* · hakemli
 <!-- AUTO:RECENT:END -->
 

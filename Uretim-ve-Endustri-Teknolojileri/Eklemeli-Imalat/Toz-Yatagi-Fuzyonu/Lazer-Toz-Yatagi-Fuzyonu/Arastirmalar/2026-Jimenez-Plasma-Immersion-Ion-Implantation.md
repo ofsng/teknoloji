@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Plasma Immersion Ion Implantation of AISI 316L Stainless Steel Parts Manufactured by Laser Powder Bed Fusion

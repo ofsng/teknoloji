@@ -76,9 +76,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
+Arşivdeki kayıtlar — bu düğüm: **3**, alt teknolojiler dahil: **3**.
 
 - [Modeling Venezuelan Equine Encephalitis Virus Infection of the Liver and Evaluation of a Host-Directed Therapeutic in an Organ-on-a-Chip Platform](Arastirmalar/2026-Galarza-Modeling-Venezuelan-Equine-Encephalitis.md) — Galarza vd. (2026) · *Viruses* · hakemli
+- [Extracellular vesicles meet organ-on-a-chip: toward standardization and clinical translation](Arastirmalar/2026-Gong-Extracellular-vesicles-meet-organ.md) — Gong vd. (2026) · *Frontiers in Bioengineering and Biotechnology* · hakemli
 - [Toward Dynamic Biointerface Toxicology of Micro- and Nanoplastics Using Organoids and Organ-on-a-Chip Models](Arastirmalar/2026-Xie-Toward-Dynamic-Biointerface-Toxicology.md) — Xie vd. (2026) · *Environmental Science & Technology* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -89,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Extracellular vesicles meet organ-on-a-chip: toward standardization and clinical translation](Arastirmalar/2026-Gong-Extracellular-vesicles-meet-organ.md) — Gong vd. (2026) · *Frontiers in Bioengineering and Biotechnology* · hakemli
 - [Toward Dynamic Biointerface Toxicology of Micro- and Nanoplastics Using Organoids and Organ-on-a-Chip Models](Arastirmalar/2026-Xie-Toward-Dynamic-Biointerface-Toxicology.md) — Xie vd. (2026) · *Environmental Science & Technology* · hakemli
 - [Modeling Venezuelan Equine Encephalitis Virus Infection of the Liver and Evaluation of a Host-Directed Therapeutic in an Organ-on-a-Chip Platform](Arastirmalar/2026-Galarza-Modeling-Venezuelan-Equine-Encephalitis.md) — Galarza vd. (2026) · *Viruses* · hakemli
 <!-- AUTO:RECENT:END -->

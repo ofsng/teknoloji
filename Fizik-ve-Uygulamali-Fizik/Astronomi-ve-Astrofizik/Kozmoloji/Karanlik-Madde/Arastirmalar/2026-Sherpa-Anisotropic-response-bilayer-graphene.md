@@ -18,12 +18,12 @@ classification_method: deterministic
 keywords: ["bilayer graphene", "dark matter direct detection", "sub-MeV dark matter", "anisotropic response", "scattering rate", "target materials", "electronic excitation"]
 source_ids: ["openalex:W7156325767"]
 cited_by_count: 3
-content_status: metadata_only
-abstract_license:
+content_status: abstract_only
+abstract_license: cc-by
 retraction_status: none_reported
 related_versions: []
 collected_at: 2026-11-07
-last_checked_at: 2026-11-08
+last_checked_at: 2026-12-17
 content_verified: false
 identifier_verified: crossref
 retraction_checked: 2026-11-08
@@ -33,7 +33,9 @@ retraction_checked: 2026-11-08
 
 ## 1. Araştırmanın özeti
 
-_Özet kaynakta mevcut; yeniden yayım lisansı doğrulanamadığından depoya kopyalanmadı. Özet için kaynağa bakın: https://doi.org/10.1103/87vq-rn6f_
+> Novel target materials with anisotropic response will play a key role in detecting low-mass dark matter in upcoming experiments. Bilayer graphene is one such material that has been proposed for the detection of sub-MeV mass dark matter particles via electronic excitations. In this work, we calculate scattering rate via a massive mediator in bilayer graphene. With an exposure as small as ∼ 0.5 mg -year, bilayer graphene can probe new regions of the parameter space. The anisotropic response function of bilayer graphene leads to a sidereal-day modulation in the scattering rate, depending on its orientation with respect to the Galactic dark matter wind. We find significant modulation in the scattering rate for sub-MeV mass dark matter, demonstrating bilayer graphene’s promise for a future experiment. We hope that our work will motivate the community to investigate bilayer graphene as a novel target material, and that it may lead us to discover the particle nature of dark matter.
+
+*Özet kaynağı: openalex:W7156325767 — lisans: cc-by. Tam metin incelenmedi.*
 
 ## 2. Ele aldığı problem
 

@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Ant colony optimization metaheuristic for reactive disassembly process planning](Suru-Zekasi/Karinca-Kolonisi-Optimizasyonu/Arastirmalar/2026-Streibel-Ant-colony-optimization-metaheuristic.md) — Streibel vd. (2026) · *Journal of Manufacturing Systems* · hakemli
 - [A novel three stage passive particle swarm optimization algorithm for the p-median problem](Suru-Zekasi/Parcacik-Suru-Optimizasyonu/Arastirmalar/2026-An-novel-three-stage-passive.md) — An vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RECENT:END -->
 

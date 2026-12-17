@@ -75,7 +75,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
 
 - [Performance analysis of secure multi-backscatter communications with short and long-packet transmissions](Arastirmalar/2026-Tran-Performance-analysis-secure-multi.md) — Tran vd. (2026) · *Journal of Information and Telecommunication* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -87,6 +87,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Design and Implementation of Radio Frequency Identification (RFID) Communication using Long Range (LoRa) Multi-Hop](RFID/Arastirmalar/2026-Palinggi-Design-and-Implementation-Radio.md) — Palinggi vd. (2026) · *Jurnal EECCIS (Electrics Electronics Communications Controls Informatics Systems)* · hakemli
 - [Performance analysis of secure multi-backscatter communications with short and long-packet transmissions](Arastirmalar/2026-Tran-Performance-analysis-secure-multi.md) — Tran vd. (2026) · *Journal of Information and Telecommunication* · hakemli
 <!-- AUTO:RECENT:END -->
 

@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **45**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **48**.
 
 - [Metal Additive Manufacturing of Engineering Alloys: Process–Material Interactions, Defect Formation, Property Optimization and a Decision-Making Framework](Arastirmalar/2026-Rocha-Metal-Additive-Manufacturing-Engineering.md) — Rocha vd. (2026) · *Journal of Mechanical Engineering and Manufacturing* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -100,11 +100,11 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Analyzing overheating mechanisms towards prevention of local overheating in laser powder bed fusion of magnesium](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Koenis-Analyzing-overheating-mechanisms-towards.md) — Koenis vd. (2026) · *npj Advanced Manufacturing* · hakemli · atıf: 1
 - [Laser powder bed fusion production and featuring of boron carbide and titanium diboride on functional properties of aluminium alloy composites](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Madhu-Laser-powder-bed-fusion.md) — Madhu vd. (2026) · *Materialwissenschaft und Werkstofftechnik* · hakemli
 - [Machine learning, digital twins and their integration in directed energy deposition: a systematic literature review](Yonlendirilmis-Enerji-Biriktirme/Arastirmalar/2026-Shafin-Machine-learning-digital-twins.md) — Shafin vd. (2026) · *The International Journal of Advanced Manufacturing Technology* · hakemli
+- [New Spherical Yttrium-Microalloyed Ti–6Al–7Nb Powder as a Feedstock for Laser Powder Bed Fusion: Ultrasonic Atomization and Material Characterization](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Anokhin-New-Spherical-Yttrium-Microalloyed.md) — Anokhin vd. (2026) · *Materials* · hakemli
 - [Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Linde-Microstructure-engineering-6Al-laser.md) — Linde vd. (2026) · *Progress in Additive Manufacturing* · hakemli · atıf: 1
+- [A computational and experimental framework for residual stress prediction in laser powder bed fusion metal matrix composites](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Oyedeji-computational-and-experimental-framework.md) — Oyedeji vd. (2026) · *Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications* · hakemli
+- [Research Progress in Deep Learning-Based Pore Defect Detection for Laser Powder Bed Fusion](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Zhang-Research-Progress-Deep-Learning.md) — Zhang (2026) · *Computers and Artificial Intelligence* · hakemli
 - [Interface formation and evolution in a multimaterial structure of commercial Cu-based metallic glass and Ti6Al4V fabricated by laser powder bed fusion](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Filimonov-Interface-formation-and-evolution.md) — Filimonov vd. (2026) · *Journal of Alloys and Compounds* · hakemli
-- [Influence of scanning speed and wall thickness on defects and mechanical properties of AlSi10Mg fabricated by laser powder bed fusion](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Ni-Influence-scanning-speed-and.md) — Ni vd. (2026) · *Rapid Prototyping Journal* · hakemli
-- [A critical review of waste powder types and regeneration in aluminum alloy laser powder bed fusion](Toz-Yatagi-Fuzyonu/Lazer-Toz-Yatagi-Fuzyonu/Arastirmalar/2026-Wu-critical-review-waste-powder.md) — Wu vd. (2026) · *Discover Materials* · hakemli
-- [Lattice Structure Design for Additive Manufacturing: Challenges, Optimisation Strategies and Potential Applications](Eklemeli-Imalat-icin-Tasarim/Arastirmalar/2026-Azman-Lattice-Structure-Design-for.md) — Azman vd. (2026) · *Jurnal Kejuruteraan* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **22**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **23**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -102,8 +102,8 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A Review of Intelligent Hybrid Vehicle Control Unit and a Proposed ESP32-Based ECU Framework for an Educational Hybrid Electric Vehicle Trainer](Elektrikli-Araclar/Hibrit-Elektrikli-Araclar/Arastirmalar/2026-Mandhare-Review-Intelligent-Hybrid-Vehicle.md) — Mandhare vd. (2026) · *International Journal for Research in Applied Science and Engineering Technology* · hakemli
 - [Recurrent neural network-driven power management for bidirectional wireless EV charging in DC microgrids](Elektrikli-Araclar/EA-Sarj-Teknolojileri/Kablosuz-EA-Sarji/Arastirmalar/2026-Kumar-Recurrent-neural-network-driven.md) — Kumar vd. (2026) · *Scientific Reports* · hakemli
 - [Antecedent Factors of Purchase Intention Towards Battery Electric Vehicles in Indonesia](Elektrikli-Araclar/Bataryali-Elektrikli-Araclar/Arastirmalar/2026-Nugroho-Antecedent-Factors-Purchase-Intention.md) — Nugroho vd. (2026) · *Jurnal Ilmiah Manajemen Kesatuan* · hakemli
+- [Beyond association: Causal risk factors for e-scooter injury from a naturalistic riding study](Mikromobilite/Arastirmalar/2026-Pai-Beyond-association-Causal-risk.md) — Pai vd. (2026) · *Safety Science* · hakemli
 - [Safety-constrained Bayesian-optimized fuzzy regenerative braking control for a front-wheel-drive battery electric vehicle](Elektrikli-Araclar/Bataryali-Elektrikli-Araclar/Arastirmalar/2026-Xi-Safety-constrained-Bayesian-optimized.md) — Xi vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering* · hakemli
-- [Sustainable Fresh-Food Electric Vehicle Routing with Load-Dependent Energy Consumption and Battery Swapping: A PSO-Guided Adaptive Multi-Operator Genetic Algorithm](Elektrikli-Araclar/EA-Sarj-Teknolojileri/Batarya-Degisimi/Arastirmalar/2026-Li-Sustainable-Fresh-Food-Electric.md) — Li vd. (2026) · *Sustainability* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

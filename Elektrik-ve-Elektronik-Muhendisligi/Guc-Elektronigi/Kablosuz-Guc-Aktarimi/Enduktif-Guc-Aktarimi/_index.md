@@ -75,8 +75,9 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
+- [Inductive power transfer system for telemetric complexes measuring vibrations of ship shaft lines](Arastirmalar/2026-Kushner-Inductive-power-transfer-system.md) — Kushner vd. (2026) · *Vestnik Gosudarstvennogo universiteta morskogo i rechnogo flota imeni admirala S O Makarova* · hakemli
 - [Non‐Conductive Inductive Power Transfer Charging Gun of Electric Vehicle](Arastirmalar/2026-Saurav-NonConductive-Inductive-Power-Transfer.md) — Saurav vd. (2026) · *International Journal of Circuit Theory and Applications* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Inductive power transfer system for telemetric complexes measuring vibrations of ship shaft lines](Arastirmalar/2026-Kushner-Inductive-power-transfer-system.md) — Kushner vd. (2026) · *Vestnik Gosudarstvennogo universiteta morskogo i rechnogo flota imeni admirala S O Makarova* · hakemli
 - [Non‐Conductive Inductive Power Transfer Charging Gun of Electric Vehicle](Arastirmalar/2026-Saurav-NonConductive-Inductive-Power-Transfer.md) — Saurav vd. (2026) · *International Journal of Circuit Theory and Applications* · hakemli
 <!-- AUTO:RECENT:END -->
 

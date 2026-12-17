@@ -26,6 +26,7 @@ collected_at: 2026-12-14
 last_checked_at: 2026-12-14
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Laser powder bed fusion of functionally graded Ti–Nb alloys using a hybrid pre-alloyed and in-situ alloying approach: local structure–property relationships with potential biomedical relevance

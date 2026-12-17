@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Effect of laser powder bed fusion parameters on the structure and properties of a biodegradable Fe–32Mn alloy for medical implants

@@ -79,7 +79,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -89,6 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Silanols in zeolite catalysis: from defects to designable functionality](Heterojen-Kataliz/Zeolit-Katalizi/Arastirmalar/2026-Ding-Silanols-zeolite-catalysis-from.md) — Ding vd. (2026) · *Chemical Society Reviews* · hakemli
 - [Synthesis of glycerol carbonate via heterogeneous catalysis for effective utilization of byproducts from plant oil-based biodiesel production](Heterojen-Kataliz/Arastirmalar/2026-Blyum-Synthesis-glycerol-carbonate-via.md) — Blyum vd. (2026) · *Faktori eksperimental noi evolucii organizmiv* · hakemli
 <!-- AUTO:RECENT:END -->
 

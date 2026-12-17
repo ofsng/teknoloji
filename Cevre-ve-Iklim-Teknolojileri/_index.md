@@ -86,7 +86,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **42**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **43**.
 
 - [Life cycle assessment (LCA) in municipal solid waste management: public policies and regulation](Arastirmalar/2026-Schneider-Life-cycle-assessment-LCA.md) — Schneider vd. (2026) · *YACHAQ* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -98,6 +98,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Benchtop Visualization of Carbon Dioxide Trapping Mechanisms: Creating Experiential Insight into Geological Carbon Storage](Karbon-Yonetimi/Jeolojik-Karbon-Depolama/Arastirmalar/2026-Nuntaprayoon-Benchtop-Visualization-Carbon-Dioxi.md) — Nuntaprayoon vd. (2026) · *InterPore Journal* · hakemli · atıf: 1
 - [Artificial Intelligence and Advanced Technologies in Indian Environmental Monitoring: Applications, Evidentiary Challenges, and Regulatory Translation](Cevresel-Izleme/Arastirmalar/2026-Anguralia-Artificial-Intelligence-and-Advanced.md) — Anguralia (2026) · *Nature Environment and Pollution Technology* · hakemli · atıf: 1
 - [Evaluating ocean alkalinity enhancement for carbon dioxide removal: evidence from a one-year saltmarsh field experiment](Karbon-Yonetimi/Karbondioksit-Giderimi/Okyanus-Alkalinite-Artirimi/Arastirmalar/2026-Mendes-Evaluating-ocean-alkalinity-enhancement.md) — Mendes vd. (2026) · *Biogeosciences* · hakemli · atıf: 1
 - [Leap from Lab to Field: A Tutorial for Scaling up In Situ Groundwater Remediation Technologies](Cevresel-Iyilestirme/Yeralti-Suyu-Iyilestirme/Arastirmalar/2026-Hou-Leap-from-Lab-Field.md) — Hou (2026) · *ACS Environmental Au* · hakemli
@@ -105,7 +106,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Equation-free probabilistic forecasting of activated sludge process dynamics for N 2O-aware aeration decision support](Su-Aritma/Atik-Su-Aritma/Aktif-Camur-Sureci/Arastirmalar/2026-Kandris-Equation-free-probabilistic-forecasting.md) — Kandris vd. (2026) · *Open Research Europe* · hakemli
 - [Swapping Carbonate for Silicate in Agricultural Enhanced Rock Weathering](Karbon-Yonetimi/Karbondioksit-Giderimi/Hizlandirilmis-Kaya-Ayrismasi/Arastirmalar/2026-Kukla-Swapping-Carbonate-for-Silicate.md) — Kukla vd. (2026) · *Earth s Future* · hakemli · atıf: 1
 - [A mathematical framework for fouling driven by extracellular polymeric substances in submerged membrane bioreactors](Su-Aritma/Atik-Su-Aritma/Membran-Biyoreaktorler/Arastirmalar/2026-Gonzalez-Hernandez-mathematical-framework-for-fo.md) — González-Hernández vd. (2026) · *Digital Chemical Engineering* · hakemli
-- [Enhancing DACCS flexibility: Evaluating hardware modifications for cost-effective carbon dioxide removal](Karbon-Yonetimi/Karbondioksit-Giderimi/Arastirmalar/2026-Postweiler-Enhancing-DACCS-flexibility-Evaluatin.md) — Postweiler vd. (2026) · *International journal of greenhouse gas control* · hakemli · atıf: 3
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

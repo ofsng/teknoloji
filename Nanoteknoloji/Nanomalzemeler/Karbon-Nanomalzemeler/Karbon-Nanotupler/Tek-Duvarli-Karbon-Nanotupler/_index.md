@@ -75,16 +75,17 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **8**, alt teknolojiler dahil: **8**.
+Arşivdeki kayıtlar — bu düğüm: **9**, alt teknolojiler dahil: **9**.
 
 - [Two-Photon Excitation Microscopy of Individual Single-Walled Carbon Nanotubes](Arastirmalar/2026-Akhtar-Two-Photon-Excitation-Microscopy.md) — Akhtar vd. (2026) · *The Journal of Physical Chemistry Letters* · hakemli
 - [Liquid-phase sorting of semiconducting single-walled carbon nanotubes for carbon-based integrated circuits: A material-quality perspective](Arastirmalar/2026-Chang-Liquid-phase-sorting-semiconducting.md) — Chang vd. (2026) · *Nano Research* · hakemli
+- [Structure of sulfur chains in single-walled carbon nanotubes from DFT calculations and X-ray absorption spectroscopy](Arastirmalar/2026-Islam-Structure-sulfur-chains-single.md) — Islam vd. (2026) · *Journal of Physics Condensed Matter* · hakemli
 - [Opposite Charge Compensation and Interfacial Scattering Suppression Break the Thermoelectric Trade-Off in Pyrene/EDTA-2Na Co-Engineered Single-Walled Carbon Nanotubes](Arastirmalar/2026-Li-Opposite-Charge-Compensation-and.md) — Li vd. (2026) · *ACS Applied Materials & Interfaces* · hakemli
 - [Thermal transport and expansion behavior of vertically aligned single-walled carbon nanotube block reinforced copper matrix composites by finite element simulation](Arastirmalar/2026-Li-Thermal-transport-and-expansion.md) — Li vd. (2026) · *Materials Today Communications* · hakemli
 - [Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes](Arastirmalar/2026-Liu-Floating-catalyst-CVD-synthesis.md) — Liu vd. (2026) · *Fullerenes Nanotubes and Carbon Nanostructures* · hakemli
 - [Paint-Selectable Polarity of Photothermoelectric Output in Half-Coated Single-Walled Carbon Nanotube Films](Arastirmalar/2026-Nakayama-Paint-Selectable-Polarity-Photothermoel.md) — Nakayama vd. (2026) · *Nanomaterials* · hakemli
 - [Reflective, water-permeable diatomite masks enhancing output voltage of water-floating single-walled carbon nanotube thermoelectric generators](Arastirmalar/2026-Ochiai-Reflective-water-permeable-diatomite.md) — Ochiai vd. (2026) · *Scientific Reports* · hakemli
-- [Joule Heating Meets Single-Walled Carbon Nanotubes: An Emerging Paradigm for Ultrafast 1D Nanomanufacturing](Arastirmalar/2026-Zhu-Joule-Heating-Meets-Single.md) — Zhu (2026) · *ACS Nano* · hakemli
+- … ve 1 kayıt daha: [Arastirmalar/](Arastirmalar/)
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -94,6 +95,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Structure of sulfur chains in single-walled carbon nanotubes from DFT calculations and X-ray absorption spectroscopy](Arastirmalar/2026-Islam-Structure-sulfur-chains-single.md) — Islam vd. (2026) · *Journal of Physics Condensed Matter* · hakemli
 - [Opposite Charge Compensation and Interfacial Scattering Suppression Break the Thermoelectric Trade-Off in Pyrene/EDTA-2Na Co-Engineered Single-Walled Carbon Nanotubes](Arastirmalar/2026-Li-Opposite-Charge-Compensation-and.md) — Li vd. (2026) · *ACS Applied Materials & Interfaces* · hakemli
 - [Liquid-phase sorting of semiconducting single-walled carbon nanotubes for carbon-based integrated circuits: A material-quality perspective](Arastirmalar/2026-Chang-Liquid-phase-sorting-semiconducting.md) — Chang vd. (2026) · *Nano Research* · hakemli
 - [Joule Heating Meets Single-Walled Carbon Nanotubes: An Emerging Paradigm for Ultrafast 1D Nanomanufacturing](Arastirmalar/2026-Zhu-Joule-Heating-Meets-Single.md) — Zhu (2026) · *ACS Nano* · hakemli
@@ -101,7 +103,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [Floating catalyst CVD synthesis of high-crystallinity and ultra-pure single-walled carbon nanotubes](Arastirmalar/2026-Liu-Floating-catalyst-CVD-synthesis.md) — Liu vd. (2026) · *Fullerenes Nanotubes and Carbon Nanostructures* · hakemli
 - [Reflective, water-permeable diatomite masks enhancing output voltage of water-floating single-walled carbon nanotube thermoelectric generators](Arastirmalar/2026-Ochiai-Reflective-water-permeable-diatomite.md) — Ochiai vd. (2026) · *Scientific Reports* · hakemli
 - [Two-Photon Excitation Microscopy of Individual Single-Walled Carbon Nanotubes](Arastirmalar/2026-Akhtar-Two-Photon-Excitation-Microscopy.md) — Akhtar vd. (2026) · *The Journal of Physical Chemistry Letters* · hakemli
-- [Thermal transport and expansion behavior of vertically aligned single-walled carbon nanotube block reinforced copper matrix composites by finite element simulation](Arastirmalar/2026-Li-Thermal-transport-and-expansion.md) — Li vd. (2026) · *Materials Today Communications* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

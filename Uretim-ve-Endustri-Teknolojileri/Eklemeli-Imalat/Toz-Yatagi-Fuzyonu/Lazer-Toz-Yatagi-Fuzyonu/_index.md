@@ -75,17 +75,17 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **31**, alt teknolojiler dahil: **31**.
+Arşivdeki kayıtlar — bu düğüm: **34**, alt teknolojiler dahil: **34**.
 
 - [Analyzing overheating mechanisms towards prevention of local overheating in laser powder bed fusion of magnesium](Arastirmalar/2026-Koenis-Analyzing-overheating-mechanisms-towards.md) — Koenis vd. (2026) · *npj Advanced Manufacturing* · hakemli · atıf: 1
 - [Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments](Arastirmalar/2026-Linde-Microstructure-engineering-6Al-laser.md) — Linde vd. (2026) · *Progress in Additive Manufacturing* · hakemli · atıf: 1
+- [New Spherical Yttrium-Microalloyed Ti–6Al–7Nb Powder as a Feedstock for Laser Powder Bed Fusion: Ultrasonic Atomization and Material Characterization](Arastirmalar/2026-Anokhin-New-Spherical-Yttrium-Microalloyed.md) — Anokhin vd. (2026) · *Materials* · hakemli
 - [Interpretable Machine Learning for Rapid Deformation Prediction in AlSi10Mg Laser Powder Bed Fusion Using Layer-Wise Cross-Sectional Feature Sequences](Arastirmalar/2026-Chen-Interpretable-Machine-Learning-for.md) — Chen vd. (2026) · *Metals* · hakemli
 - [Mechanical property enhancement of laser powder bed fusion additive manufacturing – AlSi10Mg parts with aging and hot isostatic pressing processes: Mechanical considerations](Arastirmalar/2026-Ece-Mechanical-property-enhancement-laser.md) — Ece vd. (2026) · *Proceedings of the Institution of Mechanical Engineers Part L Journal of Materials Design and Applications* · hakemli
 - [Interface formation and evolution in a multimaterial structure of commercial Cu-based metallic glass and Ti6Al4V fabricated by laser powder bed fusion](Arastirmalar/2026-Filimonov-Interface-formation-and-evolution.md) — Filimonov vd. (2026) · *Journal of Alloys and Compounds* · hakemli
 - [From Passive Listening to Proactive Control: A Systematic Review of Acoustic Emission, Machine Learning and Closed-Loop Architectures for Laser Powder Bed Fusion](Arastirmalar/2026-From-Passive-Listening-Proactive.md) — Александрович vd. (2026) · *Journal of Manufacturing and Materials Processing* · hakemli
 - [Effect of laser powder bed fusion parameters on the structure and properties of a biodegradable Fe–32Mn alloy for medical implants](Arastirmalar/2026-Gracheva-Effect-laser-powder-bed.md) — Gracheva vd. (2026) · *Izvestiya Non-Ferrous Metallurgy* · hakemli
-- [Cradle-to-Gate Energy of Laser Powder Bed Fusion for Aerospace Titanium, Aluminium, and Magnesium Alloys: A Review](Arastirmalar/2026-Hrushko-Cradle-Gate-Energy-Laser.md) — Hrushko vd. (2026) · *Journal of Manufacturing and Materials Processing* · hakemli
-- … ve 23 kayıt daha: [Arastirmalar/](Arastirmalar/)
+- … ve 26 kayıt daha: [Arastirmalar/](Arastirmalar/)
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -97,12 +97,12 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 
 - [Analyzing overheating mechanisms towards prevention of local overheating in laser powder bed fusion of magnesium](Arastirmalar/2026-Koenis-Analyzing-overheating-mechanisms-towards.md) — Koenis vd. (2026) · *npj Advanced Manufacturing* · hakemli · atıf: 1
 - [Laser powder bed fusion production and featuring of boron carbide and titanium diboride on functional properties of aluminium alloy composites](Arastirmalar/2026-Madhu-Laser-powder-bed-fusion.md) — Madhu vd. (2026) · *Materialwissenschaft und Werkstofftechnik* · hakemli
+- [New Spherical Yttrium-Microalloyed Ti–6Al–7Nb Powder as a Feedstock for Laser Powder Bed Fusion: Ultrasonic Atomization and Material Characterization](Arastirmalar/2026-Anokhin-New-Spherical-Yttrium-Microalloyed.md) — Anokhin vd. (2026) · *Materials* · hakemli
 - [Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments](Arastirmalar/2026-Linde-Microstructure-engineering-6Al-laser.md) — Linde vd. (2026) · *Progress in Additive Manufacturing* · hakemli · atıf: 1
+- [A computational and experimental framework for residual stress prediction in laser powder bed fusion metal matrix composites](Arastirmalar/2026-Oyedeji-computational-and-experimental-framework.md) — Oyedeji vd. (2026) · *Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications* · hakemli
+- [Research Progress in Deep Learning-Based Pore Defect Detection for Laser Powder Bed Fusion](Arastirmalar/2026-Zhang-Research-Progress-Deep-Learning.md) — Zhang (2026) · *Computers and Artificial Intelligence* · hakemli
 - [Interface formation and evolution in a multimaterial structure of commercial Cu-based metallic glass and Ti6Al4V fabricated by laser powder bed fusion](Arastirmalar/2026-Filimonov-Interface-formation-and-evolution.md) — Filimonov vd. (2026) · *Journal of Alloys and Compounds* · hakemli
 - [Influence of scanning speed and wall thickness on defects and mechanical properties of AlSi10Mg fabricated by laser powder bed fusion](Arastirmalar/2026-Ni-Influence-scanning-speed-and.md) — Ni vd. (2026) · *Rapid Prototyping Journal* · hakemli
-- [A critical review of waste powder types and regeneration in aluminum alloy laser powder bed fusion](Arastirmalar/2026-Wu-critical-review-waste-powder.md) — Wu vd. (2026) · *Discover Materials* · hakemli
-- [Laser powder bed fusion of functionally graded Ti–Nb alloys using a hybrid pre-alloyed and in-situ alloying approach: local structure–property relationships with potential biomedical relevance](Arastirmalar/2026-Leao-Laser-powder-bed-fusion.md) — Leão vd. (2026) · *Progress in Additive Manufacturing* · hakemli
-- [Classification indicators of laser powder bed fusion process quality based on different 316L stainless steel powder conditions](Arastirmalar/2026-Vasilevskyi-Classification-indicators-laser-powd.md) — Vasilevskyi vd. (2026) · *Progress in Additive Manufacturing* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

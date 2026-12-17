@@ -75,7 +75,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **57**, alt teknolojiler dahil: **57**.
+Arşivdeki kayıtlar — bu düğüm: **60**, alt teknolojiler dahil: **60**.
 
 - [Update on Phase 2 of KYSA-6, an Open-label, Single-arm, Multicenter Phase 2/3 Study of Miv-cel (Mivocabtagene Autoleucel; KYV-101), a Fully Human CD19 Chimeric Antigen Receptor (CAR) T-cell Therapy in Generalized Myasthenia Gravis (gMG)](Arastirmalar/2026-Dalakas-Update-Phase-KYSA-Open.md) — Dalakas vd. (2026) · *Neurology* · hakemli · atıf: 1
 - [Multicenter characterization of enterocolitis associated with BCMA-directed CAR T cell therapy](Arastirmalar/2026-Mikkilineni-Multicenter-characterization-enteroc.md) — Mikkilineni vd. (2026) · *Nature Medicine* · hakemli · atıf: 1
@@ -85,7 +85,7 @@ Arşivdeki kayıtlar — bu düğüm: **57**, alt teknolojiler dahil: **57**.
 - [Will In Vivo CAR T Cell Therapy Contribute to a More Effective Therapy for Solid Tumors?](Arastirmalar/2026-Agostini-Will-Vivo-CAR-Cell.md) — Agostini vd. (2026) · *Cells* · hakemli
 - [CAR-T cell therapy in hematology malignancies: breaking barriers, engineering the future](Arastirmalar/2026-Alvizo-Baez-CAR-cell-therapy-hematology.md) — Alvizo-Báez vd. (2026) · *Frontiers in Immunology* · hakemli
 - [PET/CT in CAR T-Cell Therapy for Hematologic Malignancies: A Bibliometric and Clinically Annotated Analysis](Arastirmalar/2026-Arslan-PET-CAR-Cell-Therapy.md) — Arslan vd. (2026) · *Hemato* · hakemli
-- … ve 49 kayıt daha: [Arastirmalar/](Arastirmalar/)
+- … ve 52 kayıt daha: [Arastirmalar/](Arastirmalar/)
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,14 +95,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [REFER Early and Often: A Framework for CAR T-Cell Therapy Referral and Collaborative Care in Multiple Myeloma](Arastirmalar/2026-Porter-REFER-Early-and-Often.md) — Porter vd. (2026) · *Oncology Issues* · hakemli
 - [CAR-T cell therapy for thyroid cancers: current progress and challenges](Arastirmalar/2026-Feng-CAR-cell-therapy-for.md) — Feng vd. (2026) · *Journal of Translational Medicine* · hakemli
 - [Immune determinants of infections after CAR T-cell therapy: a framework for prevention and management](Arastirmalar/2026-Goel-Immune-determinants-infections-after.md) — Goel vd. (2026) · *Hematology* · hakemli
+- [Managing autologous bone marrow transplantation, CAR T-cell therapy, and leukemia without blood transfusion](Arastirmalar/2026-Locantore-Ford-Managing-autologous-bone-marrow.md) — Locantore-Ford vd. (2026) · *Hematology* · hakemli
+- [The role of CAR T-cell therapy, novel targeted agents and emerging therapies in CNS lymphomas](Arastirmalar/2026-McFaline-Figueroa-The-role-CAR-cell.md) — McFaline-Figueroa vd. (2026) · *Hematology* · hakemli
 - [Preinfusion attrition and quality controls for academic autologous CD19 CAR T cell therapy in resource constrained settings](Arastirmalar/2026-Nabhani-Preinfusion-attrition-and-quality.md) — Nabhani vd. (2026) · *Frontiers in Immunology* · hakemli
 - [Beyond remission: long-term hematopoietic toxicity and second malignancies after CAR-T cell therapy](Arastirmalar/2026-Paruzzo-Beyond-remission-long-term.md) — Paruzzo vd. (2026) · *Hematology* · hakemli
 - [Two decades of clinical progress in CAR T-cell therapy in neuroblastoma](Arastirmalar/2026-Pathania-Two-decades-clinical-progress.md) — Pathania vd. (2026) · *Frontiers in Immunology* · hakemli
-- [Comparison of neutropenia-driven versus prophylactic administration of granulocyte colony-stimulating factor after lymphodepletion in 4-1BB-costimulated CD19 CAR T-cell therapy for B-cell lymphoma](Arastirmalar/2026-Xiaoxia-Comparison-neutropenia-driven-versus.md) — Xiaoxia vd. (2026) · *Frontiers in Immunology* · hakemli
-- [Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity](Arastirmalar/2026-Flaherty-Cumulative-antibiotic-burden-before.md) — Flaherty vd. (2026) · *medRxiv* · ön baskı / hakemsiz
-- [Association Between Early ICANS and Subsequent Dementia-Related Diagnoses After CAR-T Cell Therapy: A Multicenter Retrospective Cohort Study](Arastirmalar/2026-Griffin-Association-Between-Early-ICANS.md) — Griffin vd. (2026) · *Pharmaceuticals* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

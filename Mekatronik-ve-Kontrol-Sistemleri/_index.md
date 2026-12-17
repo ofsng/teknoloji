@@ -80,7 +80,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **31**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **32**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -90,6 +90,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Coupling-Guided Nonlinear Model Predictive Control of an Aerial Manipulator under Constrained Direct Pitch Actuation](Kontrol-Teorisi/Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Lin-Coupling-Guided-Nonlinear-Model.md) — Lin vd. (2026) · *Journal of Intelligent & Robotic Systems* · hakemli
 - [Velocity-obstacle risk-driven nonlinear model predictive control for autonomous ship collision avoidance in constrained waters](Kontrol-Teorisi/Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Li-Velocity-obstacle-risk-driven.md) — Li vd. (2026) · *Ocean Engineering* · hakemli
 - [Model predictive path integral PID control for learning-based path following](Kontrol-Teorisi/Klasik-Kontrol/PID-Kontrol/Arastirmalar/2026-Kato-Model-predictive-path-integral.md) — Kato vd. (2026) · *IFAC Journal of Systems and Control* · hakemli · atıf: 1
 - [Progressive interior shaping of barrier Lyapunov functions for output-constrained nonlinear control](Kontrol-Teorisi/Dogrusal-Olmayan-Kontrol/Arastirmalar/2026-Nohooji-Progressive-interior-shaping-barrier.md) — Nohooji vd. (2026) · *International Journal of Systems Science* · hakemli
@@ -97,7 +98,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [ARTIFICIAL INTELLIGENCE-BASED FAULT DETECTION AND DIAGNOSIS FOR INDUSTRIAL MECHANICAL SYSTEMS: A DATA-DRIVEN APPROACH](Ariza-Tespiti-ve-Teshisi/Arastirmalar/2026-Liang-ARTIFICIAL-INTELLIGENCE-BASED-FAULT.md) — Liang vd. (2026) · *Global Journal of Engineering and Technology Advances* · hakemli
 - [A less conservative data-driven ℋ ∞ controller design with regional pole placement for structural vibration control](Kontrol-Teorisi/Durum-Uzayi-Kontrolu/Kutup-Yerlestirme/Arastirmalar/2026-Gormus-less-conservative-data-driven.md) — Gormus vd. (2026) · *International Journal of Systems Science* · hakemli
 - [Mirror descent for constrained stochastic control problems](Kontrol-Teorisi/Stokastik-Kontrol/Arastirmalar/2026-Sethi-Mirror-descent-for-constrained.md) — Sethi vd. (2026) · *ESAIM Control Optimisation and Calculus of Variations* · hakemli · atıf: 2
-- [Risk Field-Guided Adaptive Nonlinear Model Predictive Control for ROV Path Tracking](Kontrol-Teorisi/Optimal-Kontrol/Model-Ongorulu-Kontrol/Dogrusal-Olmayan-MPC/Arastirmalar/2026-Dai-Risk-Field-Guided-Adaptive.md) — Dai vd. (2026) · *Journal of Marine Science and Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

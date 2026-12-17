@@ -26,6 +26,7 @@ collected_at: 2026-12-09
 last_checked_at: 2026-12-09
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Comparative investigation of phase formation in Ti–Zr–Cu alloying processes via laser powder-bed fusion and plasma arc melting

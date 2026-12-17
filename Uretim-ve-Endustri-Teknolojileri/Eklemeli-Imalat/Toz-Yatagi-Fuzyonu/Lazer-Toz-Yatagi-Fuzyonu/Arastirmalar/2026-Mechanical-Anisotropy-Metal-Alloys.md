@@ -26,6 +26,7 @@ collected_at: 2026-12-13
 last_checked_at: 2026-12-13
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Mechanical Anisotropy of Metal Alloys Fabricated by Laser Powder Bed Fusion: Effects of Build Orientation, Loading Conditions, and Post-Processing

@@ -77,7 +77,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **5**, alt teknolojiler dahil: **6**.
+Arşivdeki kayıtlar — bu düğüm: **5**, alt teknolojiler dahil: **7**.
 
 - [Three-Phase-Input Inductive Wireless Power Transfer System for Rectifier-Output Voltage Ripple Reduction](Arastirmalar/2026-Deng-Three-Phase-Input-Inductive.md) — Deng vd. (2026) · *Electronics* · hakemli
 - [Optimised Design and Characterisation of an Implantable Flexible Wireless Power-Transfer System Based on an LCC-S Topology](Arastirmalar/2026-Geng-Optimised-Design-and-Characterisation.md) — Geng vd. (2026) · *Sensors* · hakemli
@@ -93,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Inductive power transfer system for telemetric complexes measuring vibrations of ship shaft lines](Enduktif-Guc-Aktarimi/Arastirmalar/2026-Kushner-Inductive-power-transfer-system.md) — Kushner vd. (2026) · *Vestnik Gosudarstvennogo universiteta morskogo i rechnogo flota imeni admirala S O Makarova* · hakemli
 - [Quasi-three-phase phasor shielding via receiver–shield tuning in LCC-S wireless power transfer](Arastirmalar/2026-Woo-Quasi-three-phase-phasor.md) — Woo vd. (2026) · *Scientific Reports* · hakemli
 - [Experimental research on characteristics of magnetic coupling resonance wireless power transfer system based on non-uniform low-frequency electromagnetic metamaterials](Arastirmalar/2026-Hu-Experimental-research-characteristics-magneti.md) — Hu vd. (2026) · *Physica Scripta* · hakemli
 - [Optimised Design and Characterisation of an Implantable Flexible Wireless Power-Transfer System Based on an LCC-S Topology](Arastirmalar/2026-Geng-Optimised-Design-and-Characterisation.md) — Geng vd. (2026) · *Sensors* · hakemli

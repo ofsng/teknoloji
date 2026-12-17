@@ -26,6 +26,7 @@ collected_at: 2026-12-13
 last_checked_at: 2026-12-13
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # From Passive Listening to Proactive Control: A Systematic Review of Acoustic Emission, Machine Learning and Closed-Loop Architectures for Laser Powder Bed Fusion

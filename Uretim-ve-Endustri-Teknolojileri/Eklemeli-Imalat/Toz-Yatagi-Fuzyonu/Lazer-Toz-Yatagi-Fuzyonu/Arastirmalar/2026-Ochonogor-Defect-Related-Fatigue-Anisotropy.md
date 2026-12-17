@@ -26,6 +26,7 @@ collected_at: 2026-12-11
 last_checked_at: 2026-12-11
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Defect-Related Fatigue Anisotropy in Laser Powder Bed Fusion Ti–6Al–4V: Role of Sub-β-Transus Annealing and Build Orientation

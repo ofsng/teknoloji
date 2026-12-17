@@ -80,9 +80,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **5**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **6**.
 
 - [A Conversation with Professor Maria Cristina Nonato, PhD: From Physics to Structural Biology: Structure, Drug Discovery, and the Future of Science](Arastirmalar/2026-Nonato-Conversation-with-Professor-Maria.md) — Nonato vd. (2026) · *Direct Science Open Journal* · hakemli
+- [From AlphaFold to generative protein design: artificial intelligence reshaping protein folding and structural biology](Arastirmalar/2026-Yong-From-AlphaFold-generative-protein.md) — Yong vd. (2026) · *Reviews in Chemical Engineering* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +93,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [From AlphaFold to generative protein design: artificial intelligence reshaping protein folding and structural biology](Arastirmalar/2026-Yong-From-AlphaFold-generative-protein.md) — Yong vd. (2026) · *Reviews in Chemical Engineering* · hakemli
 - [A Conversation with Professor Maria Cristina Nonato, PhD: From Physics to Structural Biology: Structure, Drug Discovery, and the Future of Science](Arastirmalar/2026-Nonato-Conversation-with-Professor-Maria.md) — Nonato vd. (2026) · *Direct Science Open Journal* · hakemli
 - [Molecular Docking and Spectroscopic Studies on the Interaction of Cellulose Nanofiber (CNF) and Carbon Dots (CDs) with Calf Thymus DNA (ct-DNA)](Molekuler-Kenetlenme/Arastirmalar/2026-Nawawi-Molecular-Docking-and-Spectroscopic.md) — Nawawi vd. (2026) · *Journal of the Turkish Chemical Society Section A Chemistry* · hakemli
 - [Phytochemical Profiling and Biological Activities of Moroccan Juniperus phoenicea L. Leaf Extracts: UHPLC-MS Analysis, Molecular Docking, and ADMET Predictions](Molekuler-Kenetlenme/Arastirmalar/2026-Elfardi-Phytochemical-Profiling-and-Biological.md) — Elfardi vd. (2026) · *Molecules* · hakemli

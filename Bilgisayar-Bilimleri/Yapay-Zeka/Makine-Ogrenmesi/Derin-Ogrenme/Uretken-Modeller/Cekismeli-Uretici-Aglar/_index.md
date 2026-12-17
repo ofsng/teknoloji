@@ -75,9 +75,10 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **2**.
 
 - [Multi-tissue segmentation of knee MRI based on U-Net and conditional generative adversarial networks](Arastirmalar/2026-Li-Multi-tissue-segmentation-knee.md) — Li vd. (2026) · *Frontiers in Molecular Biosciences* · hakemli
+- [CSTO-Net: a generative adversarial network for skiing pose transfer with depth-aware texture optimization](Arastirmalar/2026-Zhang-CSTO-Net-generative-adversarial.md) — Zhang vd. (2026) · *Scientific Reports* · hakemli
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -87,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [CSTO-Net: a generative adversarial network for skiing pose transfer with depth-aware texture optimization](Arastirmalar/2026-Zhang-CSTO-Net-generative-adversarial.md) — Zhang vd. (2026) · *Scientific Reports* · hakemli
 - [Multi-tissue segmentation of knee MRI based on U-Net and conditional generative adversarial networks](Arastirmalar/2026-Li-Multi-tissue-segmentation-knee.md) — Li vd. (2026) · *Frontiers in Molecular Biosciences* · hakemli
 <!-- AUTO:RECENT:END -->
 

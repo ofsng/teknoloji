@@ -26,6 +26,7 @@ collected_at: 2026-12-13
 last_checked_at: 2026-12-13
 content_verified: false
 identifier_verified: not_found
+retraction_checked: 2026-12-17
 ---
 
 # FLEXIBLE MANUFACTURING SYSTEMS: THEORETICAL FOUNDATIONS OF DESIGN, PLANNING AND PERFORMANCE MODELLING

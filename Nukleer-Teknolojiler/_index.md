@@ -82,7 +82,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **10**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **11**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -92,6 +92,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [On the relationship between plasma and tritium fuel cycle through matter injection and particle exhaust](Nukleer-Fuzyon/Fuzyon-Reaktoru-Muhendisligi/Trityum-Yakit-Cevrimi/Arastirmalar/2026-Meschini-the-relationship-between-plasma.md) — Meschini vd. (2026) · *Nuclear Fusion* · hakemli · atıf: 2
 - [Numerical Simulation of Two‐Phase Choked Flow in Hydrostatic Seals of Primary Coolant Pumps During a Station Blackout Accident in a Pressurized Water Reactor](Nukleer-Fisyon-Reaktorleri/Hafif-Su-Reaktorleri/Basincli-Su-Reaktorleri/Arastirmalar/2026-Hassini-Numerical-Simulation-TwoPhase-Choked.md) — Hassini (2026) · *Journal of Engineering for Gas Turbines and Power* · hakemli
 - [Feasibility assessment of production of sodium-22 positron source in Tehran Research Reactor: a threshold-reaction analysis with methodological comparison of MCNP and GEANT4](Nukleer-Fisyon-Reaktorleri/Arastirma-Reaktorleri/Arastirmalar/2026-Khorshidi-Feasibility-assessment-production-sodi.md) — Khorshidi (2026) · *Kerntechnik* · hakemli
 - [Estimation and prediction of the burnable absorber rod locations effect in a dual-cooled accident-tolerant fuel (DC-ATF) assembly using the gene expression programming algorithm](Nukleer-Yakit-Cevrimi/Nukleer-Yakit-Uretimi/Kazaya-Dayanikli-Yakitlar/Arastirmalar/2026-Rishehri-Estimation-and-prediction-the.md) — Rishehri vd. (2026) · *Kerntechnik* · hakemli
@@ -99,7 +100,6 @@ Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç d
 - [A Surface Element Interface Current Method for Boiling Water Reactor Lattice Calculations in DRAGON5 in Support of Multiphysics Applications](Nukleer-Fisyon-Reaktorleri/Hafif-Su-Reaktorleri/Kaynar-Su-Reaktorleri/Arastirmalar/2026-Guasch-Surface-Element-Interface-Current.md) — Guasch vd. (2026) · *Nuclear Science and Engineering* · hakemli
 - [Advanced Fast Breeder Thorium Reactor (AFBTR): A Conceptual Sodium-Cooled Fast Spectrum Reactor Integrating Reactor Physics, Thermal-Hydraulic Engineering, Passive Safety, and Educational Simulation](Nukleer-Reaktor-Muhendisligi/Reaktor-Fizigi/Arastirmalar/2026-Gahandule-Advanced-Fast-Breeder-Thorium.md) — Gahandule (2026) · *International Scientific Journal of Engineering and Management* · hakemli
 - [Reactor physics and thermal hydraulics analysis of lead-cooled fast reactors](Nukleer-Fisyon-Reaktorleri/IV-Nesil-Reaktorler/Kursun-Sogutmali-Hizli-Reaktorler/Arastirmalar/2026-Espinosa-Paredes-Reactor-physics-and-thermal.md) — Espinosa-Paredes vd. (2026) · *Nuclear Engineering and Design* · hakemli
-- [Transient heat transfer characteristics and multi-objective optimization of HTGR thermal insulation cavity based on an iterative thermal network](Nukleer-Fisyon-Reaktorleri/Gaz-Sogutmali-Reaktorler/Yuksek-Sicaklik-Gaz-Sogutmali-Reaktorler/Arastirmalar/2026-Xu-Transient-heat-transfer-characteristics.md) — Xu vd. (2026) · *Case Studies in Thermal Engineering* · hakemli
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

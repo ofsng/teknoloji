@@ -26,6 +26,7 @@ collected_at: 2026-12-08
 last_checked_at: 2026-12-08
 content_verified: false
 identifier_verified: crossref
+retraction_checked: 2026-12-17
 ---
 
 # Beyond Volumetric Energy Density: Process-Window Mapping and Density Metrology for Laser Powder Bed Fusion of High-Strength A20X Aluminium and 304L Stainless Steel

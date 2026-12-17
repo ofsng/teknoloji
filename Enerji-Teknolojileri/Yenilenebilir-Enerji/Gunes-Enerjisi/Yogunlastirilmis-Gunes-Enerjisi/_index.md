@@ -76,7 +76,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **1**, alt teknolojiler dahil: **2**.
 
 - [Techno-Economic Assessment of Dish/Stirling Concentrated Solar Power Systems in Saudi Arabia: New Path to Sustainability](Arastirmalar/2026-Zayed-Techno-Economic-Assessment-Dish.md) — Zayed vd. (2026) · *Solar* · hakemli
 <!-- AUTO:RESEARCH:END -->
@@ -88,6 +88,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Operational Characteristics and Day-Ahead Optimization of a Solar Power Tower Plant Under Typical Meteorological Scenarios](Gunes-Kuleleri/Arastirmalar/2026-Zhen-Operational-Characteristics-and-Day.md) — Zhen vd. (2026) · *Energies* · hakemli
 - [Techno-Economic Assessment of Dish/Stirling Concentrated Solar Power Systems in Saudi Arabia: New Path to Sustainability](Arastirmalar/2026-Zayed-Techno-Economic-Assessment-Dish.md) — Zayed vd. (2026) · *Solar* · hakemli
 <!-- AUTO:RECENT:END -->
 

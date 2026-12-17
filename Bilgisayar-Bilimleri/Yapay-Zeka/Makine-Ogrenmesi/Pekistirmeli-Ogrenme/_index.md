@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **32**.
+Arşivdeki kayıtlar — bu düğüm: **2**, alt teknolojiler dahil: **33**.
 
 - [Reinforcement Learning Control of Nonlinear Dynamical Systems: A Dynamics-Oriented Scoping Review](Arastirmalar/2026-Gu-Reinforcement-Learning-Control-Nonlinear.md) — Gu vd. (2026) · *AI* · hakemli
 - [Cluster-Weighted Imitation Learning for Multimodality in Offline Reinforcement Learning](Arastirmalar/2026-Hou-Cluster-Weighted-Imitation-Learning.md) — Hou vd. (2026) · *IEEE Transactions on Neural Networks and Learning Systems* · hakemli

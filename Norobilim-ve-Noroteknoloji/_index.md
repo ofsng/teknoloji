@@ -89,7 +89,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **23**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **27**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -99,14 +99,14 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Urban Elementary School Educators’ Views on the Relationship Between Cognitive Neuroscience and Classroom Practice: A Pilot Study](Bilissel-Norobilim/Arastirmalar/2026-Hoyte-Urban-Elementary-School-Educators.md) — Hoyte (2026) · *Education & Youth Research* · hakemli
+- [Long-term stimulation and electrochemical assessments for corrosion analysis in cochlear implants](Noroprotezler/Koklear-Implantlar/Arastirmalar/2026-Blank-Long-term-stimulation-and.md) — Blank vd. (2026) · *Journal of Materials Science: Materials in Medicine* · hakemli
+- [Heart Rate Variability During Stimulation and Recovery Following Cognitive Stress: A Randomized Sham-Controlled Pilot Study of Transcutaneous Auricular Vagus Nerve Stimulation](Noromodulasyon/Vagus-Siniri-Stimulasyonu/Arastirmalar/2026-Fujita-Heart-Rate-Variability-During.md) — Fujita vd. (2026) · *Cureus* · hakemli
 - [Numerical variability of functional MRI graph measures](Norogoruntuleme/Fonksiyonel-MRG/Arastirmalar/2026-Alizadeh-Numerical-variability-functional-MRI.md) — Alizadeh vd. (2026) · *PLoS ONE* · hakemli · atıf: 1
 - [Electroactive nerve conduits for intelligent peripheral nerve repair: bioelectrical reconstruction, wireless stimulation, and closed-loop neuromodulation](Noromodulasyon/Kapali-Dongu-Noromodulasyon/Arastirmalar/2026-Xue-Electroactive-nerve-conduits-for.md) — Xue vd. (2026) · *Journal of Nanobiotechnology* · hakemli
 - [Neural circuits and their roles in neurological functions and diseases in the brain](Sistem-Norobilimi/Sinir-Devreleri/Arastirmalar/2026-Song-Neural-circuits-and-their.md) — Song vd. (2026) · *Frontiers in Aging Neuroscience* · hakemli
 - [Axonal spike-count regimes link spinal cord stimulation periodicity to artificial sensory detection and discrimination in rodents](Noromodulasyon/Omurilik-Stimulasyonu/Arastirmalar/2026-Tvrdy-Axonal-spike-count-regimes.md) — Tvrdy vd. (2026) · *Journal of Neural Engineering* · hakemli
 - [Current Concept of Therapeutic Vagus Nerve Stimulation for Post-Stroke Impairments](Noromodulasyon/Vagus-Siniri-Stimulasyonu/Arastirmalar/2026-Sekine-Current-Concept-Therapeutic-Vagus.md) — Sekine vd. (2026) · *Neurology International* · hakemli
-- [Functional Near-Infrared Spectroscopy in Subjective Tinnitus: A Scoping Review of Resting-State, Stimulus-Evoked, and Treatment-Related Hemodynamic Findings](Norogoruntuleme/Fonksiyonel-Yakin-Kizilotesi-Spektroskopi/Arastirmalar/2026-Fan-Functional-Near-Infrared-Spectroscopy.md) — Fan vd. (2026) · *Brain Sciences* · hakemli
-- [DFC-3DCT: a novel 3DCNN-Transformer model guided by dynamic functional connectivity for functional near-infrared spectroscopy isometric grip force classification](Norogoruntuleme/Fonksiyonel-Yakin-Kizilotesi-Spektroskopi/Arastirmalar/2026-Kuang-DFC-3DCT-novel-3DCNN.md) — Kuang vd. (2026) · *Journal of Neural Engineering* · hakemli
-- [Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period](Sinirsel-Kayit-Teknolojileri/Mikroelektrot-Dizileri/Arastirmalar/2026-Hahn-Performance-intracortical-microelectrode-ar.md) — Hahn vd. (2026) · *Nature Medicine* · hakemli · atıf: 24
 <!-- AUTO:RECENT:END -->
 
 ## 14. Kaynaklar

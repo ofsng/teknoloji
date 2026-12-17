@@ -85,7 +85,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyin._
 
 <!-- AUTO:RESEARCH:BEGIN (otomatik; elle düzenlemeyin) -->
-Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **1**.
+Arşivdeki kayıtlar — bu düğüm: **0**, alt teknolojiler dahil: **2**.
 <!-- AUTO:RESEARCH:END -->
 
 ## 13. Güncel gelişmeler
@@ -95,6 +95,7 @@ _Henüz doldurulmadı. Yalnızca doğrulanabilir kaynaklara dayanan bilgi ekleyi
 <!-- AUTO:RECENT:BEGIN (otomatik; elle düzenlemeyin) -->
 Son 365 gündeki kayıtlar (alt teknolojiler dahil; yeni bulgular kesin sonuç değildir):
 
+- [Advanced Mathematical Analysis in Group Theory: Foundations, Structures, Applications and Modern Developments](Grup-Teorisi/Arastirmalar/2026-Choudhury-Advanced-Mathematical-Analysis-Group.md) — Choudhury (2026) · *International Journal on Science and Technology* · hakemli
 - [Automating the Derivation of Advanced Algorithms in Numerical Linear Algebra using Associative Algebras with Involution](Lineer-Cebir/Sayisal-Lineer-Cebir/Arastirmalar/2026-Gutin-Automating-the-Derivation-Advanced.md) — Gutin (2026) · *arXiv* · ön baskı / hakemsiz
 <!-- AUTO:RECENT:END -->
 
